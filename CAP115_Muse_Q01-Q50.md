@@ -2,7 +2,7 @@
 
 Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各表「只錄這一欄」的台詞。題號標題、檔名、聲線、答案標記、提示和本段工作說明都不錄。台詞裡的題號和選項照讀。
 
-[Google Drive 配音交件總資料夾](https://drive.google.com/drive/folders/154UN5AUXXwvmU7w4ypyf_rcPN_bqQPH3)
+**交件位置限定老師指定的學校 Google Drive（st.tc.edu.tw）。請先確認目前帳號是老師指定的學校帳號。不得使用個人 Gmail 的舊連結。若無法確認，請暫停上傳並向老師確認。**
 
 ## 聲音與節奏
 
@@ -14,7 +14,7 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## 交檔方式
 
-1. 使用能寫入上述 Drive 的帳號。每題標題下的連結都指向已建好的專屬資料夾。第 01～50 題皆須完成，建議每十題檢查一次。題組各題可獨立播放，保留重複出現的背景說明。
+1. 在指定學校帳號的「我的雲端硬碟」建立或沿用「115年會考自然科｜Muse 配音交件｜第01–50題｜Helio＋曉臻」，其下依題號建立或沿用 Q01 至 Q50 共 50 個子資料夾。不要重複建立。第 01～50 題皆須完成，建議每十題檢查一次。題組各題可獨立播放，保留重複出現的背景說明。
 2. 優先輸出 WAV、線性 PCM、單聲道、48 kHz、16 bit。若原生取樣率不同，保留原生取樣率並在交件時註明。只留乾淨人聲，無音樂、音效、混響或重疊對話。頭尾各保留約 0.1～0.2 秒自然空白，避免削掉第一個字和尾音。
 3. 檔名依表格逐字使用，例 Q01_01.wav。兩位老師共用同一串流水號，每題從 01 重排。直接上傳個別 WAV，免壓縮、免合併、免配影片。若需重錄，核對同一句後更新該檔，避免同名副本。
 4. 交件前逐題核對檔數、角色、首尾、讀音和選項。回報完成題號、實際檔數、總時長、缺漏或待確認句號，以及交件資料夾連結。若需分批，從第一個未完成的檔名接續。
@@ -32,7 +32,7 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q01　上皿天平歸零
 
-[交件到 Q01](https://drive.google.com/drive/folders/1cmQ7KSXSQJ2wGfKtfHcp8_F4SLLRzIgU)　·　17 檔　·　答案 A（核對用）
+交件到 `Q01` 子資料夾　·　17 檔　·　答案 A（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
 |---|---|---|---|
@@ -56,7 +56,7 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q02　物質的分類
 
-[交件到 Q02](https://drive.google.com/drive/folders/1Vjk7KPmtU4PQse4p4jZb7yR-YpWQwzsO)　·　15 檔　·　答案 C（核對用）
+交件到 `Q02` 子資料夾　·　15 檔　·　答案 C（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
 |---|---|---|---|
@@ -78,7 +78,7 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q03　鈍氣的共同性質
 
-[交件到 Q03](https://drive.google.com/drive/folders/1wDAVo0r0ac0-mJhjuFyD02g7dgGYJHNu)　·　15 檔　·　答案 B（核對用）
+交件到 `Q03` 子資料夾　·　15 檔　·　答案 B（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
 |---|---|---|---|
@@ -100,7 +100,7 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q04　海岸線的變遷
 
-[交件到 Q04](https://drive.google.com/drive/folders/1RI_tRc3HBhj4Dng2lId7qWoNLci1I2ky)　·　15 檔　·　答案 B（核對用）
+交件到 `Q04` 子資料夾　·　15 檔　·　答案 B（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
 |---|---|---|---|
@@ -122,7 +122,7 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q05　平面鏡的反射
 
-[交件到 Q05](https://drive.google.com/drive/folders/1q8M8NmxFT2WA-9YD76lb52_2bWlIBDGY)　·　17 檔　·　答案 C（核對用）
+交件到 `Q05` 子資料夾　·　17 檔　·　答案 C（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
 |---|---|---|---|
@@ -146,7 +146,7 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q06　顯微鏡下的大小
 
-[交件到 Q06](https://drive.google.com/drive/folders/1dYKe5cUDlX4iIQnc9IHgTuWoqJK2qlFH)　·　15 檔　·　答案 D（核對用）
+交件到 `Q06` 子資料夾　·　15 檔　·　答案 D（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
 |---|---|---|---|
@@ -168,7 +168,7 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q07　電路中的電流
 
-[交件到 Q07](https://drive.google.com/drive/folders/1mS1bWhA_rdVUqXiUULQaNNegVNZAvo0U)　·　14 檔　·　答案 B（核對用）
+交件到 `Q07` 子資料夾　·　14 檔　·　答案 B（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
 |---|---|---|---|
@@ -189,7 +189,7 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q08　地震預警
 
-[交件到 Q08](https://drive.google.com/drive/folders/1EVgoIaNAMdK758FeW2_gdlbArO-btq0Z)　·　15 檔　·　答案 C（核對用）
+交件到 `Q08` 子資料夾　·　15 檔　·　答案 C（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
 |---|---|---|---|
@@ -211,7 +211,7 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q09　返潮與凝結
 
-[交件到 Q09](https://drive.google.com/drive/folders/1l06mj2IcTtJtI3g4bP979Y6S4BMuTHFb)　·　14 檔　·　答案 C（核對用）
+交件到 `Q09` 子資料夾　·　14 檔　·　答案 C（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
 |---|---|---|---|
@@ -232,7 +232,7 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q10　聽見槍聲與起跑
 
-[交件到 Q10](https://drive.google.com/drive/folders/1cCMGVpsx8H1lGzxQfuR8DyGwqQMEzAhy)　·　14 檔　·　答案 A（核對用）
+交件到 `Q10` 子資料夾　·　14 檔　·　答案 A（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
 |---|---|---|---|
@@ -253,7 +253,7 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q11　呼吸運動與胸腔變化
 
-[交件到 Q11](https://drive.google.com/drive/folders/1GWRznFkAaXFUT5Q9sMLLeFK1DKzJ9GND)　·　11 檔　·　答案 C（核對用）
+交件到 `Q11` 子資料夾　·　11 檔　·　答案 C（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
 |---|---|---|---|
@@ -271,7 +271,7 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q12　皂化實驗與反應速率判讀
 
-[交件到 Q12](https://drive.google.com/drive/folders/16U0rPsas-lTz3g8R0uFC0nT8Jx6DSNas)　·　11 檔　·　答案 D（核對用）
+交件到 `Q12` 子資料夾　·　11 檔　·　答案 D（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
 |---|---|---|---|
@@ -289,7 +289,7 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q13　玉米育種與有性生殖
 
-[交件到 Q13](https://drive.google.com/drive/folders/1XSaY-kazqqX-60kNVzgKfABn9mSB8x9X)　·　11 檔　·　答案 B（核對用）
+交件到 `Q13` 子資料夾　·　11 檔　·　答案 B（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
 |---|---|---|---|
@@ -307,7 +307,7 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q14　月相盈虧變化規律
 
-[交件到 Q14](https://drive.google.com/drive/folders/1j7bGQpgWnApMrNP_tpTEq92IqaTjRhqw)　·　10 檔　·　答案 C（核對用）
+交件到 `Q14` 子資料夾　·　10 檔　·　答案 C（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
 |---|---|---|---|
@@ -324,7 +324,7 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q15　潮汐週期與退潮時間推算
 
-[交件到 Q15](https://drive.google.com/drive/folders/1TfiPpFwFHgkkfLmEATtuY4zhmyaMN3Re)　·　10 檔　·　答案 B（核對用）
+交件到 `Q15` 子資料夾　·　10 檔　·　答案 B（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
 |---|---|---|---|
@@ -341,7 +341,7 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q16　聲音三要素與分貝單位
 
-[交件到 Q16](https://drive.google.com/drive/folders/1LsdFkz22pbHklthZAKL3fBaAmhu83o-B)　·　9 檔　·　答案 A（核對用）
+交件到 `Q16` 子資料夾　·　9 檔　·　答案 A（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
 |---|---|---|---|
@@ -357,7 +357,7 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q17　恆星、行星與衛星的區分
 
-[交件到 Q17](https://drive.google.com/drive/folders/1DOSdnR9N91EFlt11nznXELUTDBmZZrFx)　·　9 檔　·　答案 A（核對用）
+交件到 `Q17` 子資料夾　·　9 檔　·　答案 A（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
 |---|---|---|---|
@@ -373,7 +373,7 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q18　排水法測體積的適用條件
 
-[交件到 Q18](https://drive.google.com/drive/folders/1Ax3L-CNC03CRBYXvpLnV5xOqLYk-3FeF)　·　9 檔　·　答案 A（核對用）
+交件到 `Q18` 子資料夾　·　9 檔　·　答案 A（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
 |---|---|---|---|
@@ -389,7 +389,7 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q19　化學計量與分子量換算
 
-[交件到 Q19](https://drive.google.com/drive/folders/1s332yKguuGgN-xkyxbRMMs_tEjFZElJ_)　·　10 檔　·　答案 D（核對用）
+交件到 `Q19` 子資料夾　·　10 檔　·　答案 D（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
 |---|---|---|---|
@@ -406,7 +406,7 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q20　排泄作用與人體腎臟功能
 
-[交件到 Q20](https://drive.google.com/drive/folders/1SyePEBrubjj8Q6XzUu71-fuVgqWv-6ga)　·　9 檔　·　答案 C（核對用）
+交件到 `Q20` 子資料夾　·　9 檔　·　答案 C（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
 |---|---|---|---|
@@ -422,7 +422,7 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q21　捉放法族群估算
 
-[交件到 Q21](https://drive.google.com/drive/folders/1hbYMwPnoo2w1e_rQw6HsanZWdgUzMeUt)　·　9 檔　·　答案 D（核對用）
+交件到 `Q21` 子資料夾　·　9 檔　·　答案 D（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
 |---|---|---|---|
@@ -438,7 +438,7 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q22　槓桿平衡與科學論點修正
 
-[交件到 Q22](https://drive.google.com/drive/folders/1_pKbASP7mYjQhDRRBzy9rzr_1C2arCKO)　·　11 檔　·　答案 D（核對用）
+交件到 `Q22` 子資料夾　·　11 檔　·　答案 D（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
 |---|---|---|---|
@@ -456,7 +456,7 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q23　控制變因法實驗設計
 
-[交件到 Q23](https://drive.google.com/drive/folders/1FDETUglG3MJispCTjd53FpYqFl_igJKM)　·　8 檔　·　答案 C（核對用）
+交件到 `Q23` 子資料夾　·　8 檔　·　答案 C（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
 |---|---|---|---|
@@ -471,7 +471,7 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q24　光合作用與呼吸作用物質關係
 
-[交件到 Q24](https://drive.google.com/drive/folders/1iEPxVT7LzrWhHAsm8nBMRVHs9eturaYX)　·　10 檔　·　答案 D（核對用）
+交件到 `Q24` 子資料夾　·　10 檔　·　答案 D（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
 |---|---|---|---|
@@ -488,7 +488,7 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q25　孟德爾遺傳與機率模擬
 
-[交件到 Q25](https://drive.google.com/drive/folders/1m9NqH_arL6SlskULmRTgBApcOSHgF7Gl)　·　9 檔　·　答案 B（核對用）
+交件到 `Q25` 子資料夾　·　9 檔　·　答案 B（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
 |---|---|---|---|
@@ -504,7 +504,7 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q26　張裂性板塊邊界與中洋脊
 
-[交件到 Q26](https://drive.google.com/drive/folders/1F47j2E_5oYIQus-feQJh4a7inJYDCuXe)　·　9 檔　·　答案 A（核對用）
+交件到 `Q26` 子資料夾　·　9 檔　·　答案 A（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
 |---|---|---|---|
@@ -520,7 +520,7 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q27　大氣分層｜對流層與平流層
 
-[交件到 Q27](https://drive.google.com/drive/folders/18bcjNW-jroTfZsSaKShNGaBAVU9SUp7y)　·　8 檔　·　答案 A（核對用）
+交件到 `Q27` 子資料夾　·　8 檔　·　答案 A（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
 |---|---|---|---|
@@ -535,7 +535,7 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q28　家用電路與延長線超載保護
 
-[交件到 Q28](https://drive.google.com/drive/folders/1swWrih7jw7cT_L0suOVuTKD8KNl1W-rO)　·　9 檔　·　答案 C（核對用）
+交件到 `Q28` 子資料夾　·　9 檔　·　答案 C（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
 |---|---|---|---|
@@ -551,7 +551,7 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q29　植物分類｜被子植物特徵
 
-[交件到 Q29](https://drive.google.com/drive/folders/1sxpZ08sm3B5rEnpCT1rWahE8qKXYVgOk)　·　9 檔　·　答案 C（核對用）
+交件到 `Q29` 子資料夾　·　9 檔　·　答案 C（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
 |---|---|---|---|
@@ -567,7 +567,7 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q30　熱量公式與比熱大小比較
 
-[交件到 Q30](https://drive.google.com/drive/folders/1weuw6qaypQJv0qgAaugmR7d-l9jxO9Qd)　·　9 檔　·　答案 A（核對用）
+交件到 `Q30` 子資料夾　·　9 檔　·　答案 A（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
 |---|---|---|---|
@@ -583,7 +583,7 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q31　電鍍裝置正負極與離子移動
 
-[交件到 Q31](https://drive.google.com/drive/folders/1rhixtHtAPXjfERdUACF-wouQ9C0EI3_H)　·　8 檔　·　答案 B（核對用）
+交件到 `Q31` 子資料夾　·　8 檔　·　答案 B（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
 |---|---|---|---|
@@ -598,7 +598,7 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q32　均勻柱體固體壓力公式
 
-[交件到 Q32](https://drive.google.com/drive/folders/1djbpAzzKCjJkTElKSHDAJJPuT8LSjQDy)　·　9 檔　·　答案 B（核對用）
+交件到 `Q32` 子資料夾　·　9 檔　·　答案 B（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
 |---|---|---|---|
@@ -614,7 +614,7 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q33　浮力與碗內外水面高度
 
-[交件到 Q33](https://drive.google.com/drive/folders/1ZH4_ZrCuf9JmTCsJDeJl921-R3WrI5uD)　·　10 檔　·　答案 B（核對用）
+交件到 `Q33` 子資料夾　·　10 檔　·　答案 B（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
 |---|---|---|---|
@@ -631,7 +631,7 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q34　太平洋高壓與滯留鋒梅雨
 
-[交件到 Q34](https://drive.google.com/drive/folders/1W1u2hQpH0biAZMZOHHpW3t9YdkKfJJ8S)　·　9 檔　·　答案 D（核對用）
+交件到 `Q34` 子資料夾　·　9 檔　·　答案 D（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
 |---|---|---|---|
@@ -647,7 +647,7 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q35　安培右手定則與磁針偏轉
 
-[交件到 Q35](https://drive.google.com/drive/folders/1p4r4MUaFoazT4FUnaAP7h992Eqpvag_R)　·　9 檔　·　答案 C（核對用）
+交件到 `Q35` 子資料夾　·　9 檔　·　答案 C（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
 |---|---|---|---|
@@ -663,7 +663,7 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q36　重量百分率濃度計算
 
-[交件到 Q36](https://drive.google.com/drive/folders/1VJMAYSu3yx7ahZHiwwH4MyXucdUACU1c)　·　8 檔　·　答案 D（核對用）
+交件到 `Q36` 子資料夾　·　8 檔　·　答案 D（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
 |---|---|---|---|
@@ -678,7 +678,7 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q37　消化酵素與受質產物曲線
 
-[交件到 Q37](https://drive.google.com/drive/folders/1GeNlVd3mZFH2PzKp8BzWI4zbOzWzdTQa)　·　8 檔　·　答案 B（核對用）
+交件到 `Q37` 子資料夾　·　8 檔　·　答案 B（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
 |---|---|---|---|
@@ -693,7 +693,7 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q38　緯度與晝夜長短變化曲線
 
-[交件到 Q38](https://drive.google.com/drive/folders/19GskZjh4ggvF6v5ABxymc9T6LvEh8gWY)　·　9 檔　·　答案 C（核對用）
+交件到 `Q38` 子資料夾　·　9 檔　·　答案 C（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
 |---|---|---|---|
@@ -709,7 +709,7 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q39　人體血液循環與心臟腔室
 
-[交件到 Q39](https://drive.google.com/drive/folders/1C8y7ZKWKFgrZKis5HTLiafFMBC-NXSNp)　·　8 檔　·　答案 D（核對用）
+交件到 `Q39` 子資料夾　·　8 檔　·　答案 D（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
 |---|---|---|---|
@@ -724,7 +724,7 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q40　酸鹼中和與旁觀離子濃度
 
-[交件到 Q40](https://drive.google.com/drive/folders/1gQrWjmi9ecxjtcR4p0vN1OzPvJuivu-k)　·　9 檔　·　答案 A（核對用）
+交件到 `Q40` 子資料夾　·　9 檔　·　答案 A（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
 |---|---|---|---|
@@ -740,7 +740,7 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q41　牛頓運動定律與鉛直受力
 
-[交件到 Q41](https://drive.google.com/drive/folders/1MSAGb0Nu9jwCNIhHgfl_5yl-hJrmCJKO)　·　9 檔　·　答案 B（核對用）
+交件到 `Q41` 子資料夾　·　9 檔　·　答案 B（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
 |---|---|---|---|
@@ -756,7 +756,7 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q42　酸雨題組｜測站平均差異
 
-[交件到 Q42](https://drive.google.com/drive/folders/1lRNnBrf6ZoQogK23lioLYHYKiilB_Wxf)　·　9 檔　·　答案 D（核對用）
+交件到 `Q42` 子資料夾　·　9 檔　·　答案 D（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
 |---|---|---|---|
@@ -772,7 +772,7 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q43　酸雨題組｜迎背風面分組目的
 
-[交件到 Q43](https://drive.google.com/drive/folders/1figBCP7VxK75lXluBtHmg2I50O_3_W62)　·　9 檔　·　答案 B（核對用）
+交件到 `Q43` 子資料夾　·　9 檔　·　答案 B（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
 |---|---|---|---|
@@ -788,7 +788,7 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q44　蒸散作用題組｜圖表判讀
 
-[交件到 Q44](https://drive.google.com/drive/folders/1ZjpQMpipwMBI-bwN_FZ3UyRaxnZNJNe0)　·　9 檔　·　答案 C（核對用）
+交件到 `Q44` 子資料夾　·　9 檔　·　答案 C（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
 |---|---|---|---|
@@ -804,7 +804,7 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q45　蒸散作用題組｜水分運輸方向
 
-[交件到 Q45](https://drive.google.com/drive/folders/1xGjyvxHBSnjRS1UOZHw8nAea_VSH5lV5)　·　10 檔　·　答案 D（核對用）
+交件到 `Q45` 子資料夾　·　10 檔　·　答案 D（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
 |---|---|---|---|
@@ -821,7 +821,7 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q46　水滴衝擊題組｜自由落體速度
 
-[交件到 Q46](https://drive.google.com/drive/folders/1iQ__JVSZ0PwjKpDTNXT8Oyu8WaIWP1og)　·　9 檔　·　答案 C（核對用）
+交件到 `Q46` 子資料夾　·　9 檔　·　答案 C（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
 |---|---|---|---|
@@ -837,7 +837,7 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q47　水滴衝擊題組｜作用力與反作用力
 
-[交件到 Q47](https://drive.google.com/drive/folders/1TcxTWmnFegmJ5tU8xtlfRskq30-OVZft)　·　9 檔　·　答案 A（核對用）
+交件到 `Q47` 子資料夾　·　9 檔　·　答案 A（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
 |---|---|---|---|
@@ -853,7 +853,7 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q48　鐵生鏽題組｜氧氣與二氧化碳製備
 
-[交件到 Q48](https://drive.google.com/drive/folders/1tO1-ZzrN6MW6keQy2p80arop_Upe_Wb4)　·　9 檔　·　答案 D（核對用）
+交件到 `Q48` 子資料夾　·　9 檔　·　答案 D（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
 |---|---|---|---|
@@ -869,7 +869,7 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q49　鐵生鏽題組｜空氣中氧氣消耗比例
 
-[交件到 Q49](https://drive.google.com/drive/folders/1sGrKVbEqmmFPnEHG5QXPxm0_QvuuWO_d)　·　9 檔　·　答案 D（核對用）
+交件到 `Q49` 子資料夾　·　9 檔　·　答案 D（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
 |---|---|---|---|
@@ -885,7 +885,7 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q50　鐵生鏽題組｜對氧活性與氧化還原
 
-[交件到 Q50](https://drive.google.com/drive/folders/1iSyC1opVrloPRH7xiEFapZgLjWDSexga)　·　9 檔　·　答案 A（核對用）
+交件到 `Q50` 子資料夾　·　9 檔　·　答案 A（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
 |---|---|---|---|
