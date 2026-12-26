@@ -1,0 +1,268 @@
+{
+  "year": 111,
+  "batch": 3,
+  "question": 21,
+  "group_image": null,
+  "question_image": "111/111會考自然_第21題.png",
+  "source_slices": [
+    {
+      "path": "111/111會考自然_第21題.png",
+      "y_start": 0,
+      "y_end": null
+    }
+  ],
+  "topic": "自熱罐裡的錯字",
+  "answer": "D",
+  "recommended_lesson": {
+    "file": "chem_reaction_2.html",
+    "title": "化學反應式與平衡係數",
+    "tag": "檢查反應前後每一種原子的個數",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/chem_reaction_2.html"
+  },
+  "recommended_lessons": [
+    {
+      "file": "chem_reaction_2.html",
+      "title": "化學反應式與平衡係數",
+      "tag": "檢查反應前後每一種原子的個數",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/chem_reaction_2.html"
+    },
+    {
+      "file": "electrolyte_2.html",
+      "title": "常見的酸與鹼與濃酸危機",
+      "tag": "分清楚生石灰和熟石灰的化學名稱",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/electrolyte_2.html"
+    }
+  ],
+  "diagram": "圈新聞字幕→CaO＋H₂O ⟶ Ca(OH)₂ 逐原子配色→另開石灰水變式",
+  "estimated_seconds": 130,
+  "lines": [
+    {
+      "id": "Q21_01",
+      "speaker": "曉臻",
+      "step": "1_暖場",
+      "emotion": "[好奇追問]",
+      "subtitle": "新聞字幕寫著產生碳酸鈉，光看罐底放的兩種東西，就有辦法抓到錯字嗎？",
+      "tts_text": "新聞字幕寫著產生碳酸鈉，光看罐底放的兩種東西，就有辦法抓到錯字嗎？",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "全題先入鏡，右側曉臻亮起，不透答案。",
+      "planned_start_s": 0
+    },
+    {
+      "id": "Q21_02",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "看第二十一題。",
+      "tts_text": "看第二十一題。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "CaO",
+      "notes": "原圖完整入鏡。定位「CaO」，保留單位及圖例。",
+      "planned_start_s": 8.37
+    },
+    {
+      "id": "Q21_03",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "把飲料跟加熱層隔開。",
+      "tts_text": "把飲料跟加熱層隔開。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 10.21
+    },
+    {
+      "id": "Q21_04",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "下層只有氧化鈣和水混合，溫度上升告訴我們有熱量放出，現在要查的是產物的名字。",
+      "tts_text": "下層只有氧化鈣和水混合，溫度上升告訴我們有熱量放出，現在要查的是產物的名字。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 12.79
+    },
+    {
+      "id": "Q21_05",
+      "speaker": "彥君",
+      "step": "3_觀察",
+      "emotion": "[引導思考]",
+      "subtitle": "先把新聞裡的產物遮起來，換你當編輯，桌上總共拿得到幾種原子？",
+      "tts_text": "先把新聞裡的產物遮起來，換你當編輯，桌上總共拿得到幾種原子？",
+      "pause_after_ms": 3100,
+      "highlight_phrase": "",
+      "notes": "留給學生先猜，暫停標記動畫。",
+      "planned_start_s": 22.39
+    },
+    {
+      "id": "Q21_06",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "拿三種顏色當原子，氧化鈣給一個鈣和一個氧，水給兩個氫和一個氧。",
+      "tts_text": "拿三種顏色當原子，氧化鈣給一個鈣和一個氧，水給兩個氫和一個氧。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "圈新聞字幕。逐步作圖，保留對應原題小窗。",
+      "planned_start_s": 32.52
+    },
+    {
+      "id": "Q21_07",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "桌面全部合起來，只有鈣、氧、氫三種顏色。",
+      "tts_text": "桌面全部合起來，只有鈣、氧、氫三種顏色。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 40.03
+    },
+    {
+      "id": "Q21_08",
+      "speaker": "曉臻",
+      "step": "5_追問",
+      "emotion": "[疑惑追問]",
+      "subtitle": "那新聞寫的碳酸鈉，碳跟鈉從哪裡來？",
+      "tts_text": "那新聞寫的碳酸鈉，碳跟鈉從哪裡來？",
+      "pause_after_ms": 850,
+      "highlight_phrase": "",
+      "notes": "停在容易誤判處，先不公布答案。",
+      "planned_start_s": 45.06
+    },
+    {
+      "id": "Q21_09",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "在這個反應裡根本找不到。",
+      "tts_text": "在這個反應裡根本找不到。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "CaO＋H₂O ⟶ Ca(OH)₂ 逐原子配色。對齊原題證據。",
+      "planned_start_s": 49.86
+    },
+    {
+      "id": "Q21_10",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "把兩個氧各配一個氫，變成兩組氫氧根，配上一個鈣離子，得到氫氧化鈣，俗稱熟石灰。",
+      "tts_text": "把兩個氧各配一個氫，變成兩組氫氧根，配上一個鈣離子，得到氫氧化鈣，俗稱熟石灰。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 52.93
+    },
+    {
+      "id": "Q21_11",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "這個反應也會放熱。",
+      "tts_text": "這個反應也會放熱。",
+      "pause_after_ms": 500,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 62.17
+    },
+    {
+      "id": "Q21_12",
+      "speaker": "彥君",
+      "step": "6_揭曉",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "對照選項，我們選 D。",
+      "tts_text": "對照選項，我們選 D。",
+      "pause_after_ms": 1250,
+      "highlight_phrase": "",
+      "notes": "此刻才框選 D，不可遮到相鄰文字。",
+      "planned_start_s": 64.76
+    },
+    {
+      "id": "Q21_13",
+      "speaker": "曉臻",
+      "step": "7_變式",
+      "emotion": "[邀請挑戰]",
+      "subtitle": "如果把反應後的澄清石灰水拿去吹入少量二氧化碳，這次有沒有機會出現碳酸鈣？",
+      "tts_text": "如果把反應後的澄清石灰水拿去吹入少量二氧化碳，這次有沒有機會出現碳酸鈣？",
+      "pause_after_ms": 5000,
+      "highlight_phrase": "",
+      "notes": "切到自編練習，僅顯示已知條件與問題。最後一字後留五秒。",
+      "planned_start_s": 68.23
+    },
+    {
+      "id": "Q21_14",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "這次有碳的來源了。",
+      "tts_text": "這次有碳的來源了。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "另開石灰水變式。逐步揭示理由，與原題分色。",
+      "planned_start_s": 81.86
+    },
+    {
+      "id": "Q21_15",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "二氧化碳跟氫氧化鈣反應，形成難溶的白色碳酸鈣和水。",
+      "tts_text": "二氧化碳跟氫氧化鈣反應，形成難溶的白色碳酸鈣和水。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 84.2
+    },
+    {
+      "id": "Q21_16",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "前後兩次只差多加入一種物質，能組成的產物就不同了。",
+      "tts_text": "前後兩次只插多加入一種物質，能組成的產物就不同了。",
+      "pause_after_ms": 800,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 90.36
+    },
+    {
+      "id": "Q21_17",
+      "speaker": "曉臻",
+      "step": "9_遷移",
+      "emotion": "[恍然大悟]",
+      "subtitle": "我來整理一下，先把反應物的元素清點一遍，再檢查產物有沒有憑空多出元素。",
+      "tts_text": "我來整理一下，先把反應物的元素清點一遍，再檢查產物有沒有憑空多出元素。",
+      "pause_after_ms": 900,
+      "highlight_phrase": "",
+      "notes": "原題與變式並列，亮出共同判準。",
+      "planned_start_s": 97.08
+    },
+    {
+      "id": "Q21_18",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想再練一次，到物理男孩看《化學反應式與平衡係數》，檢查反應前後每一種原子的個數。",
+      "tts_text": "想再練一次，到物理男孩看，化學反應式與平衡係數，檢查反應前後每一種原子的個數。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "片尾第1課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 106.24
+    },
+    {
+      "id": "Q21_19",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "接著看《常見的酸與鹼與濃酸危機》，分清楚生石灰和熟石灰的化學名稱。",
+      "tts_text": "接著看，常見的酸與鹼與濃酸危機，分清楚生石灰和熟石灰的化學名稱。",
+      "pause_after_ms": 6500,
+      "highlight_phrase": "",
+      "notes": "片尾第2課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 115.96
+    }
+  ]
+}

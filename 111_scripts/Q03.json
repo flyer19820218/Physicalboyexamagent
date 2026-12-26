@@ -1,0 +1,268 @@
+{
+  "year": 111,
+  "batch": 1,
+  "question": 3,
+  "group_image": null,
+  "question_image": "111/111會考自然_第03題.png",
+  "source_slices": [
+    {
+      "path": "111/111會考自然_第03題.png",
+      "y_start": 0,
+      "y_end": null
+    }
+  ],
+  "topic": "畫冊為什麼充氮",
+  "answer": "D",
+  "recommended_lesson": {
+    "file": "concerntration_4.html",
+    "title": "空氣與氣體製備",
+    "tag": "先認識空氣裡各種氣體占多少",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/concerntration_4.html"
+  },
+  "recommended_lessons": [
+    {
+      "file": "concerntration_4.html",
+      "title": "空氣與氣體製備",
+      "tag": "先認識空氣裡各種氣體占多少",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/concerntration_4.html"
+    },
+    {
+      "file": "redox_1.html",
+      "title": "狹義的氧化還原與活性",
+      "tag": "比較不同物質跟氧反應的難易",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/redox_1.html"
+    }
+  ],
+  "diagram": "兩個透明展櫃→按比例換走氧分子→氬與純氧平行對照",
+  "estimated_seconds": 125,
+  "lines": [
+    {
+      "id": "Q03_01",
+      "speaker": "曉臻",
+      "step": "1_暖場",
+      "emotion": "[好奇追問]",
+      "subtitle": "把畫冊密封起來，裡頭還有空氣，真的能防止畫紙氧化嗎？",
+      "tts_text": "把畫冊密封起來，裡頭還有空氣，真的能防止畫紙氧化嗎？",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "全題先入鏡，右側曉臻亮起，不透答案。",
+      "planned_start_s": 0
+    },
+    {
+      "id": "Q03_02",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "看第三題。",
+      "tts_text": "看第三題。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "防止畫冊氧化",
+      "notes": "原圖完整入鏡。定位「防止畫冊氧化」，保留單位及圖例。",
+      "planned_start_s": 6.64
+    },
+    {
+      "id": "Q03_03",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "博物館多做了一步，拿氮氣換掉原來的空氣。",
+      "tts_text": "博物館多做了一步，拿氮氣換掉原來的空氣。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 7.99
+    },
+    {
+      "id": "Q03_04",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "先想原來的空氣裡，哪一種成分會參與氧化。",
+      "tts_text": "先想原來的空氣裡，哪一種成分會參與氧化。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 12.91
+    },
+    {
+      "id": "Q03_05",
+      "speaker": "彥君",
+      "step": "3_觀察",
+      "emotion": "[引導思考]",
+      "subtitle": "假如換完氣體，紙張還是會被新氣體破壞，這種保存法有用嗎？",
+      "tts_text": "假如換完氣體，紙張還是會被新氣體破壞，這種保存法有用嗎？",
+      "pause_after_ms": 3100,
+      "highlight_phrase": "",
+      "notes": "留給學生先猜，暫停標記動畫。",
+      "planned_start_s": 18.2
+    },
+    {
+      "id": "Q03_06",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "空氣本來就有大約五分之四的氮氣，還有約五分之一的氧氣。",
+      "tts_text": "空氣本來就有大約五分之四的氮氣，還有約五分之一的氧氣。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "兩個透明展櫃。逐步作圖，保留對應原題小窗。",
+      "planned_start_s": 27.83
+    },
+    {
+      "id": "Q03_07",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "用氮氣把空氣置換出去，可以讓接觸紙張的氧分子大幅減少。",
+      "tts_text": "用氮氣把空氣置換出去，可以讓接觸紙張的氧分子大幅減少。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 34.48
+    },
+    {
+      "id": "Q03_08",
+      "speaker": "曉臻",
+      "step": "5_追問",
+      "emotion": "[疑惑追問]",
+      "subtitle": "那是不是要找一種特別重，能把畫冊蓋住的氣體？",
+      "tts_text": "那是不是要找一種特別重，能把畫冊蓋住的氣體？",
+      "pause_after_ms": 850,
+      "highlight_phrase": "",
+      "notes": "停在容易誤判處，先不公布答案。",
+      "planned_start_s": 41.49
+    },
+    {
+      "id": "Q03_09",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "氣體會擴散，不能期待它永遠分層。",
+      "tts_text": "氣體會擴散，不能期待它永遠分層。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "按比例換走氧分子。對齊原題證據。",
+      "planned_start_s": 47.52
+    },
+    {
+      "id": "Q03_10",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "還要考慮替代氣體會不會自己跟紙張起反應。",
+      "tts_text": "還要考慮替代氣體會不會自己跟紙張起反應。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 51.46
+    },
+    {
+      "id": "Q03_11",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "常溫下氮氣的化學活性小，這才符合保存目的。",
+      "tts_text": "常溫下氮氣的化學活性小，這才符合保存目的。",
+      "pause_after_ms": 500,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 56.51
+    },
+    {
+      "id": "Q03_12",
+      "speaker": "彥君",
+      "step": "6_揭曉",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "對照選項，我們選 D。",
+      "tts_text": "對照選項，我們選 D。",
+      "pause_after_ms": 1250,
+      "highlight_phrase": "",
+      "notes": "此刻才框選 D，不可遮到相鄰文字。",
+      "planned_start_s": 61.94
+    },
+    {
+      "id": "Q03_13",
+      "speaker": "曉臻",
+      "step": "7_變式",
+      "emotion": "[邀請挑戰]",
+      "subtitle": "如果換成氬氣，也能把氧氣排掉。",
+      "tts_text": "如果換成氬氣，也能把氧氣排掉。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "切到自編練習，僅顯示已知條件與問題。最後一字後留五秒。",
+      "planned_start_s": 65.41
+    },
+    {
+      "id": "Q03_14",
+      "speaker": "曉臻",
+      "step": "7_變式",
+      "emotion": "[邀請挑戰]",
+      "subtitle": "有人說改用純氧，只要一樣密封就好，你會怎麼比較？",
+      "tts_text": "有人說改用純氧，只要一樣密封就好，你會怎麼比較？",
+      "pause_after_ms": 5000,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 69.1
+    },
+    {
+      "id": "Q03_15",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "氬氣在一般環境下很難反應，可以作為保護氣體。",
+      "tts_text": "氬氣在一般環境下很難反應，可以作為保護氣體。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "氬與純氧平行對照。逐步揭示理由，與原題分色。",
+      "planned_start_s": 79.64
+    },
+    {
+      "id": "Q03_16",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "純氧雖然也密封，裡頭卻有大量能參與氧化的分子，封住反而保留了反應物。",
+      "tts_text": "純氧雖然也密封，裡頭卻有大量能參與氧化的分子，封住反而保留了反應物。",
+      "pause_after_ms": 800,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 85.06
+    },
+    {
+      "id": "Q03_17",
+      "speaker": "曉臻",
+      "step": "9_遷移",
+      "emotion": "[恍然大悟]",
+      "subtitle": "我來整理一下，從要避免的反應倒推，既要移走反應物，也要檢查替代物的活性。",
+      "tts_text": "我來整理一下，從要避免的反應倒推，既要移走反應物，也要檢查替代物的活性。",
+      "pause_after_ms": 900,
+      "highlight_phrase": "",
+      "notes": "原題與變式並列，亮出共同判準。",
+      "planned_start_s": 93.87
+    },
+    {
+      "id": "Q03_18",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想再練一次，到物理男孩看《空氣與氣體製備》，先認識空氣裡各種氣體占多少。",
+      "tts_text": "想再練一次，到物理男孩看，空氣與氣體製備，先認識空氣裡各種氣體占多少。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "片尾第1課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 103.16
+    },
+    {
+      "id": "Q03_19",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "接著看《狹義的氧化還原與活性》，比較不同物質跟氧反應的難易。",
+      "tts_text": "接著看，狹義的氧化還原與活性，比較不同物質跟氧反應的難易。",
+      "pause_after_ms": 6500,
+      "highlight_phrase": "",
+      "notes": "片尾第2課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 111.89
+    }
+  ]
+}

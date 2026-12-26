@@ -1,0 +1,292 @@
+{
+  "year": 111,
+  "batch": 3,
+  "question": 26,
+  "group_image": null,
+  "question_image": "111/111會考自然_第26題.png",
+  "source_slices": [
+    {
+      "path": "111/111會考自然_第26題.png",
+      "y_start": 0,
+      "y_end": null
+    }
+  ],
+  "topic": "從含氧量認心室",
+  "answer": "D",
+  "recommended_lesson": {
+    "file": "biology_human_transport.html",
+    "title": "人體內物質的運輸",
+    "tag": "跟著血液繞完肺循環和體循環",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_human_transport.html"
+  },
+  "recommended_lessons": [
+    {
+      "file": "biology_human_transport.html",
+      "title": "人體內物質的運輸",
+      "tag": "跟著血液繞完肺循環和體循環",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_human_transport.html"
+    },
+    {
+      "file": "biology_respiration.html",
+      "title": "呼吸與氣體：空氣如何到達細胞？",
+      "tag": "看氧氣怎麼從肺泡移入血液",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_respiration.html"
+    }
+  ],
+  "diagram": "四腔心臟與肺體循環閉環→甲乙落位→遮名反查肺靜脈",
+  "estimated_seconds": 129,
+  "lines": [
+    {
+      "id": "Q26_01",
+      "speaker": "曉臻",
+      "step": "1_暖場",
+      "emotion": "[好奇追問]",
+      "subtitle": "叫做動脈的血管，裡面流的血一定含氧比較多嗎？",
+      "tts_text": "叫做動脈的血管，裡面流的血一定含氧比較多嗎？",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "全題先入鏡，右側曉臻亮起，不透答案。",
+      "planned_start_s": 0
+    },
+    {
+      "id": "Q26_02",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "看第二十六題。",
+      "tts_text": "看第二十六題。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "含量",
+      "notes": "原圖完整入鏡。定位「含量」，保留單位及圖例。",
+      "planned_start_s": 5.78
+    },
+    {
+      "id": "Q26_03",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "題目已經限定甲乙都是心室。",
+      "tts_text": "題目已經限定甲乙都是心室。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 7.62
+    },
+    {
+      "id": "Q26_04",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "看表頭，每一百毫升血液，甲有十九點八毫升氧，乙只有十五點二。",
+      "tts_text": "看表頭，每一百毫升血液，甲有十九點八毫升氧，乙只有十五點二。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 10.94
+    },
+    {
+      "id": "Q26_05",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "先把甲貼上高氧，乙貼上低氧。",
+      "tts_text": "先把甲貼上高氧，乙貼上低氧。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 18.08
+    },
+    {
+      "id": "Q26_06",
+      "speaker": "彥君",
+      "step": "3_觀察",
+      "emotion": "[引導思考]",
+      "subtitle": "假裝自己是一顆剛在肺部取得氧氣的紅血球，下一站會先回到哪裡？",
+      "tts_text": "假裝自己是一顆剛在肺部取得氧氣的紅血球，下一站會先回到哪裡？",
+      "pause_after_ms": 3100,
+      "highlight_phrase": "",
+      "notes": "留給學生先猜，暫停標記動畫。",
+      "planned_start_s": 21.89
+    },
+    {
+      "id": "Q26_07",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "從肺泡出發，血液取得氧以後，走肺靜脈回左心房，再進左心室，從主動脈送往全身。",
+      "tts_text": "從肺泡出發，血液取得氧以後，走肺靜脈回左心房，再進左心室，從主動脈送往全身。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "四腔心臟與肺體循環閉環。逐步作圖，保留對應原題小窗。",
+      "planned_start_s": 32.14
+    },
+    {
+      "id": "Q26_08",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "這一段對應含氧量較高的甲。",
+      "tts_text": "這一段對應含氧量較高的甲。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 41.13
+    },
+    {
+      "id": "Q26_09",
+      "speaker": "曉臻",
+      "step": "5_追問",
+      "emotion": "[疑惑追問]",
+      "subtitle": "那乙的血含氧少，應該接回來的大靜脈吧？",
+      "tts_text": "那乙的血含氧少，應該接回來的大靜脈吧？",
+      "pause_after_ms": 850,
+      "highlight_phrase": "",
+      "notes": "停在容易誤判處，先不公布答案。",
+      "planned_start_s": 44.81
+    },
+    {
+      "id": "Q26_10",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "大靜脈先接右心房。",
+      "tts_text": "大靜脈先接右心房。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "甲乙落位。對齊原題證據。",
+      "planned_start_s": 50.1
+    },
+    {
+      "id": "Q26_11",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "血再進右心室，也就是乙，接下來要去肺部補氧，所以乙直接連到肺動脈。",
+      "tts_text": "血再進右心室，也就是乙，接下來要去肺部補氧，所以乙直接連到肺動脈。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 52.43
+    },
+    {
+      "id": "Q26_12",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "動脈的定義是把血從心臟送出去。",
+      "tts_text": "動脈的定義是把血從心臟送出去。",
+      "pause_after_ms": 500,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 60.31
+    },
+    {
+      "id": "Q26_13",
+      "speaker": "彥君",
+      "step": "6_揭曉",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "回到原題，答案是 D。",
+      "tts_text": "回到原題，答案是 D。",
+      "pause_after_ms": 1250,
+      "highlight_phrase": "",
+      "notes": "此刻才框選 D，不可遮到相鄰文字。",
+      "planned_start_s": 64.39
+    },
+    {
+      "id": "Q26_14",
+      "speaker": "曉臻",
+      "step": "7_變式",
+      "emotion": "[邀請挑戰]",
+      "subtitle": "如果改問從肺回來的那條血管，含氧量接近甲還是乙？",
+      "tts_text": "如果改問從肺回來的那條血管，含氧量接近甲還是乙？",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "切到自編練習，僅顯示已知條件與問題。最後一字後留五秒。",
+      "planned_start_s": 67.86
+    },
+    {
+      "id": "Q26_15",
+      "speaker": "曉臻",
+      "step": "7_變式",
+      "emotion": "[邀請挑戰]",
+      "subtitle": "它的名字裡又該有動脈還是靜脈？",
+      "tts_text": "它的名字裡又該有動脈還是靜脈？",
+      "pause_after_ms": 5000,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 73.77
+    },
+    {
+      "id": "Q26_16",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "剛通過肺泡周圍的微血管，氧擴散到血液，含氧量接近甲。",
+      "tts_text": "剛通過肺泡周圍的微血管，氧擴散到血液，含氧量接近甲。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "遮名反查肺靜脈。逐步揭示理由，與原題分色。",
+      "planned_start_s": 82.34
+    },
+    {
+      "id": "Q26_17",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "流向是回心臟，所以叫肺靜脈。",
+      "tts_text": "流向是回心臟，所以叫肺靜脈。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 88.62
+    },
+    {
+      "id": "Q26_18",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "把高低氧和進出心臟分開判斷，就不會被名字騙到。",
+      "tts_text": "把高低氧和進出心臟分開判斷，就不會被名字騙到。",
+      "pause_after_ms": 800,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 92.07
+    },
+    {
+      "id": "Q26_19",
+      "speaker": "曉臻",
+      "step": "9_遷移",
+      "emotion": "[恍然大悟]",
+      "subtitle": "下次我會這樣想，先找血液上一次交換氣體的地方，再沿血流認血管。",
+      "tts_text": "下次我會這樣想，先找血液上一次交換氣體的弟方，再沿血流認血管。",
+      "pause_after_ms": 900,
+      "highlight_phrase": "",
+      "notes": "原題與變式並列，亮出共同判準。",
+      "planned_start_s": 98.29
+    },
+    {
+      "id": "Q26_20",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想再練一次，到物理男孩看《人體內物質的運輸》，跟著血液繞完肺循環和體循環。",
+      "tts_text": "想再練一次，到物理男孩看，人體內物質的運輸，跟著血液繞完肺循環和體循環。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "片尾第1課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 106.47
+    },
+    {
+      "id": "Q26_21",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "接著看《呼吸與氣體：空氣如何到達細胞》，看氧氣怎麼從肺泡移入血液。",
+      "tts_text": "接著看，呼吸與氣體：空氣如何到達細胞，看氧氣怎麼從肺泡移入血液。",
+      "pause_after_ms": 6500,
+      "highlight_phrase": "",
+      "notes": "片尾第2課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 115.45
+    }
+  ]
+}

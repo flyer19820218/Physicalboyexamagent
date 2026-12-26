@@ -1,0 +1,292 @@
+{
+  "year": 111,
+  "batch": 4,
+  "question": 36,
+  "group_image": null,
+  "question_image": "111/111會考自然_第36題.png",
+  "source_slices": [
+    {
+      "path": "111/111會考自然_第36題.png",
+      "y_start": 290,
+      "y_end": null
+    }
+  ],
+  "topic": "書櫃推不動的原因",
+  "answer": "D",
+  "recommended_lesson": {
+    "file": "mechanics_3.html",
+    "title": "無所不在的摩擦力",
+    "tag": "看靜摩擦力怎麼增加到上限",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/mechanics_3.html"
+  },
+  "recommended_lessons": [
+    {
+      "file": "mechanics_3.html",
+      "title": "無所不在的摩擦力",
+      "tag": "看靜摩擦力怎麼增加到上限",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/mechanics_3.html"
+    },
+    {
+      "file": "newton_2.html",
+      "title": "牛頓第二運動定律與 F=ma",
+      "tag": "用合力重新解釋物體什麼時候開始加速",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/newton_2.html"
+    }
+  ],
+  "diagram": "受力圖逐步增加等長反向箭頭→空滿兩條上限線→四十牛頓交點",
+  "estimated_seconds": 137,
+  "lines": [
+    {
+      "id": "Q36_01",
+      "speaker": "曉臻",
+      "step": "1_暖場",
+      "emotion": "[好奇追問]",
+      "subtitle": "我使勁推書櫃，書櫃完全沒動，難道我根本沒有施力？",
+      "tts_text": "我使勁推書櫃，書櫃完全沒動，難道我根本沒有施力？",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "全題先入鏡，右側曉臻亮起，不透答案。",
+      "planned_start_s": 0
+    },
+    {
+      "id": "Q36_02",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "看第三十六題。",
+      "tts_text": "看第三十六題。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "最大靜摩擦力",
+      "notes": "原圖完整入鏡。定位「最大靜摩擦力」，保留單位及圖例。",
+      "planned_start_s": 6.15
+    },
+    {
+      "id": "Q36_03",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "兩位同學想解釋的是從靜止到剛開始移動的那一刻。",
+      "tts_text": "兩位同學想解釋的是從靜止到剛開始移動的那一刻。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 7.99
+    },
+    {
+      "id": "Q36_04",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "先畫受力圖，右邊是手的推力，左邊是地板給書櫃的靜摩擦力。",
+      "tts_text": "先畫受力圖，右邊是手的推力，左邊是弟板給書櫃的靜摩擦力。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 13.78
+    },
+    {
+      "id": "Q36_05",
+      "speaker": "彥君",
+      "step": "3_觀察",
+      "emotion": "[引導思考]",
+      "subtitle": "手上的力慢慢加大，書櫃還是靜止的時候，地板給的力會跟著變嗎？",
+      "tts_text": "手上的力慢慢加大，書櫃還是靜止的時候，弟板給的力會跟著變嗎？",
+      "pause_after_ms": 3100,
+      "highlight_phrase": "",
+      "notes": "留給學生先猜，暫停標記動畫。",
+      "planned_start_s": 20.91
+    },
+    {
+      "id": "Q36_06",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "只要還沒滑動，推十牛頓，靜摩擦力就能回應十牛頓。",
+      "tts_text": "只要還沒滑動，推十牛頓，靜摩擦力就能回應十牛頓。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "受力圖逐步增加等長反向箭頭。逐步作圖，保留對應原題小窗。",
+      "planned_start_s": 31.04
+    },
+    {
+      "id": "Q36_07",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "增加到二十，如果還在上限以內，它也跟著增加。",
+      "tts_text": "增加到二十，如果還在上限以內，它也跟著增加。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 36.82
+    },
+    {
+      "id": "Q36_08",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "合力維持零，加速度也就是零。",
+      "tts_text": "合力維持零，加速度也就是零。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 42.11
+    },
+    {
+      "id": "Q36_09",
+      "speaker": "曉臻",
+      "step": "5_追問",
+      "emotion": "[疑惑追問]",
+      "subtitle": "阿忠用牛頓第二運動定律，說質量大就要更大的力，公式有錯嗎？",
+      "tts_text": "阿忠用牛頓第二運動定律，說質量大就要更大的力，公式有錯嗎？",
+      "pause_after_ms": 850,
+      "highlight_phrase": "",
+      "notes": "停在容易誤判處，先不公布答案。",
+      "planned_start_s": 45.92
+    },
+    {
+      "id": "Q36_10",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "公式裡用的是合力。",
+      "tts_text": "公式裡用的是合力。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "空滿兩條上限線。對齊原題證據。",
+      "planned_start_s": 53.55
+    },
+    {
+      "id": "Q36_11",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "質量大會讓相同合力產生較小的加速度，卻不能單獨解釋為什麼完全不動。",
+      "tts_text": "質量大會讓相同合力產生較小的加速度，卻不能單獨解釋為什麼完全不動。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 55.88
+    },
+    {
+      "id": "Q36_12",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "裝滿書使正向力增加，最大靜摩擦力提高，小志才抓到原因。",
+      "tts_text": "裝滿書使正向力增加，最大靜摩擦力提高，小志才抓到原因。",
+      "pause_after_ms": 500,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 64.02
+    },
+    {
+      "id": "Q36_13",
+      "speaker": "彥君",
+      "step": "6_揭曉",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "對照選項，我們選 D。",
+      "tts_text": "對照選項，我們選 D。",
+      "pause_after_ms": 1250,
+      "highlight_phrase": "",
+      "notes": "此刻才框選 D，不可遮到相鄰文字。",
+      "planned_start_s": 70.8
+    },
+    {
+      "id": "Q36_14",
+      "speaker": "曉臻",
+      "step": "7_變式",
+      "emotion": "[邀請挑戰]",
+      "subtitle": "假設空櫃最大靜摩擦力三十牛頓，滿櫃是六十牛頓。",
+      "tts_text": "假設空櫃最大靜摩擦力三十牛頓，滿櫃是六十牛頓。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "切到自編練習，僅顯示已知條件與問題。最後一字後留五秒。",
+      "planned_start_s": 74.27
+    },
+    {
+      "id": "Q36_15",
+      "speaker": "曉臻",
+      "step": "7_變式",
+      "emotion": "[邀請挑戰]",
+      "subtitle": "我用四十牛頓水平推，哪一個會動？",
+      "tts_text": "我用四十牛頓水平推，哪一個會動？",
+      "pause_after_ms": 5000,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 79.93
+    },
+    {
+      "id": "Q36_16",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "空櫃需要四十才能平衡，地板最多給三十，所以會開始滑。",
+      "tts_text": "空櫃需要四十才能平衡，弟板最多給三十，所以會開始滑。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "四十牛頓交點。逐步揭示理由，與原題分色。",
+      "planned_start_s": 88.63
+    },
+    {
+      "id": "Q36_17",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "滿櫃還能維持靜止。",
+      "tts_text": "滿櫃還能維持靜止。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 94.91
+    },
+    {
+      "id": "Q36_18",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "這時它受到的靜摩擦力剛好四十，不會自動跳到六十。",
+      "tts_text": "這時它受到的靜摩擦力剛好四十，不會自動跳到六十。",
+      "pause_after_ms": 800,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 97.24
+    },
+    {
+      "id": "Q36_19",
+      "speaker": "曉臻",
+      "step": "9_遷移",
+      "emotion": "[恍然大悟]",
+      "subtitle": "我來整理一下，先分現在的摩擦力和上限，滑動以後再討論加速度。",
+      "tts_text": "我來整理一下，先分現在的摩擦力和上限，滑動以後再討論加速度。",
+      "pause_after_ms": 900,
+      "highlight_phrase": "",
+      "notes": "原題與變式並列，亮出共同判準。",
+      "planned_start_s": 103.72
+    },
+    {
+      "id": "Q36_20",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想再練一次，到物理男孩看《無所不在的摩擦力》，看靜摩擦力怎麼增加到上限。",
+      "tts_text": "想再練一次，到物理男孩看，無所不在的摩擦力，看靜摩擦力怎麼增加到上限。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "片尾第1課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 111.64
+    },
+    {
+      "id": "Q36_21",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "接著看《牛頓第二運動定律與 F=ma》，用合力重新解釋物體什麼時候開始加速。",
+      "tts_text": "接著看，牛頓第二運動定律與 合力等於質量乘以加速度，用合力重新解釋物體什麼時候開始加速。",
+      "pause_after_ms": 6500,
+      "highlight_phrase": "",
+      "notes": "片尾第2課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 120.38
+    }
+  ]
+}

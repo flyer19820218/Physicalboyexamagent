@@ -1,0 +1,280 @@
+{
+  "year": 111,
+  "batch": 1,
+  "question": 7,
+  "group_image": null,
+  "question_image": "111/111會考自然_第07題.png",
+  "source_slices": [
+    {
+      "path": "111/111會考自然_第07題.png",
+      "y_start": 0,
+      "y_end": null
+    }
+  ],
+  "topic": "洋芋片袋的反證",
+  "answer": "B",
+  "recommended_lesson": {
+    "file": "biology_intro.html",
+    "title": "生命與科學方法",
+    "tag": "練習替自己的猜想設計對照組",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_intro.html"
+  },
+  "recommended_lessons": [
+    {
+      "file": "biology_intro.html",
+      "title": "生命與科學方法",
+      "tag": "練習替自己的猜想設計對照組",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_intro.html"
+    },
+    {
+      "file": "mechanics_5.html",
+      "title": "大氣壓力與浮力",
+      "tag": "看外界氣壓改變會怎麼影響柔軟容器",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/mechanics_5.html"
+    }
+  ],
+  "diagram": "四項對照矩陣→玻璃與軟袋內外壓力箭頭→抽氣罩降壓復壓",
+  "estimated_seconds": 128,
+  "lines": [
+    {
+      "id": "Q07_01",
+      "speaker": "曉臻",
+      "step": "1_暖場",
+      "emotion": "[好奇追問]",
+      "subtitle": "有人拿一瓶沒變形的玻璃可樂，想推翻低溫讓洋芋片袋膨脹的說法，這證據夠好嗎？",
+      "tts_text": "有人拿一瓶沒變形的玻璃可樂，想推翻低溫讓洋芋片袋膨脹的說法，這證據夠好嗎？",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "全題先入鏡，右側曉臻亮起，不透答案。",
+      "planned_start_s": 0
+    },
+    {
+      "id": "Q07_02",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "看第七題。",
+      "tts_text": "看第七題。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "最不適合",
+      "notes": "原圖完整入鏡。定位「最不適合」，保留單位及圖例。",
+      "planned_start_s": 9.36
+    },
+    {
+      "id": "Q07_03",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "把最不適合四個字框起來。",
+      "tts_text": "把最不適合四個字框起來。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 10.7
+    },
+    {
+      "id": "Q07_04",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "我們要找的是最難說服小真的證據，先把他的猜想寫成一句可以檢驗的預測。",
+      "tts_text": "我們要找的是最難說服小真的證據，先把他的猜想寫成一句可以檢驗的預測。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 13.78
+    },
+    {
+      "id": "Q07_05",
+      "speaker": "彥君",
+      "step": "3_觀察",
+      "emotion": "[引導思考]",
+      "subtitle": "先假裝小真說得對，你能想出一個讓他改變想法的觀察嗎？",
+      "tts_text": "先假裝小真說得對，你能想出一個讓他改變想法的觀察嗎？",
+      "pause_after_ms": 3100,
+      "highlight_phrase": "",
+      "notes": "留給學生先猜，暫停標記動畫。",
+      "planned_start_s": 22.52
+    },
+    {
+      "id": "Q07_06",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "如果只要夠冷，袋子就會脹，在平地冷房也應該看到它脹。",
+      "tts_text": "如果只要夠冷，袋子就會脹，在平弟冷房也應該看到它脹。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "四項對照矩陣。逐步作圖，保留對應原題小窗。",
+      "planned_start_s": 31.79
+    },
+    {
+      "id": "Q07_07",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "結果沒有。",
+      "tts_text": "結果沒有。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 38.06
+    },
+    {
+      "id": "Q07_08",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "反過來，在暖車裡上山，溫度沒降，袋子卻照樣鼓起來。",
+      "tts_text": "反過來，在暖車裡上山，溫度沒降，袋子卻照樣鼓起來。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 39.41
+    },
+    {
+      "id": "Q07_09",
+      "speaker": "曉臻",
+      "step": "5_追問",
+      "emotion": "[疑惑追問]",
+      "subtitle": "那玻璃瓶跟袋子都到了山上，條件不是更接近嗎？",
+      "tts_text": "那玻璃瓶跟袋子都到了山上，條件不是更接近嗎？",
+      "pause_after_ms": 850,
+      "highlight_phrase": "",
+      "notes": "停在容易誤判處，先不公布答案。",
+      "planned_start_s": 45.68
+    },
+    {
+      "id": "Q07_10",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "容器換了，觀察方式也變了。",
+      "tts_text": "容器換了，觀察方式也變了。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "玻璃與軟袋內外壓力箭頭。對齊原題證據。",
+      "planned_start_s": 51.71
+    },
+    {
+      "id": "Q07_11",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "玻璃很硬，就算內外壓力不同也不易看出形變。",
+      "tts_text": "玻璃很硬，就算內外壓力不同也不易看出形變。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 54.9
+    },
+    {
+      "id": "Q07_12",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "山上外界氣壓降低，柔軟的袋子才容易鼓起來。",
+      "tts_text": "山上外界氣壓降低，柔軟的袋子才容易鼓起來。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 60.07
+    },
+    {
+      "id": "Q07_13",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "玻璃瓶這項最弱。",
+      "tts_text": "玻璃瓶這項最弱。",
+      "pause_after_ms": 500,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 65.24
+    },
+    {
+      "id": "Q07_14",
+      "speaker": "彥君",
+      "step": "6_揭曉",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "所以，這題選 B。",
+      "tts_text": "所以，這題選 B。",
+      "pause_after_ms": 1250,
+      "highlight_phrase": "",
+      "notes": "此刻才框選 B，不可遮到相鄰文字。",
+      "planned_start_s": 67.59
+    },
+    {
+      "id": "Q07_15",
+      "speaker": "曉臻",
+      "step": "7_變式",
+      "emotion": "[邀請挑戰]",
+      "subtitle": "想在教室裡單獨檢驗氣壓的影響，有透明抽氣罩和同款密封袋，你會改變哪個條件？",
+      "tts_text": "想在教室裡單獨檢驗氣壓的影響，有透明抽氣罩和同款密封袋，你會改變哪個條件？",
+      "pause_after_ms": 5000,
+      "highlight_phrase": "",
+      "notes": "切到自編練習，僅顯示已知條件與問題。最後一字後留五秒。",
+      "planned_start_s": 70.56
+    },
+    {
+      "id": "Q07_16",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "讓溫度維持穩定，逐步降低罩內氣壓，記下袋子的厚度，再讓空氣回到罩內。",
+      "tts_text": "讓溫度維持穩定，逐步降低罩內氣壓，記下袋子的厚度，再讓空氣回到罩內。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "抽氣罩降壓復壓。逐步揭示理由，與原題分色。",
+      "planned_start_s": 84.32
+    },
+    {
+      "id": "Q07_17",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "袋子先鼓後縮，比只看兩種包裝的外觀更能支持解釋。",
+      "tts_text": "袋子先鼓後縮，比只看兩種包裝的外觀更能支持解釋。",
+      "pause_after_ms": 800,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 92.45
+    },
+    {
+      "id": "Q07_18",
+      "speaker": "曉臻",
+      "step": "9_遷移",
+      "emotion": "[恍然大悟]",
+      "subtitle": "我懂了，反駁一個猜想，要讓實驗有機會看見它預測的結果。",
+      "tts_text": "我懂了，反駁一個猜想，要讓實驗有機會看見它預測的結果。",
+      "pause_after_ms": 900,
+      "highlight_phrase": "",
+      "notes": "原題與變式並列，亮出共同判準。",
+      "planned_start_s": 98.92
+    },
+    {
+      "id": "Q07_19",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想再練一次，到物理男孩看《生命與科學方法》，練習替自己的猜想設計對照組。",
+      "tts_text": "想再練一次，到物理男孩看，生命與科學方法，練習替自己的猜想設計對照組。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "片尾第1課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 106.11
+    },
+    {
+      "id": "Q07_20",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "接著看《大氣壓力與浮力》，看外界氣壓改變會怎麼影響柔軟容器。",
+      "tts_text": "接著看，大氣壓力與浮力，看外界氣壓改變會怎麼影響柔軟容器。",
+      "pause_after_ms": 6500,
+      "highlight_phrase": "",
+      "notes": "片尾第2課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 114.84
+    }
+  ]
+}

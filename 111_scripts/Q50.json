@@ -1,0 +1,280 @@
+{
+  "year": 111,
+  "batch": 5,
+  "question": 50,
+  "group_image": "111/111會考自然_題組_49-50題.png",
+  "question_image": "111/111會考自然_第50題.png",
+  "source_slices": [
+    {
+      "path": "111/111會考自然_第50題.png",
+      "y_start": 0,
+      "y_end": null
+    }
+  ],
+  "topic": "按鈴的神經路徑",
+  "answer": "D",
+  "recommended_lesson": {
+    "file": "biology_nervous_signals.html",
+    "title": "神經訊息：刺激到反應",
+    "tag": "把受器到動器的路線依序連起來",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_nervous_signals.html"
+  },
+  "recommended_lessons": [
+    {
+      "file": "biology_nervous_signals.html",
+      "title": "神經訊息：刺激到反應",
+      "tag": "把受器到動器的路線依序連起來",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_nervous_signals.html"
+    },
+    {
+      "file": "biology_brain_reflex.html",
+      "title": "腦與反射：訊息怎麼走？",
+      "tag": "比較有意識的動作和脊髓反射在哪裡分流",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_brain_reflex.html"
+    }
+  ],
+  "diagram": "視網膜到大腦再下行至指肌→區分感覺運動→並排縮手反射弧",
+  "estimated_seconds": 138,
+  "lines": [
+    {
+      "id": "Q50_01",
+      "speaker": "曉臻",
+      "step": "1_暖場",
+      "emotion": "[好奇追問]",
+      "subtitle": "阿明看見月相，想好日期才按鈴。",
+      "tts_text": "阿明看見月相，想好日期才按鈴。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "全題先入鏡，右側曉臻亮起，不透答案。",
+      "planned_start_s": 0
+    },
+    {
+      "id": "Q50_02",
+      "speaker": "曉臻",
+      "step": "1_暖場",
+      "emotion": "[好奇追問]",
+      "subtitle": "從眼睛到手指，中間是哪一站做了決定？",
+      "tts_text": "從眼睛到手指，中間是哪一站做了決定？",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 3.69
+    },
+    {
+      "id": "Q50_03",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "看第五十題。",
+      "tts_text": "看第五十題。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "神經傳遞",
+      "notes": "先帶題組，再回本題。定位「神經傳遞」，保留單位及圖例。",
+      "planned_start_s": 8.48
+    },
+    {
+      "id": "Q50_04",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "把遊戲拆成三件事，看見牌面，依規則判斷，最後動手按鈴。",
+      "tts_text": "把遊戲拆成三件事，看見牌面，依規則判斷，最後動手按鈴。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 10.08
+    },
+    {
+      "id": "Q50_05",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "這裡有比較日期和選擇動作的過程，是有意識的反應。",
+      "tts_text": "這裡有比較日期和選擇動作的過程，是有意識的反應。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 16.47
+    },
+    {
+      "id": "Q50_06",
+      "speaker": "彥君",
+      "step": "3_觀察",
+      "emotion": "[引導思考]",
+      "subtitle": "手指還沒動之前，玩家已經做了哪些非得看懂遊戲規則才能完成的事？",
+      "tts_text": "手指還沒動之前，玩家已經做了哪些非得看懂遊戲規則才能完成的事？",
+      "pause_after_ms": 3100,
+      "highlight_phrase": "",
+      "notes": "留給學生先猜，暫停標記動畫。",
+      "planned_start_s": 22.75
+    },
+    {
+      "id": "Q50_07",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "光刺激視網膜上的感光細胞，訊息沿感覺神經傳到腦。",
+      "tts_text": "光刺激視網膜上的感光細胞，訊息沿感覺神經傳到腦。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "視網膜到大腦再下行至指肌。逐步作圖，保留對應原題小窗。",
+      "planned_start_s": 33.25
+    },
+    {
+      "id": "Q50_08",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "大腦整合看見的圖形和記得的規則，決定要按鈴，再把運動命令往下送。",
+      "tts_text": "大腦整合看見的圖形和記得的規則，決定要按鈴，再把運動命令往下送。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 39.16
+    },
+    {
+      "id": "Q50_09",
+      "speaker": "曉臻",
+      "step": "5_追問",
+      "emotion": "[疑惑追問]",
+      "subtitle": "那眼睛裡也有肌肉，是肌肉先接收到牌面上的光嗎？",
+      "tts_text": "那眼睛裡也有肌肉，是肌肉先接收到牌面上的光嗎？",
+      "pause_after_ms": 850,
+      "highlight_phrase": "",
+      "notes": "停在容易誤判處，先不公布答案。",
+      "planned_start_s": 47.28
+    },
+    {
+      "id": "Q50_10",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "接收光的是感光細胞。",
+      "tts_text": "接收光的是感光細胞。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "區分感覺運動。對齊原題證據。",
+      "planned_start_s": 53.55
+    },
+    {
+      "id": "Q50_11",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "控制手指的命令經過脊髓，透過運動神經元傳到肌肉，肌肉收縮才按得下去。",
+      "tts_text": "控制手指的命令經過脊髓，透過運動神經元傳到肌肉，肌肉收縮才按得下去。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 56.14
+    },
+    {
+      "id": "Q50_12",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "兩人思考時間也未必相同，正確的是運動神經元傳令給手指。",
+      "tts_text": "兩人思考時間也未必相同，正確的是運動神經元傳令給手指。",
+      "pause_after_ms": 500,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 64.39
+    },
+    {
+      "id": "Q50_13",
+      "speaker": "彥君",
+      "step": "6_揭曉",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "回到原題，答案是 D。",
+      "tts_text": "回到原題，答案是 D。",
+      "pause_after_ms": 1250,
+      "highlight_phrase": "",
+      "notes": "此刻才框選 D，不可遮到相鄰文字。",
+      "planned_start_s": 71.3
+    },
+    {
+      "id": "Q50_14",
+      "speaker": "曉臻",
+      "step": "7_變式",
+      "emotion": "[邀請挑戰]",
+      "subtitle": "如果手指碰到尖刺立刻縮回，跟看完月相再按鈴相比，最先引發動作的中樞有什麼不同？",
+      "tts_text": "如果手指碰到尖刺立刻縮回，跟看完月相再按鈴相比，最先引發動作的中樞有什麼不同？",
+      "pause_after_ms": 5000,
+      "highlight_phrase": "",
+      "notes": "切到自編練習，僅顯示已知條件與問題。最後一字後留五秒。",
+      "planned_start_s": 74.77
+    },
+    {
+      "id": "Q50_15",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "縮手反射可以在脊髓先完成神經訊息的整合，訊息也會往上送到大腦，讓你感覺到痛。",
+      "tts_text": "縮手反射可以在脊髓先完成神經訊息的整合，訊息也會往上送到大腦，讓你感覺到痛。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "並排縮手反射弧。逐步揭示理由，與原題分色。",
+      "planned_start_s": 89.02
+    },
+    {
+      "id": "Q50_16",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "按鈴則要先由大腦判斷。",
+      "tts_text": "按鈴則要先由大腦判斷。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 98.26
+    },
+    {
+      "id": "Q50_17",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "兩條路最後都需要運動神經控制肌肉。",
+      "tts_text": "兩條路最後都需要運動神經控制肌肉。",
+      "pause_after_ms": 800,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 101.09
+    },
+    {
+      "id": "Q50_18",
+      "speaker": "曉臻",
+      "step": "9_遷移",
+      "emotion": "[恍然大悟]",
+      "subtitle": "下次我會這樣想，找出受器、判斷中樞和動器，再用箭頭補上傳入和傳出。",
+      "tts_text": "下次我會這樣想，找出受器、判斷中樞和動器，再用箭頭補上傳入和傳出。",
+      "pause_after_ms": 900,
+      "highlight_phrase": "",
+      "notes": "原題與變式並列，亮出共同判準。",
+      "planned_start_s": 105.96
+    },
+    {
+      "id": "Q50_19",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想再練一次，到物理男孩看《神經訊息：刺激到反應》，把受器到動器的路線依序連起來。",
+      "tts_text": "想再練一次，到物理男孩看，神經訊息：刺激到反應，把受器到動器的路線依序連起來。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "片尾第1課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 114.5
+    },
+    {
+      "id": "Q50_20",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "接著看《腦與反射：訊息怎麼走》，比較有意識的動作和脊髓反射在哪裡分流。",
+      "tts_text": "接著看，腦與反射：訊息怎麼走，比較有意識的動作和脊髓反射在哪裡分流。",
+      "pause_after_ms": 6500,
+      "highlight_phrase": "",
+      "notes": "片尾第2課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 124.1
+    }
+  ]
+}

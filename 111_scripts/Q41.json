@@ -1,0 +1,304 @@
+{
+  "year": 111,
+  "batch": 5,
+  "question": 41,
+  "group_image": null,
+  "question_image": "111/111會考自然_第41題.png",
+  "source_slices": [
+    {
+      "path": "111/111會考自然_第41題.png",
+      "y_start": 0,
+      "y_end": null
+    }
+  ],
+  "topic": "倒入酸液後的顏色",
+  "answer": "D",
+  "recommended_lesson": {
+    "file": "redox_1.html",
+    "title": "狹義的氧化還原與活性",
+    "tag": "比較金屬和非金屬氧化物遇水後的性質",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/redox_1.html"
+  },
+  "recommended_lessons": [
+    {
+      "file": "redox_1.html",
+      "title": "狹義的氧化還原與活性",
+      "tag": "比較金屬和非金屬氧化物遇水後的性質",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/redox_1.html"
+    },
+    {
+      "file": "electrolyte_4.html",
+      "title": "酸鹼中和、滴定與常見鹽類",
+      "tag": "沿著滴定過程觀察指示劑何時變色",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/electrolyte_4.html"
+    }
+  ],
+  "diagram": "甲乙兩瓶分色→滴入酸液分叉→酚酞變色帶；只做示意",
+  "estimated_seconds": 131,
+  "lines": [
+    {
+      "id": "Q41_01",
+      "speaker": "曉臻",
+      "step": "1_暖場",
+      "emotion": "[好奇追問]",
+      "subtitle": "兩杯一酸一鹼，全部倒在一起，就一定剛好中和嗎？",
+      "tts_text": "兩杯一酸一鹼，全部倒在一起，就一定剛好中和嗎？",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "全題先入鏡，右側曉臻亮起，不透答案。",
+      "planned_start_s": 0
+    },
+    {
+      "id": "Q41_02",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "看第四十一題。",
+      "tts_text": "看第四十一題。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "酚酞",
+      "notes": "原圖完整入鏡。定位「酚酞」，保留單位及圖例。",
+      "planned_start_s": 5.9
+    },
+    {
+      "id": "Q41_03",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "先看指示劑加在哪裡。",
+      "tts_text": "先看指示劑加在哪裡。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 7.74
+    },
+    {
+      "id": "Q41_04",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "甲瓶有水和酚酞，上方燃燒的是鈉。",
+      "tts_text": "甲瓶有水和酚酞，上方燃燒的是鈉。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 10.32
+    },
+    {
+      "id": "Q41_05",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "乙瓶只有水，上方燃燒的是硫。",
+      "tts_text": "乙瓶只有水，上方燃燒的是硫。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 14.26
+    },
+    {
+      "id": "Q41_06",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "先各自推一次，再看倒在一起會怎樣。",
+      "tts_text": "先各自推一次，再看倒在一起會怎樣。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 17.7
+    },
+    {
+      "id": "Q41_07",
+      "speaker": "彥君",
+      "step": "3_觀察",
+      "emotion": "[引導思考]",
+      "subtitle": "如果只滴進很小一滴酸，跟一下倒進一大杯酸，結果一定會一樣嗎？",
+      "tts_text": "如果只滴進很小一滴酸，跟一下倒進一大杯酸，結果一定會一樣嗎？",
+      "pause_after_ms": 3100,
+      "highlight_phrase": "",
+      "notes": "留給學生先猜，暫停標記動畫。",
+      "planned_start_s": 22.25
+    },
+    {
+      "id": "Q41_08",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "依題目的金屬氧化物模型，鈉燃燒的產物溶進水裡，形成鹼性溶液，酚酞顯紅色。",
+      "tts_text": "依題目的金屬氧化物模型，鈉燃燒的產物溶進水裡，形成鹼性溶液，酚酞顯紅色。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "甲乙兩瓶分色。逐步作圖，保留對應原題小窗。",
+      "planned_start_s": 32.37
+    },
+    {
+      "id": "Q41_09",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "硫燃燒產生二氧化硫，溶進水裡讓乙瓶呈酸性。",
+      "tts_text": "硫燃燒產生二氧化硫，溶進水裡讓乙瓶呈酸性。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 40.99
+    },
+    {
+      "id": "Q41_10",
+      "speaker": "曉臻",
+      "step": "5_追問",
+      "emotion": "[疑惑追問]",
+      "subtitle": "乙瓶的酸倒進甲瓶，既然有中和，紅色就一定完全消失吧？",
+      "tts_text": "乙瓶的酸倒進甲瓶，既然有中和，紅色就一定完全消失吧？",
+      "pause_after_ms": 850,
+      "highlight_phrase": "",
+      "notes": "停在容易誤判處，先不公布答案。",
+      "planned_start_s": 46.52
+    },
+    {
+      "id": "Q41_11",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "題目沒有給酸跟鹼的量。",
+      "tts_text": "題目沒有給酸跟鹼的量。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "滴入酸液分叉。對齊原題證據。",
+      "planned_start_s": 53.41
+    },
+    {
+      "id": "Q41_12",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "如果剩下夠多的鹼，還在酚酞的顯色範圍，就維持紅色。",
+      "tts_text": "如果剩下夠多的鹼，還在酚酞的顯色範圍，就維持紅色。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 56.24
+    },
+    {
+      "id": "Q41_13",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "酸加得夠多，降到顯色範圍以下，就變無色。",
+      "tts_text": "酸加得夠多，降到顯色範圍以下，就變無色。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 62.27
+    },
+    {
+      "id": "Q41_14",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "所以開始是紅色，結局有兩種。",
+      "tts_text": "所以開始是紅色，結局有兩種。",
+      "pause_after_ms": 500,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 67.07
+    },
+    {
+      "id": "Q41_15",
+      "speaker": "彥君",
+      "step": "6_揭曉",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "回到原題，答案是 D。",
+      "tts_text": "回到原題，答案是 D。",
+      "pause_after_ms": 1250,
+      "highlight_phrase": "",
+      "notes": "此刻才框選 D，不可遮到相鄰文字。",
+      "planned_start_s": 70.78
+    },
+    {
+      "id": "Q41_16",
+      "speaker": "曉臻",
+      "step": "7_變式",
+      "emotion": "[邀請挑戰]",
+      "subtitle": "如果看見紅色剛好消失，就能斷定溶液此刻正好是中性嗎？",
+      "tts_text": "如果看見紅色剛好消失，就能斷定溶液此刻正好是中性嗎？",
+      "pause_after_ms": 5000,
+      "highlight_phrase": "",
+      "notes": "切到自編練習，僅顯示已知條件與問題。最後一字後留五秒。",
+      "planned_start_s": 74.24
+    },
+    {
+      "id": "Q41_17",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "不能。",
+      "tts_text": "不能。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "酚酞變色帶；只做示意。逐步揭示理由，與原題分色。",
+      "planned_start_s": 85.41
+    },
+    {
+      "id": "Q41_18",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "酚酞的變色範圍偏鹼性，接近中性或已經偏酸，都可能看起來無色。",
+      "tts_text": "酚酞的變色範圍偏鹼性，接近中性或已經偏酸，都可能看起來無色。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 86.26
+    },
+    {
+      "id": "Q41_19",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "要知道酸鹼值究竟是多少，還要用其他方法測量。",
+      "tts_text": "要知道酸鹼值究竟是多少，還要用其他方法測量。",
+      "pause_after_ms": 800,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 93.53
+    },
+    {
+      "id": "Q41_20",
+      "speaker": "曉臻",
+      "step": "9_遷移",
+      "emotion": "[恍然大悟]",
+      "subtitle": "下次我會這樣想，先判起始顏色，再看用量能不能決定終點。",
+      "tts_text": "下次我會這樣想，先判起始顏色，再看用量能不能決定終點。",
+      "pause_after_ms": 900,
+      "highlight_phrase": "",
+      "notes": "原題與變式並列，亮出共同判準。",
+      "planned_start_s": 99.51
+    },
+    {
+      "id": "Q41_21",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想再練一次，到物理男孩看《狹義的氧化還原與活性》，比較金屬和非金屬氧化物遇水後的性質。",
+      "tts_text": "想再練一次，到物理男孩看，狹義的氧化還原與活性，比較金屬和非金屬氧化物遇水後的性質。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "片尾第1課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 106.69
+    },
+    {
+      "id": "Q41_22",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "接著看《酸鹼中和、滴定與常見鹽類》，沿著滴定過程觀察指示劑何時變色。",
+      "tts_text": "接著看，酸鹼中和、滴定與常見鹽類，沿著滴定過程觀察指示劑何時變色。",
+      "pause_after_ms": 6500,
+      "highlight_phrase": "",
+      "notes": "片尾第2課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 117.15
+    }
+  ]
+}

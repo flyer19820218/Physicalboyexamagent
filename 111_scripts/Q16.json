@@ -1,0 +1,309 @@
+{
+  "year": 111,
+  "batch": 2,
+  "question": 16,
+  "group_image": null,
+  "question_image": "111/111會考自然_第16題.png",
+  "source_slices": [
+    {
+      "path": "111/111會考自然_第16題.png",
+      "y_start": 0,
+      "y_end": null
+    },
+    {
+      "path": "111/111會考自然_第17題.png",
+      "y_start": 0,
+      "y_end": 472
+    }
+  ],
+  "topic": "直導線兩側的磁場",
+  "answer": "B",
+  "recommended_lesson": {
+    "file": "electromagnetism_2.html",
+    "title": "電生磁與電磁鐵",
+    "tag": "換一次電流方向，練習右手握拳",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/electromagnetism_2.html"
+  },
+  "recommended_lessons": [
+    {
+      "file": "electromagnetism_2.html",
+      "title": "電生磁與電磁鐵",
+      "tag": "換一次電流方向，練習右手握拳",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/electromagnetism_2.html"
+    },
+    {
+      "file": "magnetism_1.html",
+      "title": "磁力與磁場",
+      "tag": "從環形磁力線的切線讀出場的方向",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/magnetism_1.html"
+    }
+  ],
+  "diagram": "拼接下一張上半部→兩段兩格垂線→側視環形磁場轉俯視點叉",
+  "estimated_seconds": 126,
+  "lines": [
+    {
+      "id": "Q16_01",
+      "speaker": "曉臻",
+      "step": "1_暖場",
+      "emotion": "[好奇追問]",
+      "subtitle": "圖上兩個點斜斜地錯開，我要從電流箭頭的尖端開始量距離嗎？",
+      "tts_text": "圖上兩個點斜斜地錯開，我要從電流箭頭的尖端開始量距離嗎？",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "全題先入鏡，右側曉臻亮起，不透答案。",
+      "planned_start_s": 0
+    },
+    {
+      "id": "Q16_02",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "看第十六題。",
+      "tts_text": "看第十六題。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "穩定電流",
+      "notes": "原圖完整入鏡。定位「穩定電流」，保留單位及圖例。",
+      "planned_start_s": 7.26
+    },
+    {
+      "id": "Q16_03",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "先認出電流沿直導線向右。",
+      "tts_text": "先認出電流沿直導線向右。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 8.85
+    },
+    {
+      "id": "Q16_04",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "這裡要比較兩件事，磁場有多強，還有磁場朝哪裡。",
+      "tts_text": "這裡要比較兩件事，磁場有多強，還有磁場朝哪裡。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 11.93
+    },
+    {
+      "id": "Q16_05",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "拿兩支不同顏色的筆來處理。",
+      "tts_text": "拿兩支不同顏色的筆來處理。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 17.47
+    },
+    {
+      "id": "Q16_06",
+      "speaker": "彥君",
+      "step": "3_觀察",
+      "emotion": "[引導思考]",
+      "subtitle": "假如把上面的點沿著導線方向平移一格，它離導線真的會變遠嗎？",
+      "tts_text": "假如把上面的點沿著導線方向平移一格，它離導線真的會變遠嗎？",
+      "pause_after_ms": 3100,
+      "highlight_phrase": "",
+      "notes": "留給學生先猜，暫停標記動畫。",
+      "planned_start_s": 21.15
+    },
+    {
+      "id": "Q16_07",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "先從Ｐ點往下畫垂線，再從Ｑ點往上畫垂線。",
+      "tts_text": "先從P點往下畫垂線，再從Q點往上畫垂線。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "拼接下一張上半部。逐步作圖，保留對應原題小窗。",
+      "planned_start_s": 31.16
+    },
+    {
+      "id": "Q16_08",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "兩條都剛好兩格。",
+      "tts_text": "兩條都剛好兩格。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 36.08
+    },
+    {
+      "id": "Q16_09",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "長直導線通的是同一股電流，離導線的垂直距離相同，場強就相同。",
+      "tts_text": "長直導線通的是同一股電流，離導線的垂直距離相同，場強就相同。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 38.17
+    },
+    {
+      "id": "Q16_10",
+      "speaker": "曉臻",
+      "step": "5_追問",
+      "emotion": "[疑惑追問]",
+      "subtitle": "距離一樣，我能不能把兩個磁場箭頭也畫成同方向？",
+      "tts_text": "距離一樣，我能不能把兩個磁場箭頭也畫成同方向？",
+      "pause_after_ms": 850,
+      "highlight_phrase": "",
+      "notes": "停在容易誤判處，先不公布答案。",
+      "planned_start_s": 45.8
+    },
+    {
+      "id": "Q16_11",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "右手握住導線，拇指朝右，其餘四指繞著導線。",
+      "tts_text": "右手握住導線，拇指朝右，其餘四指繞著導線。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "兩段兩格垂線。對齊原題證據。",
+      "planned_start_s": 52.07
+    },
+    {
+      "id": "Q16_12",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "上方的Ｐ點磁場朝出紙面，畫一個圓點。",
+      "tts_text": "上方的P點磁場朝出紙面，畫一個圓點。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 57.12
+    },
+    {
+      "id": "Q16_13",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "下方的Ｑ點朝入紙面，畫一個叉。",
+      "tts_text": "下方的Q點朝入紙面，畫一個叉。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 61.55
+    },
+    {
+      "id": "Q16_14",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "所以強度相同，方向相反。",
+      "tts_text": "所以強度相同，方向相反。",
+      "pause_after_ms": 500,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 65.24
+    },
+    {
+      "id": "Q16_15",
+      "speaker": "彥君",
+      "step": "6_揭曉",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "所以，這題選 B。",
+      "tts_text": "所以，這題選 B。",
+      "pause_after_ms": 1250,
+      "highlight_phrase": "",
+      "notes": "此刻才框選 B，不可遮到相鄰文字。",
+      "planned_start_s": 68.45
+    },
+    {
+      "id": "Q16_16",
+      "speaker": "曉臻",
+      "step": "7_變式",
+      "emotion": "[邀請挑戰]",
+      "subtitle": "如果只把電池正負極對調，電流大小不變，兩點的圓點和叉會怎麼換？",
+      "tts_text": "如果只把電池正負極對調，電流大小不變，兩點的圓點和叉會怎麼換？",
+      "pause_after_ms": 5000,
+      "highlight_phrase": "",
+      "notes": "切到自編練習，僅顯示已知條件與問題。最後一字後留五秒。",
+      "planned_start_s": 71.42
+    },
+    {
+      "id": "Q16_17",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "右手拇指轉向左邊，四指環繞的方向就反過來。",
+      "tts_text": "右手拇指膞向左邊，四指環繞的方向就反過來。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "側視環形磁場轉俯視點叉。逐步揭示理由，與原題分色。",
+      "planned_start_s": 83.69
+    },
+    {
+      "id": "Q16_18",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "Ｐ改成入紙面，Ｑ改成出紙面。",
+      "tts_text": "P改成入紙面，Q改成出紙面。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 88.86
+    },
+    {
+      "id": "Q16_19",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "距離跟電流大小沒變，所以兩點的場強仍然相等。",
+      "tts_text": "距離跟電流大小沒變，所以兩點的場強仍然相等。",
+      "pause_after_ms": 800,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 92.31
+    },
+    {
+      "id": "Q16_20",
+      "speaker": "曉臻",
+      "step": "9_遷移",
+      "emotion": "[恍然大悟]",
+      "subtitle": "我懂了，強度量垂距，方向才用右手握拳來判斷。",
+      "tts_text": "我懂了，強度量垂距，方向才用右手握拳來判斷。",
+      "pause_after_ms": 900,
+      "highlight_phrase": "",
+      "notes": "原題與變式並列，亮出共同判準。",
+      "planned_start_s": 98.28
+    },
+    {
+      "id": "Q16_21",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想再練一次，到物理男孩看《電生磁與電磁鐵》，換一次電流方向，練習右手握拳。",
+      "tts_text": "想再練一次，到物理男孩看，電生磁與電磁鐵，換一次電流方向，練習右手握拳。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "片尾第1課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 104.24
+    },
+    {
+      "id": "Q16_22",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "接著看《磁力與磁場》，從環形磁力線的切線讀出場的方向。",
+      "tts_text": "接著看，磁力與磁場，從環形磁力線的切線讀出場的方向。",
+      "pause_after_ms": 6500,
+      "highlight_phrase": "",
+      "notes": "片尾第2課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 113.09
+    }
+  ]
+}

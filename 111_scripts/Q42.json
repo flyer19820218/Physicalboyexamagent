@@ -1,0 +1,256 @@
+{
+  "year": 111,
+  "batch": 5,
+  "question": 42,
+  "group_image": "111/111會考自然_題組_42-44題.png",
+  "question_image": "111/111會考自然_第42題.png",
+  "source_slices": [
+    {
+      "path": "111/111會考自然_第42題.png",
+      "y_start": 0,
+      "y_end": null
+    }
+  ],
+  "topic": "沼氣怎麼收集",
+  "answer": "B",
+  "recommended_lesson": {
+    "file": "concerntration_4.html",
+    "title": "空氣與氣體製備",
+    "tag": "看排水集氣時瓶口和導管的位置",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/concerntration_4.html"
+  },
+  "recommended_lessons": [
+    {
+      "file": "concerntration_4.html",
+      "title": "空氣與氣體製備",
+      "tag": "看排水集氣時瓶口和導管的位置",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/concerntration_4.html"
+    },
+    {
+      "file": "biology_intro.html",
+      "title": "生命與科學方法",
+      "tag": "練習找出會讓測量結果偏小的誤差",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_intro.html"
+    }
+  ],
+  "diagram": "左右容器液面與管口放大→氣泡上浮等體積排水→漏氣旁路",
+  "estimated_seconds": 134,
+  "lines": [
+    {
+      "id": "Q42_01",
+      "speaker": "曉臻",
+      "step": "1_暖場",
+      "emotion": "[好奇追問]",
+      "subtitle": "發酵要把空氣擋在外面，收集氣體卻要讓水流出去，兩個瓶口都塞住可以嗎？",
+      "tts_text": "發笑要把空氣擋在外面，收集氣體卻要讓水流出去，兩個瓶口都塞住可以嗎？",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "全題先入鏡，右側曉臻亮起，不透答案。",
+      "planned_start_s": 0
+    },
+    {
+      "id": "Q42_02",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "看第四十二題。",
+      "tts_text": "看第四十二題。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "排水集氣",
+      "notes": "先帶題組，再回本題。定位「排水集氣」，保留單位及圖例。",
+      "planned_start_s": 8.61
+    },
+    {
+      "id": "Q42_03",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "回到題組，污泥和廚餘在缺氧環境產生沼氣，右邊靠排出水的量估計氣體有多少。",
+      "tts_text": "回到題組，污泥和廚餘在缺氧環境產生沼氣，右邊靠排出水的量估計氣體有多少。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 10.46
+    },
+    {
+      "id": "Q42_04",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "左邊要把氣送出去，右邊得讓氣進來、水出去。",
+      "tts_text": "左邊要把氣送出去，右邊得讓氣進來、水出去。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 19.2
+    },
+    {
+      "id": "Q42_05",
+      "speaker": "彥君",
+      "step": "3_觀察",
+      "emotion": "[引導思考]",
+      "subtitle": "用手指沿著管子走一遍，如果一個氣泡進到右瓶，原來的水往哪裡去？",
+      "tts_text": "用手指沿著管子走一遍，如果一個氣泡進到右瓶，原來的水往哪裡去？",
+      "pause_after_ms": 3100,
+      "highlight_phrase": "",
+      "notes": "留給學生先猜，暫停標記動畫。",
+      "planned_start_s": 24.61
+    },
+    {
+      "id": "Q42_06",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "左邊發酵瓶用橡皮塞密封，導管穿過塞子，管口留在液面上方，讓聚集在上方的氣體沿著管子走，避免直接抽到泥水。",
+      "tts_text": "左邊發笑瓶用橡皮塞密封，導管穿過塞子，管口留在液面上方，讓聚集在上方的氣體沿著管子走，避免直接抽到泥水。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "左右容器液面與管口放大。逐步作圖，保留對應原題小窗。",
+      "planned_start_s": 34.98
+    },
+    {
+      "id": "Q42_07",
+      "speaker": "曉臻",
+      "step": "5_追問",
+      "emotion": "[疑惑追問]",
+      "subtitle": "右邊集氣瓶倒扣在水裡，不加橡皮塞，氣體不會從瓶口跑掉嗎？",
+      "tts_text": "右邊集氣瓶倒扣在水裡，不加橡皮塞，氣體不會從瓶口跑掉嗎？",
+      "pause_after_ms": 850,
+      "highlight_phrase": "",
+      "notes": "停在容易誤判處，先不公布答案。",
+      "planned_start_s": 47.79
+    },
+    {
+      "id": "Q42_08",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "氣泡上升，聚在倒扣瓶的頂部，水面就往下降。",
+      "tts_text": "氣泡上升，聚在倒扣瓶的頂部，水面就往下降。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "氣泡上浮等體積排水。對齊原題證據。",
+      "planned_start_s": 55.17
+    },
+    {
+      "id": "Q42_09",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "瓶口保持在水下，水能從導管旁的空隙排出。",
+      "tts_text": "瓶口保持在水下，水能從導管旁的空隙排出。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 60.21
+    },
+    {
+      "id": "Q42_10",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "左邊密封、右邊留排水通路，對照就是第二張。",
+      "tts_text": "左邊密封、右邊留排水通路，對照就是第二張。",
+      "pause_after_ms": 500,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 65.14
+    },
+    {
+      "id": "Q42_11",
+      "speaker": "彥君",
+      "step": "6_揭曉",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "對照選項，我們選 B。",
+      "tts_text": "對照選項，我們選 B。",
+      "pause_after_ms": 1250,
+      "highlight_phrase": "",
+      "notes": "此刻才框選 B，不可遮到相鄰文字。",
+      "planned_start_s": 70.44
+    },
+    {
+      "id": "Q42_12",
+      "speaker": "曉臻",
+      "step": "7_變式",
+      "emotion": "[邀請挑戰]",
+      "subtitle": "如果左瓶的橡皮塞有一條縫，部分沼氣直接逸散，用排水量估計的產氣量會偏高還是偏低？",
+      "tts_text": "如果左瓶的橡皮塞有一條縫，部分沼氣直接逸散，用排水量估計的產氣量會偏高還是偏低？",
+      "pause_after_ms": 5000,
+      "highlight_phrase": "",
+      "notes": "切到自編練習，僅顯示已知條件與問題。最後一字後留五秒。",
+      "planned_start_s": 73.91
+    },
+    {
+      "id": "Q42_13",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "偏低。",
+      "tts_text": "偏低。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "漏氣旁路。逐步揭示理由，與原題分色。",
+      "planned_start_s": 88.4
+    },
+    {
+      "id": "Q42_14",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "沿著氣泡的路徑走，只有進入集氣瓶的部分才推得動水。",
+      "tts_text": "沿著氣泡的路徑走，只有進入集氣瓶的部分才推得動水。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 89.26
+    },
+    {
+      "id": "Q42_15",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "漏掉的氣體雖然已經生成，卻沒進到讀數裡，不能把漏氣誤認成微生物活性差。",
+      "tts_text": "漏掉的氣體雖然已經生成，卻沒進到讀數裡，不能把漏氣誤認成微生物活性插。",
+      "pause_after_ms": 800,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 95.42
+    },
+    {
+      "id": "Q42_16",
+      "speaker": "曉臻",
+      "step": "9_遷移",
+      "emotion": "[恍然大悟]",
+      "subtitle": "我來整理一下，從產氣點追到讀數，氣要有路走，水也要有出口。",
+      "tts_text": "我來整理一下，從產氣點追到讀數，氣要有路走，水也要有出口。",
+      "pause_after_ms": 900,
+      "highlight_phrase": "",
+      "notes": "原題與變式並列，亮出共同判準。",
+      "planned_start_s": 104.48
+    },
+    {
+      "id": "Q42_17",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想再練一次，到物理男孩看《空氣與氣體製備》，看排水集氣時瓶口和導管的位置。",
+      "tts_text": "想再練一次，到物理男孩看，空氣與氣體製備，看排水集氣時瓶口和導管的位置。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "片尾第1課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 112.03
+    },
+    {
+      "id": "Q42_18",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "接著看《生命與科學方法》，練習找出會讓測量結果偏小的誤差。",
+      "tts_text": "接著看，生命與科學方法，練習找出會讓測量結果偏小的誤插。",
+      "pause_after_ms": 6500,
+      "highlight_phrase": "",
+      "notes": "片尾第2課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 121.01
+    }
+  ]
+}

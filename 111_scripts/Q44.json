@@ -1,0 +1,280 @@
+{
+  "year": 111,
+  "batch": 5,
+  "question": 44,
+  "group_image": "111/111會考自然_題組_42-44題.png",
+  "question_image": "111/111會考自然_第44題.png",
+  "source_slices": [
+    {
+      "path": "111/111會考自然_第44題.png",
+      "y_start": 524,
+      "y_end": null
+    }
+  ],
+  "topic": "排水量和發酵速率",
+  "answer": "D",
+  "recommended_lesson": {
+    "file": "chem_reaction_balance_1.html",
+    "title": "反應速率與碰撞學說",
+    "tag": "把一段時間收集的氣體換成平均速率",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/chem_reaction_balance_1.html"
+  },
+  "recommended_lessons": [
+    {
+      "file": "chem_reaction_balance_1.html",
+      "title": "反應速率與碰撞學說",
+      "tag": "把一段時間收集的氣體換成平均速率",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/chem_reaction_balance_1.html"
+    },
+    {
+      "file": "biology_intro.html",
+      "title": "生命與科學方法",
+      "tag": "練習判斷資料支持哪些結論",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_intro.html"
+    }
+  ],
+  "diagram": "每日回填動畫→第二日與第五日交叉高亮→兩天累加",
+  "estimated_seconds": 139,
+  "lines": [
+    {
+      "id": "Q44_01",
+      "speaker": "曉臻",
+      "step": "1_暖場",
+      "emotion": "[好奇追問]",
+      "subtitle": "三十四度第二天排出五百零一公克的水，這是兩天加起來，還是第二天自己產生的？",
+      "tts_text": "三十四度第二天排出五百零一公克的水，這是兩天加起來，還是第二天自己產生的？",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "全題先入鏡，右側曉臻亮起，不透答案。",
+      "planned_start_s": 0
+    },
+    {
+      "id": "Q44_02",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "看第四十四題。",
+      "tts_text": "看第四十四題。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "重新裝滿水",
+      "notes": "先帶題組，再回本題。定位「重新裝滿水」，保留單位及圖例。",
+      "planned_start_s": 9.36
+    },
+    {
+      "id": "Q44_03",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "讀步驟五。",
+      "tts_text": "讀步驟五。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 11.2
+    },
+    {
+      "id": "Q44_04",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "每天檢測後都把集氣瓶重新裝滿水，所以每一格都是新的一天。",
+      "tts_text": "每天檢測後都把集氣瓶重新裝滿水，所以每一格都是新的一天。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 12.54
+    },
+    {
+      "id": "Q44_05",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "每隔二十四小時量一次，時間長度固定。",
+      "tts_text": "每隔二十四小時量一次，時間長度固定。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 19.44
+    },
+    {
+      "id": "Q44_06",
+      "speaker": "彥君",
+      "step": "3_觀察",
+      "emotion": "[引導思考]",
+      "subtitle": "把每天重新裝滿水這一步遮住，你還敢把表裡五個數字直接加起來嗎？",
+      "tts_text": "把每天重新裝滿水這一步遮住，你還敢把表裡五個數字直接加起來嗎？",
+      "pause_after_ms": 3100,
+      "highlight_phrase": "",
+      "notes": "留給學生先猜，暫停標記動畫。",
+      "planned_start_s": 24.23
+    },
+    {
+      "id": "Q44_07",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "挑第二天直著看，二十四度是一百一十，二十八度是一百七十五，三十四度是五百零一。",
+      "tts_text": "挑第二天直著看，二十四度是一百一十，二十八度是一百七十五，三十四度是五百零一。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "每日回填動畫。逐步作圖，保留對應原題小窗。",
+      "planned_start_s": 34.74
+    },
+    {
+      "id": "Q44_08",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "同一天比，排水質量愈大，表示收集到的氣體體積愈多。",
+      "tts_text": "同一天比，排水質量愈大，表示收集到的氣體體積愈多。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 44.1
+    },
+    {
+      "id": "Q44_09",
+      "speaker": "曉臻",
+      "step": "5_追問",
+      "emotion": "[疑惑追問]",
+      "subtitle": "那我可以直接說，溫度愈高，微生物每天都一定愈活躍嗎？",
+      "tts_text": "那我可以直接說，溫度愈高，微生物每天都一定愈活躍嗎？",
+      "pause_after_ms": 850,
+      "highlight_phrase": "",
+      "notes": "停在容易誤判處，先不公布答案。",
+      "planned_start_s": 50.49
+    },
+    {
+      "id": "Q44_10",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "換看第五天，三十四度只剩一百五十三，反而比另外兩組少。",
+      "tts_text": "換看第五天，三十四度只剩一百五十三，反而比另外兩組少。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "第二日與第五日交叉高亮。對齊原題證據。",
+      "planned_start_s": 57.38
+    },
+    {
+      "id": "Q44_11",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "而且表裡沒有成分比例。",
+      "tts_text": "而且表裡沒有成分比例。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 63.9
+    },
+    {
+      "id": "Q44_12",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "可以支持的是，在可比的收集條件下，每天排水愈多，代表當天平均發酵速率愈快。",
+      "tts_text": "可以支持的是，在可比的收集條件下，每天排水愈多，代表當天平均發笑速率愈快。",
+      "pause_after_ms": 500,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 66.73
+    },
+    {
+      "id": "Q44_13",
+      "speaker": "彥君",
+      "step": "6_揭曉",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "回到原題，答案是 D。",
+      "tts_text": "回到原題，答案是 D。",
+      "pause_after_ms": 1250,
+      "highlight_phrase": "",
+      "notes": "此刻才框選 D，不可遮到相鄰文字。",
+      "planned_start_s": 75.86
+    },
+    {
+      "id": "Q44_14",
+      "speaker": "曉臻",
+      "step": "7_變式",
+      "emotion": "[邀請挑戰]",
+      "subtitle": "如果改問三十四度前兩天一共排了多少水，還能只讀第二天的五百零一嗎？",
+      "tts_text": "如果改問三十四度前兩天一共排了多少水，還能只讀第二天的五百零一嗎？",
+      "pause_after_ms": 5000,
+      "highlight_phrase": "",
+      "notes": "切到自編練習，僅顯示已知條件與問題。最後一字後留五秒。",
+      "planned_start_s": 79.33
+    },
+    {
+      "id": "Q44_15",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "要把第一天的一百零七也加回來，合計六百零八公克。",
+      "tts_text": "要把第一天的一百零七也加回來，合計六百零八公克。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "兩天累加。逐步揭示理由，與原題分色。",
+      "planned_start_s": 92.22
+    },
+    {
+      "id": "Q44_16",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "若改問這兩天平均一天，就再除以二，得到三百零四公克。",
+      "tts_text": "若改問這兩天平均一天，就再除以二，得到三百零四公克。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 98.13
+    },
+    {
+      "id": "Q44_17",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "單日、累積、平均，算法各不相同。",
+      "tts_text": "單日、累積、平均，算法各不相同。",
+      "pause_after_ms": 800,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 104.41
+    },
+    {
+      "id": "Q44_18",
+      "speaker": "曉臻",
+      "step": "9_遷移",
+      "emotion": "[恍然大悟]",
+      "subtitle": "下次我會這樣想，先確認每次有沒有歸零，再選單格、加總或除以時間。",
+      "tts_text": "下次我會這樣想，先確認每次有沒有歸零，再選單格、加總或除以時間。",
+      "pause_after_ms": 900,
+      "highlight_phrase": "",
+      "notes": "原題與變式並列，亮出共同判準。",
+      "planned_start_s": 108.66
+    },
+    {
+      "id": "Q44_19",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想再練一次，到物理男孩看《反應速率與碰撞學說》，把一段時間收集的氣體換成平均速率。",
+      "tts_text": "想再練一次，到物理男孩看，反應速率與碰撞學說，把一段時間收集的氣體換成平均速率。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "片尾第1課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 116.95
+    },
+    {
+      "id": "Q44_20",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "接著看《生命與科學方法》，練習判斷資料支持哪些結論。",
+      "tts_text": "接著看，生命與科學方法，練習判斷資料支持哪些結論。",
+      "pause_after_ms": 6500,
+      "highlight_phrase": "",
+      "notes": "片尾第2課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 126.92
+    }
+  ]
+}

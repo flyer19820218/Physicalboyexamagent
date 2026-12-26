@@ -1,0 +1,268 @@
+{
+  "year": 111,
+  "batch": 2,
+  "question": 17,
+  "group_image": null,
+  "question_image": "111/111會考自然_第17題.png",
+  "source_slices": [
+    {
+      "path": "111/111會考自然_第17題.png",
+      "y_start": 472,
+      "y_end": null
+    }
+  ],
+  "topic": "一朵花兩種顯微鏡",
+  "answer": "C",
+  "recommended_lesson": {
+    "file": "biology_microscope.html",
+    "title": "顯微鏡與微小世界",
+    "tag": "比較兩種顯微鏡的視野和倍率",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_microscope.html"
+  },
+  "recommended_lessons": [
+    {
+      "file": "biology_microscope.html",
+      "title": "顯微鏡與微小世界",
+      "tag": "比較兩種顯微鏡的視野和倍率",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_microscope.html"
+    },
+    {
+      "file": "biology_cells.html",
+      "title": "細胞與玻片製作",
+      "tag": "找出讓光線穿透標本的製片方法",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_cells.html"
+    }
+  ],
+  "diagram": "只取第十七題→花到胞器連續放大→雙視野疊框切換",
+  "estimated_seconds": 130,
+  "lines": [
+    {
+      "id": "Q17_01",
+      "speaker": "曉臻",
+      "step": "1_暖場",
+      "emotion": "[好奇追問]",
+      "subtitle": "同樣是一朵小花，阿彥跟阿秀為什麼要借不同的顯微鏡？",
+      "tts_text": "同樣是一朵小花，阿彥跟阿秀為什麼要借不同的顯微鏡？",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "全題先入鏡，右側曉臻亮起，不透答案。",
+      "planned_start_s": 0
+    },
+    {
+      "id": "Q17_02",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "看第十七題。",
+      "tts_text": "看第十七題。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "雄蕊",
+      "notes": "原圖完整入鏡。定位「雄蕊」，保留單位及圖例。",
+      "planned_start_s": 6.52
+    },
+    {
+      "id": "Q17_03",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "把兩個人的名字跟任務連起來。",
+      "tts_text": "把兩個人的名字跟任務連起來。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 8.11
+    },
+    {
+      "id": "Q17_04",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "阿彥要比較萼片細胞裡的葉綠體大小，阿秀要把整朵花的雄蕊一根一根數清楚。",
+      "tts_text": "阿彥要比較萼片細胞裡的葉綠體大小，阿秀要把整朵花的雄蕊一根一根數清楚。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 11.68
+    },
+    {
+      "id": "Q17_05",
+      "speaker": "彥君",
+      "step": "3_觀察",
+      "emotion": "[引導思考]",
+      "subtitle": "想數一整排雄蕊，你比較需要每一根都很大，還是一次能看完整朵花？",
+      "tts_text": "想數一整排雄蕊，你比較需要每一根都很大，還是一次能看完整朵花？",
+      "pause_after_ms": 3100,
+      "highlight_phrase": "",
+      "notes": "留給學生先猜，暫停標記動畫。",
+      "planned_start_s": 20.67
+    },
+    {
+      "id": "Q17_06",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "先從整朵花往裡放大，萼片上有許多細胞，一個細胞裡又有好些葉綠體。",
+      "tts_text": "先從整朵花往裡放大，萼片上有許多細胞，一個細胞裡又有好些葉綠體。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "只取第十七題。逐步作圖，保留對應原題小窗。",
+      "planned_start_s": 31.05
+    },
+    {
+      "id": "Q17_07",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "阿彥需要做成透光的薄標本，利用複式顯微鏡看細節。",
+      "tts_text": "阿彥需要做成透光的薄標本，利用複式顯微鏡看細節。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 38.81
+    },
+    {
+      "id": "Q17_08",
+      "speaker": "曉臻",
+      "step": "5_追問",
+      "emotion": "[疑惑追問]",
+      "subtitle": "那阿秀也借倍率高的那一臺，看得更大，不就更好數嗎？",
+      "tts_text": "那阿秀也借倍率高的那一臺，看得更大，不就更好數嗎？",
+      "pause_after_ms": 850,
+      "highlight_phrase": "",
+      "notes": "停在容易誤判處，先不公布答案。",
+      "planned_start_s": 45.08
+    },
+    {
+      "id": "Q17_09",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "倍率愈高，視野通常愈小。",
+      "tts_text": "倍率愈高，視野通常愈小。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "花到胞器連續放大。對齊原題證據。",
+      "planned_start_s": 51.72
+    },
+    {
+      "id": "Q17_10",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "只看到一根雄蕊的一部分，很容易漏數或重複。",
+      "tts_text": "只看到一根雄蕊的一部分，很容易漏數或重複。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 54.67
+    },
+    {
+      "id": "Q17_11",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "解剖顯微鏡能觀察較完整、立體的花，適合阿秀。",
+      "tts_text": "解剖顯微鏡能觀察較完整、立體的花，適合阿秀。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 59.84
+    },
+    {
+      "id": "Q17_12",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "所以順序是複式再解剖。",
+      "tts_text": "所以順序是複式再解剖。",
+      "pause_after_ms": 500,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 65.13
+    },
+    {
+      "id": "Q17_13",
+      "speaker": "彥君",
+      "step": "6_揭曉",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "回到原題，答案是 C。",
+      "tts_text": "回到原題，答案是 C。",
+      "pause_after_ms": 1250,
+      "highlight_phrase": "",
+      "notes": "此刻才框選 C，不可遮到相鄰文字。",
+      "planned_start_s": 68.22
+    },
+    {
+      "id": "Q17_14",
+      "speaker": "曉臻",
+      "step": "7_變式",
+      "emotion": "[邀請挑戰]",
+      "subtitle": "換成觀察一片葉子，先找葉脈怎麼分布，再看下表皮的氣孔，兩個任務要怎麼分配？",
+      "tts_text": "換成觀察一片葉子，先找葉脈怎麼分布，再看下表皮的氣孔，兩個任務要怎麼分配？",
+      "pause_after_ms": 5000,
+      "highlight_phrase": "",
+      "notes": "切到自編練習，僅顯示已知條件與問題。最後一字後留五秒。",
+      "planned_start_s": 71.69
+    },
+    {
+      "id": "Q17_15",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "先用解剖顯微鏡看葉脈分布。",
+      "tts_text": "先用解剖顯微鏡看葉脈分布。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "雙視野疊框切換。逐步揭示理由，與原題分色。",
+      "planned_start_s": 85.31
+    },
+    {
+      "id": "Q17_16",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "接著取下薄薄的表皮做玻片，換複式顯微鏡，從低倍找到氣孔，移到視野中央，才換高倍觀察保衛細胞。",
+      "tts_text": "接著取下薄薄的表皮做玻片，換複式顯微鏡，從低倍找到氣孔，移到視野中央，才換高倍觀察保衛細胞。",
+      "pause_after_ms": 800,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 88.64
+    },
+    {
+      "id": "Q17_17",
+      "speaker": "曉臻",
+      "step": "9_遷移",
+      "emotion": "[恍然大悟]",
+      "subtitle": "下次我會這樣想，先決定要看多大範圍，再決定倍率和標本的做法。",
+      "tts_text": "下次我會這樣想，先決定要看多大範圍，再決定倍率和標本的做法。",
+      "pause_after_ms": 900,
+      "highlight_phrase": "",
+      "notes": "原題與變式並列，亮出共同判準。",
+      "planned_start_s": 100.16
+    },
+    {
+      "id": "Q17_18",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想再練一次，到物理男孩看《顯微鏡與微小世界》，比較兩種顯微鏡的視野和倍率。",
+      "tts_text": "想再練一次，到物理男孩看，顯微鏡與微小世界，比較兩種顯微鏡的視野和倍率。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "片尾第1課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 108.09
+    },
+    {
+      "id": "Q17_19",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "接著看《細胞與玻片製作》，找出讓光線穿透標本的製片方法。",
+      "tts_text": "接著看，細胞與玻片製作，找出讓光線穿透標本的製片方法。",
+      "pause_after_ms": 6500,
+      "highlight_phrase": "",
+      "notes": "片尾第2課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 117.07
+    }
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "year": 111,
+  "batch": 1,
+  "question": 6,
+  "group_image": null,
+  "question_image": "111/111會考自然_第06題.png",
+  "source_slices": [
+    {
+      "path": "111/111會考自然_第06題.png",
+      "y_start": 0,
+      "y_end": null
+    }
+  ],
+  "topic": "南北半球的聖誕節",
+  "answer": "B",
+  "recommended_lesson": {
+    "file": "astronomy_earth_motion_2.html",
+    "title": "地球自轉、公轉與四季",
+    "tag": "轉動地球，看看兩個半球如何輪流迎向太陽",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/astronomy_earth_motion_2.html"
+  },
+  "recommended_lessons": [
+    {
+      "file": "astronomy_earth_motion_2.html",
+      "title": "地球自轉、公轉與四季",
+      "tag": "轉動地球，看看兩個半球如何輪流迎向太陽",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/astronomy_earth_motion_2.html"
+    },
+    {
+      "file": "astronomy_sunpath_3.html",
+      "title": "太陽運行與天球模型",
+      "tag": "找同一地點夏冬兩季日出和日落的差別",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/astronomy_sunpath_3.html"
+    }
+  ],
+  "diagram": "固定平行光與地軸→兩緯圈亮弧展開成時鐘→六月與分日切換",
+  "estimated_seconds": 130,
+  "lines": [
+    {
+      "id": "Q06_01",
+      "speaker": "曉臻",
+      "step": "1_暖場",
+      "emotion": "[好奇追問]",
+      "subtitle": "同一天，英國有人堆雪人，紐西蘭卻有人去海邊，哪一邊可以玩到更晚才天黑？",
+      "tts_text": "同一天，英國有人堆雪人，紐西蘭卻有人去海邊，哪一邊可以玩到更晚才天黑？",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "全題先入鏡，右側曉臻亮起，不透答案。",
+      "planned_start_s": 0
+    },
+    {
+      "id": "Q06_02",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "看第六題。",
+      "tts_text": "看第六題。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "12/25",
+      "notes": "原圖完整入鏡。定位「12/25」，保留單位及圖例。",
+      "planned_start_s": 8.73
+    },
+    {
+      "id": "Q06_03",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "先找日期，十二月二十五日接近十二月至點。",
+      "tts_text": "先找日期，十二月二十五日接近十二月至點。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 10.08
+    },
+    {
+      "id": "Q06_04",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "再看緯度，紐西蘭南緯四十一度，英國北緯五十一度，分居赤道兩側。",
+      "tts_text": "再看緯度，紐西蘭南緯四十一度，英國北緯五十一度，分居赤道兩側。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 15.01
+    },
+    {
+      "id": "Q06_05",
+      "speaker": "彥君",
+      "step": "3_觀察",
+      "emotion": "[引導思考]",
+      "subtitle": "沿著兩地的緯線各走一圈，哪一段路代表白天，哪一段代表黑夜？",
+      "tts_text": "沿著兩弟的緯線各走一圈，哪一段路代表白天，哪一段代表黑夜？",
+      "pause_after_ms": 3100,
+      "highlight_phrase": "",
+      "notes": "留給學生先猜，暫停標記動畫。",
+      "planned_start_s": 22.75
+    },
+    {
+      "id": "Q06_06",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "把地軸傾斜的地球照亮，南半球朝向太陽。",
+      "tts_text": "把弟軸傾斜的弟球照亮，南半球朝向太陽。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "固定平行光與地軸。逐步作圖，保留對應原題小窗。",
+      "planned_start_s": 32.63
+    },
+    {
+      "id": "Q06_07",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "跟著南緯四十一度的點轉一圈，它走在亮面的弧超過半圈，所以白晝超過十二小時。",
+      "tts_text": "跟著南緯四十一度的點膞一圈，它走在亮面的弧超過半圈，所以白晝超過十二小時。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 37.31
+    },
+    {
+      "id": "Q06_08",
+      "speaker": "曉臻",
+      "step": "5_追問",
+      "emotion": "[疑惑追問]",
+      "subtitle": "可是英國的緯度數字更大，白天不就更長嗎？",
+      "tts_text": "可是英國的緯度數字更大，白天不就更長嗎？",
+      "pause_after_ms": 850,
+      "highlight_phrase": "",
+      "notes": "停在容易誤判處，先不公布答案。",
+      "planned_start_s": 46.67
+    },
+    {
+      "id": "Q06_09",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "高緯度讓季節差異更明顯，還得先看是哪一季。",
+      "tts_text": "高緯度讓季節插異更明顯，還得先看是哪一季。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "兩緯圈亮弧展開成時鐘。對齊原題證據。",
+      "planned_start_s": 52.2
+    },
+    {
+      "id": "Q06_10",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "英國這時是冬季，亮面那段不到半圈。",
+      "tts_text": "英國這時是冬季，亮面那段不到半圈。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 57.37
+    },
+    {
+      "id": "Q06_11",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "兩地一個超過十二小時，一個不到，紐西蘭白天長。",
+      "tts_text": "兩弟一個超過十二小時，一個不到，紐西蘭白天長。",
+      "pause_after_ms": 500,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 61.55
+    },
+    {
+      "id": "Q06_12",
+      "speaker": "彥君",
+      "step": "6_揭曉",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "對照選項，我們選 B。",
+      "tts_text": "對照選項，我們選 B。",
+      "pause_after_ms": 1250,
+      "highlight_phrase": "",
+      "notes": "此刻才框選 B，不可遮到相鄰文字。",
+      "planned_start_s": 67.35
+    },
+    {
+      "id": "Q06_13",
+      "speaker": "曉臻",
+      "step": "7_變式",
+      "emotion": "[邀請挑戰]",
+      "subtitle": "換成六月下旬，還是這兩個地點，哪邊的白天比較長？",
+      "tts_text": "換成六月下旬，還是這兩個弟點，哪邊的白天比較長？",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "切到自編練習，僅顯示已知條件與問題。最後一字後留五秒。",
+      "planned_start_s": 70.82
+    },
+    {
+      "id": "Q06_14",
+      "speaker": "曉臻",
+      "step": "7_變式",
+      "emotion": "[邀請挑戰]",
+      "subtitle": "如果換成春分附近呢？",
+      "tts_text": "如果換成春分附近呢？",
+      "pause_after_ms": 5000,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 76.6
+    },
+    {
+      "id": "Q06_15",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "六月北半球朝向太陽，英國白晝較長。",
+      "tts_text": "六月北半球朝向太陽，英國白晝較長。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "六月與分日切換。逐步揭示理由，與原題分色。",
+      "planned_start_s": 83.95
+    },
+    {
+      "id": "Q06_16",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "到了春分附近，晨昏線接近穿過兩極，兩條緯線都差不多被平分，晝夜各約十二小時。",
+      "tts_text": "到了春分附近，晨昏線接近穿過兩極，兩條緯線都差不多被平分，晝夜各約十二小時。",
+      "pause_after_ms": 800,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 88.13
+    },
+    {
+      "id": "Q06_17",
+      "speaker": "曉臻",
+      "step": "9_遷移",
+      "emotion": "[恍然大悟]",
+      "subtitle": "我來整理一下，先用月份定半球季節，再比較緯線上受光的比例。",
+      "tts_text": "我來整理一下，先用月份定半球季節，再比較緯線上受光的比例。",
+      "pause_after_ms": 900,
+      "highlight_phrase": "",
+      "notes": "原題與變式並列，亮出共同判準。",
+      "planned_start_s": 97.8
+    },
+    {
+      "id": "Q06_18",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想再練一次，到物理男孩看《地球自轉、公轉與四季》，轉動地球，看看兩個半球如何輪流迎向太陽。",
+      "tts_text": "想再練一次，到物理男孩看，弟球自膞、公膞與四季，膞動弟球，看看兩個半球如何輪流迎向太陽。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "片尾第1課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 105.48
+    },
+    {
+      "id": "Q06_19",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "接著看《太陽運行與天球模型》，找同一地點夏冬兩季日出和日落的差別。",
+      "tts_text": "接著看，太陽運行與天球模型，找同一弟點夏冬兩季日出和日落的插別。",
+      "pause_after_ms": 6500,
+      "highlight_phrase": "",
+      "notes": "片尾第2課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 116.19
+    }
+  ]
+}

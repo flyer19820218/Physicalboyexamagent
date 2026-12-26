@@ -1,0 +1,256 @@
+{
+  "year": 111,
+  "batch": 3,
+  "question": 27,
+  "group_image": null,
+  "question_image": "111/111會考自然_第27題.png",
+  "source_slices": [
+    {
+      "path": "111/111會考自然_第27題.png",
+      "y_start": 0,
+      "y_end": null
+    }
+  ],
+  "topic": "發電占比與碳排",
+  "answer": "B",
+  "recommended_lesson": {
+    "file": "work_5.html",
+    "title": "能源與發電",
+    "tag": "先比較各種發電方式用的是什麼能源",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/work_5.html"
+  },
+  "recommended_lessons": [
+    {
+      "file": "work_5.html",
+      "title": "能源與發電",
+      "tag": "先比較各種發電方式用的是什麼能源",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/work_5.html"
+    },
+    {
+      "file": "electric_energy_power_1.html",
+      "title": "電能與電功率",
+      "tag": "把每度的排放換算成整段用電的總量",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/electric_energy_power_1.html"
+    }
+  ],
+  "diagram": "圓餅轉百格保留燃油→乙十五格煤換氣→總差除百",
+  "estimated_seconds": 132,
+  "lines": [
+    {
+      "id": "Q27_01",
+      "speaker": "曉臻",
+      "step": "1_暖場",
+      "emotion": "[好奇追問]",
+      "subtitle": "乙國的燃氣比例提高，平均每發一度電，碳排也會跟著上升嗎？",
+      "tts_text": "乙國的燃氣比例提高，平均每發一度電，碳排也會跟著上升嗎？",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "全題先入鏡，右側曉臻亮起，不透答案。",
+      "planned_start_s": 0
+    },
+    {
+      "id": "Q27_02",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "看第二十七題。",
+      "tts_text": "看第二十七題。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "每度電",
+      "notes": "原圖完整入鏡。定位「每度電」，保留單位及圖例。",
+      "planned_start_s": 7.13
+    },
+    {
+      "id": "Q27_03",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "題目比的是每度電，先把每一年都想成一百度。",
+      "tts_text": "題目比的是每度電，先把每一年都想成一百度。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 8.97
+    },
+    {
+      "id": "Q27_04",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "看表格，燃煤每度約七百九十公克，燃氣約三百八十，核能和再生能源在這張表裡接近零。",
+      "tts_text": "看表格，燃煤每度約七百九十公克，燃氣約三百八十，河能和再生能源在這張表裡接近零。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 14.15
+    },
+    {
+      "id": "Q27_05",
+      "speaker": "彥君",
+      "step": "3_觀察",
+      "emotion": "[引導思考]",
+      "subtitle": "假設總共只發一百度電，圖上的每一個百分點，現在代表幾度電？",
+      "tts_text": "假設總共只發一百度電，圖上的每一個百分點，現在代表幾度電？",
+      "pause_after_ms": 3100,
+      "highlight_phrase": "",
+      "notes": "留給學生先猜，暫停標記動畫。",
+      "planned_start_s": 24.11
+    },
+    {
+      "id": "Q27_06",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "甲國燃油沒變，燃煤從百分之三十三降到二十五，燃氣從四十三降到二十六。",
+      "tts_text": "甲國燃油沒變，燃煤從百分之三十三降到二十五，燃氣從四十三降到二十六。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "圓餅轉百格保留燃油。逐步作圖，保留對應原題小窗。",
+      "planned_start_s": 33.99
+    },
+    {
+      "id": "Q27_07",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "燃煤和燃氣這兩種來源都縮小，低排放的部分變大。",
+      "tts_text": "燃煤和燃氣這兩種來源都縮小，低排放的部分變大。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 42.25
+    },
+    {
+      "id": "Q27_08",
+      "speaker": "曉臻",
+      "step": "5_追問",
+      "emotion": "[疑惑追問]",
+      "subtitle": "乙國的低排放比例沒有提高，怎麼碳排也會降呢？",
+      "tts_text": "乙國的低排放比例沒有提高，怎麼碳排也會降呢？",
+      "pause_after_ms": 850,
+      "highlight_phrase": "",
+      "notes": "停在容易誤判處，先不公布答案。",
+      "planned_start_s": 48.27
+    },
+    {
+      "id": "Q27_09",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "把乙國兩張圖重疊，燃煤少了十五個百分點，燃氣剛好多了十五個百分點。",
+      "tts_text": "把乙國兩張圖重疊，燃煤少了十五個百分點，燃氣剛好多了十五個百分點。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "乙十五格煤換氣。對齊原題證據。",
+      "planned_start_s": 54.3
+    },
+    {
+      "id": "Q27_10",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "每換一度，就從七百九十降到三百八十。",
+      "tts_text": "每換一度，就從七百九十降到三百八十。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 62.31
+    },
+    {
+      "id": "Q27_11",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "所以兩國的平均排放都下降。",
+      "tts_text": "所以兩國的平均排放都下降。",
+      "pause_after_ms": 500,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 66.74
+    },
+    {
+      "id": "Q27_12",
+      "speaker": "彥君",
+      "step": "6_揭曉",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "對照選項，我們選 B。",
+      "tts_text": "對照選項，我們選 B。",
+      "pause_after_ms": 1250,
+      "highlight_phrase": "",
+      "notes": "此刻才框選 B，不可遮到相鄰文字。",
+      "planned_start_s": 70.32
+    },
+    {
+      "id": "Q27_13",
+      "speaker": "曉臻",
+      "step": "7_變式",
+      "emotion": "[邀請挑戰]",
+      "subtitle": "只看乙國，假設一百度電裡有十五度從燃煤改成燃氣，平均每一度電少排多少公克？",
+      "tts_text": "只看乙國，假設一百度電裡有十五度從燃煤改成燃氣，平均每一度電少排多少公克？",
+      "pause_after_ms": 5000,
+      "highlight_phrase": "",
+      "notes": "切到自編練習，僅顯示已知條件與問題。最後一字後留五秒。",
+      "planned_start_s": 73.79
+    },
+    {
+      "id": "Q27_14",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "每換一度少四百一十公克，十五度共少六千一百五十公克。",
+      "tts_text": "每換一度少四百一十公克，十五度共少六千一百五十公克。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "總差除百。逐步揭示理由，與原題分色。",
+      "planned_start_s": 87.54
+    },
+    {
+      "id": "Q27_15",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "別忘了這是一百度的總差，除以一百，平均每度減少六十一點五公克。",
+      "tts_text": "別忘了這是一百度的總插，除以一百，平均每度減少六十一點五公克。",
+      "pause_after_ms": 800,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 93.95
+    },
+    {
+      "id": "Q27_16",
+      "speaker": "曉臻",
+      "step": "9_遷移",
+      "emotion": "[恍然大悟]",
+      "subtitle": "我來整理一下，占比圖先固定總量，再追哪一種來源取代哪一種。",
+      "tts_text": "我來整理一下，占比圖先固定總量，再追哪一種來源取代哪一種。",
+      "pause_after_ms": 900,
+      "highlight_phrase": "",
+      "notes": "原題與變式並列，亮出共同判準。",
+      "planned_start_s": 102.02
+    },
+    {
+      "id": "Q27_17",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想再練一次，到物理男孩看《能源與發電》，先比較各種發電方式用的是什麼能源。",
+      "tts_text": "想再練一次，到物理男孩看，能源與發電，先比較各種發電方式用的是什麼能源。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "片尾第1課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 109.7
+    },
+    {
+      "id": "Q27_18",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "接著看《電能與電功率》，把每度的排放換算成整段用電的總量。",
+      "tts_text": "接著看，電能與電功率，把每度的排放換算成整段用電的總量。",
+      "pause_after_ms": 6500,
+      "highlight_phrase": "",
+      "notes": "片尾第2課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 118.68
+    }
+  ]
+}

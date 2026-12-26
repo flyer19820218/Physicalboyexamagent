@@ -1,0 +1,280 @@
+{
+  "year": 111,
+  "batch": 2,
+  "question": 12,
+  "group_image": null,
+  "question_image": "111/111會考自然_第12題.png",
+  "source_slices": [
+    {
+      "path": "111/111會考自然_第12題.png",
+      "y_start": 0,
+      "y_end": null
+    }
+  ],
+  "topic": "山崩實驗的公平比較",
+  "answer": "A",
+  "recommended_lesson": {
+    "file": "biology_intro.html",
+    "title": "生命與科學方法",
+    "tag": "練習配出只改一個條件的實驗組合",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_intro.html"
+  },
+  "recommended_lessons": [
+    {
+      "file": "biology_intro.html",
+      "title": "生命與科學方法",
+      "tag": "練習配出只改一個條件的實驗組合",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_intro.html"
+    },
+    {
+      "file": "work_2.html",
+      "title": "動能與重力位能",
+      "tag": "比較不同起始高度能提供多少重力位能",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/work_2.html"
+    }
+  ],
+  "diagram": "保留表頭單位→逐列疊色比對→補上第五列並畫等長坡",
+  "estimated_seconds": 129,
+  "lines": [
+    {
+      "id": "Q12_01",
+      "speaker": "曉臻",
+      "step": "1_暖場",
+      "emotion": "[好奇追問]",
+      "subtitle": "把坡度調陡，房子撞得更嚴重，就能說一定是坡度害的嗎？",
+      "tts_text": "把坡度調陡，房子撞得更嚴重，就能說一定是坡度害的嗎？",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "全題先入鏡，右側曉臻亮起，不透答案。",
+      "planned_start_s": 0
+    },
+    {
+      "id": "Q12_02",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "看第十二題。",
+      "tts_text": "看第十二題。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "斜面長度",
+      "notes": "原圖完整入鏡。定位「斜面長度」，保留單位及圖例。",
+      "planned_start_s": 6.64
+    },
+    {
+      "id": "Q12_03",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "先蓋住選項，只看表格。",
+      "tts_text": "先蓋住選項，只看表格。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 8.23
+    },
+    {
+      "id": "Q12_04",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "每一列是一次實驗，三個可以變動的條件是角度、斜面長度和石塊重量。",
+      "tts_text": "每一列是一次實驗，三個可以變動的條件是角度、斜面長度和石塊重量。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 10.94
+    },
+    {
+      "id": "Q12_05",
+      "speaker": "彥君",
+      "step": "3_觀察",
+      "emotion": "[引導思考]",
+      "subtitle": "拿兩張白紙遮住其他列，單看第一跟第二次，究竟有幾欄不一樣？",
+      "tts_text": "拿兩張白紙遮住其他列，單看第一跟第二次，究竟有幾欄不一樣？",
+      "pause_after_ms": 3100,
+      "highlight_phrase": "",
+      "notes": "留給學生先猜，暫停標記動畫。",
+      "planned_start_s": 19.06
+    },
+    {
+      "id": "Q12_06",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "拿第一、二次上下疊起來。",
+      "tts_text": "拿第一、二次上下疊起來。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "保留表頭單位。逐步作圖，保留對應原題小窗。",
+      "planned_start_s": 28.94
+    },
+    {
+      "id": "Q12_07",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "角度都是二十度，石塊都是兩公斤重，只有長度從一百公分變成五十公分。",
+      "tts_text": "角度都是二十度，石塊都是兩公斤重，只有長度從一百公分變成五十公分。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 31.89
+    },
+    {
+      "id": "Q12_08",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "石塊重量確實控制不變。",
+      "tts_text": "石塊重量確實控制不變。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 39.89
+    },
+    {
+      "id": "Q12_09",
+      "speaker": "曉臻",
+      "step": "5_追問",
+      "emotion": "[疑惑追問]",
+      "subtitle": "第三、四次角度一樣，斜面長度也一樣嗎？",
+      "tts_text": "第三、四次角度一樣，斜面長度也一樣嗎？",
+      "pause_after_ms": 850,
+      "highlight_phrase": "",
+      "notes": "停在容易誤判處，先不公布答案。",
+      "planned_start_s": 43.08
+    },
+    {
+      "id": "Q12_10",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "看長度欄，還是一百和五十。",
+      "tts_text": "看長度欄，還是一百和五十。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "逐列疊色比對。對齊原題證據。",
+      "planned_start_s": 48.24
+    },
+    {
+      "id": "Q12_11",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "再比較第二和第四次，角度跟重量同時改變。",
+      "tts_text": "再比較第二和第四次，角度跟重量同時改變。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 51.44
+    },
+    {
+      "id": "Q12_12",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "第一和第三次甚至連要研究的長度都沒變。",
+      "tts_text": "第一和第三次甚至連要研究的長度都沒變。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 56.36
+    },
+    {
+      "id": "Q12_13",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "能成立的只有第一項。",
+      "tts_text": "能成立的只有第一項。",
+      "pause_after_ms": 500,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 61.17
+    },
+    {
+      "id": "Q12_14",
+      "speaker": "彥君",
+      "step": "6_揭曉",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "對照選項，我們選 A。",
+      "tts_text": "對照選項，我們選 A。",
+      "pause_after_ms": 1250,
+      "highlight_phrase": "",
+      "notes": "此刻才框選 A，不可遮到相鄰文字。",
+      "planned_start_s": 64.01
+    },
+    {
+      "id": "Q12_15",
+      "speaker": "曉臻",
+      "step": "7_變式",
+      "emotion": "[邀請挑戰]",
+      "subtitle": "我想沿用第一次當基準，另外做第五次，只研究角度，手上有四十度的斜面，還要怎麼配？",
+      "tts_text": "我想沿用第一次當基準，另外做第五次，只研究角度，手上有四十度的斜面，還要怎麼配？",
+      "pause_after_ms": 5000,
+      "highlight_phrase": "",
+      "notes": "切到自編練習，僅顯示已知條件與問題。最後一字後留五秒。",
+      "planned_start_s": 67.47
+    },
+    {
+      "id": "Q12_16",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "用一百公分長的斜面，配兩公斤重的石塊，模型房屋跟釋放方式也維持一致。",
+      "tts_text": "用一百公分長的斜面，配兩公斤重的石塊，模型房屋跟釋放方式也維持一致。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "補上第五列並畫等長坡。逐步揭示理由，與原題分色。",
+      "planned_start_s": 81.72
+    },
+    {
+      "id": "Q12_17",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "角度變陡會讓起點升高，這正是同長斜面改角度時會連帶發生的變化。",
+      "tts_text": "角度變陡會讓起點升高，這正是同長斜面改角度時會連帶發生的變化。",
+      "pause_after_ms": 800,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 89.97
+    },
+    {
+      "id": "Q12_18",
+      "speaker": "曉臻",
+      "step": "9_遷移",
+      "emotion": "[恍然大悟]",
+      "subtitle": "我來整理一下，先說要研究哪一欄，再逐欄確認其他可控制條件。",
+      "tts_text": "我來整理一下，先說要研究哪一欄，再逐欄確認其他可控制條件。",
+      "pause_after_ms": 900,
+      "highlight_phrase": "",
+      "notes": "原題與變式並列，亮出共同判準。",
+      "planned_start_s": 98.17
+    },
+    {
+      "id": "Q12_19",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想再練一次，到物理男孩看《生命與科學方法》，練習配出只改一個條件的實驗組合。",
+      "tts_text": "想再練一次，到物理男孩看，生命與科學方法，練習配出只改一個條件的實驗組合。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "片尾第1課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 105.85
+    },
+    {
+      "id": "Q12_20",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "接著看《動能與重力位能》，比較不同起始高度能提供多少重力位能。",
+      "tts_text": "接著看，動能與重力位能，比較不同起始高度能提供多少重力位能。",
+      "pause_after_ms": 6500,
+      "highlight_phrase": "",
+      "notes": "片尾第2課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 115.08
+    }
+  ]
+}

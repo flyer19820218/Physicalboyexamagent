@@ -1,0 +1,280 @@
+{
+  "year": 111,
+  "batch": 2,
+  "question": 19,
+  "group_image": null,
+  "question_image": "111/111會考自然_第19題.png",
+  "source_slices": [
+    {
+      "path": "111/111會考自然_第19題.png",
+      "y_start": 0,
+      "y_end": null
+    }
+  ],
+  "topic": "一氧化二氮與地表輻射",
+  "answer": "B",
+  "recommended_lesson": {
+    "file": "climate_change_8.html",
+    "title": "溫室效應與氣候變遷",
+    "tag": "沿地球的能量收支圖找紅外線去向",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/climate_change_8.html"
+  },
+  "recommended_lessons": [
+    {
+      "file": "climate_change_8.html",
+      "title": "溫室效應與氣候變遷",
+      "tag": "沿地球的能量收支圖找紅外線去向",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/climate_change_8.html"
+    },
+    {
+      "file": "thermo_4.html",
+      "title": "熱傳播的三種方式",
+      "tag": "比較輻射和另外兩種熱傳方式",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/thermo_4.html"
+    }
+  ],
+  "diagram": "太陽短波與地表長波分色→氣體吸收再放射→兩條光譜重疊",
+  "estimated_seconds": 134,
+  "lines": [
+    {
+      "id": "Q19_01",
+      "speaker": "曉臻",
+      "step": "1_暖場",
+      "emotion": "[好奇追問]",
+      "subtitle": "無色的氣體連眼睛都看不見，怎麼還能讓地表散熱變慢？",
+      "tts_text": "無色的氣體連眼睛都看不見，怎麼還能讓弟表散熱變慢？",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "全題先入鏡，右側曉臻亮起，不透答案。",
+      "planned_start_s": 0
+    },
+    {
+      "id": "Q19_02",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "看第十九題。",
+      "tts_text": "看第十九題。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "吸收地表輻射",
+      "notes": "原圖完整入鏡。定位「吸收地表輻射」，保留單位及圖例。",
+      "planned_start_s": 6.52
+    },
+    {
+      "id": "Q19_03",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "題目列出一氧化二氮好幾種性質，我們先不管它在醫院裡做什麼。",
+      "tts_text": "題目列出一氧化二氮好幾種性質，我們先不管它在醫院裡做什麼。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 8.11
+    },
+    {
+      "id": "Q19_04",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "要回答溫室效應，先追能量怎麼進來，又怎麼離開地球。",
+      "tts_text": "要回答溫室效應，先追能量怎麼進來，又怎麼離開弟球。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 15.26
+    },
+    {
+      "id": "Q19_05",
+      "speaker": "彥君",
+      "step": "3_觀察",
+      "emotion": "[引導思考]",
+      "subtitle": "假設把太陽遮起來，只觀察溫暖的地面，地面還會向外傳遞能量嗎？",
+      "tts_text": "假設把太陽遮起來，只觀察溫暖的弟面，弟面還會向外傳遞能量嗎？",
+      "pause_after_ms": 3100,
+      "highlight_phrase": "",
+      "notes": "留給學生先猜，暫停標記動畫。",
+      "planned_start_s": 21.65
+    },
+    {
+      "id": "Q19_06",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "太陽送來的能量有一部分被地表吸收，地表升溫，也會向外發出看不見的紅外線。",
+      "tts_text": "太陽送來的能量有一部分被弟表吸收，弟表升溫，也會向外發出看不見的紅外線。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "太陽短波與地表長波分色。逐步作圖，保留對應原題小窗。",
+      "planned_start_s": 31.78
+    },
+    {
+      "id": "Q19_07",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "圖上這一支從地面往上走的箭頭，就是地表輻射。",
+      "tts_text": "圖上這一支從弟面往上走的箭頭，就是弟表輻射。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 40.53
+    },
+    {
+      "id": "Q19_08",
+      "speaker": "曉臻",
+      "step": "5_追問",
+      "emotion": "[疑惑追問]",
+      "subtitle": "所以能讓可見光穿過去，就代表紅外線也可以全部穿過嗎？",
+      "tts_text": "所以能讓可見光穿過去，就代表紅外線也可以全部穿過嗎？",
+      "pause_after_ms": 850,
+      "highlight_phrase": "",
+      "notes": "停在容易誤判處，先不公布答案。",
+      "planned_start_s": 46.31
+    },
+    {
+      "id": "Q19_09",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "不同波長的光，氣體吸收的情形不同。",
+      "tts_text": "不同波長的光，氣體吸收的情形不同。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "氣體吸收再放射。對齊原題證據。",
+      "planned_start_s": 53.32
+    },
+    {
+      "id": "Q19_10",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "一氧化二氮能吸收部分地表輻射，再往各方向放出輻射，包括朝向地面。",
+      "tts_text": "一氧化二氮能吸收部分弟表輻射，再往各方向放出輻射，包括朝向弟面。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 57.51
+    },
+    {
+      "id": "Q19_11",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "這個性質跟溫室效應直接相關。",
+      "tts_text": "這個性質跟溫室效應直接相關。",
+      "pause_after_ms": 500,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 65.27
+    },
+    {
+      "id": "Q19_12",
+      "speaker": "彥君",
+      "step": "6_揭曉",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "所以，這題選 B。",
+      "tts_text": "所以，這題選 B。",
+      "pause_after_ms": 1250,
+      "highlight_phrase": "",
+      "notes": "此刻才框選 B，不可遮到相鄰文字。",
+      "planned_start_s": 69.1
+    },
+    {
+      "id": "Q19_13",
+      "speaker": "曉臻",
+      "step": "7_變式",
+      "emotion": "[邀請挑戰]",
+      "subtitle": "假設一種氣體沒有顏色，也沒有味道，卻幾乎不吸收地表放出的紅外線，光憑它是氣體，能判定溫室效應很強嗎？",
+      "tts_text": "假設一種氣體沒有顏色，也沒有味道，卻幾乎不吸收弟表放出的紅外線，光憑它是氣體，能判定溫室效應很強嗎？",
+      "pause_after_ms": 5000,
+      "highlight_phrase": "",
+      "notes": "切到自編練習，僅顯示已知條件與問題。最後一字後留五秒。",
+      "planned_start_s": 72.07
+    },
+    {
+      "id": "Q19_14",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "不能。",
+      "tts_text": "不能。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "兩條光譜重疊。逐步揭示理由，與原題分色。",
+      "planned_start_s": 88.78
+    },
+    {
+      "id": "Q19_15",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "要拿它的吸收範圍，跟地表放出能量的波段對照。",
+      "tts_text": "要拿它的吸收範圍，跟弟表放出能量的波段對照。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 89.63
+    },
+    {
+      "id": "Q19_16",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "兩邊重疊很少，直接吸收地表輻射的效果就有限。",
+      "tts_text": "兩邊重疊很少，直接吸收弟表輻射的效果就有限。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 95.05
+    },
+    {
+      "id": "Q19_17",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "人體能不能聞到是另一件事。",
+      "tts_text": "人體能不能聞到是另一件事。",
+      "pause_after_ms": 800,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 100.47
+    },
+    {
+      "id": "Q19_18",
+      "speaker": "曉臻",
+      "step": "9_遷移",
+      "emotion": "[恍然大悟]",
+      "subtitle": "我懂了，看到溫室效應，先追蹤地面往外放出的紅外線。",
+      "tts_text": "我懂了，看到溫室效應，先追蹤弟面往外放出的紅外線。",
+      "pause_after_ms": 900,
+      "highlight_phrase": "",
+      "notes": "原題與變式並列，亮出共同判準。",
+      "planned_start_s": 104.35
+    },
+    {
+      "id": "Q19_19",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想再練一次，到物理男孩看《溫室效應與氣候變遷》，沿地球的能量收支圖找紅外線去向。",
+      "tts_text": "想再練一次，到物理男孩看，溫室效應與氣候變遷，沿弟球的能量收支圖找紅外線去向。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "片尾第1課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 111.04
+    },
+    {
+      "id": "Q19_20",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "接著看《熱傳播的三種方式》，比較輻射和另外兩種熱傳方式。",
+      "tts_text": "接著看，熱傳播的三種方式，比較輻射和另外兩種熱傳方式。",
+      "pause_after_ms": 6500,
+      "highlight_phrase": "",
+      "notes": "片尾第2課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 120.77
+    }
+  ]
+}

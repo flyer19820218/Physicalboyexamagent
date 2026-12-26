@@ -1,0 +1,304 @@
+{
+  "year": 111,
+  "batch": 4,
+  "question": 31,
+  "group_image": null,
+  "question_image": "111/111會考自然_第31題.png",
+  "source_slices": [
+    {
+      "path": "111/111會考自然_第31題.png",
+      "y_start": 0,
+      "y_end": null
+    }
+  ],
+  "topic": "離子裡的三種粒子",
+  "answer": "C",
+  "recommended_lesson": {
+    "file": "atomics_3.html",
+    "title": "微粒計算與同位素",
+    "tag": "用質子和電子的數量差判斷離子電荷",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/atomics_3.html"
+  },
+  "recommended_lessons": [
+    {
+      "file": "atomics_3.html",
+      "title": "微粒計算與同位素",
+      "tag": "用質子和電子的數量差判斷離子電荷",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/atomics_3.html"
+    },
+    {
+      "file": "atomics_2.html",
+      "title": "原子模型與週期表",
+      "tag": "沿著週期表找出質子數對應的元素",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/atomics_2.html"
+    }
+  ],
+  "diagram": "三欄電荷籌碼→等量消去→完整週期表沿第三週期和第一族定位鈉",
+  "estimated_seconds": 131,
+  "lines": [
+    {
+      "id": "Q31_01",
+      "speaker": "曉臻",
+      "step": "1_暖場",
+      "emotion": "[好奇追問]",
+      "subtitle": "三種粒子只給代號，沒告訴我們誰是質子，第一步能確定哪一個？",
+      "tts_text": "三種粒子只給代號，沒告訴我們誰是質子，第一步能確定哪一個？",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "全題先入鏡，右側曉臻亮起，不透答案。",
+      "planned_start_s": 0
+    },
+    {
+      "id": "Q31_02",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "看第三十一題。",
+      "tts_text": "看第三十一題。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "質量最小",
+      "notes": "原圖完整入鏡。定位「質量最小」，保留單位及圖例。",
+      "planned_start_s": 7.38
+    },
+    {
+      "id": "Q31_03",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "先抓質量最小。",
+      "tts_text": "先抓質量最小。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 9.22
+    },
+    {
+      "id": "Q31_04",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "質子和中子的質量差不多，電子輕得多，所以Ｘ就是電子。",
+      "tts_text": "質子和中子的質量差不多，電子輕得多，所以 X 就是電子。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 11.06
+    },
+    {
+      "id": "Q31_05",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "接下來拿帶電這件事當作第二條線索。",
+      "tts_text": "接下來拿帶電這件事當作第二條線索。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 17.34
+    },
+    {
+      "id": "Q31_06",
+      "speaker": "彥君",
+      "step": "3_觀察",
+      "emotion": "[引導思考]",
+      "subtitle": "拿十個負電荷，想讓整體還帶負電，最多能配幾個正電荷？",
+      "tts_text": "拿十個負電荷，想讓整體還帶負電，最多能配幾個正電荷？",
+      "pause_after_ms": 3100,
+      "highlight_phrase": "",
+      "notes": "留給學生先猜，暫停標記動畫。",
+      "planned_start_s": 22.01
+    },
+    {
+      "id": "Q31_07",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "畫三欄，質子每個加一，電子每個減一，中子不加也不減。",
+      "tts_text": "畫三欄，質子每個加一，電子每個減一，中子不加也不減。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "三欄電荷籌碼。逐步作圖，保留對應原題小窗。",
+      "planned_start_s": 31.15
+    },
+    {
+      "id": "Q31_08",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "陰離子總電量為負，電子數就必須大於質子數，不能剛好相等。",
+      "tts_text": "陰離子總電量為負，電子數就必須大於質子數，不能剛好相等。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 37.3
+    },
+    {
+      "id": "Q31_09",
+      "speaker": "曉臻",
+      "step": "5_追問",
+      "emotion": "[疑惑追問]",
+      "subtitle": "假如Ｘ和Ｙ一樣多，兩個又都比Ｚ多，那Ｙ能當質子嗎？",
+      "tts_text": "假如 X 和 Y 一樣多，兩個又都比 Z 多，那 Y 能當質子嗎？",
+      "pause_after_ms": 850,
+      "highlight_phrase": "",
+      "notes": "停在容易誤判處，先不公布答案。",
+      "planned_start_s": 44.44
+    },
+    {
+      "id": "Q31_10",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "不能。",
+      "tts_text": "不能。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "等量消去。對齊原題證據。",
+      "planned_start_s": 51.08
+    },
+    {
+      "id": "Q31_11",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "Ｙ若是質子，正負就抵消了。",
+      "tts_text": "Y 若是質子，正負就抵消了。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 51.93
+    },
+    {
+      "id": "Q31_12",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "較少的Ｚ才是質子，跟電子一樣多的Ｙ是中子。",
+      "tts_text": "較少的 Z 才是質子，跟電子一樣多的 Y 是中子。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 55.13
+    },
+    {
+      "id": "Q31_13",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "另外兩項說Ｚ是電子，早就跟最輕的線索衝突了。",
+      "tts_text": "另外兩項說 Z 是電子，早就跟最輕的線索衝突了。",
+      "pause_after_ms": 500,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 60.3
+    },
+    {
+      "id": "Q31_14",
+      "speaker": "彥君",
+      "step": "6_揭曉",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "所以，這題選 C。",
+      "tts_text": "所以，這題選 C。",
+      "pause_after_ms": 1250,
+      "highlight_phrase": "",
+      "notes": "此刻才框選 C，不可遮到相鄰文字。",
+      "planned_start_s": 65.98
+    },
+    {
+      "id": "Q31_15",
+      "speaker": "曉臻",
+      "step": "7_變式",
+      "emotion": "[邀請挑戰]",
+      "subtitle": "換一組數字，Ｘ有十個，Ｙ有十二個，Ｚ有十一個。",
+      "tts_text": "換一組數字， X 有十個， Y 有十二個， Z 有十一個。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "切到自編練習，僅顯示已知條件與問題。最後一字後留五秒。",
+      "planned_start_s": 68.95
+    },
+    {
+      "id": "Q31_16",
+      "speaker": "曉臻",
+      "step": "7_變式",
+      "emotion": "[邀請挑戰]",
+      "subtitle": "假如這是一個只帶一個正電的離子，誰是質子？",
+      "tts_text": "假如這是一個只帶一個正電的離子，誰是質子？",
+      "pause_after_ms": 5000,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 74.36
+    },
+    {
+      "id": "Q31_17",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "十個電子合計十個負電，要多一個正電，就需要十一個質子，所以是Ｚ。",
+      "tts_text": "十個電子合計十個負電，要多一個正電，就需要十一個質子，所以是 Z 。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "完整週期表沿第三週期和第一族定位鈉。逐步揭示理由，與原題分色。",
+      "planned_start_s": 84.29
+    },
+    {
+      "id": "Q31_18",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "剩下十二個是中子。",
+      "tts_text": "剩下十二個是中子。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 91.93
+    },
+    {
+      "id": "Q31_19",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "用十一加十二得到質量數二十三，電子不算進去。",
+      "tts_text": "用十一加十二得到質量數二十三，電子不算進去。",
+      "pause_after_ms": 800,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 94.26
+    },
+    {
+      "id": "Q31_20",
+      "speaker": "曉臻",
+      "step": "9_遷移",
+      "emotion": "[恍然大悟]",
+      "subtitle": "我懂了，先用質量認電子，再拿電量差找質子，最後才排中子。",
+      "tts_text": "我懂了，先用質量認電子，再拿電量插找質子，最後才排中子。",
+      "pause_after_ms": 900,
+      "highlight_phrase": "",
+      "notes": "原題與變式並列，亮出共同判準。",
+      "planned_start_s": 100.24
+    },
+    {
+      "id": "Q31_21",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想再練一次，到物理男孩看《微粒計算與同位素》，用質子和電子的數量差判斷離子電荷。",
+      "tts_text": "想再練一次，到物理男孩看，微粒計算與同位素，用質子和電子的數量插判斷離子電荷。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "片尾第1課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 107.55
+    },
+    {
+      "id": "Q31_22",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "接著看《原子模型與週期表》，沿著週期表找出質子數對應的元素。",
+      "tts_text": "接著看，原子模型與週期表，沿著週期表找出質子數對應的元素。",
+      "pause_after_ms": 6500,
+      "highlight_phrase": "",
+      "notes": "片尾第2課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 117.27
+    }
+  ]
+}

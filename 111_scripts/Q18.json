@@ -1,0 +1,268 @@
+{
+  "year": 111,
+  "batch": 2,
+  "question": 18,
+  "group_image": null,
+  "question_image": "111/111會考自然_第18題.png",
+  "source_slices": [
+    {
+      "path": "111/111會考自然_第18題.png",
+      "y_start": 0,
+      "y_end": null
+    }
+  ],
+  "topic": "樹也需要呼吸",
+  "answer": "C",
+  "recommended_lesson": {
+    "file": "biology_photosynthesis.html",
+    "title": "植物的營養方式",
+    "tag": "比較葉肉細胞和根細胞取得養分的方式",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_photosynthesis.html"
+  },
+  "recommended_lessons": [
+    {
+      "file": "biology_photosynthesis.html",
+      "title": "植物的營養方式",
+      "tag": "比較葉肉細胞和根細胞取得養分的方式",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_photosynthesis.html"
+    },
+    {
+      "file": "biology_respiration.html",
+      "title": "呼吸與氣體：空氣如何到達細胞？",
+      "tag": "追蹤氧氣到了細胞以後的用途",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_respiration.html"
+    }
+  ],
+  "diagram": "葉肉與根細胞並排→甲圈包含於乙圈→熄燈只停光合作用箭頭",
+  "estimated_seconds": 134,
+  "lines": [
+    {
+      "id": "Q18_01",
+      "speaker": "曉臻",
+      "step": "1_暖場",
+      "emotion": "[好奇追問]",
+      "subtitle": "晚上沒有陽光，榕樹的根還需要氧氣嗎？",
+      "tts_text": "晚上沒有陽光，榕樹的根還需要氧氣嗎？",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "全題先入鏡，右側曉臻亮起，不透答案。",
+      "planned_start_s": 0
+    },
+    {
+      "id": "Q18_02",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "看第十八題。",
+      "tts_text": "看第十八題。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "可行光合作用",
+      "notes": "原圖完整入鏡。定位「可行光合作用」，保留單位及圖例。",
+      "planned_start_s": 4.79
+    },
+    {
+      "id": "Q18_03",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "把甲和乙寫在兩個圈旁邊。",
+      "tts_text": "把甲和乙寫在兩個圈旁邊。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 6.39
+    },
+    {
+      "id": "Q18_04",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "甲數的是能行光合作用的細胞，乙數的是能行呼吸作用的細胞。",
+      "tts_text": "甲數的是能行光合作用的細胞，乙數的是能行呼吸作用的細胞。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 9.46
+    },
+    {
+      "id": "Q18_05",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "題目在數細胞，沒有要比反應速率。",
+      "tts_text": "題目在數細胞，沒有要比反應速率。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 16.36
+    },
+    {
+      "id": "Q18_06",
+      "speaker": "彥君",
+      "step": "3_觀察",
+      "emotion": "[引導思考]",
+      "subtitle": "先找一個住在地下的活細胞，它不用製造糖，就代表它也不需要糖嗎？",
+      "tts_text": "先找一個住在弟下的活細胞，它不用製造糖，就代表它也不需要糖嗎？",
+      "pause_after_ms": 3100,
+      "highlight_phrase": "",
+      "notes": "留給學生先猜，暫停標記動畫。",
+      "planned_start_s": 20.66
+    },
+    {
+      "id": "Q18_07",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "先挑一個綠色葉肉細胞來看，葉綠體能利用光能製造養分，粒線體能參與呼吸作用，釋出可利用的能量。",
+      "tts_text": "先挑一個綠色葉肉細胞來看，葉綠體能利用光能製造養分，粒線體能參與呼吸作用，釋出可利用的能量。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "葉肉與根細胞並排。逐步作圖，保留對應原題小窗。",
+      "planned_start_s": 31.03
+    },
+    {
+      "id": "Q18_08",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "這個細胞兩邊都算。",
+      "tts_text": "這個細胞兩邊都算。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 42.12
+    },
+    {
+      "id": "Q18_09",
+      "speaker": "曉臻",
+      "step": "5_追問",
+      "emotion": "[疑惑追問]",
+      "subtitle": "那地下的根沒有曬到太陽，靠什麼取得能量？",
+      "tts_text": "那弟下的根沒有曬到太陽，靠什麼取得能量？",
+      "pause_after_ms": 850,
+      "highlight_phrase": "",
+      "notes": "停在容易誤判處，先不公布答案。",
+      "planned_start_s": 44.82
+    },
+    {
+      "id": "Q18_10",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "葉片製造的糖可以運到根。",
+      "tts_text": "葉片製造的糖可以運到根。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "甲圈包含於乙圈。對齊原題證據。",
+      "planned_start_s": 50.35
+    },
+    {
+      "id": "Q18_11",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "許多根部活細胞沒有葉綠體，仍能消耗養分進行呼吸作用。",
+      "tts_text": "許多根部活細胞沒有葉綠體，仍能消耗養分進行呼吸作用。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 53.43
+    },
+    {
+      "id": "Q18_12",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "這些細胞只算在乙，所以甲小於乙，原因是部分細胞沒有葉綠體。",
+      "tts_text": "這些細胞只算在乙，所以甲小於乙，原因是部分細胞沒有葉綠體。",
+      "pause_after_ms": 500,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 59.83
+    },
+    {
+      "id": "Q18_13",
+      "speaker": "彥君",
+      "step": "6_揭曉",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "對照選項，我們選 C。",
+      "tts_text": "對照選項，我們選 C。",
+      "pause_after_ms": 1250,
+      "highlight_phrase": "",
+      "notes": "此刻才框選 C，不可遮到相鄰文字。",
+      "planned_start_s": 67.11
+    },
+    {
+      "id": "Q18_14",
+      "speaker": "曉臻",
+      "step": "7_變式",
+      "emotion": "[邀請挑戰]",
+      "subtitle": "把一片綠葉放到黑暗裡一小時，問正在做光合作用的細胞數，和有能力做光合作用的細胞數，答案會一樣嗎？",
+      "tts_text": "把一片綠葉放到黑暗裡一小時，問正在做光合作用的細胞數，和有能力做光合作用的細胞數，答案會一樣嗎？",
+      "pause_after_ms": 5000,
+      "highlight_phrase": "",
+      "notes": "切到自編練習，僅顯示已知條件與問題。最後一字後留五秒。",
+      "planned_start_s": 70.58
+    },
+    {
+      "id": "Q18_15",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "黑暗中缺少光能，光合作用停止，活細胞的呼吸仍持續。",
+      "tts_text": "黑暗中缺少光能，光合作用停止，活細胞的呼吸仍持續。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "熄燈只停光合作用箭頭。逐步揭示理由，與原題分色。",
+      "planned_start_s": 86.92
+    },
+    {
+      "id": "Q18_16",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "但葉綠體沒有因為關燈一小時就消失，恢復適當光照，葉片還能再做光合作用。",
+      "tts_text": "但葉綠體沒有因為關燈一小時就消失，恢復適當光照，葉片還能再做光合作用。",
+      "pause_after_ms": 800,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 92.95
+    },
+    {
+      "id": "Q18_17",
+      "speaker": "曉臻",
+      "step": "9_遷移",
+      "emotion": "[恍然大悟]",
+      "subtitle": "我來整理一下，先分清楚能做和正在做，再找只符合一個條件的細胞。",
+      "tts_text": "我來整理一下，先分清楚能做和正在做，再找只符合一個條件的細胞。",
+      "pause_after_ms": 900,
+      "highlight_phrase": "",
+      "notes": "原題與變式並列，亮出共同判準。",
+      "planned_start_s": 102.02
+    },
+    {
+      "id": "Q18_18",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想再練一次，到物理男孩看《植物的營養方式》，比較葉肉細胞和根細胞取得養分的方式。",
+      "tts_text": "想再練一次，到物理男孩看，植物的營養方式，比較葉肉細胞和根細胞取得養分的方式。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "片尾第1課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 110.19
+    },
+    {
+      "id": "Q18_19",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "接著看《呼吸與氣體：空氣如何到達細胞》，追蹤氧氣到了細胞以後的用途。",
+      "tts_text": "接著看，呼吸與氣體：空氣如何到達細胞，追蹤氧氣到了細胞以後的用途。",
+      "pause_after_ms": 6500,
+      "highlight_phrase": "",
+      "notes": "片尾第2課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 119.91
+    }
+  ]
+}

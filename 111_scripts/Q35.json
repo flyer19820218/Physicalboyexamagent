@@ -1,0 +1,309 @@
+{
+  "year": 111,
+  "batch": 4,
+  "question": 35,
+  "group_image": null,
+  "question_image": "111/111會考自然_第35題.png",
+  "source_slices": [
+    {
+      "path": "111/111會考自然_第35題.png",
+      "y_start": 0,
+      "y_end": null
+    },
+    {
+      "path": "111/111會考自然_第36題.png",
+      "y_start": 0,
+      "y_end": 290
+    }
+  ],
+  "topic": "哪個器官製造尿素",
+  "answer": "B",
+  "recommended_lesson": {
+    "file": "biology_excretion_water.html",
+    "title": "排泄與水分：留下需要的，排出多餘的",
+    "tag": "分開追蹤尿素形成和排出的地方",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_excretion_water.html"
+  },
+  "recommended_lessons": [
+    {
+      "file": "biology_excretion_water.html",
+      "title": "排泄與水分：留下需要的，排出多餘的",
+      "tag": "分開追蹤尿素形成和排出的地方",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_excretion_water.html"
+    },
+    {
+      "file": "biology_human_transport.html",
+      "title": "人體內物質的運輸",
+      "tag": "畫出血液如何把肝臟的產物運到腎臟",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_human_transport.html"
+    }
+  ],
+  "diagram": "拼接表八→肝、血液、腎、輸尿管、膀胱路徑→交換前後雙欄變色",
+  "estimated_seconds": 136,
+  "lines": [
+    {
+      "id": "Q35_01",
+      "speaker": "曉臻",
+      "step": "1_暖場",
+      "emotion": "[好奇追問]",
+      "subtitle": "尿素會從尿液排出去，那流過腎臟之後，血裡的尿素應該變多嗎？",
+      "tts_text": "尿素會從尿液排出去，那流過腎臟之後，血裡的尿素應該變多嗎？",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "全題先入鏡，右側曉臻亮起，不透答案。",
+      "planned_start_s": 0
+    },
+    {
+      "id": "Q35_02",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "看第三十五題。",
+      "tts_text": "看第三十五題。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "流出",
+      "notes": "原圖完整入鏡。定位「流出」，保留單位及圖例。",
+      "planned_start_s": 7.38
+    },
+    {
+      "id": "Q35_03",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "看清楚表格，採樣的是流出器官的血液。",
+      "tts_text": "看清楚表格，採樣的是流出器官的血液。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 9.22
+    },
+    {
+      "id": "Q35_04",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "跟流入時相比，尿素濃度上升，氧氣濃度下降。",
+      "tts_text": "跟流入時相比，尿素濃度上升，氧氣濃度下降。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 13.65
+    },
+    {
+      "id": "Q35_05",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "兩個條件得同時符合。",
+      "tts_text": "兩個條件得同時符合。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 18.7
+    },
+    {
+      "id": "Q35_06",
+      "speaker": "彥君",
+      "step": "3_觀察",
+      "emotion": "[引導思考]",
+      "subtitle": "想像有兩支針筒，一支取進去的血，一支取出來的血，哪支尿素較多？",
+      "tts_text": "想像有兩支針筒，一支取進去的血，一支取出來的血，哪支尿素較多？",
+      "pause_after_ms": 3100,
+      "highlight_phrase": "",
+      "notes": "留給學生先猜，暫停標記動畫。",
+      "planned_start_s": 21.64
+    },
+    {
+      "id": "Q35_07",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "先追一份多出來的胺基酸。",
+      "tts_text": "先追一份多出來的胺基酸。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "拼接表八。逐步作圖，保留對應原題小窗。",
+      "planned_start_s": 31.89
+    },
+    {
+      "id": "Q35_08",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "身體分解利用時，含氮的部分會形成有毒的氨。",
+      "tts_text": "身體分解利用時，含氮的部分會形成有毒的氨。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 34.96
+    },
+    {
+      "id": "Q35_09",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "肝臟把氨轉成毒性較低的尿素，送進血液。",
+      "tts_text": "肝臟把氨膞成毒性較低的尿素，送進血液。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 40.13
+    },
+    {
+      "id": "Q35_10",
+      "speaker": "曉臻",
+      "step": "5_追問",
+      "emotion": "[疑惑追問]",
+      "subtitle": "所以肝臟負責製造，腎臟負責從血液中移走，兩個工作剛好相反？",
+      "tts_text": "所以肝臟負責製造，腎臟負責從血液中移走，兩個工作剛好相反？",
+      "pause_after_ms": 850,
+      "highlight_phrase": "",
+      "notes": "停在容易誤判處，先不公布答案。",
+      "planned_start_s": 45.17
+    },
+    {
+      "id": "Q35_11",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "對。",
+      "tts_text": "對。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "肝、血液、腎、輸尿管、膀胱路徑。對齊原題證據。",
+      "planned_start_s": 52.8
+    },
+    {
+      "id": "Q35_12",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "肝細胞活動還要消耗氧氣，符合表中的第二列。",
+      "tts_text": "肝細胞活動還要消耗氧氣，符合表中的第二列。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 53.41
+    },
+    {
+      "id": "Q35_13",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "腎臟會把尿素濾出，膀胱暫存尿液，肺部交換氣體會讓血氧上升。",
+      "tts_text": "腎臟會把尿素濾出，膀胱暫存尿液，肺部交換氣體會讓血氧上升。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 58.58
+    },
+    {
+      "id": "Q35_14",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "兩條線索交集就是肝臟。",
+      "tts_text": "兩條線索交集就是肝臟。",
+      "pause_after_ms": 500,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 65.6
+    },
+    {
+      "id": "Q35_15",
+      "speaker": "彥君",
+      "step": "6_揭曉",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "回到原題，答案是 B。",
+      "tts_text": "回到原題，答案是 B。",
+      "pause_after_ms": 1250,
+      "highlight_phrase": "",
+      "notes": "此刻才框選 B，不可遮到相鄰文字。",
+      "planned_start_s": 68.69
+    },
+    {
+      "id": "Q35_16",
+      "speaker": "曉臻",
+      "step": "7_變式",
+      "emotion": "[邀請挑戰]",
+      "subtitle": "如果換一張表，流出器官的血液，尿素降低，氧氣也降低，在這四個器官裡比較像哪一個？",
+      "tts_text": "如果換一張表，流出器官的血液，尿素降低，氧氣也降低，在這四個器官裡比較像哪一個？",
+      "pause_after_ms": 5000,
+      "highlight_phrase": "",
+      "notes": "切到自編練習，僅顯示已知條件與問題。最後一字後留五秒。",
+      "planned_start_s": 72.15
+    },
+    {
+      "id": "Q35_17",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "腎臟把含氮廢物由血液轉到尿液裡，腎臟細胞也需要氧氣來維持運作。",
+      "tts_text": "腎臟把含氮廢物由血液膞到尿液裡，腎臟細胞也需要氧氣來維持運作。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "交換前後雙欄變色。逐步揭示理由，與原題分色。",
+      "planned_start_s": 86.39
+    },
+    {
+      "id": "Q35_18",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "尿素和氧氣都下降，正好符合這兩件事。",
+      "tts_text": "尿素和氧氣都下降，正好符合這兩件事。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 94.03
+    },
+    {
+      "id": "Q35_19",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "判讀前一定先認清取樣的是血還是尿。",
+      "tts_text": "判讀前一定先認清取樣的是血還是尿。",
+      "pause_after_ms": 800,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 98.47
+    },
+    {
+      "id": "Q35_20",
+      "speaker": "曉臻",
+      "step": "9_遷移",
+      "emotion": "[恍然大悟]",
+      "subtitle": "下次我會這樣想，把製造、運送、排除分成三站，再比較流入和流出。",
+      "tts_text": "下次我會這樣想，把製造、運送、排除分成三站，再比較流入和流出。",
+      "pause_after_ms": 900,
+      "highlight_phrase": "",
+      "notes": "原題與變式並列，亮出共同判準。",
+      "planned_start_s": 103.34
+    },
+    {
+      "id": "Q35_21",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想再練一次，到物理男孩看《排泄與水分：留下需要的，排出多餘的》，分開追蹤尿素形成和排出的地方。",
+      "tts_text": "想再練一次，到物理男孩看，排泄與水分：留下需要的，排出多餘的，分開追蹤尿素形成和排出的弟方。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "片尾第1課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 111.26
+    },
+    {
+      "id": "Q35_22",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "接著看《人體內物質的運輸》，畫出血液如何把肝臟的產物運到腎臟。",
+      "tts_text": "接著看，人體內物質的運輸，畫出血液如何把肝臟的產物運到腎臟。",
+      "pause_after_ms": 6500,
+      "highlight_phrase": "",
+      "notes": "片尾第2課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 122.45
+    }
+  ]
+}

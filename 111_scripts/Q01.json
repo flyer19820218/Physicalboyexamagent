@@ -1,0 +1,256 @@
+{
+  "year": 111,
+  "batch": 1,
+  "question": 1,
+  "group_image": null,
+  "question_image": "111/111會考自然_第01題.png",
+  "source_slices": [
+    {
+      "path": "111/111會考自然_第01題.png",
+      "y_start": 0,
+      "y_end": null
+    }
+  ],
+  "topic": "百帕量什麼",
+  "answer": "A",
+  "recommended_lesson": {
+    "file": "weather_wind_3.html",
+    "title": "氣壓與風",
+    "tag": "試著從等壓線找氣壓變化最快的方向",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/weather_wind_3.html"
+  },
+  "recommended_lessons": [
+    {
+      "file": "weather_wind_3.html",
+      "title": "氣壓與風",
+      "tag": "試著從等壓線找氣壓變化最快的方向",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/weather_wind_3.html"
+    },
+    {
+      "file": "weather_forecast_5.html",
+      "title": "氣象資訊",
+      "tag": "把天氣圖的數值念成一句完整的預報",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/weather_forecast_5.html"
+    }
+  ],
+  "diagram": "空氣柱壓住單位方格→氣壓計與風速計並排→同尺度疏密等壓線",
+  "estimated_seconds": 129,
+  "lines": [
+    {
+      "id": "Q01_01",
+      "speaker": "曉臻",
+      "step": "1_暖場",
+      "emotion": "[好奇追問]",
+      "subtitle": "颱風中心九百五十百帕，這個數字愈小，風就一定愈小嗎？",
+      "tts_text": "颱風中心九百五十百帕，這個數字愈小，風就一定愈小嗎？",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "全題先入鏡，右側曉臻亮起，不透答案。",
+      "planned_start_s": 0
+    },
+    {
+      "id": "Q01_02",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "看第一題。",
+      "tts_text": "看第一題。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "百帕",
+      "notes": "原圖完整入鏡。定位「百帕」，保留單位及圖例。",
+      "planned_start_s": 6.64
+    },
+    {
+      "id": "Q01_03",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "把氣象主播的話拆開，中心是地點，九百五十是讀數，百帕才是這一題要找的單位。",
+      "tts_text": "把氣象主播的話拆開，中心是弟點，九百五十是讀數，百帕才是這一題要找的單位。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 7.99
+    },
+    {
+      "id": "Q01_04",
+      "speaker": "彥君",
+      "step": "3_觀察",
+      "emotion": "[引導思考]",
+      "subtitle": "把氣象報告裡的百帕換成公尺每秒，聽起來哪裡怪怪的？",
+      "tts_text": "把氣象報告裡的百帕換成公尺每秒，聽起來哪裡怪怪的？",
+      "pause_after_ms": 3100,
+      "highlight_phrase": "",
+      "notes": "留給學生先猜，暫停標記動畫。",
+      "planned_start_s": 17.21
+    },
+    {
+      "id": "Q01_05",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "想像一小塊地面，上方有整柱空氣，空氣有重量。",
+      "tts_text": "想像一小塊弟面，上方有整柱空氣，空氣有重量。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "空氣柱壓住單位方格。逐步作圖，保留對應原題小窗。",
+      "planned_start_s": 26.23
+    },
+    {
+      "id": "Q01_06",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "單位面積承受的垂直作用力，也就是壓力可以用帕表示，氣象播報用的百帕，前面的百表示把一百個帕當作一個單位。",
+      "tts_text": "單位面積承受的垂直作用力，也就是壓力可以用帕表示，氣象播報用的百帕，前面的百表示把一百個帕當作一個單位。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 31.53
+    },
+    {
+      "id": "Q01_07",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "所以九百五十百帕，換算成帕，就是九萬五千帕。",
+      "tts_text": "所以九百五十百帕，換算成帕，就是九萬五千帕。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 44.1
+    },
+    {
+      "id": "Q01_08",
+      "speaker": "曉臻",
+      "step": "5_追問",
+      "emotion": "[疑惑追問]",
+      "subtitle": "可是天氣圖上，濕度和下雨機會也常常放在一起耶！",
+      "tts_text": "可是天氣圖上，濕度和下雨機會也常常放在一起耶！",
+      "pause_after_ms": 850,
+      "highlight_phrase": "",
+      "notes": "停在容易誤判處，先不公布答案。",
+      "planned_start_s": 49.75
+    },
+    {
+      "id": "Q01_09",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "相對濕度和降雨機率常用百分比，風速常用每秒幾公尺。",
+      "tts_text": "相對濕度和降雨機率常用百分比，風速常用每秒幾公尺。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "氣壓計與風速計並排。對齊原題證據。",
+      "planned_start_s": 56.02
+    },
+    {
+      "id": "Q01_10",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "氣壓計才會顯示百帕，知道中心氣壓，還不能直接讀出你家風速。",
+      "tts_text": "氣壓計才會顯示百帕，知道中心氣壓，還不能直接讀出你家風速。",
+      "pause_after_ms": 500,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 62.18
+    },
+    {
+      "id": "Q01_11",
+      "speaker": "彥君",
+      "step": "6_揭曉",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "所以，這題選 A。",
+      "tts_text": "所以，這題選 A。",
+      "pause_after_ms": 1250,
+      "highlight_phrase": "",
+      "notes": "此刻才框選 A，不可遮到相鄰文字。",
+      "planned_start_s": 69.46
+    },
+    {
+      "id": "Q01_12",
+      "speaker": "曉臻",
+      "step": "7_變式",
+      "emotion": "[邀請挑戰]",
+      "subtitle": "同一張天氣圖上，相鄰等壓線的氣壓差固定，甲地線比乙地密，哪裡的水平氣壓變化比較劇烈？",
+      "tts_text": "同一張天氣圖上，相鄰等壓線的氣壓插固定，甲弟線比乙弟密，哪裡的水平氣壓變化比較劇烈？",
+      "pause_after_ms": 5000,
+      "highlight_phrase": "",
+      "notes": "切到自編練習，僅顯示已知條件與問題。最後一字後留五秒。",
+      "planned_start_s": 72.43
+    },
+    {
+      "id": "Q01_13",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "選甲。",
+      "tts_text": "選甲。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "同尺度疏密等壓線。逐步揭示理由，與原題分色。",
+      "planned_start_s": 87.3
+    },
+    {
+      "id": "Q01_14",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "沿著垂直等壓線的方向走，同樣的壓力差，在甲地只要走較短的距離。",
+      "tts_text": "沿著垂直等壓線的方向走，同樣的壓力插，在甲弟只要走較短的距離。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 88.15
+    },
+    {
+      "id": "Q01_15",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "其他條件相近時，這裡的風通常也較強。",
+      "tts_text": "其他條件相近時，這裡的風通常也較強。",
+      "pause_after_ms": 800,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 95.66
+    },
+    {
+      "id": "Q01_16",
+      "speaker": "曉臻",
+      "step": "9_遷移",
+      "emotion": "[恍然大悟]",
+      "subtitle": "我懂了，讀氣象圖先配對單位，再看數字代表哪個地點的量。",
+      "tts_text": "我懂了，讀氣象圖先配對單位，再看數字代表哪個弟點的量。",
+      "pause_after_ms": 900,
+      "highlight_phrase": "",
+      "notes": "原題與變式並列，亮出共同判準。",
+      "planned_start_s": 100.65
+    },
+    {
+      "id": "Q01_17",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想再練一次，到物理男孩看《氣壓與風》，試著從等壓線找氣壓變化最快的方向。",
+      "tts_text": "想再練一次，到物理男孩看，氣壓與風，試著從等壓線找氣壓變化最快的方向。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "片尾第1課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 107.84
+    },
+    {
+      "id": "Q01_18",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "接著看《氣象資訊》，把天氣圖的數值念成一句完整的預報。",
+      "tts_text": "接著看，氣象資訊，把天氣圖的數值念成一句完整的預報。",
+      "pause_after_ms": 6500,
+      "highlight_phrase": "",
+      "notes": "片尾第2課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 116.57
+    }
+  ]
+}

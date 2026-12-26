@@ -1,0 +1,256 @@
+{
+  "year": 111,
+  "batch": 1,
+  "question": 5,
+  "group_image": null,
+  "question_image": "111/111會考自然_第05題.png",
+  "source_slices": [
+    {
+      "path": "111/111會考自然_第05題.png",
+      "y_start": 0,
+      "y_end": null
+    }
+  ],
+  "topic": "植物反應的快慢",
+  "answer": "A",
+  "recommended_lesson": {
+    "file": "biology_responses.html",
+    "title": "動植物的感應：不只有移動",
+    "tag": "比較植物向性和快速感應的時間差",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_responses.html"
+  },
+  "recommended_lessons": [
+    {
+      "file": "biology_responses.html",
+      "title": "動植物的感應：不只有移動",
+      "tag": "比較植物向性和快速感應的時間差",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_responses.html"
+    },
+    {
+      "file": "biology_matter_transport.html",
+      "title": "生命的材料與細胞膜",
+      "tag": "從水進出細胞理解膨壓改變",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_matter_transport.html"
+    }
+  ],
+  "diagram": "四軌時間尺→莖兩側等距刻線拉長→換光源後疊合莖尖軌跡",
+  "estimated_seconds": 127,
+  "lines": [
+    {
+      "id": "Q05_01",
+      "speaker": "曉臻",
+      "step": "1_暖場",
+      "emotion": "[好奇追問]",
+      "subtitle": "含羞草一碰就合起來，窗邊的植物也會彎，兩種動作都靠生長嗎？",
+      "tts_text": "含羞草一碰就合起來，窗邊的植物也會彎，兩種動作都靠生長嗎？",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "全題先入鏡，右側曉臻亮起，不透答案。",
+      "planned_start_s": 0
+    },
+    {
+      "id": "Q05_02",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "看第五題。",
+      "tts_text": "看第五題。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "時間最長",
+      "notes": "原圖完整入鏡。定位「時間最長」，保留單位及圖例。",
+      "planned_start_s": 7.38
+    },
+    {
+      "id": "Q05_03",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "題目問從刺激到出現反應，哪一個等最久。",
+      "tts_text": "題目問從刺激到出現反應，哪一個等最久。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 8.73
+    },
+    {
+      "id": "Q05_04",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "把四種植物放上同一條時間軸，別用葉片移動的距離來比。",
+      "tts_text": "把四種植物放上同一條時間軸，別用葉片移動的距離來比。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 13.4
+    },
+    {
+      "id": "Q05_05",
+      "speaker": "彥君",
+      "step": "3_觀察",
+      "emotion": "[引導思考]",
+      "subtitle": "拿手機拍一小段就看得出來，還是得用縮時攝影才看得清楚？",
+      "tts_text": "拿手機拍一小段就看得出來，還是得用縮時攝影才看得清楚？",
+      "pause_after_ms": 3100,
+      "highlight_phrase": "",
+      "notes": "留給學生先猜，暫停標記動畫。",
+      "planned_start_s": 20.17
+    },
+    {
+      "id": "Q05_06",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "單側光照著朱槿的莖，背光側細胞伸長得比較多。",
+      "tts_text": "單側光照著朱槿的莖，背光側細胞伸常得比較多。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "四軌時間尺。逐步作圖，保留對應原題小窗。",
+      "planned_start_s": 29.68
+    },
+    {
+      "id": "Q05_07",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "想像兩條黏在一起的紙帶，外面那條比較長，莖就朝較短的向光側彎。",
+      "tts_text": "想像兩條黏在一起的紙帶，外面那條比較長，莖就朝較短的向光側彎。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 35.1
+    },
+    {
+      "id": "Q05_08",
+      "speaker": "曉臻",
+      "step": "5_追問",
+      "emotion": "[疑惑追問]",
+      "subtitle": "葉片閉起來，也要等一邊長得比較快嗎？",
+      "tts_text": "葉片閉起來，也要等一邊長得比較快嗎？",
+      "pause_after_ms": 850,
+      "highlight_phrase": "",
+      "notes": "停在容易誤判處，先不公布答案。",
+      "planned_start_s": 42.98
+    },
+    {
+      "id": "Q05_09",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "含羞草、酢漿草的葉片可以藉由細胞水分和膨壓改變來移動，捕蠅草還能快速翻轉葉片形狀。",
+      "tts_text": "含羞草、酢漿草的葉片可以藉由細胞水分和膨壓改變來移動，捕蠅草還能快速翻膞葉片形狀。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "莖兩側等距刻線拉長。對齊原題證據。",
+      "planned_start_s": 48.02
+    },
+    {
+      "id": "Q05_10",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "朱槿靠兩側生長累積差距，通常等得最久。",
+      "tts_text": "朱槿靠兩側生長累積插距，通常等得最久。",
+      "pause_after_ms": 500,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 58
+    },
+    {
+      "id": "Q05_11",
+      "speaker": "彥君",
+      "step": "6_揭曉",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "回到原題，答案是 A。",
+      "tts_text": "回到原題，答案是 A。",
+      "pause_after_ms": 1250,
+      "highlight_phrase": "",
+      "notes": "此刻才框選 A，不可遮到相鄰文字。",
+      "planned_start_s": 62.94
+    },
+    {
+      "id": "Q05_12",
+      "speaker": "曉臻",
+      "step": "7_變式",
+      "emotion": "[邀請挑戰]",
+      "subtitle": "把一盆幼苗從左側照光改成右側照光，幾分鐘後舊的彎曲沒消失，就能說幼苗感受不到光嗎？",
+      "tts_text": "把一盆幼苗從左側照光改成右側照光，幾分鐘後舊的彎曲沒消失，就能說幼苗感受不到光嗎？",
+      "pause_after_ms": 5000,
+      "highlight_phrase": "",
+      "notes": "切到自編練習，僅顯示已知條件與問題。最後一字後留五秒。",
+      "planned_start_s": 66.4
+    },
+    {
+      "id": "Q05_13",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "還太早。",
+      "tts_text": "還太早。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "換光源後疊合莖尖軌跡。逐步揭示理由，與原題分色。",
+      "planned_start_s": 81.14
+    },
+    {
+      "id": "Q05_14",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "先標出莖尖的位置，固定相機，隔一段時間比較新長出的部分。",
+      "tts_text": "先標出莖尖的位置，固定相機，隔一段時間比較新長出的部分。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 82.25
+    },
+    {
+      "id": "Q05_15",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "改變方向的是後續的生長，已經伸長的地方不會立刻縮回去。",
+      "tts_text": "改變方向的是後續的生長，已經伸常的弟方不會立刻縮回去。",
+      "pause_after_ms": 800,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 89.02
+    },
+    {
+      "id": "Q05_16",
+      "speaker": "曉臻",
+      "step": "9_遷移",
+      "emotion": "[恍然大悟]",
+      "subtitle": "下次我會這樣想，比較感應快慢，先判斷有沒有必要等細胞生長。",
+      "tts_text": "下次我會這樣想，比較感應快慢，先判斷有沒有必要等細胞生長。",
+      "pause_after_ms": 900,
+      "highlight_phrase": "",
+      "notes": "原題與變式並列，亮出共同判準。",
+      "planned_start_s": 96.23
+    },
+    {
+      "id": "Q05_17",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想再練一次，到物理男孩看《動植物的感應：不只有移動》，比較植物向性和快速感應的時間差。",
+      "tts_text": "想再練一次，到物理男孩看，動植物的感應：不只有移動，比較植物向性和快速感應的時間插。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "片尾第1課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 103.91
+    },
+    {
+      "id": "Q05_18",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "接著看《生命的材料與細胞膜》，從水進出細胞理解膨壓改變。",
+      "tts_text": "接著看，生命的材料與細胞膜，從水進出細胞理解膨壓改變。",
+      "pause_after_ms": 6500,
+      "highlight_phrase": "",
+      "notes": "片尾第2課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 114.25
+    }
+  ]
+}

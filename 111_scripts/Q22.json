@@ -1,0 +1,292 @@
+{
+  "year": 111,
+  "batch": 3,
+  "question": 22,
+  "group_image": null,
+  "question_image": "111/111會考自然_第22題.png",
+  "source_slices": [
+    {
+      "path": "111/111會考自然_第22題.png",
+      "y_start": 0,
+      "y_end": null
+    }
+  ],
+  "topic": "低咖啡因與酯",
+  "answer": "B",
+  "recommended_lesson": {
+    "file": "organics_2.html",
+    "title": "常見有機物 (烴、醇、酸、酯)",
+    "tag": "從酯的結構認識常見的水果香味",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/organics_2.html"
+  },
+  "recommended_lessons": [
+    {
+      "file": "organics_2.html",
+      "title": "常見有機物 (烴、醇、酸、酯)",
+      "tag": "從酯的結構認識常見的水果香味",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/organics_2.html"
+    },
+    {
+      "file": "concerntration_1.html",
+      "title": "物質的性質與分離",
+      "tag": "分辨萃取和蒸發分別用到哪一種性質",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/concerntration_1.html"
+    }
+  ],
+  "diagram": "浸泡移出揮發三格→乙酸乙酯結構標氧→兩種溶劑分配比較",
+  "estimated_seconds": 134,
+  "lines": [
+    {
+      "id": "Q22_01",
+      "speaker": "曉臻",
+      "step": "1_暖場",
+      "emotion": "[好奇追問]",
+      "subtitle": "一個化學名稱念起來很陌生，會不會其實在水果香味裡就出現過？",
+      "tts_text": "一個化學名稱念起來很陌生，會不會其實在水果香味裡就出現過？",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "全題先入鏡，右側曉臻亮起，不透答案。",
+      "planned_start_s": 0
+    },
+    {
+      "id": "Q22_02",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "看第二十二題。",
+      "tts_text": "看第二十二題。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "酯類",
+      "notes": "原圖完整入鏡。定位「酯類」，保留單位及圖例。",
+      "planned_start_s": 7.51
+    },
+    {
+      "id": "Q22_03",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "先把流程畫出來。",
+      "tts_text": "先把流程畫出來。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 9.35
+    },
+    {
+      "id": "Q22_04",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "咖啡豆泡進溶劑，咖啡因跑進溶劑，豆子取出後再加熱，讓殘留的溶劑揮發。",
+      "tts_text": "咖啡豆泡進溶劑，咖啡因跑進溶劑，豆子取出後再加熱，讓殘留的溶劑揮發。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 11.44
+    },
+    {
+      "id": "Q22_05",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "空格前面特別說乙酸乙酯屬於酯類。",
+      "tts_text": "空格前面特別說乙酸乙酯屬於酯類。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 19.56
+    },
+    {
+      "id": "Q22_06",
+      "speaker": "彥君",
+      "step": "3_觀察",
+      "emotion": "[引導思考]",
+      "subtitle": "先別看溶劑的名字，咖啡因要離開豆子，第一步得往哪裡去？",
+      "tts_text": "先別看溶劑的名字，咖啡因要離開豆子，第一步得往哪裡去？",
+      "pause_after_ms": 3100,
+      "highlight_phrase": "",
+      "notes": "留給學生先猜，暫停標記動畫。",
+      "planned_start_s": 23.99
+    },
+    {
+      "id": "Q22_07",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "看名字最後一個字，酯。",
+      "tts_text": "看名字最後一個字，酯。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "浸泡移出揮發三格。逐步作圖，保留對應原題小窗。",
+      "planned_start_s": 33.37
+    },
+    {
+      "id": "Q22_08",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "許多水果的香味和酯類有關，乙酸乙酯也可以在水果裡找到。",
+      "tts_text": "許多水果的香味和酯類有關，乙酸乙酯也可以在水果裡找到。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 36.08
+    },
+    {
+      "id": "Q22_09",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "這就能接上後面為什麼比較少引起疑慮的敘述。",
+      "tts_text": "這就能接上後面為什麼比較少引起疑慮的敘述。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 42.73
+    },
+    {
+      "id": "Q22_10",
+      "speaker": "曉臻",
+      "step": "5_追問",
+      "emotion": "[疑惑追問]",
+      "subtitle": "有水果香味，所以它就跟汽油裡的烴一樣，只含碳和氫嗎？",
+      "tts_text": "有水果香味，所以它就跟汽油裡的烴一樣，只含碳和氫嗎？",
+      "pause_after_ms": 850,
+      "highlight_phrase": "",
+      "notes": "停在容易誤判處，先不公布答案。",
+      "planned_start_s": 48.39
+    },
+    {
+      "id": "Q22_11",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "看結構中間連著兩個氧的那一段，就能排除只有碳氫。",
+      "tts_text": "看結構中間連著兩個氧的那一段，就能排除只有碳氫。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "乙酸乙酯結構標氧。對齊原題證據。",
+      "planned_start_s": 55.28
+    },
+    {
+      "id": "Q22_12",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "難揮發不利移除，油脂皂化主要得到脂肪酸鹽和甘油。",
+      "tts_text": "難揮發不利移除，油脂皂化主要得到脂肪酸鹽和甘油。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 61.19
+    },
+    {
+      "id": "Q22_13",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "文章要填的是水果中也含有的物質。",
+      "tts_text": "文章要填的是水果中也含有的物質。",
+      "pause_after_ms": 500,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 67.1
+    },
+    {
+      "id": "Q22_14",
+      "speaker": "彥君",
+      "step": "6_揭曉",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "所以，這題選 B。",
+      "tts_text": "所以，這題選 B。",
+      "pause_after_ms": 1250,
+      "highlight_phrase": "",
+      "notes": "此刻才框選 B，不可遮到相鄰文字。",
+      "planned_start_s": 71.42
+    },
+    {
+      "id": "Q22_15",
+      "speaker": "曉臻",
+      "step": "7_變式",
+      "emotion": "[邀請挑戰]",
+      "subtitle": "若另一種溶劑很容易揮發，咖啡因卻幾乎不溶在裡面，適合拿來做第一步嗎？",
+      "tts_text": "若另一種溶劑很容易揮發，咖啡因卻幾乎不溶在裡面，適合拿來做第一步嗎？",
+      "pause_after_ms": 5000,
+      "highlight_phrase": "",
+      "notes": "切到自編練習，僅顯示已知條件與問題。最後一字後留五秒。",
+      "planned_start_s": 74.4
+    },
+    {
+      "id": "Q22_16",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "不適合。",
+      "tts_text": "不適合。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "兩種溶劑分配比較。逐步揭示理由，與原題分色。",
+      "planned_start_s": 87.41
+    },
+    {
+      "id": "Q22_17",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "第一步得讓咖啡因願意離開豆子，進到溶劑裡，第二步才談溶劑好不好移走。",
+      "tts_text": "第一步得讓咖啡因願意離開豆子，進到溶劑裡，第二步才談溶劑好不好移走。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 88.51
+    },
+    {
+      "id": "Q22_18",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "天然存在也不能單獨證明任意用量都安全。",
+      "tts_text": "天然存在也不能單獨證明任意用量都安全。",
+      "pause_after_ms": 800,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 96.76
+    },
+    {
+      "id": "Q22_19",
+      "speaker": "曉臻",
+      "step": "9_遷移",
+      "emotion": "[恍然大悟]",
+      "subtitle": "我懂了，化學閱讀題分兩層，先認物質的家族，再看每一步需要什麼性質。",
+      "tts_text": "我懂了，化學閱讀題分兩層，先認物質的家族，再看每一步需要什麼性質。",
+      "pause_after_ms": 900,
+      "highlight_phrase": "",
+      "notes": "原題與變式並列，亮出共同判準。",
+      "planned_start_s": 102.13
+    },
+    {
+      "id": "Q22_20",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想再練一次，到物理男孩看《常見有機物 (烴、醇、酸、酯)》，從酯的結構認識常見的水果香味。",
+      "tts_text": "想再練一次，到物理男孩看，常見有機物 (烴、醇、酸、酯)，從酯的結構認識常見的水果香味。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "片尾第1課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 110.67
+    },
+    {
+      "id": "Q22_21",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "接著看《物質的性質與分離》，分辨萃取和蒸發分別用到哪一種性質。",
+      "tts_text": "接著看，物質的性質與分離，分辨萃取和蒸發分別用到哪一種性質。",
+      "pause_after_ms": 6500,
+      "highlight_phrase": "",
+      "notes": "片尾第2課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 120.5
+    }
+  ]
+}

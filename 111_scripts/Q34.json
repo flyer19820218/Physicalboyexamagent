@@ -1,0 +1,280 @@
+{
+  "year": 111,
+  "batch": 4,
+  "question": 34,
+  "group_image": null,
+  "question_image": "111/111會考自然_第34題.png",
+  "source_slices": [
+    {
+      "path": "111/111會考自然_第34題.png",
+      "y_start": 0,
+      "y_end": null
+    }
+  ],
+  "topic": "波峰再回來要多久",
+  "answer": "D",
+  "recommended_lesson": {
+    "file": "waves_1.html",
+    "title": "波的傳遞與力學波",
+    "tag": "把空間的波形和單點的時間圖分開",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/waves_1.html"
+  },
+  "recommended_lessons": [
+    {
+      "file": "waves_1.html",
+      "title": "波的傳遞與力學波",
+      "tag": "把空間的波形和單點的時間圖分開",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/waves_1.html"
+    },
+    {
+      "file": "waves_4.html",
+      "title": "聲音三要素與共振",
+      "tag": "用每秒振動次數連到聲音的音調",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/waves_4.html"
+    }
+  ],
+  "diagram": "固定Ｐ點→表格落點連成時間曲線→同高相反方向標箭頭",
+  "estimated_seconds": 129,
+  "lines": [
+    {
+      "id": "Q34_01",
+      "speaker": "曉臻",
+      "step": "1_暖場",
+      "emotion": "[好奇追問]",
+      "subtitle": "繩子上的點從最高跑到最低，已經走完一個週期了嗎？",
+      "tts_text": "繩子上的點從最高跑到最低，已經走完一個週期了嗎？",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "全題先入鏡，右側曉臻亮起，不透答案。",
+      "planned_start_s": 0
+    },
+    {
+      "id": "Q34_02",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "看第三十四題。",
+      "tts_text": "看第三十四題。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "週期",
+      "notes": "原圖完整入鏡。定位「週期」，保留單位及圖例。",
+      "planned_start_s": 6.27
+    },
+    {
+      "id": "Q34_03",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "先把視線固定在繩子上的Ｐ點，不要追著波峰往旁邊跑。",
+      "tts_text": "先把視線固定在繩子上的P點，不要追著波峰往旁邊跑。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 8.11
+    },
+    {
+      "id": "Q34_04",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "表格記的是同一個點在不同時刻，離桌面水平線有多高。",
+      "tts_text": "表格記的是同一個點在不同時刻，離桌面水平線有多高。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 14.27
+    },
+    {
+      "id": "Q34_05",
+      "speaker": "彥君",
+      "step": "3_觀察",
+      "emotion": "[引導思考]",
+      "subtitle": "在波峰貼一張小貼紙，這張貼紙回到原來高度之前會先經過哪裡？",
+      "tts_text": "在波峰貼一張小貼紙，這張貼紙回到原來高度之前會先經過哪裡？",
+      "pause_after_ms": 3100,
+      "highlight_phrase": "",
+      "notes": "留給學生先猜，暫停標記動畫。",
+      "planned_start_s": 20.79
+    },
+    {
+      "id": "Q34_06",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "時間零，高度正五。",
+      "tts_text": "時間零，高度正五。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "固定Ｐ點。逐步作圖，保留對應原題小窗。",
+      "planned_start_s": 30.8
+    },
+    {
+      "id": "Q34_07",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "沿表格往右，經過正二點五、負二點五，到了一點五那一欄是負五。",
+      "tts_text": "沿表格往右，經過正二點五、負二點五，到了一點五那一欄是負五。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 33.01
+    },
+    {
+      "id": "Q34_08",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "這只是最高到最低，還缺回來的半趟。",
+      "tts_text": "這只是最高到最低，還缺回來的半趟。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 40.15
+    },
+    {
+      "id": "Q34_09",
+      "speaker": "曉臻",
+      "step": "5_追問",
+      "emotion": "[疑惑追問]",
+      "subtitle": "再往右，到三點零那一欄又回到正五，這次就可以停表了嗎？",
+      "tts_text": "再往右，到三點零那一欄又回到正五，這次就可以停表了嗎？",
+      "pause_after_ms": 850,
+      "highlight_phrase": "",
+      "notes": "停在容易誤判處，先不公布答案。",
+      "planned_start_s": 44.69
+    },
+    {
+      "id": "Q34_10",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "可以，這是從一個最高點到下一個最高點。",
+      "tts_text": "可以，這是從一個最高點到下一個最高點。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "表格落點連成時間曲線。對齊原題證據。",
+      "planned_start_s": 51.83
+    },
+    {
+      "id": "Q34_11",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "還要把表頭乘回去，每單位是百分之一秒，所以週期是零點零三秒。",
+      "tts_text": "還要把表頭乘回去，每單位是百分之一秒，所以週期是零點零三秒。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 56.5
+    },
+    {
+      "id": "Q34_12",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "用兩個最低點相減也得到一樣的結果。",
+      "tts_text": "用兩個最低點相減也得到一樣的結果。",
+      "pause_after_ms": 500,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 63.77
+    },
+    {
+      "id": "Q34_13",
+      "speaker": "彥君",
+      "step": "6_揭曉",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "所以，這題選 D。",
+      "tts_text": "所以，這題選 D。",
+      "pause_after_ms": 1250,
+      "highlight_phrase": "",
+      "notes": "此刻才框選 D，不可遮到相鄰文字。",
+      "planned_start_s": 68.34
+    },
+    {
+      "id": "Q34_14",
+      "speaker": "曉臻",
+      "step": "7_變式",
+      "emotion": "[邀請挑戰]",
+      "subtitle": "如果改從高度正二點五開始計時，下一次經過正二點五就一定滿一個週期了嗎？",
+      "tts_text": "如果改從高度正二點五開始計時，下一次經過正二點五就一定滿一個週期了嗎？",
+      "pause_after_ms": 5000,
+      "highlight_phrase": "",
+      "notes": "切到自編練習，僅顯示已知條件與問題。最後一字後留五秒。",
+      "planned_start_s": 71.31
+    },
+    {
+      "id": "Q34_15",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "看零點五那欄，點正在往下。",
+      "tts_text": "看零點五那欄，點正在往下。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "同高相反方向標箭頭。逐步揭示理由，與原題分色。",
+      "planned_start_s": 84.7
+    },
+    {
+      "id": "Q34_16",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "二點五那欄雖然一樣高，卻正往上。",
+      "tts_text": "二點五那欄雖然一樣高，卻正往上。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 87.9
+    },
+    {
+      "id": "Q34_17",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "一直到三點五那欄才又向下通過相同高度，前後剛好相差三個時間單位。",
+      "tts_text": "一直到三點五那欄才又向下通過相同高度，前後剛好相插三個時間單位。",
+      "pause_after_ms": 800,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 91.83
+    },
+    {
+      "id": "Q34_18",
+      "speaker": "曉臻",
+      "step": "9_遷移",
+      "emotion": "[恍然大悟]",
+      "subtitle": "我懂了，看同一個點回到相同位置，還要檢查運動方向。",
+      "tts_text": "我懂了，看同一個點回到相同位置，還要檢查運動方向。",
+      "pause_after_ms": 900,
+      "highlight_phrase": "",
+      "notes": "原題與變式並列，亮出共同判準。",
+      "planned_start_s": 100.28
+    },
+    {
+      "id": "Q34_19",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想再練一次，到物理男孩看《波的傳遞與力學波》，把空間的波形和單點的時間圖分開。",
+      "tts_text": "想再練一次，到物理男孩看，波的傳遞與力學波，把空間的波形和單點的時間圖分開。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "片尾第1課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 106.97
+    },
+    {
+      "id": "Q34_20",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "接著看《聲音三要素與共振》，用每秒振動次數連到聲音的音調。",
+      "tts_text": "接著看，聲音三要素與共振，用每秒振動次數連到聲音的音調。",
+      "pause_after_ms": 6500,
+      "highlight_phrase": "",
+      "notes": "片尾第2課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 116.45
+    }
+  ]
+}

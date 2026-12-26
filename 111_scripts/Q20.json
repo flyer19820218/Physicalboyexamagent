@@ -1,0 +1,292 @@
+{
+  "year": 111,
+  "batch": 2,
+  "question": 20,
+  "group_image": null,
+  "question_image": "111/111會考自然_第20題.png",
+  "source_slices": [
+    {
+      "path": "111/111會考自然_第20題.png",
+      "y_start": 0,
+      "y_end": null
+    }
+  ],
+  "topic": "臺北恆春雙軸氣候圖",
+  "answer": "A",
+  "recommended_lesson": {
+    "file": "weather_forecast_5.html",
+    "title": "氣象資訊",
+    "tag": "練習挑出符合時間尺度的氣象資料",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/weather_forecast_5.html"
+  },
+  "recommended_lessons": [
+    {
+      "file": "weather_forecast_5.html",
+      "title": "氣象資訊",
+      "tag": "練習挑出符合時間尺度的氣象資料",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/weather_forecast_5.html"
+    },
+    {
+      "file": "weather_airmass_front_4.html",
+      "title": "氣團與鋒面",
+      "tag": "再想想冬季風向怎麼影響北部降雨",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/weather_airmass_front_4.html"
+    }
+  ],
+  "diagram": "保留雙軸及完整圖例→五月至十月色帶→假設數據獨立示範占比",
+  "estimated_seconds": 141,
+  "lines": [
+    {
+      "id": "Q20_01",
+      "speaker": "曉臻",
+      "step": "1_暖場",
+      "emotion": "[好奇追問]",
+      "subtitle": "這張圖有兩把尺，七月最高的折線，代表那個月下雨最多嗎？",
+      "tts_text": "這張圖有兩把尺，七月最高的折線，代表那個月下雨最多嗎？",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "全題先入鏡，右側曉臻亮起，不透答案。",
+      "planned_start_s": 0
+    },
+    {
+      "id": "Q20_02",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "看第二十題。",
+      "tts_text": "看第二十題。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "最不合理",
+      "notes": "原圖完整入鏡。定位「最不合理」，保留單位及圖例。",
+      "planned_start_s": 6.89
+    },
+    {
+      "id": "Q20_03",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "用手指從折線往右移，讀攝氏度。",
+      "tts_text": "用手指從折線往右移，讀攝氏度。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 8.48
+    },
+    {
+      "id": "Q20_04",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "從柱子頂端往左移，才是毫米。",
+      "tts_text": "從柱子頂端往左移，才是毫米。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 12.17
+    },
+    {
+      "id": "Q20_05",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "空心代表臺北，深色代表恆春，圈出最不合理，我們要抓出圖上讀不到的資訊。",
+      "tts_text": "空心代表臺北，深色代表恆春，圈出最不合理，我們要抓出圖上讀不到的資訊。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 15.61
+    },
+    {
+      "id": "Q20_06",
+      "speaker": "彥君",
+      "step": "3_觀察",
+      "emotion": "[引導思考]",
+      "subtitle": "假如有人跟你要昨天中午和半夜的溫度，這十二個點裡找得到嗎？",
+      "tts_text": "假如有人跟你要昨天中午和半夜的溫度，這十二個點裡找得到嗎？",
+      "pause_after_ms": 3100,
+      "highlight_phrase": "",
+      "notes": "留給學生先猜，暫停標記動畫。",
+      "planned_start_s": 24.35
+    },
+    {
+      "id": "Q20_07",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "沿著深色柱子走一整年，恆春從五月到十月，柱子一根一根冒高，其他幾個月卻很矮。",
+      "tts_text": "沿著深色柱子走一整年，恆春從五月到十月，柱子一根一根冒高，其他幾個月卻很矮。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "保留雙軸及完整圖例。逐步作圖，保留對應原題小窗。",
+      "planned_start_s": 34.35
+    },
+    {
+      "id": "Q20_08",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "再看臺北，冬季也有明顯的降雨。",
+      "tts_text": "再看臺北，冬季也有明顯的降雨。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 43.47
+    },
+    {
+      "id": "Q20_09",
+      "speaker": "曉臻",
+      "step": "5_追問",
+      "emotion": "[疑惑追問]",
+      "subtitle": "我算恆春最高跟最低差七度，可以叫晝夜溫差嗎？",
+      "tts_text": "我算恆春最高跟最低插七度，可以叫晝夜溫插嗎？",
+      "pause_after_ms": 850,
+      "highlight_phrase": "",
+      "notes": "停在容易誤判處，先不公布答案。",
+      "planned_start_s": 47.52
+    },
+    {
+      "id": "Q20_10",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "這是不同月份的平均氣溫，不能算出同一天的日夜差。",
+      "tts_text": "這是不同月份的平均氣溫，不能算出同一天的日夜插。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "五月至十月色帶。對齊原題證據。",
+      "planned_start_s": 53.55
+    },
+    {
+      "id": "Q20_11",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "臺北每月雨量都超過五十毫米，月均溫年內相差約十三度。",
+      "tts_text": "臺北每月雨量都超過五十毫米，月均溫年內相插約十三度。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 59.46
+    },
+    {
+      "id": "Q20_12",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "恆春降雨也確實更集中在五月到十月。",
+      "tts_text": "恆春降雨也確實更集中在五月到十月。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 65.87
+    },
+    {
+      "id": "Q20_13",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "題目問最不合理，所以要挑把年溫差當成日夜差的那一項。",
+      "tts_text": "題目問最不合理，所以要挑把年溫插當成日夜插的那一項。",
+      "pause_after_ms": 500,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 70.18
+    },
+    {
+      "id": "Q20_14",
+      "speaker": "彥君",
+      "step": "6_揭曉",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "回到原題，答案是 A。",
+      "tts_text": "回到原題，答案是 A。",
+      "pause_after_ms": 1250,
+      "highlight_phrase": "",
+      "notes": "此刻才框選 A，不可遮到相鄰文字。",
+      "planned_start_s": 76.84
+    },
+    {
+      "id": "Q20_15",
+      "speaker": "曉臻",
+      "step": "7_變式",
+      "emotion": "[邀請挑戰]",
+      "subtitle": "如果要算恆春八月的雨量占全年幾成，分母是最高的那根柱子，還是十二根深色柱子的總和？",
+      "tts_text": "如果要算恆春八月的雨量占全年幾成，分母是最高的那根柱子，還是十二根深色柱子的總和？",
+      "pause_after_ms": 5000,
+      "highlight_phrase": "",
+      "notes": "切到自編練習，僅顯示已知條件與問題。最後一字後留五秒。",
+      "planned_start_s": 80.31
+    },
+    {
+      "id": "Q20_16",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "分母要收集全年十二個月的平均雨量，分子只取八月深色柱。",
+      "tts_text": "分母要收集全年十二個月的平均雨量，分子只取八月深色柱。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "假設數據獨立示範占比。逐步揭示理由，與原題分色。",
+      "planned_start_s": 95.05
+    },
+    {
+      "id": "Q20_17",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "假設總和兩千毫米，八月五百毫米，就是四分之一。",
+      "tts_text": "假設總和兩千毫米，八月五百毫米，就是四分之一。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 101.7
+    },
+    {
+      "id": "Q20_18",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "這兩個數字是練習用的假設值。",
+      "tts_text": "這兩個數字是練習用的假設值。",
+      "pause_after_ms": 800,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 107.24
+    },
+    {
+      "id": "Q20_19",
+      "speaker": "曉臻",
+      "step": "9_遷移",
+      "emotion": "[恍然大悟]",
+      "subtitle": "下次我會這樣想，先認圖例和左右軸，再看資料的時間尺度能回答什麼。",
+      "tts_text": "下次我會這樣想，先認圖例和左右軸，再看資料的時間尺度能回答什麼。",
+      "pause_after_ms": 900,
+      "highlight_phrase": "",
+      "notes": "原題與變式並列，亮出共同判準。",
+      "planned_start_s": 111.37
+    },
+    {
+      "id": "Q20_20",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想再練一次，到物理男孩看《氣象資訊》，練習挑出符合時間尺度的氣象資料。",
+      "tts_text": "想再練一次，到物理男孩看，氣象資訊，練習挑出符合時間尺度的氣象資料。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "片尾第1課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 119.79
+    },
+    {
+      "id": "Q20_21",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "接著看《氣團與鋒面》，再想想冬季風向怎麼影響北部降雨。",
+      "tts_text": "接著看，氣團與鋒面，再想想冬季風向怎麼影響北部降雨。",
+      "pause_after_ms": 6500,
+      "highlight_phrase": "",
+      "notes": "片尾第2課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 128.28
+    }
+  ]
+}

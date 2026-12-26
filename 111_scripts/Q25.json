@@ -1,0 +1,280 @@
+{
+  "year": 111,
+  "batch": 3,
+  "question": 25,
+  "group_image": null,
+  "question_image": "111/111會考自然_第25題.png",
+  "source_slices": [
+    {
+      "path": "111/111會考自然_第25題.png",
+      "y_start": 0,
+      "y_end": null
+    }
+  ],
+  "topic": "速度圖上的車距",
+  "answer": "D",
+  "recommended_lesson": {
+    "file": "kinematics_2.html",
+    "title": "平均速率、速度與 V-T 圖",
+    "tag": "把速度圖的面積換回實際位移",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/kinematics_2.html"
+  },
+  "recommended_lessons": [
+    {
+      "file": "kinematics_2.html",
+      "title": "平均速率、速度與 V-T 圖",
+      "tag": "把速度圖的面積換回實際位移",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/kinematics_2.html"
+    },
+    {
+      "file": "kinematics_3.html",
+      "title": "等速度與加速度運動",
+      "tag": "比較速度相同與加速度相同的差別",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/kinematics_3.html"
+    }
+  ],
+  "diagram": "四線對齊數線小車→乙丁間陰影累積→變式矩形面積",
+  "estimated_seconds": 133,
+  "lines": [
+    {
+      "id": "Q25_01",
+      "speaker": "曉臻",
+      "step": "1_暖場",
+      "emotion": "[好奇追問]",
+      "subtitle": "兩條速度線明明平行，兩輛車的距離怎麼還會愈來愈遠？",
+      "tts_text": "兩條速度線明明平行，兩輛車的距離怎麼還會愈來愈遠？",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "全題先入鏡，右側曉臻亮起，不透答案。",
+      "planned_start_s": 0
+    },
+    {
+      "id": "Q25_02",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "看第二十五題。",
+      "tts_text": "看第二十五題。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "同一位置",
+      "notes": "原圖完整入鏡。定位「同一位置」，保留單位及圖例。",
+      "planned_start_s": 6.52
+    },
+    {
+      "id": "Q25_03",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "四輛車從同一個位置開始。",
+      "tts_text": "四輛車從同一個位置開始。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 8.36
+    },
+    {
+      "id": "Q25_04",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "縱軸是速度，橫軸是時間。",
+      "tts_text": "縱軸是速度，橫軸是時間。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 11.44
+    },
+    {
+      "id": "Q25_05",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "先找零速度那條水平線，乙一直在上面，所以乙停在起點。",
+      "tts_text": "先找零速度那條水平線，乙一直在上面，所以乙停在起點。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 14.39
+    },
+    {
+      "id": "Q25_06",
+      "speaker": "彥君",
+      "step": "3_觀察",
+      "emotion": "[引導思考]",
+      "subtitle": "伸手沿著乙的線往右走，時間一直過，乙在道路上的位置有沒有改變？",
+      "tts_text": "伸手沿著乙的線往右走，時間一直過，乙在道路上的位置有沒有改變？",
+      "pause_after_ms": 3100,
+      "highlight_phrase": "",
+      "notes": "留給學生先猜，暫停標記動畫。",
+      "planned_start_s": 21.02
+    },
+    {
+      "id": "Q25_07",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "丁從一開始就有負速度，後來速度愈來愈負。",
+      "tts_text": "丁從一開始就有負速度，後來速度愈來愈負。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "四線對齊數線小車。逐步作圖，保留對應原題小窗。",
+      "planned_start_s": 31.4
+    },
+    {
+      "id": "Q25_08",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "每過一秒，丁都向負方向多走一段。",
+      "tts_text": "每過一秒，丁都向負方向多走一段。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 36.32
+    },
+    {
+      "id": "Q25_09",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "把速度線和時間軸之間的面積塗起來，就是這段時間的位移大小。",
+      "tts_text": "把速度線和時間軸之間的面積塗起來，就是這段時間的位移大小。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 40.26
+    },
+    {
+      "id": "Q25_10",
+      "speaker": "曉臻",
+      "step": "5_追問",
+      "emotion": "[疑惑追問]",
+      "subtitle": "那丙跟丁兩條線平行，難道不是一起走嗎？",
+      "tts_text": "那丙跟丁兩條線平行，難道不是一起走嗎？",
+      "pause_after_ms": 850,
+      "highlight_phrase": "",
+      "notes": "停在容易誤判處，先不公布答案。",
+      "planned_start_s": 47.77
+    },
+    {
+      "id": "Q25_11",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "平行表示加速度相同，兩車速度卻始終差一截，所以距離持續增加。",
+      "tts_text": "平行表示加速度相同，兩車速度卻始終插一截，所以距離持續增加。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "乙丁間陰影累積。對齊原題證據。",
+      "planned_start_s": 53.05
+    },
+    {
+      "id": "Q25_12",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "甲和乙也有速度差，甲跟丙更朝相反方向。",
+      "tts_text": "甲和乙也有速度插，甲跟丙更朝相反方向。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 60.32
+    },
+    {
+      "id": "Q25_13",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "乙留在原地，丁愈走愈遠，符合最後一項。",
+      "tts_text": "乙留在原弟，丁愈走愈遠，符合最後一項。",
+      "pause_after_ms": 500,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 65
+    },
+    {
+      "id": "Q25_14",
+      "speaker": "彥君",
+      "step": "6_揭曉",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "所以，這題選 D。",
+      "tts_text": "所以，這題選 D。",
+      "pause_after_ms": 1250,
+      "highlight_phrase": "",
+      "notes": "此刻才框選 D，不可遮到相鄰文字。",
+      "planned_start_s": 69.81
+    },
+    {
+      "id": "Q25_15",
+      "speaker": "曉臻",
+      "step": "7_變式",
+      "emotion": "[邀請挑戰]",
+      "subtitle": "假設兩車同地出發，都向右，一輛每秒走五公尺，一輛每秒走三公尺，畫成兩條水平線，四秒後差多少？",
+      "tts_text": "假設兩車同弟出發，都向右，一輛每秒走五公尺，一輛每秒走三公尺，畫成兩條水平線，四秒後插多少？",
+      "pause_after_ms": 5000,
+      "highlight_phrase": "",
+      "notes": "切到自編練習，僅顯示已知條件與問題。最後一字後留五秒。",
+      "planned_start_s": 72.78
+    },
+    {
+      "id": "Q25_16",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "每秒多走兩公尺，四秒就拉開八公尺。",
+      "tts_text": "每秒多走兩公尺，四秒就拉開八公尺。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "變式矩形面積。逐步揭示理由，與原題分色。",
+      "planned_start_s": 88.38
+    },
+    {
+      "id": "Q25_17",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "在圖上把兩條線中間塗滿，高是每秒兩公尺，寬是四秒，長方形的面積剛好就是八公尺。",
+      "tts_text": "在圖上把兩條線中間塗滿，高是每秒兩公尺，寬是四秒，長方形的面積剛好就是八公尺。",
+      "pause_after_ms": 800,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 92.56
+    },
+    {
+      "id": "Q25_18",
+      "speaker": "曉臻",
+      "step": "9_遷移",
+      "emotion": "[恍然大悟]",
+      "subtitle": "我懂了，速度圖先看正負方向，再用兩車位移的差求距離。",
+      "tts_text": "我懂了，速度圖先看正負方向，再用兩車位移的插求距離。",
+      "pause_after_ms": 900,
+      "highlight_phrase": "",
+      "notes": "原題與變式並列，亮出共同判準。",
+      "planned_start_s": 102.48
+    },
+    {
+      "id": "Q25_19",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想再練一次，到物理男孩看《平均速率、速度與 V-T 圖》，把速度圖的面積換回實際位移。",
+      "tts_text": "想再練一次，到物理男孩看，平均速率、速度與 速度時間圖，把速度圖的面積換回實際位移。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "片尾第1課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 109.42
+    },
+    {
+      "id": "Q25_20",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "接著看《等速度與加速度運動》，比較速度相同與加速度相同的差別。",
+      "tts_text": "接著看，等速度與加速度運動，比較速度相同與加速度相同的插別。",
+      "pause_after_ms": 6500,
+      "highlight_phrase": "",
+      "notes": "片尾第2課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 119.51
+    }
+  ]
+}

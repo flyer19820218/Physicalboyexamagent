@@ -1,0 +1,292 @@
+{
+  "year": 111,
+  "batch": 5,
+  "question": 45,
+  "group_image": "111/111會考自然_題組_45-46題.png",
+  "question_image": "111/111會考自然_第45題.png",
+  "source_slices": [
+    {
+      "path": "111/111會考自然_第45題.png",
+      "y_start": 0,
+      "y_end": null
+    }
+  ],
+  "topic": "莖切面辨認植物",
+  "answer": "D",
+  "recommended_lesson": {
+    "file": "biology_plant_structure.html",
+    "title": "植物的運輸構造",
+    "tag": "看莖切面辨認維管束和形成層",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_plant_structure.html"
+  },
+  "recommended_lessons": [
+    {
+      "file": "biology_plant_structure.html",
+      "title": "植物的運輸構造",
+      "tag": "看莖切面辨認維管束和形成層",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_plant_structure.html"
+    },
+    {
+      "file": "biology_plants_diversity.html",
+      "title": "植物：水、種子與果實的線索",
+      "tag": "再用葉脈和種子特徵交叉比對",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_plants_diversity.html"
+    }
+  ],
+  "diagram": "保留半圖→虛線補全環與散生莖並列→玉米葉脈對照",
+  "estimated_seconds": 136,
+  "lines": [
+    {
+      "id": "Q45_01",
+      "speaker": "曉臻",
+      "step": "1_暖場",
+      "emotion": "[好奇追問]",
+      "subtitle": "只看到半個莖的切面，連花和葉子都沒有，怎麼知道是哪一類植物？",
+      "tts_text": "只看到半個莖的切面，連花和葉子都沒有，怎麼知道是哪一類植物？",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "全題先入鏡，右側曉臻亮起，不透答案。",
+      "planned_start_s": 0
+    },
+    {
+      "id": "Q45_02",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "看第四十五題。",
+      "tts_text": "看第四十五題。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "維管束",
+      "notes": "先帶題組，再回本題。定位「維管束」，保留單位及圖例。",
+      "planned_start_s": 7.63
+    },
+    {
+      "id": "Q45_03",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "先不要被右邊四個同學的答案分心。",
+      "tts_text": "先不要被右邊四個同學的答案分心。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 9.47
+    },
+    {
+      "id": "Q45_04",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "看左圖，沿著莖的外緣走一圈，裡面那些橢圓形的小包，就是我們要找的維管束。",
+      "tts_text": "看左圖，沿著莖的外緣走一圈，裡面那些橢圓形的小包，就是我們要找的維管束。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 13.53
+    },
+    {
+      "id": "Q45_05",
+      "speaker": "彥君",
+      "step": "3_觀察",
+      "emotion": "[引導思考]",
+      "subtitle": "沿著莖的外圈描一條線，有沒有辦法一次穿過大部分的維管束？",
+      "tts_text": "沿著莖的外圈描一條線，有沒有辦法一次穿過大部分的維管束？",
+      "pause_after_ms": 3100,
+      "highlight_phrase": "",
+      "notes": "留給學生先猜，暫停標記動畫。",
+      "planned_start_s": 22.51
+    },
+    {
+      "id": "Q45_06",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "把半個切面補成完整示意圖。",
+      "tts_text": "把半個切面補成完整示意圖。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "保留半圖。逐步作圖，保留對應原題小窗。",
+      "planned_start_s": 32.27
+    },
+    {
+      "id": "Q45_07",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "每一束跟外緣的距離差不多，排成一圈。",
+      "tts_text": "每一束跟外緣的距離差不多，排成一圈。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 35.6
+    },
+    {
+      "id": "Q45_08",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "再看穿過一束又一束的白色細帶，這是辨認形成層的線索。",
+      "tts_text": "再看穿過一束又一束的白色細帶，這是辨認形成層的線索。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 40.03
+    },
+    {
+      "id": "Q45_09",
+      "speaker": "曉臻",
+      "step": "5_追問",
+      "emotion": "[疑惑追問]",
+      "subtitle": "蕨類也有維管束，為什麼不能看到維管束就選蕨類？",
+      "tts_text": "蕨類也有維管束，為什麼不能看到維管束就選蕨類？",
+      "pause_after_ms": 850,
+      "highlight_phrase": "",
+      "notes": "停在容易誤判處，先不公布答案。",
+      "planned_start_s": 46.79
+    },
+    {
+      "id": "Q45_10",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "有維管束可以先排除蘚苔。",
+      "tts_text": "有維管束可以先排除蘚苔。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "虛線補全環與散生莖並列。對齊原題證據。",
+      "planned_start_s": 53.07
+    },
+    {
+      "id": "Q45_11",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "還要看排列方式和形成層。",
+      "tts_text": "還要看排列方式和形成層。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 56.14
+    },
+    {
+      "id": "Q45_12",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "國中常見的單子葉莖，維管束散生。",
+      "tts_text": "國中常見的單子葉莖，維管束散生。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 59.22
+    },
+    {
+      "id": "Q45_13",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "這張圖有環狀排列和形成層，四個選項裡最符合雙子葉植物。",
+      "tts_text": "這張圖有環狀排列和形成層，四個選項裡最符合雙子葉植物。",
+      "pause_after_ms": 500,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 63.16
+    },
+    {
+      "id": "Q45_14",
+      "speaker": "彥君",
+      "step": "6_揭曉",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "對照選項，我們選 D。",
+      "tts_text": "對照選項，我們選 D。",
+      "pause_after_ms": 1250,
+      "highlight_phrase": "",
+      "notes": "此刻才框選 D，不可遮到相鄰文字。",
+      "planned_start_s": 70.07
+    },
+    {
+      "id": "Q45_15",
+      "speaker": "曉臻",
+      "step": "7_變式",
+      "emotion": "[邀請挑戰]",
+      "subtitle": "如果另一張莖切面像芝麻散在餅上，找不到連續的形成層，葉子又是平行脈，會先猜哪一類？",
+      "tts_text": "如果另一張莖切面像芝麻散在餅上，找不到連續的形成層，葉子又是平行脈，會先猜哪一類？",
+      "pause_after_ms": 5000,
+      "highlight_phrase": "",
+      "notes": "切到自編練習，僅顯示已知條件與問題。最後一字後留五秒。",
+      "planned_start_s": 73.53
+    },
+    {
+      "id": "Q45_16",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "這兩條證據都指向典型的單子葉植物，像玉米。",
+      "tts_text": "這兩條證據都指向典型的單子葉植物，像玉米。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "玉米葉脈對照。逐步揭示理由，與原題分色。",
+      "planned_start_s": 88.15
+    },
+    {
+      "id": "Q45_17",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "相反地，維管束排列成環，再搭配網狀葉脈，就更支持雙子葉。",
+      "tts_text": "相反弟，維管束排列成環，再搭配網狀葉脈，就更支持雙子葉。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 93.32
+    },
+    {
+      "id": "Q45_18",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "多拿一個器官來核對，比只憑外形穩當。",
+      "tts_text": "多拿一個器官來河對，比只憑外形穩當。",
+      "pause_after_ms": 800,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 99.97
+    },
+    {
+      "id": "Q45_19",
+      "speaker": "曉臻",
+      "step": "9_遷移",
+      "emotion": "[恍然大悟]",
+      "subtitle": "我來整理一下，先問有沒有維管束，再比排列和形成層，最後用葉脈交叉核對。",
+      "tts_text": "我來整理一下，先問有沒有維管束，再比排列和形成層，最後用葉脈交叉河對。",
+      "pause_after_ms": 900,
+      "highlight_phrase": "",
+      "notes": "原題與變式並列，亮出共同判準。",
+      "planned_start_s": 104.96
+    },
+    {
+      "id": "Q45_20",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想再練一次，到物理男孩看《植物的運輸構造》，看莖切面辨認維管束和形成層。",
+      "tts_text": "想再練一次，到物理男孩看，植物的運輸構造，看莖切面辨認維管束和形成層。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "片尾第1課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 113.99
+    },
+    {
+      "id": "Q45_21",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "接著看《植物：水、種子與果實的線索》，再用葉脈和種子特徵交叉比對。",
+      "tts_text": "接著看，植物：水、種子與果實的線索，再用葉脈和種子特徵交叉比對。",
+      "pause_after_ms": 6500,
+      "highlight_phrase": "",
+      "notes": "片尾第2課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 122.73
+    }
+  ]
+}

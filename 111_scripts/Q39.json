@@ -1,0 +1,292 @@
+{
+  "year": 111,
+  "batch": 4,
+  "question": 39,
+  "group_image": null,
+  "question_image": "111/111會考自然_第39題.png",
+  "source_slices": [
+    {
+      "path": "111/111會考自然_第39題.png",
+      "y_start": 0,
+      "y_end": null
+    }
+  ],
+  "topic": "誰沒有成對性染色體",
+  "answer": "B",
+  "recommended_lesson": {
+    "file": "biology_cell_division.html",
+    "title": "細胞分裂：變多，又不亂套",
+    "tag": "比較減數分裂和受精前後的染色體數",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_cell_division.html"
+  },
+  "recommended_lessons": [
+    {
+      "file": "biology_cell_division.html",
+      "title": "細胞分裂：變多，又不亂套",
+      "tag": "比較減數分裂和受精前後的染色體數",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_cell_division.html"
+    },
+    {
+      "file": "biology_human_inheritance.html",
+      "title": "人類遺傳：各帶一份，怎麼組合？",
+      "tag": "再追蹤性染色體由哪一方傳來",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_human_inheritance.html"
+    }
+  ],
+  "diagram": "四列卡槽→受精補卡與紅血球去核→切換三種篩選條件",
+  "estimated_seconds": 135,
+  "lines": [
+    {
+      "id": "Q39_01",
+      "speaker": "曉臻",
+      "step": "1_暖場",
+      "emotion": "[好奇追問]",
+      "subtitle": "卵細胞跟成熟紅血球，一個有性染色體，一個沒有，怎麼可能被分在同一組？",
+      "tts_text": "卵細胞跟成熟紅血球，一個有性染色體，一個沒有，怎麼可能被分在同一組？",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "全題先入鏡，右側曉臻亮起，不透答案。",
+      "planned_start_s": 0
+    },
+    {
+      "id": "Q39_02",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "看第三十九題。",
+      "tts_text": "看第三十九題。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "成對",
+      "notes": "原圖完整入鏡。定位「成對」，保留單位及圖例。",
+      "planned_start_s": 8.49
+    },
+    {
+      "id": "Q39_03",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "先把問題念準，它問的是不具有成對的性染色體。",
+      "tts_text": "先把問題念準，它問的是不具有成對的性染色體。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 10.33
+    },
+    {
+      "id": "Q39_04",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "拿兩個位置來放卡片，有兩張算一對，只有一張或一張都沒有，都不成對。",
+      "tts_text": "拿兩個位置來放鉲片，有兩張算一對，只有一張或一張都沒有，都不成對。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 15.75
+    },
+    {
+      "id": "Q39_05",
+      "speaker": "彥君",
+      "step": "3_觀察",
+      "emotion": "[引導思考]",
+      "subtitle": "如果我說手上沒有一雙襪子，可能是一隻也沒有，還是只剩一隻？",
+      "tts_text": "如果我說手上沒有一雙襪子，可能是一隻也沒有，還是只剩一隻？",
+      "pause_after_ms": 3100,
+      "highlight_phrase": "",
+      "notes": "留給學生先猜，暫停標記動畫。",
+      "planned_start_s": 23.99
+    },
+    {
+      "id": "Q39_06",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "甲是卵細胞，經過減數分裂，只帶一條Ｘ性染色體。",
+      "tts_text": "甲是卵細胞，經過減數分裂，只帶一條 X 性染色體。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "四列卡槽。逐步作圖，保留對應原題小窗。",
+      "planned_start_s": 33.87
+    },
+    {
+      "id": "Q39_07",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "乙是受精卵，精子再帶來一條，恢復成對。",
+      "tts_text": "乙是受精卵，精子再帶來一條，恢復成對。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 39.41
+    },
+    {
+      "id": "Q39_08",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "丙是一般口腔皮膜細胞，也有一對。",
+      "tts_text": "丙是一般口腔皮膜細胞，也有一對。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 43.96
+    },
+    {
+      "id": "Q39_09",
+      "speaker": "曉臻",
+      "step": "5_追問",
+      "emotion": "[疑惑追問]",
+      "subtitle": "丁是人體的成熟紅血球，它不是也屬於體細胞嗎？",
+      "tts_text": "丁是人體的成熟紅血球，它不是也屬於體細胞嗎？",
+      "pause_after_ms": 850,
+      "highlight_phrase": "",
+      "notes": "停在容易誤判處，先不公布答案。",
+      "planned_start_s": 48.25
+    },
+    {
+      "id": "Q39_10",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "它在成熟過程中失去細胞核，沒有核內的染色體。",
+      "tts_text": "它在成熟過程中失去細胞河，沒有河內的染色體。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "受精補卡與紅血球去核。對齊原題證據。",
+      "planned_start_s": 54.28
+    },
+    {
+      "id": "Q39_11",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "於是甲有一條，丁是零條，兩種原因都符合不成對。",
+      "tts_text": "於是甲有一條，丁是零條，兩種原因都符合不成對。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 59.7
+    },
+    {
+      "id": "Q39_12",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "要是只找經過減數分裂的細胞，就會漏選丁。",
+      "tts_text": "要是只找經過減數分裂的細胞，就會漏選丁。",
+      "pause_after_ms": 500,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 65.24
+    },
+    {
+      "id": "Q39_13",
+      "speaker": "彥君",
+      "step": "6_揭曉",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "對照選項，我們選 B。",
+      "tts_text": "對照選項，我們選 B。",
+      "pause_after_ms": 1250,
+      "highlight_phrase": "",
+      "notes": "此刻才框選 B，不可遮到相鄰文字。",
+      "planned_start_s": 70.42
+    },
+    {
+      "id": "Q39_14",
+      "speaker": "曉臻",
+      "step": "7_變式",
+      "emotion": "[邀請挑戰]",
+      "subtitle": "現在把問題換成完全不含性染色體，還是這四種細胞，你會留下哪一個代號？",
+      "tts_text": "現在把問題換成完全不含性染色體，還是這四種細胞，你會留下哪一個代號？",
+      "pause_after_ms": 5000,
+      "highlight_phrase": "",
+      "notes": "切到自編練習，僅顯示已知條件與問題。最後一字後留五秒。",
+      "planned_start_s": 73.89
+    },
+    {
+      "id": "Q39_15",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "只留下丁。",
+      "tts_text": "只留下丁。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "切換三種篩選條件。逐步揭示理由，與原題分色。",
+      "planned_start_s": 86.9
+    },
+    {
+      "id": "Q39_16",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "甲雖然沒有一對，手上仍然有一條Ｘ。",
+      "tts_text": "甲雖然沒有一對，手上仍然有一條 X 。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 88.25
+    },
+    {
+      "id": "Q39_17",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "再把題目換成只有一條，就只剩甲。",
+      "tts_text": "再把題目換成只有一條，就只剩甲。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 92.43
+    },
+    {
+      "id": "Q39_18",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "把零、一、二分開列，題幹少了兩個字也能分辨。",
+      "tts_text": "把零、一、二分開列，題幹少了兩個字也能分辨。",
+      "pause_after_ms": 800,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 96.37
+    },
+    {
+      "id": "Q39_19",
+      "speaker": "曉臻",
+      "step": "9_遷移",
+      "emotion": "[恍然大悟]",
+      "subtitle": "我來整理一下，先把實際條數列出來，再套入沒有和沒有成對的差別。",
+      "tts_text": "我來整理一下，先把實際條數列出來，再套入沒有和沒有成對的插別。",
+      "pause_after_ms": 900,
+      "highlight_phrase": "",
+      "notes": "原題與變式並列，亮出共同判準。",
+      "planned_start_s": 102.09
+    },
+    {
+      "id": "Q39_20",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想再練一次，到物理男孩看《細胞分裂：變多，又不亂套》，比較減數分裂和受精前後的染色體數。",
+      "tts_text": "想再練一次，到物理男孩看，細胞分裂：變多，又不亂套，比較減數分裂和受精前後的染色體數。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "片尾第1課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 110.27
+    },
+    {
+      "id": "Q39_21",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "接著看《人類遺傳：各帶一份，怎麼組合》，再追蹤性染色體由哪一方傳來。",
+      "tts_text": "接著看，人類遺傳：各帶一份，怎麼組合，再追蹤性染色體由哪一方傳來。",
+      "pause_after_ms": 6500,
+      "highlight_phrase": "",
+      "notes": "片尾第2課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 120.72
+    }
+  ]
+}

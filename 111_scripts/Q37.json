@@ -1,0 +1,304 @@
+{
+  "year": 111,
+  "batch": 4,
+  "question": 37,
+  "group_image": null,
+  "question_image": "111/111會考自然_第37題.png",
+  "source_slices": [
+    {
+      "path": "111/111會考自然_第37題.png",
+      "y_start": 0,
+      "y_end": null
+    }
+  ],
+  "topic": "從沙灘痕跡找乾潮",
+  "answer": "B",
+  "recommended_lesson": {
+    "file": "astronomy_moon_phases_4.html",
+    "title": "月相、日月食與潮汐",
+    "tag": "追蹤一次漲潮退潮的完整循環",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/astronomy_moon_phases_4.html"
+  },
+  "recommended_lessons": [
+    {
+      "file": "astronomy_moon_phases_4.html",
+      "title": "月相、日月食與潮汐",
+      "tag": "追蹤一次漲潮退潮的完整循環",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/astronomy_moon_phases_4.html"
+    },
+    {
+      "file": "earth_coastline_3.html",
+      "title": "海岸線與動態平衡",
+      "tag": "再分清短時間水位變化和長期海岸變遷",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/earth_coastline_3.html"
+    }
+  ],
+  "diagram": "四個獨立點→兩條可能曲線最低點略偏兩側→加入新測點",
+  "estimated_seconds": 134,
+  "lines": [
+    {
+      "id": "Q37_01",
+      "speaker": "曉臻",
+      "step": "1_暖場",
+      "emotion": "[好奇追問]",
+      "subtitle": "中午看到海水退得最遠，是不是就能斷定十二點整一定是乾潮？",
+      "tts_text": "中午看到海水退得最遠，是不是就能斷定十二點整一定是干潮？",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "全題先入鏡，右側曉臻亮起，不透答案。",
+      "planned_start_s": 0
+    },
+    {
+      "id": "Q37_02",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "看第三十七題。",
+      "tts_text": "看第三十七題。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "更高",
+      "notes": "原圖完整入鏡。定位「更高」，保留單位及圖例。",
+      "planned_start_s": 7.26
+    },
+    {
+      "id": "Q37_03",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "先畫四個時間點。",
+      "tts_text": "先畫四個時間點。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 9.1
+    },
+    {
+      "id": "Q37_04",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "八點到十點，浪打到的位置降低。",
+      "tts_text": "八點到十點，浪打到的位置降低。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 11.19
+    },
+    {
+      "id": "Q37_05",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "十點到中午又更低。",
+      "tts_text": "十點到中午又更低。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 14.88
+    },
+    {
+      "id": "Q37_06",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "到了下午兩點，位置反而比中午高。",
+      "tts_text": "到了下午兩點，位置反而比中午高。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 17.21
+    },
+    {
+      "id": "Q37_07",
+      "speaker": "彥君",
+      "step": "3_觀察",
+      "emotion": "[引導思考]",
+      "subtitle": "把四個時間點先畫好，沒有去看海的那兩個小時，水位可以怎麼走？",
+      "tts_text": "把四個時間點先畫好，沒有去看海的那兩個小時，水位可以怎麼走？",
+      "pause_after_ms": 3100,
+      "highlight_phrase": "",
+      "notes": "留給學生先猜，暫停標記動畫。",
+      "planned_start_s": 21.51
+    },
+    {
+      "id": "Q37_08",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "用一條平滑的曲線試著穿過這些點。",
+      "tts_text": "用一條平滑的曲線試著穿過這些點。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "四個獨立點。逐步作圖，保留對應原題小窗。",
+      "planned_start_s": 31.64
+    },
+    {
+      "id": "Q37_09",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "往下走是退潮，轉過最低點再往上，才進入漲潮。",
+      "tts_text": "往下走是退潮，膞過最低點再往上，才進入漲潮。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 35.7
+    },
+    {
+      "id": "Q37_10",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "最低點叫乾潮，最高點叫滿潮。",
+      "tts_text": "最低點叫干潮，最高點叫滿潮。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 40.99
+    },
+    {
+      "id": "Q37_11",
+      "speaker": "曉臻",
+      "step": "5_追問",
+      "emotion": "[疑惑追問]",
+      "subtitle": "那中午明明是四次裡最低的一次，最低點還可以落在旁邊嗎？",
+      "tts_text": "那中午明明是四次裡最低的一次，最低點還可以落在旁邊嗎？",
+      "pause_after_ms": 850,
+      "highlight_phrase": "",
+      "notes": "停在容易誤判處，先不公布答案。",
+      "planned_start_s": 44.8
+    },
+    {
+      "id": "Q37_12",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "可以。",
+      "tts_text": "可以。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "兩條可能曲線最低點略偏兩側。對齊原題證據。",
+      "planned_start_s": 52.06
+    },
+    {
+      "id": "Q37_13",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "中午離開測量位置之後，海水可能再退一小段，然後回升，到兩點比中午高。",
+      "tts_text": "中午離開測量位置之後，海水可能再退一小段，然後回升，到兩點比中午高。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 52.91
+    },
+    {
+      "id": "Q37_14",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "題目問可能，所以乾潮落在十二點到下午兩點之間就符合觀察。",
+      "tts_text": "題目問可能，所以干潮落在十二點到下午兩點之間就符合觀察。",
+      "pause_after_ms": 500,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 61.04
+    },
+    {
+      "id": "Q37_15",
+      "speaker": "彥君",
+      "step": "6_揭曉",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "所以，這題選 B。",
+      "tts_text": "所以，這題選 B。",
+      "pause_after_ms": 1250,
+      "highlight_phrase": "",
+      "notes": "此刻才框選 B，不可遮到相鄰文字。",
+      "planned_start_s": 68.2
+    },
+    {
+      "id": "Q37_16",
+      "speaker": "曉臻",
+      "step": "7_變式",
+      "emotion": "[邀請挑戰]",
+      "subtitle": "假如再補兩筆，一點比十二點更低，一點半又比一點高，在這次轉折附近，最值得加密觀測的是哪一段？",
+      "tts_text": "假如再補兩筆，一點比十二點更低，一點半又比一點高，在這次膞折附近，最值得加密觀測的是哪一段？",
+      "pause_after_ms": 5000,
+      "highlight_phrase": "",
+      "notes": "切到自編練習，僅顯示已知條件與問題。最後一字後留五秒。",
+      "planned_start_s": 71.17
+    },
+    {
+      "id": "Q37_17",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "把十二點到一點半放大，這一段先降後升。",
+      "tts_text": "把十二點到一點半放大，這一段先降後升。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "加入新測點。逐步揭示理由，與原題分色。",
+      "planned_start_s": 86.9
+    },
+    {
+      "id": "Q37_18",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "可以每十分鐘記一次水位，慢慢縮小最低點的時間範圍。",
+      "tts_text": "可以每十分鐘記一次水位，慢慢縮小最低點的時間範圍。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 91.57
+    },
+    {
+      "id": "Q37_19",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "只知道一點那筆最低，還不能說轉折就剛好發生在一點。",
+      "tts_text": "只知道一點那筆最低，還不能說膞折就剛好發生在一點。",
+      "pause_after_ms": 800,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 97.73
+    },
+    {
+      "id": "Q37_20",
+      "speaker": "曉臻",
+      "step": "9_遷移",
+      "emotion": "[恍然大悟]",
+      "subtitle": "我懂了，測到的最低值和過程真正的最低值要分開看。",
+      "tts_text": "我懂了，測到的最低值和過程真正的最低值要分開看。",
+      "pause_after_ms": 900,
+      "highlight_phrase": "",
+      "notes": "原題與變式並列，亮出共同判準。",
+      "planned_start_s": 104.45
+    },
+    {
+      "id": "Q37_21",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想再練一次，到物理男孩看《月相、日月食與潮汐》，追蹤一次漲潮退潮的完整循環。",
+      "tts_text": "想再練一次，到物理男孩看，月相、日月食與潮細，追蹤一次漲潮退潮的完整循環。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "片尾第1課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 111.02
+    },
+    {
+      "id": "Q37_22",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "接著看《海岸線與動態平衡》，再分清短時間水位變化和長期海岸變遷。",
+      "tts_text": "接著看，海岸線與動態平衡，再分清短時間水位變化和長期海岸變遷。",
+      "pause_after_ms": 6500,
+      "highlight_phrase": "",
+      "notes": "片尾第2課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 120.12
+    }
+  ]
+}

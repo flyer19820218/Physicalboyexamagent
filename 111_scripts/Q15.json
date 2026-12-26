@@ -1,0 +1,256 @@
+{
+  "year": 111,
+  "batch": 2,
+  "question": 15,
+  "group_image": null,
+  "question_image": "111/111會考自然_第15題.png",
+  "source_slices": [
+    {
+      "path": "111/111會考自然_第15題.png",
+      "y_start": 0,
+      "y_end": null
+    }
+  ],
+  "topic": "地下水面的界線",
+  "answer": "C",
+  "recommended_lesson": {
+    "file": "earth_water_1.html",
+    "title": "地球上的水與地下水",
+    "tag": "沿著剖面找地下水面和井底",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/earth_water_1.html"
+  },
+  "recommended_lessons": [
+    {
+      "file": "earth_water_1.html",
+      "title": "地球上的水與地下水",
+      "tag": "沿著剖面找地下水面和井底",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/earth_water_1.html"
+    },
+    {
+      "file": "earth_rocks_4.html",
+      "title": "岩石家族與變身循環",
+      "tag": "比較砂岩跟頁岩的顆粒和孔隙",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/earth_rocks_4.html"
+    }
+  ],
+  "diagram": "沿丙虛線描出飽和帶頂→放大砂岩孔隙→井底固定水位下降",
+  "estimated_seconds": 129,
+  "lines": [
+    {
+      "id": "Q15_01",
+      "speaker": "曉臻",
+      "step": "1_暖場",
+      "emotion": "[好奇追問]",
+      "subtitle": "井挖到有水的深度，是碰到下面那層不透水的頁岩了嗎？",
+      "tts_text": "井挖到有水的深度，是碰到下面那層不透水的頁岩了嗎？",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "全題先入鏡，右側曉臻亮起，不透答案。",
+      "planned_start_s": 0
+    },
+    {
+      "id": "Q15_02",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "看第十五題。",
+      "tts_text": "看第十五題。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "灰色",
+      "notes": "原圖完整入鏡。定位「灰色」，保留單位及圖例。",
+      "planned_start_s": 6.52
+    },
+    {
+      "id": "Q15_03",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "先讀灰色圖例，灰色代表孔隙已經充滿地下水。",
+      "tts_text": "先讀灰色圖例，灰色代表孔隙已經充滿弟下水。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 8.11
+    },
+    {
+      "id": "Q15_04",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "找地下水面時，想像我們從右邊地表，垂直往下挖一口井。",
+      "tts_text": "找弟下水面時，想像我們從右邊弟表，垂直往下挖一口井。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 13.28
+    },
+    {
+      "id": "Q15_05",
+      "speaker": "彥君",
+      "step": "3_觀察",
+      "emotion": "[引導思考]",
+      "subtitle": "從地面一路往下，第一次看到整排孔隙都充滿水，要停在哪一條線？",
+      "tts_text": "從弟面一路往下，第一次看到整排孔隙都充滿水，要停在哪一條線？",
+      "pause_after_ms": 3100,
+      "highlight_phrase": "",
+      "notes": "留給學生先猜，暫停標記動畫。",
+      "planned_start_s": 19.92
+    },
+    {
+      "id": "Q15_06",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "上面那段砂岩有孔隙，有的地方是空氣，有的地方有水。",
+      "tts_text": "上面那段砂岩有孔隙，有的弟方是空氣，有的弟方有水。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿丙虛線描出飽和帶頂。逐步作圖，保留對應原題小窗。",
+      "planned_start_s": 30.05
+    },
+    {
+      "id": "Q15_07",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "繼續往下，碰到灰色區域的頂部，從這裡開始，孔隙被水填滿。",
+      "tts_text": "繼續往下，碰到灰色區域的頂部，從這裡開始，孔隙被水填滿。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 36.08
+    },
+    {
+      "id": "Q15_08",
+      "speaker": "曉臻",
+      "step": "5_追問",
+      "emotion": "[疑惑追問]",
+      "subtitle": "我看到丁那裡也有一條很清楚的分界線耶！",
+      "tts_text": "我看到丁那裡也有一條很清楚的分界線耶！",
+      "pause_after_ms": 850,
+      "highlight_phrase": "",
+      "notes": "停在容易誤判處，先不公布答案。",
+      "planned_start_s": 43.09
+    },
+    {
+      "id": "Q15_09",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "丁分開的是砂岩和頁岩，是透水性不同的岩層交界。",
+      "tts_text": "丁分開的是砂岩和頁岩，是透水性不同的岩層交界。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "放大砂岩孔隙。對齊原題證據。",
+      "planned_start_s": 48.5
+    },
+    {
+      "id": "Q15_10",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "甲是地表，乙指河床。",
+      "tts_text": "甲是弟表，乙指河床。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 54.17
+    },
+    {
+      "id": "Q15_11",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "丙指著砂岩內部的虛線，剛好是飽和帶的上界，才是這一題要找的。",
+      "tts_text": "丙指著砂岩內部的虛線，剛好是飽和帶的上界，才是這一題要找的。",
+      "pause_after_ms": 500,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 56.62
+    },
+    {
+      "id": "Q15_12",
+      "speaker": "彥君",
+      "step": "6_揭曉",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "對照選項，我們選 C。",
+      "tts_text": "對照選項，我們選 C。",
+      "pause_after_ms": 1250,
+      "highlight_phrase": "",
+      "notes": "此刻才框選 C，不可遮到相鄰文字。",
+      "planned_start_s": 64.15
+    },
+    {
+      "id": "Q15_13",
+      "speaker": "曉臻",
+      "step": "7_變式",
+      "emotion": "[邀請挑戰]",
+      "subtitle": "乾季持續抽水，附近地下水面下降，原來井底只比地下水面低一公尺，水面降了兩公尺，井裡還抽得到水嗎？",
+      "tts_text": "干季持續抽水，附近弟下水面下降，原來井底只比弟下水面低一公尺，水面降了兩公尺，井裡還抽得到水嗎？",
+      "pause_after_ms": 5000,
+      "highlight_phrase": "",
+      "notes": "切到自編練習，僅顯示已知條件與問題。最後一字後留五秒。",
+      "planned_start_s": 67.62
+    },
+    {
+      "id": "Q15_14",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "畫一條比原來低兩公尺的新線，井底反而在新線上方一公尺。",
+      "tts_text": "畫一條比原來低兩公尺的新線，井底反而在新線上方一公尺。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "井底固定水位下降。逐步揭示理由，與原題分色。",
+      "planned_start_s": 83.83
+    },
+    {
+      "id": "Q15_15",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "這口淺井會乾掉，但更深的砂岩仍可能含水，底下的岩層界線也沒跟著下降。",
+      "tts_text": "這口淺井會干掉，但更深的砂岩仍可能含水，底下的岩層界線也沒跟著下降。",
+      "pause_after_ms": 800,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 90.49
+    },
+    {
+      "id": "Q15_16",
+      "speaker": "曉臻",
+      "step": "9_遷移",
+      "emotion": "[恍然大悟]",
+      "subtitle": "我來整理一下，地下水面跟著飽和帶變動，岩層界線看岩性。",
+      "tts_text": "我來整理一下，弟下水面跟著飽和帶變動，岩層界線看岩性。",
+      "pause_after_ms": 900,
+      "highlight_phrase": "",
+      "notes": "原題與變式並列，亮出共同判準。",
+      "planned_start_s": 99.3
+    },
+    {
+      "id": "Q15_17",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想再練一次，到物理男孩看《地球上的水與地下水》，沿著剖面找地下水面和井底。",
+      "tts_text": "想再練一次，到物理男孩看，弟球上的水與弟下水，沿著剖面找弟下水面和井底。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "片尾第1課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 106.49
+    },
+    {
+      "id": "Q15_18",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "接著看《岩石家族與變身循環》，比較砂岩跟頁岩的顆粒和孔隙。",
+      "tts_text": "接著看，岩石家族與變身循環，比較砂岩跟頁岩的顆粒和孔隙。",
+      "pause_after_ms": 6500,
+      "highlight_phrase": "",
+      "notes": "片尾第2課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 115.47
+    }
+  ]
+}

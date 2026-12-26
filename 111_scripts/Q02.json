@@ -1,0 +1,268 @@
+{
+  "year": 111,
+  "batch": 1,
+  "question": 2,
+  "group_image": null,
+  "question_image": "111/111會考自然_第02題.png",
+  "source_slices": [
+    {
+      "path": "111/111會考自然_第02題.png",
+      "y_start": 0,
+      "y_end": null
+    }
+  ],
+  "topic": "蓮霧落下的能量",
+  "answer": "C",
+  "recommended_lesson": {
+    "file": "work_2.html",
+    "title": "動能與重力位能",
+    "tag": "比較同一高度不同速率的動能",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/work_2.html"
+  },
+  "recommended_lessons": [
+    {
+      "file": "work_2.html",
+      "title": "動能與重力位能",
+      "tag": "比較同一高度不同速率的動能",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/work_2.html"
+    },
+    {
+      "file": "work_3.html",
+      "title": "力學能守恆定律",
+      "tag": "把落下過程倒著看，追蹤能量怎麼換回去",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/work_3.html"
+    }
+  ],
+  "diagram": "樹旁等時落點→四格雙色能量條→半高處標示速率平方比",
+  "estimated_seconds": 127,
+  "lines": [
+    {
+      "id": "Q02_01",
+      "speaker": "曉臻",
+      "step": "1_暖場",
+      "emotion": "[好奇追問]",
+      "subtitle": "蓮霧掉下來愈來愈快，題目問的能量，怎麼偏偏是愈來愈少的那一種？",
+      "tts_text": "蓮霧掉下來愈來愈快，題目問的能量，怎麼偏偏是愈來愈少的那一種？",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "全題先入鏡，右側曉臻亮起，不透答案。",
+      "planned_start_s": 0
+    },
+    {
+      "id": "Q02_02",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "看第二題。",
+      "tts_text": "看第二題。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "逐漸增加",
+      "notes": "原圖完整入鏡。定位「逐漸增加」，保留單位及圖例。",
+      "planned_start_s": 7.87
+    },
+    {
+      "id": "Q02_03",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "圈住掉落過程和減少兩個地方。",
+      "tts_text": "圈住掉落過程和減少兩個弟方。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 9.22
+    },
+    {
+      "id": "Q02_04",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "先把畫面停在剛離開樹枝，接著停在快碰到地面，還沒撞到地。",
+      "tts_text": "先把畫面停在剛離開樹枝，接著停在快碰到弟面，還沒撞到弟。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 12.79
+    },
+    {
+      "id": "Q02_05",
+      "speaker": "彥君",
+      "step": "3_觀察",
+      "emotion": "[引導思考]",
+      "subtitle": "手指放在樹枝和地面中間，這一刻兩種能量會同時存在嗎？",
+      "tts_text": "手指放在樹枝和弟面中間，這一刻兩種能量會同時存在嗎？",
+      "pause_after_ms": 3100,
+      "highlight_phrase": "",
+      "notes": "留給學生先猜，暫停標記動畫。",
+      "planned_start_s": 19.92
+    },
+    {
+      "id": "Q02_06",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "地面當作零位能面，同一顆蓮霧的質量沒變，離地愈低，重力位能愈小。",
+      "tts_text": "弟面當作零位能面，同一顆蓮霧的質量沒變，離弟愈低，重力位能愈小。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "樹旁等時落點。逐步作圖，保留對應原題小窗。",
+      "planned_start_s": 29.19
+    },
+    {
+      "id": "Q02_07",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "再看等時間拍下的照片，間距拉大，速率上升，動能增加。",
+      "tts_text": "再看等時間拍下的照片，間距拉大，速率上升，動能增加。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 36.82
+    },
+    {
+      "id": "Q02_08",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "你看，這兩條長條的變化方向剛好相反。",
+      "tts_text": "你看，這兩條長條的變化方向剛好相反。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 42.98
+    },
+    {
+      "id": "Q02_09",
+      "speaker": "曉臻",
+      "step": "5_追問",
+      "emotion": "[疑惑追問]",
+      "subtitle": "那我看到它加速，就勾動能，錯在哪裡？",
+      "tts_text": "那我看到它加速，就勾動能，錯在哪裡？",
+      "pause_after_ms": 850,
+      "highlight_phrase": "",
+      "notes": "停在容易誤判處，先不公布答案。",
+      "planned_start_s": 47.77
+    },
+    {
+      "id": "Q02_10",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "動能是增加的那一端。",
+      "tts_text": "動能是增加的那一端。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "四格雙色能量條。對齊原題證據。",
+      "planned_start_s": 52.68
+    },
+    {
+      "id": "Q02_11",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "重力對蓮霧做正功，減少的是重力位能。",
+      "tts_text": "重力對蓮霧做正功，減少的是重力位能。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 55.26
+    },
+    {
+      "id": "Q02_12",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "題目沒說壓到彈簧，也沒說蓮霧靠燃燒來加速。",
+      "tts_text": "題目沒說壓到彈簧，也沒說蓮霧靠燃燒來加速。",
+      "pause_after_ms": 500,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 59.69
+    },
+    {
+      "id": "Q02_13",
+      "speaker": "彥君",
+      "step": "6_揭曉",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "回到原題，答案是 C。",
+      "tts_text": "回到原題，答案是 C。",
+      "pause_after_ms": 1250,
+      "highlight_phrase": "",
+      "notes": "此刻才框選 C，不可遮到相鄰文字。",
+      "planned_start_s": 65.12
+    },
+    {
+      "id": "Q02_14",
+      "speaker": "曉臻",
+      "step": "7_變式",
+      "emotion": "[邀請挑戰]",
+      "subtitle": "假設沒有空氣阻力，從靜止落下，到了原來高度的一半，速率也剛好是落地前的一半嗎？",
+      "tts_text": "假設沒有空氣阻力，從靜止落下，到了原來高度的一半，速率也剛好是落弟前的一半嗎？",
+      "pause_after_ms": 5000,
+      "highlight_phrase": "",
+      "notes": "切到自編練習，僅顯示已知條件與問題。最後一字後留五秒。",
+      "planned_start_s": 68.59
+    },
+    {
+      "id": "Q02_15",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "把起初的位能畫成四格，現在兩格還是位能，另外兩格變成動能。",
+      "tts_text": "把起初的位能畫成四格，現在兩格還是位能，另外兩格變成動能。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "半高處標示速率平方比。逐步揭示理由，與原題分色。",
+      "planned_start_s": 82.71
+    },
+    {
+      "id": "Q02_16",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "動能和速率平方成正比，這時的速率大約是落地前的零點七一倍。",
+      "tts_text": "動能和速率平方成正比，這時的速率大約是落弟前的零點七一倍。",
+      "pause_after_ms": 800,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 89.73
+    },
+    {
+      "id": "Q02_17",
+      "speaker": "曉臻",
+      "step": "9_遷移",
+      "emotion": "[恍然大悟]",
+      "subtitle": "下次我會這樣想，畫能量長條，分清楚題目問的是來源還是去向。",
+      "tts_text": "下次我會這樣想，畫能量長條，分清楚題目問的是來源還是去向。",
+      "pause_after_ms": 900,
+      "highlight_phrase": "",
+      "notes": "原題與變式並列，亮出共同判準。",
+      "planned_start_s": 97.44
+    },
+    {
+      "id": "Q02_18",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想再練一次，到物理男孩看《動能與重力位能》，比較同一高度不同速率的動能。",
+      "tts_text": "想再練一次，到物理男孩看，動能與重力位能，比較同一高度不同速率的動能。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "片尾第1課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 105.12
+    },
+    {
+      "id": "Q02_19",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "接著看《力學能守恆定律》，把落下過程倒著看，追蹤能量怎麼換回去。",
+      "tts_text": "接著看，力學能守恆定律，把落下過程倒著看，追蹤能量怎麼換回去。",
+      "pause_after_ms": 6500,
+      "highlight_phrase": "",
+      "notes": "片尾第2課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 113.85
+    }
+  ]
+}

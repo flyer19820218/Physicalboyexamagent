@@ -1,0 +1,280 @@
+{
+  "year": 111,
+  "batch": 5,
+  "question": 47,
+  "group_image": "111/111會考自然_題組_47-48題.png",
+  "question_image": "111/111會考自然_第47題.png",
+  "source_slices": [
+    {
+      "path": "111/111會考自然_第47題.png",
+      "y_start": 0,
+      "y_end": null
+    }
+  ],
+  "topic": "電路圖變成實物圖",
+  "answer": "A",
+  "recommended_lesson": {
+    "file": "electronics_3.html",
+    "title": "串並聯電路與電流",
+    "tag": "用不同顏色描出幹路和兩條支路",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/electronics_3.html"
+  },
+  "recommended_lessons": [
+    {
+      "file": "electronics_3.html",
+      "title": "串並聯電路與電流",
+      "tag": "用不同顏色描出幹路和兩條支路",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/electronics_3.html"
+    },
+    {
+      "file": "electronics_2.html",
+      "title": "電壓本質與電路三態",
+      "tag": "再確認接點之間有沒有意外的短路",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/electronics_2.html"
+    }
+  ],
+  "diagram": "原理圖雙節點→實物圖逐線描到夾頭→甲丙互換仍同支路",
+  "estimated_seconds": 134,
+  "lines": [
+    {
+      "id": "Q47_01",
+      "speaker": "曉臻",
+      "step": "1_暖場",
+      "emotion": "[好奇追問]",
+      "subtitle": "實物圖的導線繞來繞去，只要把電池和電表的位置擺得像題目，就接對了嗎？",
+      "tts_text": "實物圖的導線繞來繞去，只要把電池和電表的位置擺得像題目，就接對了嗎？",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "全題先入鏡，右側曉臻亮起，不透答案。",
+      "planned_start_s": 0
+    },
+    {
+      "id": "Q47_02",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "看第四十七題。",
+      "tts_text": "看第四十七題。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "安培計",
+      "notes": "先帶題組，再回本題。定位「安培計」，保留單位及圖例。",
+      "planned_start_s": 8.61
+    },
+    {
+      "id": "Q47_03",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "先從電池正極出發，沿著圖上的線走，還沒遇到分岔就要通過乙安培計。",
+      "tts_text": "先從電池正極出發，沿著圖上的線走，還沒遇到分岔就要通過乙安培計。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 10.46
+    },
+    {
+      "id": "Q47_04",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "我們把第一個可以選路的接點塗成紅色。",
+      "tts_text": "我們把第一個可以選路的接點塗成紅色。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 18.22
+    },
+    {
+      "id": "Q47_05",
+      "speaker": "彥君",
+      "step": "3_觀察",
+      "emotion": "[引導思考]",
+      "subtitle": "把電池當成出發點，在還沒有遇到岔路以前，你一定會經過哪一支表？",
+      "tts_text": "把電池當成出發點，在還沒有遇到岔路以前，你一定會經過哪一支表？",
+      "pause_after_ms": 3100,
+      "highlight_phrase": "",
+      "notes": "留給學生先猜，暫停標記動畫。",
+      "planned_start_s": 23.13
+    },
+    {
+      "id": "Q47_06",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "從紅點出發，上面那條路先經過電阻丙，再經過甲安培計。",
+      "tts_text": "從紅點出發，上面那條路先經過電阻丙，再經過甲安培計。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "原理圖雙節點。逐步作圖，保留對應原題小窗。",
+      "planned_start_s": 33.51
+    },
+    {
+      "id": "Q47_07",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "中間那條只經過電阻丁。",
+      "tts_text": "中間那條只經過電阻丁。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 39.79
+    },
+    {
+      "id": "Q47_08",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "兩條路在左邊的藍點碰面，最後回到電池負極。",
+      "tts_text": "兩條路在左邊的藍點碰面，最後回到電池負極。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 42.62
+    },
+    {
+      "id": "Q47_09",
+      "speaker": "曉臻",
+      "step": "5_追問",
+      "emotion": "[疑惑追問]",
+      "subtitle": "那我只要找丙和丁各自分一條路，還需要管甲跟乙在哪裡嗎？",
+      "tts_text": "那我只要找丙和丁各自分一條路，還需要管甲跟乙在哪裡嗎？",
+      "pause_after_ms": 850,
+      "highlight_phrase": "",
+      "notes": "停在容易誤判處，先不公布答案。",
+      "planned_start_s": 48.15
+    },
+    {
+      "id": "Q47_10",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "當然要。",
+      "tts_text": "當然要。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "實物圖逐線描到夾頭。對齊原題證據。",
+      "planned_start_s": 55.41
+    },
+    {
+      "id": "Q47_11",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "乙必須量到兩路加起來的電流，甲只量到經過丙的那一路。",
+      "tts_text": "乙必須良到兩路加起來的電流，甲只良到經過丙的那一路。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 56.51
+    },
+    {
+      "id": "Q47_12",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "第一張實物圖，乙接出來的線在丙旁邊分岔，另一路連到丁，兩路都符合。",
+      "tts_text": "第一張實物圖，乙接出來的線在丙旁邊分岔，另一路連到丁，兩路都符合。",
+      "pause_after_ms": 500,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 62.92
+    },
+    {
+      "id": "Q47_13",
+      "speaker": "彥君",
+      "step": "6_揭曉",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "回到原題，答案是 A。",
+      "tts_text": "回到原題，答案是 A。",
+      "pause_after_ms": 1250,
+      "highlight_phrase": "",
+      "notes": "此刻才框選 A，不可遮到相鄰文字。",
+      "planned_start_s": 71.06
+    },
+    {
+      "id": "Q47_14",
+      "speaker": "曉臻",
+      "step": "7_變式",
+      "emotion": "[邀請挑戰]",
+      "subtitle": "假如我把甲從丙的左邊移到丙的右邊，中間沒有多接其他線，甲的讀數會改變嗎？",
+      "tts_text": "假如我把甲從丙的左邊移到丙的右邊，中間沒有多接其他線，甲的讀數會改變嗎？",
+      "pause_after_ms": 5000,
+      "highlight_phrase": "",
+      "notes": "切到自編練習，僅顯示已知條件與問題。最後一字後留五秒。",
+      "planned_start_s": 74.52
+    },
+    {
+      "id": "Q47_15",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "不會。",
+      "tts_text": "不會。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "甲丙互換仍同支路。逐步揭示理由，與原題分色。",
+      "planned_start_s": 88.03
+    },
+    {
+      "id": "Q47_16",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "同一條支路中間沒有分岔，每秒通過的電量就相同。",
+      "tts_text": "同一條支路中間沒有分岔，每秒通過的電量就相同。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 88.88
+    },
+    {
+      "id": "Q47_17",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "只要甲仍跟丙串聯，電表正負接法也正確，交換先後順序不影響讀數。",
+      "tts_text": "只要甲仍跟丙串聯，電表正負接法也正確，交換先後順序不影響讀數。",
+      "pause_after_ms": 800,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 94.55
+    },
+    {
+      "id": "Q47_18",
+      "speaker": "曉臻",
+      "step": "9_遷移",
+      "emotion": "[恍然大悟]",
+      "subtitle": "下次我會這樣想，把連在一起的接點塗同色，再一條路一條路核對元件。",
+      "tts_text": "下次我會這樣想，把連在一起的接點塗同色，再一條路一條路河對元件。",
+      "pause_after_ms": 900,
+      "highlight_phrase": "",
+      "notes": "原題與變式並列，亮出共同判準。",
+      "planned_start_s": 102.62
+    },
+    {
+      "id": "Q47_19",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想再練一次，到物理男孩看《串並聯電路與電流》，用不同顏色描出幹路和兩條支路。",
+      "tts_text": "想再練一次，到物理男孩看，串並聯電路與電流，用不同顏色描出幹路和兩條支路。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "片尾第1課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 111.04
+    },
+    {
+      "id": "Q47_20",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "接著看《電壓本質與電路三態》，再確認接點之間有沒有意外的短路。",
+      "tts_text": "接著看，電壓本質與電路三態，再確認接點之間有沒有意外的短路。",
+      "pause_after_ms": 6500,
+      "highlight_phrase": "",
+      "notes": "片尾第2課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 120.27
+    }
+  ]
+}

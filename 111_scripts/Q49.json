@@ -1,0 +1,292 @@
+{
+  "year": 111,
+  "batch": 5,
+  "question": 49,
+  "group_image": "111/111會考自然_題組_49-50題.png",
+  "question_image": "111/111會考自然_第49題.png",
+  "source_slices": [
+    {
+      "path": "111/111會考自然_第49題.png",
+      "y_start": 0,
+      "y_end": null
+    }
+  ],
+  "topic": "月相卡牌的順序",
+  "answer": "C",
+  "recommended_lesson": {
+    "file": "astronomy_moon_phases_4.html",
+    "title": "月相、日月食與潮汐",
+    "tag": "依照日月相對位置排出一個月的月相",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/astronomy_moon_phases_4.html"
+  },
+  "recommended_lessons": [
+    {
+      "file": "astronomy_moon_phases_4.html",
+      "title": "月相、日月食與潮汐",
+      "tag": "依照日月相對位置排出一個月的月相",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/astronomy_moon_phases_4.html"
+    },
+    {
+      "file": "astronomy_sunpath_3.html",
+      "title": "太陽運行與天球模型",
+      "tag": "把天空的東西方向跟觀察者的視角對齊",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/astronomy_sunpath_3.html"
+    }
+  ],
+  "diagram": "固定左東右西排八月相→四張牌接到月序→翻開按鈴者計分",
+  "estimated_seconds": 132,
+  "lines": [
+    {
+      "id": "Q49_01",
+      "speaker": "曉臻",
+      "step": "1_暖場",
+      "emotion": "[好奇追問]",
+      "subtitle": "阿明搶先按鈴，為什麼最後有可能是小豪拿分？",
+      "tts_text": "阿明搶先按鈴，為什麼最後有可能是小豪拿分？",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "全題先入鏡，右側曉臻亮起，不透答案。",
+      "planned_start_s": 0
+    },
+    {
+      "id": "Q49_02",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "看第四十九題。",
+      "tts_text": "看第四十九題。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "按鈴者",
+      "notes": "先帶題組，再回本題。定位「按鈴者」，保留單位及圖例。",
+      "planned_start_s": 5.53
+    },
+    {
+      "id": "Q49_03",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "遊戲左格放農曆日期比較小的，右格放比較大的。",
+      "tts_text": "遊戲左格放農曆日期比較小的，右格放比較大的。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 7.37
+    },
+    {
+      "id": "Q49_04",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "再看圖上的方向，左邊是東，右邊是西。",
+      "tts_text": "再看圖上的方向，左邊是東，右邊是西。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 12.79
+    },
+    {
+      "id": "Q49_05",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "先判月相順序，最後才套計分規則。",
+      "tts_text": "先判月相順序，最後才套計分規則。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 17.09
+    },
+    {
+      "id": "Q49_06",
+      "speaker": "彥君",
+      "step": "3_觀察",
+      "emotion": "[引導思考]",
+      "subtitle": "把兩張月亮都想成一小片月牙，只有亮的方向相反，哪張靠近初一之後？",
+      "tts_text": "把兩張月亮都想成一小片月牙，只有亮的方向相反，哪張靠近初一之後？",
+      "pause_after_ms": 3100,
+      "highlight_phrase": "",
+      "notes": "留給學生先猜，暫停標記動畫。",
+      "planned_start_s": 21.39
+    },
+    {
+      "id": "Q49_07",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "從初一往後排，上半月亮面朝西，先看到右邊亮的細眉月，慢慢變成滿月。",
+      "tts_text": "從初一往後排，上半月亮面朝西，先看到右邊亮的細眉月，慢慢變成滿月。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "固定左東右西排八月相。逐步作圖，保留對應原題小窗。",
+      "planned_start_s": 32.01
+    },
+    {
+      "id": "Q49_08",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "滿月之後亮面朝東，亮的部分愈來愈少，月底剩左邊一彎。",
+      "tts_text": "滿月之後亮面朝東，亮的部分愈來愈少，月底剩左邊一彎。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 39.89
+    },
+    {
+      "id": "Q49_09",
+      "speaker": "曉臻",
+      "step": "5_追問",
+      "emotion": "[疑惑追問]",
+      "subtitle": "阿明把滿月放左邊，右邊放西側亮的眉月，這樣日期就顛倒了吧？",
+      "tts_text": "阿明把滿月放左邊，右邊放西側亮的眉月，這樣日期就顛倒了吧？",
+      "pause_after_ms": 850,
+      "highlight_phrase": "",
+      "notes": "停在容易誤判處，先不公布答案。",
+      "planned_start_s": 46.53
+    },
+    {
+      "id": "Q49_10",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "對。",
+      "tts_text": "對。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "四張牌接到月序。對齊原題證據。",
+      "planned_start_s": 54.16
+    },
+    {
+      "id": "Q49_11",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "小豪左邊那張西側亮而且超過一半，是滿月前的盈凸月。",
+      "tts_text": "小豪左邊那張西側亮而且超過一半，是滿月前的盈凸月。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 54.77
+    },
+    {
+      "id": "Q49_12",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "右邊是東側亮的殘月，在滿月之後，順序正確。",
+      "tts_text": "右邊是東側亮的殘月，在滿月之後，順序正確。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 60.93
+    },
+    {
+      "id": "Q49_13",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "先按鈴的阿明答錯，所以小豪得到一分。",
+      "tts_text": "先按鈴的阿明答錯，所以小豪得到一分。",
+      "pause_after_ms": 500,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 65.97
+    },
+    {
+      "id": "Q49_14",
+      "speaker": "彥君",
+      "step": "6_揭曉",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "所以，這題選 C。",
+      "tts_text": "所以，這題選 C。",
+      "pause_after_ms": 1250,
+      "highlight_phrase": "",
+      "notes": "此刻才框選 C，不可遮到相鄰文字。",
+      "planned_start_s": 70.66
+    },
+    {
+      "id": "Q49_15",
+      "speaker": "曉臻",
+      "step": "7_變式",
+      "emotion": "[邀請挑戰]",
+      "subtitle": "如果這回換小豪先按鈴，兩個人都不換牌，小豪能拿幾分？",
+      "tts_text": "如果這回換小豪先按鈴，兩個人都不換牌，小豪能拿幾分？",
+      "pause_after_ms": 5000,
+      "highlight_phrase": "",
+      "notes": "切到自編練習，僅顯示已知條件與問題。最後一字後留五秒。",
+      "planned_start_s": 73.63
+    },
+    {
+      "id": "Q49_16",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "這次檢查小豪自己的牌，他把上半月排在下半月前面，排序正確。",
+      "tts_text": "這次檢查小豪自己的牌，他把上半月排在下半月前面，排序正確。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "翻開按鈴者計分。逐步揭示理由，與原題分色。",
+      "planned_start_s": 84.67
+    },
+    {
+      "id": "Q49_17",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "依規則，按鈴者自己答對拿兩分。",
+      "tts_text": "依規則，按鈴者自己答對拿兩分。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 91.69
+    },
+    {
+      "id": "Q49_18",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "月相都沒換，換的是哪一個人的牌要接受檢查。",
+      "tts_text": "月相都沒換，換的是哪一個人的牌要接受檢查。",
+      "pause_after_ms": 800,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 95.38
+    },
+    {
+      "id": "Q49_19",
+      "speaker": "曉臻",
+      "step": "9_遷移",
+      "emotion": "[恍然大悟]",
+      "subtitle": "我懂了，先照圖上的東西方排農曆，再看誰按鈴、誰得分。",
+      "tts_text": "我懂了，先照圖上的東西方排農曆，再看誰按鈴、誰得分。",
+      "pause_after_ms": 900,
+      "highlight_phrase": "",
+      "notes": "原題與變式並列，亮出共同判準。",
+      "planned_start_s": 101.11
+    },
+    {
+      "id": "Q49_20",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想再練一次，到物理男孩看《月相、日月食與潮汐》，依照日月相對位置排出一個月的月相。",
+      "tts_text": "想再練一次，到物理男孩看，月相、日月食與潮細，依照日月相對位置排出一個月的月相。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "片尾第1課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 107.93
+    },
+    {
+      "id": "Q49_21",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "接著看《太陽運行與天球模型》，把天空的東西方向跟觀察者的視角對齊。",
+      "tts_text": "接著看，太陽運行與天球模型，把天空的東西方向跟觀察者的視角對齊。",
+      "pause_after_ms": 6500,
+      "highlight_phrase": "",
+      "notes": "片尾第2課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 117.77
+    }
+  ]
+}

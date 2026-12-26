@@ -1,0 +1,268 @@
+{
+  "year": 111,
+  "batch": 1,
+  "question": 10,
+  "group_image": null,
+  "question_image": "111/111會考自然_第10題.png",
+  "source_slices": [
+    {
+      "path": "111/111會考自然_第10題.png",
+      "y_start": 0,
+      "y_end": null
+    }
+  ],
+  "topic": "蘋果酸的雙重分類",
+  "answer": "A",
+  "recommended_lesson": {
+    "file": "organics_2.html",
+    "title": "常見有機物 (烴、醇、酸、酯)",
+    "tag": "找出醇、酸和酯的結構差別",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/organics_2.html"
+  },
+  "recommended_lessons": [
+    {
+      "file": "organics_2.html",
+      "title": "常見有機物 (烴、醇、酸、酯)",
+      "tag": "找出醇、酸和酯的結構差別",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/organics_2.html"
+    },
+    {
+      "file": "electrolyte_1.html",
+      "title": "電解質與微觀解離說",
+      "tag": "畫出溶液裡哪些粒子真的能帶電移動",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/electrolyte_1.html"
+    }
+  ],
+  "diagram": "展開蘋果酸結構圈雙羧基→水中部分解離→二乘二分類表填三例",
+  "estimated_seconds": 127,
+  "lines": [
+    {
+      "id": "Q10_01",
+      "speaker": "曉臻",
+      "step": "1_暖場",
+      "emotion": "[好奇追問]",
+      "subtitle": "蘋果酸是有機物，那它的水溶液也能導電嗎？",
+      "tts_text": "蘋果酸是有機物，那它的水溶液也能導電嗎？",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "全題先入鏡，右側曉臻亮起，不透答案。",
+      "planned_start_s": 0
+    },
+    {
+      "id": "Q10_02",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "看第十題。",
+      "tts_text": "看第十題。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "有兩個",
+      "notes": "原圖完整入鏡。定位「有兩個」，保留單位及圖例。",
+      "planned_start_s": 5.28
+    },
+    {
+      "id": "Q10_03",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "這題有兩個判斷。",
+      "tts_text": "這題有兩個判斷。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 6.63
+    },
+    {
+      "id": "Q10_04",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "第一欄看分子結構，第二欄看放進水裡能不能產生可移動的離子。",
+      "tts_text": "第一欄看分子結構，第二欄看放進水裡能不能產生可移動的離子。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 8.72
+    },
+    {
+      "id": "Q10_05",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "先別急著把兩欄綁在一起。",
+      "tts_text": "先別急著把兩欄綁在一起。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 15.87
+    },
+    {
+      "id": "Q10_06",
+      "speaker": "彥君",
+      "step": "3_觀察",
+      "emotion": "[引導思考]",
+      "subtitle": "先替這兩個分類各想一個判斷標準，你會需要看同一種證據嗎？",
+      "tts_text": "先替這兩個分類各想一個判斷標準，你會需要看同一種證據嗎？",
+      "pause_after_ms": 3100,
+      "highlight_phrase": "",
+      "notes": "留給學生先猜，暫停標記動畫。",
+      "planned_start_s": 19.3
+    },
+    {
+      "id": "Q10_07",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "化學式裡有四個碳、六個氫、五個氧，題幹還特別指出兩個羧基。",
+      "tts_text": "化學式裡有四個碳、六個氫、五個氧，題幹還特別指出兩個羧基。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "展開蘋果酸結構圈雙羧基。逐步作圖，保留對應原題小窗。",
+      "planned_start_s": 29.06
+    },
+    {
+      "id": "Q10_08",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "羧基是有機酸常見的官能基，蘋果酸屬於有機化合物。",
+      "tts_text": "羧基是有機酸常見的官能基，蘋果酸屬於有機化合物。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 35.96
+    },
+    {
+      "id": "Q10_09",
+      "speaker": "曉臻",
+      "step": "5_追問",
+      "emotion": "[疑惑追問]",
+      "subtitle": "我以為有機物像糖，溶進水裡都還是一顆一顆中性的分子耶！",
+      "tts_text": "我以為有機物像糖，溶進水裡都還是一顆一顆中性的分子耶！",
+      "pause_after_ms": 850,
+      "highlight_phrase": "",
+      "notes": "停在容易誤判處，先不公布答案。",
+      "planned_start_s": 42.23
+    },
+    {
+      "id": "Q10_10",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "糖是這樣，蘋果酸在水中卻有一部分分子會解離，形成氫離子和帶負電的離子。",
+      "tts_text": "糖是這樣，蘋果酸在水中卻有一部分分子會解離，形成氫離子和帶負電的離子。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "水中部分解離。對齊原題證據。",
+      "planned_start_s": 49.49
+    },
+    {
+      "id": "Q10_11",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "只要溶液裡有這些能移動的電荷，就能導電，弱電解質也算電解質。",
+      "tts_text": "只要溶液裡有這些能移動的電荷，就能導電，弱電解質也算電解質。",
+      "pause_after_ms": 500,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 57.99
+    },
+    {
+      "id": "Q10_12",
+      "speaker": "彥君",
+      "step": "6_揭曉",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "所以，這題選 A。",
+      "tts_text": "所以，這題選 A。",
+      "pause_after_ms": 1250,
+      "highlight_phrase": "",
+      "notes": "此刻才框選 A，不可遮到相鄰文字。",
+      "planned_start_s": 65.52
+    },
+    {
+      "id": "Q10_13",
+      "speaker": "曉臻",
+      "step": "7_變式",
+      "emotion": "[邀請挑戰]",
+      "subtitle": "把蘋果酸換成蔗糖和食鹽，各配成水溶液，哪一杯是有機物溶解，哪一杯有大量離子？",
+      "tts_text": "把蘋果酸換成蔗糖和食鹽，各配成水溶液，哪一杯是有機物溶解，哪一杯有大量離子？",
+      "pause_after_ms": 5000,
+      "highlight_phrase": "",
+      "notes": "切到自編練習，僅顯示已知條件與問題。最後一字後留五秒。",
+      "planned_start_s": 68.49
+    },
+    {
+      "id": "Q10_14",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "蔗糖是有機物，溶解後主要以分子存在。",
+      "tts_text": "蔗糖是有機物，溶解後主要以分子存在。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "二乘二分類表填三例。逐步揭示理由，與原題分色。",
+      "planned_start_s": 82.37
+    },
+    {
+      "id": "Q10_15",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "食鹽是無機鹽，在水裡分成鈉離子和氯離子。",
+      "tts_text": "食鹽是無機鹽，在水裡分成鈉離子和氯離子。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 86.8
+    },
+    {
+      "id": "Q10_16",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "再放回蘋果酸，你看，兩個分類可以自由交叉。",
+      "tts_text": "再放回蘋果酸，你看，兩個分類可以自由交叉。",
+      "pause_after_ms": 800,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 91.72
+    },
+    {
+      "id": "Q10_17",
+      "speaker": "曉臻",
+      "step": "9_遷移",
+      "emotion": "[恍然大悟]",
+      "subtitle": "我懂了，有機無機看物質類別，電解質看入水後的粒子。",
+      "tts_text": "我懂了，有機無機看物質類別，電解質看入水後的粒子。",
+      "pause_after_ms": 900,
+      "highlight_phrase": "",
+      "notes": "原題與變式並列，亮出共同判準。",
+      "planned_start_s": 97.32
+    },
+    {
+      "id": "Q10_18",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想再練一次，到物理男孩看《常見有機物 (烴、醇、酸、酯)》，找出醇、酸和酯的結構差別。",
+      "tts_text": "想再練一次，到物理男孩看，常見有機物 (烴、醇、酸、酯)，找出醇、酸和酯的結構插別。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "片尾第1課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 104.02
+    },
+    {
+      "id": "Q10_19",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "接著看《電解質與微觀解離說》，畫出溶液裡哪些粒子真的能帶電移動。",
+      "tts_text": "接著看，電解質與微觀解離說，畫出溶液裡哪些粒子真的能帶電移動。",
+      "pause_after_ms": 6500,
+      "highlight_phrase": "",
+      "notes": "片尾第2課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 113.23
+    }
+  ]
+}

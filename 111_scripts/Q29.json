@@ -1,0 +1,280 @@
+{
+  "year": 111,
+  "batch": 3,
+  "question": 29,
+  "group_image": null,
+  "question_image": "111/111會考自然_第29題.png",
+  "source_slices": [
+    {
+      "path": "111/111會考自然_第29題.png",
+      "y_start": 0,
+      "y_end": null
+    }
+  ],
+  "topic": "魚塭的兩項調整",
+  "answer": "A",
+  "recommended_lesson": {
+    "file": "concerntration_3.html",
+    "title": "溶解度與飽和濃度",
+    "tag": "留意氣體溶解度跟溫度的關係",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/concerntration_3.html"
+  },
+  "recommended_lessons": [
+    {
+      "file": "concerntration_3.html",
+      "title": "溶解度與飽和濃度",
+      "tag": "留意氣體溶解度跟溫度的關係",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/concerntration_3.html"
+    },
+    {
+      "file": "electrolyte_2.html",
+      "title": "常見的酸與鹼與濃酸危機",
+      "tag": "分清楚熟石灰入水後會提供哪些離子",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/electrolyte_2.html"
+    }
+  ],
+  "diagram": "水面氣體交換→氫氧根與酸鹼刻度→溫度對溶氧曲線",
+  "estimated_seconds": 136,
+  "lines": [
+    {
+      "id": "Q29_01",
+      "speaker": "曉臻",
+      "step": "1_暖場",
+      "emotion": "[好奇追問]",
+      "subtitle": "水車打起一片白花，又提到熟石灰，兩個動作是在解決同一個問題嗎？",
+      "tts_text": "水車打起一片白花，又提到熟石灰，兩個動作是在解決同一個問題嗎？",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "全題先入鏡，右側曉臻亮起，不透答案。",
+      "planned_start_s": 0
+    },
+    {
+      "id": "Q29_02",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "看第二十九題。",
+      "tts_text": "看第二十九題。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "溶氧量",
+      "notes": "原圖完整入鏡。定位「溶氧量」，保留單位及圖例。",
+      "planned_start_s": 7.87
+    },
+    {
+      "id": "Q29_03",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "題幹給了兩個監測數據，一個是溶在水裡的氧氣有多少，另一個是酸鹼值。",
+      "tts_text": "題幹給了兩個監測數據，一個是溶在水裡的氧氣有多少，另一個是酸鹼值。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 9.72
+    },
+    {
+      "id": "Q29_04",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "把每個動作拉一條線，連到它主要影響的那個數據。",
+      "tts_text": "把每個動作拉一條線，連到它主要影響的那個數據。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 17.72
+    },
+    {
+      "id": "Q29_05",
+      "speaker": "彥君",
+      "step": "3_觀察",
+      "emotion": "[引導思考]",
+      "subtitle": "把溶氧量和酸鹼值各畫一支箭頭，哪一支需要先看氣體怎麼進入水中？",
+      "tts_text": "把溶氧量和酸鹼值各畫一支箭頭，哪一支需要先看氣體怎麼進入水中？",
+      "pause_after_ms": 3100,
+      "highlight_phrase": "",
+      "notes": "留給學生先猜，暫停標記動畫。",
+      "planned_start_s": 23.75
+    },
+    {
+      "id": "Q29_06",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "先看水車。",
+      "tts_text": "先看水車。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "水面氣體交換。逐步作圖，保留對應原題小窗。",
+      "planned_start_s": 34.25
+    },
+    {
+      "id": "Q29_07",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "水被打散，跟空氣接觸的面積增加，水層也混合得更好。",
+      "tts_text": "水被打散，跟空氣接觸的面積增加，水層也混合得更好。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 35.6
+    },
+    {
+      "id": "Q29_08",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "當池水缺氧，空氣中的氧就比較容易補進水裡，溶氧量上升。",
+      "tts_text": "當池水缺氧，空氣中的氧就比較容易補進水裡，溶氧量上升。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 41.63
+    },
+    {
+      "id": "Q29_09",
+      "speaker": "曉臻",
+      "step": "5_追問",
+      "emotion": "[疑惑追問]",
+      "subtitle": "我知道石灰裡有氧這個字，所以它也會放出氧氣嗎？",
+      "tts_text": "我知道石灰裡有氧這個字，所以它也會放出氧氣嗎？",
+      "pause_after_ms": 850,
+      "highlight_phrase": "",
+      "notes": "停在容易誤判處，先不公布答案。",
+      "planned_start_s": 48.51
+    },
+    {
+      "id": "Q29_10",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "熟石灰是氫氧化鈣，溶進水中的部分會提供氫氧根離子，讓酸鹼值提高。",
+      "tts_text": "熟石灰是氫氧化鈣，溶進水中的部分會提供氫氧根離子，讓酸鹼值提高。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "氫氧根與酸鹼刻度。對齊原題證據。",
+      "planned_start_s": 54.79
+    },
+    {
+      "id": "Q29_11",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "化學式有氧原子，不等於會放出氧氣。",
+      "tts_text": "化學式有氧原子，不等於會放出氧氣。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 62.55
+    },
+    {
+      "id": "Q29_12",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "因此題目要找的是兩個數值都增加。",
+      "tts_text": "因此題目要找的是兩個數值都增加。",
+      "pause_after_ms": 500,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 66.73
+    },
+    {
+      "id": "Q29_13",
+      "speaker": "彥君",
+      "step": "6_揭曉",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "回到原題，答案是 A。",
+      "tts_text": "回到原題，答案是 A。",
+      "pause_after_ms": 1250,
+      "highlight_phrase": "",
+      "notes": "此刻才框選 A，不可遮到相鄰文字。",
+      "planned_start_s": 71.06
+    },
+    {
+      "id": "Q29_14",
+      "speaker": "曉臻",
+      "step": "7_變式",
+      "emotion": "[邀請挑戰]",
+      "subtitle": "如果考題改成把同一杯水加熱，其他條件相同，等它重新和空氣平衡，能溶下的氧氣通常會怎樣？",
+      "tts_text": "如果考題改成把同一杯水加熱，其他條件相同，等它重新和空氣平衡，能溶下的氧氣通常會怎樣？",
+      "pause_after_ms": 5000,
+      "highlight_phrase": "",
+      "notes": "切到自編練習，僅顯示已知條件與問題。最後一字後留五秒。",
+      "planned_start_s": 74.52
+    },
+    {
+      "id": "Q29_15",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "一般來說，溫度愈高，水中氧氣的溶解度愈小。",
+      "tts_text": "一般來說，溫度愈高，水中氧氣的溶解度愈小。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "溫度對溶氧曲線。逐步揭示理由，與原題分色。",
+      "planned_start_s": 89.63
+    },
+    {
+      "id": "Q29_16",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "高溫讓水能留住的氧變少，水車則加快氣體交換。",
+      "tts_text": "高溫讓水能留住的氧變少，水車則加快氣體交換。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 94.68
+    },
+    {
+      "id": "Q29_17",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "兩個問題問的方向不同，要分開處理。",
+      "tts_text": "兩個問題問的方向不同，要分開處理。",
+      "pause_after_ms": 800,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 100.09
+    },
+    {
+      "id": "Q29_18",
+      "speaker": "曉臻",
+      "step": "9_遷移",
+      "emotion": "[恍然大悟]",
+      "subtitle": "下次我會這樣想，先把措施和變數一對一連起來，再各自判斷增減。",
+      "tts_text": "下次我會這樣想，先把措施和變數一對一連起來，再各自判斷增減。",
+      "pause_after_ms": 900,
+      "highlight_phrase": "",
+      "notes": "原題與變式並列，亮出共同判準。",
+      "planned_start_s": 104.84
+    },
+    {
+      "id": "Q29_19",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想再練一次，到物理男孩看《溶解度與飽和濃度》，留意氣體溶解度跟溫度的關係。",
+      "tts_text": "想再練一次，到物理男孩看，溶解度與飽和濃度，留意氣體溶解度跟溫度的關係。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "片尾第1課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 112.76
+    },
+    {
+      "id": "Q29_20",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "接著看《常見的酸與鹼與濃酸危機》，分清楚熟石灰入水後會提供哪些離子。",
+      "tts_text": "接著看，常見的酸與鹼與濃酸危機，分清楚熟石灰入水後會提供哪些離子。",
+      "pause_after_ms": 6500,
+      "highlight_phrase": "",
+      "notes": "片尾第2課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 121.75
+    }
+  ]
+}

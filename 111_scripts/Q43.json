@@ -1,0 +1,285 @@
+{
+  "year": 111,
+  "batch": 5,
+  "question": 43,
+  "group_image": "111/111會考自然_題組_42-44題.png",
+  "question_image": "111/111會考自然_第43題.png",
+  "source_slices": [
+    {
+      "path": "111/111會考自然_第43題.png",
+      "y_start": 0,
+      "y_end": null
+    },
+    {
+      "path": "111/111會考自然_第44題.png",
+      "y_start": 0,
+      "y_end": 524
+    }
+  ],
+  "topic": "沼氣裡的兩種氣體",
+  "answer": "C",
+  "recommended_lesson": {
+    "file": "concerntration_4.html",
+    "title": "空氣與氣體製備",
+    "tag": "比較氧氣和二氧化碳的檢驗方法",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/concerntration_4.html"
+  },
+  "recommended_lessons": [
+    {
+      "file": "concerntration_4.html",
+      "title": "空氣與氣體製備",
+      "tag": "比較氧氣和二氧化碳的檢驗方法",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/concerntration_4.html"
+    },
+    {
+      "file": "electrolyte_4.html",
+      "title": "酸鹼中和、滴定與常見鹽類",
+      "tag": "看石灰水裡的鈣離子怎麼形成沉澱",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/electrolyte_4.html"
+    }
+  ],
+  "diagram": "拼回兩種檢測圖→碳酸鈣顆粒生成→兩瓶同結果；禁實作點火",
+  "estimated_seconds": 135,
+  "lines": [
+    {
+      "id": "Q43_01",
+      "speaker": "曉臻",
+      "step": "1_暖場",
+      "emotion": "[好奇追問]",
+      "subtitle": "沼氣明明可以燃燒，為什麼不能靠線香持續燃燒，判斷收到了沼氣？",
+      "tts_text": "沼氣明明可以燃燒，為什麼不能靠線香持續燃燒，判斷收到了沼氣？",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "全題先入鏡，右側曉臻亮起，不透答案。",
+      "planned_start_s": 0
+    },
+    {
+      "id": "Q43_02",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "看第四十三題。",
+      "tts_text": "看第四十三題。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "澄清石灰水",
+      "notes": "先帶題組，再回本題。定位「澄清石灰水」，保留單位及圖例。",
+      "planned_start_s": 7.63
+    },
+    {
+      "id": "Q43_03",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "先回去圈出題組列的主要成分，甲烷和二氧化碳。",
+      "tts_text": "先回去圈出題組列的主要成分，甲烷和二氧化碳。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 9.47
+    },
+    {
+      "id": "Q43_04",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "兩位同學各提出一個方法，我們要檢查的是，這個現象到底能驗出誰。",
+      "tts_text": "兩位同學各提出一個方法，我們要檢查的是，這個現象到底能驗出誰。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 14.89
+    },
+    {
+      "id": "Q43_05",
+      "speaker": "彥君",
+      "step": "3_觀察",
+      "emotion": "[引導思考]",
+      "subtitle": "看到火焰先問一下，提供燃料跟提供燃燒需要的氧，是同一件事嗎？",
+      "tts_text": "看到火焰先問一下，提供燃料跟提供燃燒需要的氧，是同一件事嗎？",
+      "pause_after_ms": 3100,
+      "highlight_phrase": "",
+      "notes": "留給學生先猜，暫停標記動畫。",
+      "planned_start_s": 22.76
+    },
+    {
+      "id": "Q43_06",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "第一位加入澄清石灰水。",
+      "tts_text": "第一位加入澄清石灰水。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "拼回兩種檢測圖。逐步作圖，保留對應原題小窗。",
+      "planned_start_s": 32.89
+    },
+    {
+      "id": "Q43_07",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "如果有二氧化碳，和氫氧化鈣反應，形成細小的碳酸鈣固體。",
+      "tts_text": "如果有二氧化碳，和氫氧化鈣反應，形成細小的碳酸鈣固體。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 35.72
+    },
+    {
+      "id": "Q43_08",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "光被這些小顆粒散射，看起來就變混濁。",
+      "tts_text": "光被這些小顆粒散射，看起來就變混濁。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 42.24
+    },
+    {
+      "id": "Q43_09",
+      "speaker": "曉臻",
+      "step": "5_追問",
+      "emotion": "[疑惑追問]",
+      "subtitle": "那甲烷是燃料，應該也能幫線香燒下去吧？",
+      "tts_text": "那甲烷是燃料，應該也能幫線香燒下去吧？",
+      "pause_after_ms": 850,
+      "highlight_phrase": "",
+      "notes": "停在容易誤判處，先不公布答案。",
+      "planned_start_s": 47.03
+    },
+    {
+      "id": "Q43_10",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "燃料自己可以被氧化，助燃的氧氣卻是另一個角色。",
+      "tts_text": "燃料自己可以被氧化，助燃的氧氣卻是另一個角色。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "碳酸鈣顆粒生成。對齊原題證據。",
+      "planned_start_s": 52.32
+    },
+    {
+      "id": "Q43_11",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "題組是缺氧發酵，不能拿線香持續燃燒來證明產生沼氣。",
+      "tts_text": "題組是缺氧發笑，不能拿線香持續燃燒來證明產生沼氣。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 57.99
+    },
+    {
+      "id": "Q43_12",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "依照這個實驗，只有石灰水的檢測理由合理。",
+      "tts_text": "依照這個實驗，只有石灰水的檢測理由合理。",
+      "pause_after_ms": 500,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 64.14
+    },
+    {
+      "id": "Q43_13",
+      "speaker": "彥君",
+      "step": "6_揭曉",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "所以，這題選 C。",
+      "tts_text": "所以，這題選 C。",
+      "pause_after_ms": 1250,
+      "highlight_phrase": "",
+      "notes": "此刻才框選 C，不可遮到相鄰文字。",
+      "planned_start_s": 69.33
+    },
+    {
+      "id": "Q43_14",
+      "speaker": "曉臻",
+      "step": "7_變式",
+      "emotion": "[邀請挑戰]",
+      "subtitle": "假使有兩瓶氣體，一瓶純二氧化碳，一瓶是含二氧化碳的沼氣，只看石灰水剛變混濁，能分出哪一瓶有甲烷嗎？",
+      "tts_text": "假使有兩瓶氣體，一瓶純二氧化碳，一瓶是含二氧化碳的沼氣，只看石灰水剛變混濁，能分出哪一瓶有甲烷嗎？",
+      "pause_after_ms": 5000,
+      "highlight_phrase": "",
+      "notes": "切到自編練習，僅顯示已知條件與問題。最後一字後留五秒。",
+      "planned_start_s": 72.3
+    },
+    {
+      "id": "Q43_15",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "分不出來。",
+      "tts_text": "分不出來。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "兩瓶同結果；禁實作點火。逐步揭示理由，與原題分色。",
+      "planned_start_s": 88.76
+    },
+    {
+      "id": "Q43_16",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "兩瓶都有二氧化碳，都可能讓石灰水混濁。",
+      "tts_text": "兩瓶都有二氧化碳，都可能讓石灰水混濁。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 90.11
+    },
+    {
+      "id": "Q43_17",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "這個結果支持其中一種成分存在，還不能證明其他成分也存在，更不能直接讀出各自的比例。",
+      "tts_text": "這個結果支持其中一種成分存在，還不能證明其他成分也存在，更不能直接讀出各自的比例。",
+      "pause_after_ms": 800,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 94.79
+    },
+    {
+      "id": "Q43_18",
+      "speaker": "曉臻",
+      "step": "9_遷移",
+      "emotion": "[恍然大悟]",
+      "subtitle": "我懂了，先說檢測的對象，再說結果能支持到哪一步。",
+      "tts_text": "我懂了，先說檢測的對象，再說結果能支持到哪一步。",
+      "pause_after_ms": 900,
+      "highlight_phrase": "",
+      "notes": "原題與變式並列，亮出共同判準。",
+      "planned_start_s": 105.33
+    },
+    {
+      "id": "Q43_19",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想再練一次，到物理男孩看《空氣與氣體製備》，比較氧氣和二氧化碳的檢驗方法。",
+      "tts_text": "想再練一次，到物理男孩看，空氣與氣體製備，比較氧氣和二氧化碳的檢驗方法。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "片尾第1課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 111.78
+    },
+    {
+      "id": "Q43_20",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "接著看《酸鹼中和、滴定與常見鹽類》，看石灰水裡的鈣離子怎麼形成沉澱。",
+      "tts_text": "接著看，酸鹼中和、滴定與常見鹽類，看石灰水裡的鈣離子怎麼形成沉澱。",
+      "pause_after_ms": 6500,
+      "highlight_phrase": "",
+      "notes": "片尾第2課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 120.76
+    }
+  ]
+}

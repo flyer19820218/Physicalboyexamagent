@@ -1,0 +1,328 @@
+{
+  "year": 111,
+  "batch": 3,
+  "question": 28,
+  "group_image": null,
+  "question_image": "111/111會考自然_第28題.png",
+  "source_slices": [
+    {
+      "path": "111/111會考自然_第28題.png",
+      "y_start": 0,
+      "y_end": null
+    }
+  ],
+  "topic": "水量與升溫斜率",
+  "answer": "B",
+  "recommended_lesson": {
+    "file": "thermo_3.html",
+    "title": "比熱與圖形斜率分析",
+    "tag": "用加熱曲線的斜率反推質量",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/thermo_3.html"
+  },
+  "recommended_lessons": [
+    {
+      "file": "thermo_3.html",
+      "title": "比熱與圖形斜率分析",
+      "tag": "用加熱曲線的斜率反推質量",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/thermo_3.html"
+    },
+    {
+      "file": "thermo_2.html",
+      "title": "熱量與熱平衡基礎",
+      "tag": "再用熱量公式驗算兩杯水的溫差",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/thermo_2.html"
+    }
+  ],
+  "diagram": "同量熱分三份兩份→十分鐘垂線讀值→縱軸改水溫平移",
+  "estimated_seconds": 130,
+  "lines": [
+    {
+      "id": "Q28_01",
+      "speaker": "曉臻",
+      "step": "1_暖場",
+      "emotion": "[好奇追問]",
+      "subtitle": "起初水溫是二十度，怎麼四張圖都從零開始？",
+      "tts_text": "起初水溫是二十度，怎麼四張圖都從零開始？",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "全題先入鏡，右側曉臻亮起，不透答案。",
+      "planned_start_s": 0
+    },
+    {
+      "id": "Q28_02",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "看第二十八題。",
+      "tts_text": "看第二十八題。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "上升溫度",
+      "notes": "原圖完整入鏡。定位「上升溫度」，保留單位及圖例。",
+      "planned_start_s": 5.28
+    },
+    {
+      "id": "Q28_03",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "把縱軸念完整，是上升溫度。",
+      "tts_text": "把縱軸念完整，是上升溫度。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 7.13
+    },
+    {
+      "id": "Q28_04",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "還沒開始加熱，水溫雖然有二十度，增加的度數卻是零。",
+      "tts_text": "還沒開始加熱，水溫雖然有二十度，增加的度數卻是零。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 10.32
+    },
+    {
+      "id": "Q28_05",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "接著比較同一段時間兩杯水分到的熱量。",
+      "tts_text": "接著比較同一段時間兩杯水分到的熱量。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 16.35
+    },
+    {
+      "id": "Q28_06",
+      "speaker": "彥君",
+      "step": "3_觀察",
+      "emotion": "[引導思考]",
+      "subtitle": "兩杯水一起開始加熱，第一分鐘結束，哪一杯裡每公克分到的熱比較多？",
+      "tts_text": "兩杯水一起開始加熱，第一分鐘結束，哪一杯裡每公克分到的熱比較多？",
+      "pause_after_ms": 3100,
+      "highlight_phrase": "",
+      "notes": "留給學生先猜，暫停標記動畫。",
+      "planned_start_s": 21.27
+    },
+    {
+      "id": "Q28_07",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "相同熱源加熱一樣久，又假設水吸收全部熱量，兩杯得到的熱一樣多。",
+      "tts_text": "相同熱源加熱一樣久，又假設水吸收全部熱量，兩杯得到的熱一樣多。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "同量熱分三份兩份。逐步作圖，保留對應原題小窗。",
+      "planned_start_s": 31.89
+    },
+    {
+      "id": "Q28_08",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "甲有三份水，乙只有兩份。",
+      "tts_text": "甲有三份水，乙只有兩份。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 39.41
+    },
+    {
+      "id": "Q28_09",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "同樣的熱分給更多水，每一份就升溫比較少。",
+      "tts_text": "同樣的熱分給更多水，每一份就升溫比較少。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 42.35
+    },
+    {
+      "id": "Q28_10",
+      "speaker": "曉臻",
+      "step": "5_追問",
+      "emotion": "[疑惑追問]",
+      "subtitle": "所以只要乙的線比較陡就可以嗎？",
+      "tts_text": "所以只要乙的線比較陡就可以嗎？",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "停在容易誤判處，先不公布答案。",
+      "planned_start_s": 47.64
+    },
+    {
+      "id": "Q28_11",
+      "speaker": "曉臻",
+      "step": "5_追問",
+      "emotion": "[疑惑追問]",
+      "subtitle": "我看到有兩張都符合耶！",
+      "tts_text": "我看到有兩張都符合耶！",
+      "pause_after_ms": 850,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 51.46
+    },
+    {
+      "id": "Q28_12",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "還要比倍數。",
+      "tts_text": "還要比倍數。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "十分鐘垂線讀值。對齊原題證據。",
+      "planned_start_s": 54.9
+    },
+    {
+      "id": "Q28_13",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "水的比熱一樣，質量乘上升溫度數就要相同。",
+      "tts_text": "水的比熱一樣，質量乘上升溫度數就要相同。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 56.49
+    },
+    {
+      "id": "Q28_14",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "三乘二十等於二乘三十。",
+      "tts_text": "三乘二十等於二乘三十。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 61.41
+    },
+    {
+      "id": "Q28_15",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "十分鐘時，甲升二十度，乙升三十度，只有第二張對得上。",
+      "tts_text": "十分鐘時，甲升二十度，乙升三十度，只有第二張對得上。",
+      "pause_after_ms": 500,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 64.24
+    },
+    {
+      "id": "Q28_16",
+      "speaker": "彥君",
+      "step": "6_揭曉",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "所以，這題選 B。",
+      "tts_text": "所以，這題選 B。",
+      "pause_after_ms": 1250,
+      "highlight_phrase": "",
+      "notes": "此刻才框選 B，不可遮到相鄰文字。",
+      "planned_start_s": 70.66
+    },
+    {
+      "id": "Q28_17",
+      "speaker": "曉臻",
+      "step": "7_變式",
+      "emotion": "[邀請挑戰]",
+      "subtitle": "沿用這條線，如果把縱軸換成實際水溫，十分鐘時，兩點各畫在哪裡？",
+      "tts_text": "沿用這條線，如果把縱軸換成實際水溫，十分鐘時，兩點各畫在哪裡？",
+      "pause_after_ms": 5000,
+      "highlight_phrase": "",
+      "notes": "切到自編練習，僅顯示已知條件與問題。最後一字後留五秒。",
+      "planned_start_s": 73.63
+    },
+    {
+      "id": "Q28_18",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "兩杯都從二十度開始。",
+      "tts_text": "兩杯都從二十度開始。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "縱軸改水溫平移。逐步揭示理由，與原題分色。",
+      "planned_start_s": 85.77
+    },
+    {
+      "id": "Q28_19",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "甲加上二十，得到四十度。",
+      "tts_text": "甲加上二十，得到四十度。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 88.36
+    },
+    {
+      "id": "Q28_20",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "乙加上三十，得到五十度。",
+      "tts_text": "乙加上三十，得到五十度。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 91.3
+    },
+    {
+      "id": "Q28_21",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "整張圖一起往上平移二十度，兩條線的斜率都不用改。",
+      "tts_text": "整張圖一起往上平移二十度，兩條線的斜率都不用改。",
+      "pause_after_ms": 800,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 94.25
+    },
+    {
+      "id": "Q28_22",
+      "speaker": "曉臻",
+      "step": "9_遷移",
+      "emotion": "[恍然大悟]",
+      "subtitle": "我懂了，先辨認溫度或溫差，再用質量和升溫的乘積驗算。",
+      "tts_text": "我懂了，先辨認溫度或溫插，再用質量和升溫的乘積驗算。",
+      "pause_after_ms": 900,
+      "highlight_phrase": "",
+      "notes": "原題與變式並列，亮出共同判準。",
+      "planned_start_s": 100.73
+    },
+    {
+      "id": "Q28_23",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想再練一次，到物理男孩看《比熱與圖形斜率分析》，用加熱曲線的斜率反推質量。",
+      "tts_text": "想再練一次，到物理男孩看，比熱與圖形斜率分析，用加熱曲線的斜率反推質量。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "片尾第1課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 107.67
+    },
+    {
+      "id": "Q28_24",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "接著看《熱量與熱平衡基礎》，再用熱量公式驗算兩杯水的溫差。",
+      "tts_text": "接著看，熱量與熱平衡基礎，再用熱量公式驗算兩杯水的溫插。",
+      "pause_after_ms": 6500,
+      "highlight_phrase": "",
+      "notes": "片尾第2課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 116.65
+    }
+  ]
+}

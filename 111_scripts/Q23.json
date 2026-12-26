@@ -1,0 +1,292 @@
+{
+  "year": 111,
+  "batch": 3,
+  "question": 23,
+  "group_image": null,
+  "question_image": "111/111會考自然_第23題.png",
+  "source_slices": [
+    {
+      "path": "111/111會考自然_第23題.png",
+      "y_start": 0,
+      "y_end": null
+    }
+  ],
+  "topic": "能量塔反推",
+  "answer": "D",
+  "recommended_lesson": {
+    "file": "biology_ecology_energy.html",
+    "title": "一片葉子如何養活整個網？",
+    "tag": "沿著食物鏈算一次能量傳遞",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_ecology_energy.html"
+  },
+  "recommended_lessons": [
+    {
+      "file": "biology_ecology_energy.html",
+      "title": "一片葉子如何養活整個網？",
+      "tag": "沿著食物鏈算一次能量傳遞",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_ecology_energy.html"
+    },
+    {
+      "file": "biology_ecology_interactions.html",
+      "title": "一起生活，一定互相幫忙嗎？",
+      "tag": "找出有哪些生物構成捕食關係",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_ecology_interactions.html"
+    }
+  ],
+  "diagram": "生物移入四階塔→丙到乙逆向標式→切換百分之二十",
+  "estimated_seconds": 132,
+  "lines": [
+    {
+      "id": "Q23_01",
+      "speaker": "曉臻",
+      "step": "1_暖場",
+      "emotion": "[好奇追問]",
+      "subtitle": "蛇有一萬單位的能量，往下一層找老鼠，到底要乘十還是除以十？",
+      "tts_text": "蛇有一萬單位的能量，往下一層找老鼠，到底要乘十還是除以十？",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "全題先入鏡，右側曉臻亮起，不透答案。",
+      "planned_start_s": 0
+    },
+    {
+      "id": "Q23_02",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "看第二十三題。",
+      "tts_text": "看第二十三題。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "蛇類族群",
+      "notes": "原圖完整入鏡。定位「蛇類族群」，保留單位及圖例。",
+      "planned_start_s": 7.38
+    },
+    {
+      "id": "Q23_03",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "先別動數字。",
+      "tts_text": "先別動數字。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 9.22
+    },
+    {
+      "id": "Q23_04",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "沿著食物鏈從稻子出發，老鼠吃稻子，蛇吃老鼠，老鷹吃蛇。",
+      "tts_text": "沿著食物鏈從稻子出發，老鼠吃稻子，蛇吃老鼠，老鷹吃蛇。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 10.82
+    },
+    {
+      "id": "Q23_05",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "箭頭把能量從被吃的那一端送到取食者。",
+      "tts_text": "箭頭把能量從被吃的那一端送到取食者。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 17.21
+    },
+    {
+      "id": "Q23_06",
+      "speaker": "彥君",
+      "step": "3_觀察",
+      "emotion": "[引導思考]",
+      "subtitle": "先估一估，老鼠全部的能量，比吃牠們的蛇多，還是比蛇少？",
+      "tts_text": "先估一估，老鼠全部的能量，比吃牠們的蛇多，還是比蛇少？",
+      "pause_after_ms": 3100,
+      "highlight_phrase": "",
+      "notes": "留給學生先猜，暫停標記動畫。",
+      "planned_start_s": 22.13
+    },
+    {
+      "id": "Q23_07",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "對著金字塔從底往上放，甲是稻子，乙是鼠，丙是蛇，丁是鷹。",
+      "tts_text": "對著金字塔從底往上放，甲是稻子，乙是鼠，丙是蛇，丁是鷹。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "生物移入四階塔。逐步作圖，保留對應原題小窗。",
+      "planned_start_s": 31.39
+    },
+    {
+      "id": "Q23_08",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "每一層都要維持生命，有的能量經呼吸作用散失成熱，有些根本沒被吃進去。",
+      "tts_text": "每一層都要維持生命，有的能量經呼吸作用散失成熱，有些根本沒被吃進去。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 37.91
+    },
+    {
+      "id": "Q23_09",
+      "speaker": "曉臻",
+      "step": "5_追問",
+      "emotion": "[疑惑追問]",
+      "subtitle": "所以老鼠要供應蛇一萬單位，自己就得有更多，對嗎？",
+      "tts_text": "所以老鼠要供應蛇一萬單位，自己就得有更多，對嗎？",
+      "pause_after_ms": 850,
+      "highlight_phrase": "",
+      "notes": "停在容易誤判處，先不公布答案。",
+      "planned_start_s": 46.52
+    },
+    {
+      "id": "Q23_10",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "用題目選項採用的約一成傳遞來估算，乙的總能量乘以零點一，才是丙的一萬。",
+      "tts_text": "用題目選項採用的約一成傳遞來估算，乙的總能量乘以零點一，才是丙的一萬。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "丙到乙逆向標式。對齊原題證據。",
+      "planned_start_s": 52.92
+    },
+    {
+      "id": "Q23_11",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "反過來，一萬除以零點一，就是十萬。",
+      "tts_text": "反過來，一萬除以零點一，就是十萬。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 61.42
+    },
+    {
+      "id": "Q23_12",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "圖形面積不能直接拿尺去量。",
+      "tts_text": "圖形面積不能直接拿尺去量。",
+      "pause_after_ms": 500,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 65.48
+    },
+    {
+      "id": "Q23_13",
+      "speaker": "彥君",
+      "step": "6_揭曉",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "回到原題，答案是 D。",
+      "tts_text": "回到原題，答案是 D。",
+      "pause_after_ms": 1250,
+      "highlight_phrase": "",
+      "notes": "此刻才框選 D，不可遮到相鄰文字。",
+      "planned_start_s": 69.06
+    },
+    {
+      "id": "Q23_14",
+      "speaker": "曉臻",
+      "step": "7_變式",
+      "emotion": "[邀請挑戰]",
+      "subtitle": "如果換一條食物鏈，題目明說傳遞效率是兩成，上一層得到一萬，下面那層要有多少？",
+      "tts_text": "如果換一條食物鏈，題目明說傳遞效率是兩成，上一層得到一萬，下面那層要有多少？",
+      "pause_after_ms": 5000,
+      "highlight_phrase": "",
+      "notes": "切到自編練習，僅顯示已知條件與問題。最後一字後留五秒。",
+      "planned_start_s": 72.53
+    },
+    {
+      "id": "Q23_15",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "先猜範圍，下面一定比一萬大。",
+      "tts_text": "先猜範圍，下面一定比一萬大。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "切換百分之二十。逐步揭示理由，與原題分色。",
+      "planned_start_s": 86.4
+    },
+    {
+      "id": "Q23_16",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "兩成就是五分之一，反推得到五萬。",
+      "tts_text": "兩成就是五分之一，反推得到五萬。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 89.84
+    },
+    {
+      "id": "Q23_17",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "再驗算，五萬的兩成正好一萬。",
+      "tts_text": "再驗算，五萬的兩成正好一萬。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 93.78
+    },
+    {
+      "id": "Q23_18",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "遇到題目給效率，就優先用它給的數值。",
+      "tts_text": "遇到題目給效率，就優先用它給的數值。",
+      "pause_after_ms": 800,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 97.22
+    },
+    {
+      "id": "Q23_19",
+      "speaker": "曉臻",
+      "step": "9_遷移",
+      "emotion": "[恍然大悟]",
+      "subtitle": "下次我會這樣想，先在箭頭上寫傳遞比例，順著乘，逆著除。",
+      "tts_text": "下次我會這樣想，先在箭頭上寫傳遞比例，順著乘，逆著除。",
+      "pause_after_ms": 900,
+      "highlight_phrase": "",
+      "notes": "原題與變式並列，亮出共同判準。",
+      "planned_start_s": 102.21
+    },
+    {
+      "id": "Q23_20",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想再練一次，到物理男孩看《一片葉子如何養活整個網》，沿著食物鏈算一次能量傳遞。",
+      "tts_text": "想再練一次，到物理男孩看，一片葉子如何養活整個網，沿著食物鏈算一次能量傳遞。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "片尾第1課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 109.27
+    },
+    {
+      "id": "Q23_21",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "接著看《一起生活，一定互相幫忙嗎》，找出有哪些生物構成捕食關係。",
+      "tts_text": "接著看，一起生活，一定互相幫忙嗎，找出有哪些生物構成捕食關係。",
+      "pause_after_ms": 6500,
+      "highlight_phrase": "",
+      "notes": "片尾第2課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 118.75
+    }
+  ]
+}

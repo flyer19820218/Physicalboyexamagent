@@ -1,0 +1,280 @@
+{
+  "year": 111,
+  "batch": 4,
+  "question": 38,
+  "group_image": null,
+  "question_image": "111/111會考自然_第38題.png",
+  "source_slices": [
+    {
+      "path": "111/111會考自然_第38題.png",
+      "y_start": 0,
+      "y_end": null
+    }
+  ],
+  "topic": "空心銅球的密度",
+  "answer": "A",
+  "recommended_lesson": {
+    "file": "density_3.html",
+    "title": "密度的核心意義與計算",
+    "tag": "對照物質密度和整體平均密度",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/density_3.html"
+  },
+  "recommended_lessons": [
+    {
+      "file": "density_3.html",
+      "title": "密度的核心意義與計算",
+      "tag": "對照物質密度和整體平均密度",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/density_3.html"
+    },
+    {
+      "file": "density_2.html",
+      "title": "質量與體積的測量",
+      "tag": "分別練習用天平和排水法取得兩個數據",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/density_2.html"
+    }
+  ],
+  "diagram": "銅殼真空剖面→排水輪廓與銅殼上色→示例兩種分母",
+  "estimated_seconds": 133,
+  "lines": [
+    {
+      "id": "Q38_01",
+      "speaker": "曉臻",
+      "step": "1_暖場",
+      "emotion": "[好奇追問]",
+      "subtitle": "整顆球明明都是純銅做的，為什麼用排水法算出的密度比純銅還小？",
+      "tts_text": "整顆球明明都是純銅做的，為什麼用排水法算出的密度比純銅還小？",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "全題先入鏡，右側曉臻亮起，不透答案。",
+      "planned_start_s": 0
+    },
+    {
+      "id": "Q38_02",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "看第三十八題。",
+      "tts_text": "看第三十八題。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "密閉",
+      "notes": "原圖完整入鏡。定位「密閉」，保留單位及圖例。",
+      "planned_start_s": 7.75
+    },
+    {
+      "id": "Q38_03",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "先圈密閉、內部真空、完全沒入水中。",
+      "tts_text": "先圈密閉、內部真空、完全沒入水中。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 9.6
+    },
+    {
+      "id": "Q38_04",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "問自己兩件事，天平量到了誰的質量，溢出的水又替誰量了體積？",
+      "tts_text": "問自己兩件事，天平良到了誰的質量，溢出的水又替誰量了體積？",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 13.65
+    },
+    {
+      "id": "Q38_05",
+      "speaker": "彥君",
+      "step": "3_觀察",
+      "emotion": "[引導思考]",
+      "subtitle": "假如空心的地方再大一點，球的外型完全不變，排開的水量會變嗎？",
+      "tts_text": "假如空心的弟方再大一點，球的外型完全不變，排開的水量會變嗎？",
+      "pause_after_ms": 3100,
+      "highlight_phrase": "",
+      "notes": "留給學生先猜，暫停標記動畫。",
+      "planned_start_s": 21.03
+    },
+    {
+      "id": "Q38_06",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "把球剖開，外圈是銅，中心是真空。",
+      "tts_text": "把球剖開，外圈是銅，中心是真空。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "銅殼真空剖面。逐步作圖，保留對應原題小窗。",
+      "planned_start_s": 31.16
+    },
+    {
+      "id": "Q38_07",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "天平量到的質量來自銅殼。",
+      "tts_text": "天平良到的質量來自銅咳。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 34.97
+    },
+    {
+      "id": "Q38_08",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "水進不了球心，所以排開的水量包含銅殼體積，還有中間那個空間。",
+      "tts_text": "水進不了球心，所以排開的水量包含銅咳體積，還有中間那個空間。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 38.04
+    },
+    {
+      "id": "Q38_09",
+      "speaker": "曉臻",
+      "step": "5_追問",
+      "emotion": "[疑惑追問]",
+      "subtitle": "所以分子跟算純銅密度時一樣，分母卻多算了中間的空間？",
+      "tts_text": "所以分子跟算純銅密度時一樣，分母卻多算了中間的空間？",
+      "pause_after_ms": 850,
+      "highlight_phrase": "",
+      "notes": "停在容易誤判處，先不公布答案。",
+      "planned_start_s": 45.67
+    },
+    {
+      "id": "Q38_10",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "正是如此。",
+      "tts_text": "正是如此。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "排水輪廓與銅殼上色。對齊原題證據。",
+      "planned_start_s": 52.69
+    },
+    {
+      "id": "Q38_11",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "用同一個質量除以比較大的體積，算出的是整顆球的平均密度，會小於純銅每立方公分八點九六公克。",
+      "tts_text": "用同一個質量除以比較大的體積，算出的是整顆球的平均密度，會小於純銅每立方公分八點九六公克。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 54.03
+    },
+    {
+      "id": "Q38_12",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "選項還得把質量和體積的意義說對。",
+      "tts_text": "選項還得把質量和體積的意義說對。",
+      "pause_after_ms": 500,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 65
+    },
+    {
+      "id": "Q38_13",
+      "speaker": "彥君",
+      "step": "6_揭曉",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "回到原題，答案是 A。",
+      "tts_text": "回到原題，答案是 A。",
+      "pause_after_ms": 1250,
+      "highlight_phrase": "",
+      "notes": "此刻才框選 A，不可遮到相鄰文字。",
+      "planned_start_s": 69.33
+    },
+    {
+      "id": "Q38_14",
+      "speaker": "曉臻",
+      "step": "7_變式",
+      "emotion": "[邀請挑戰]",
+      "subtitle": "如果真空空腔剛好占外部總體積的一半，銅殼只占另一半，平均密度是多少？",
+      "tts_text": "如果真空空腔剛好占外部總體積的一半，銅咳只占另一半，平均密度是多少？",
+      "pause_after_ms": 5000,
+      "highlight_phrase": "",
+      "notes": "切到自編練習，僅顯示已知條件與問題。最後一字後留五秒。",
+      "planned_start_s": 72.79
+    },
+    {
+      "id": "Q38_15",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "想像外部體積十立方公分，裡面只有五立方公分的銅。",
+      "tts_text": "想像外部體積十立方公分，裡面只有五立方公分的銅。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "示例兩種分母。逐步揭示理由，與原題分色。",
+      "planned_start_s": 85.81
+    },
+    {
+      "id": "Q38_16",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "五乘八點九六是四十四點八公克，除以十得到四點四八。",
+      "tts_text": "五乘八點九六是四十四點八公克，除以十得到四點四八。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 91.72
+    },
+    {
+      "id": "Q38_17",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "若改除以五，就回到銅本身的密度。",
+      "tts_text": "若改除以五，就回到銅本身的密度。",
+      "pause_after_ms": 800,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 97.88
+    },
+    {
+      "id": "Q38_18",
+      "speaker": "曉臻",
+      "step": "9_遷移",
+      "emotion": "[恍然大悟]",
+      "subtitle": "下次我會這樣想，計算前先替質量和體積各畫一道範圍線。",
+      "tts_text": "下次我會這樣想，計算前先替質量和體積各畫一道範圍線。",
+      "pause_after_ms": 900,
+      "highlight_phrase": "",
+      "notes": "原題與變式並列，亮出共同判準。",
+      "planned_start_s": 102.38
+    },
+    {
+      "id": "Q38_19",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想再練一次，到物理男孩看《密度的核心意義與計算》，對照物質密度和整體平均密度。",
+      "tts_text": "想再練一次，到物理男孩看，密度的河心意義與計算，對照物質密度和整體平均密度。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "片尾第1課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 109.44
+    },
+    {
+      "id": "Q38_20",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "接著看《質量與體積的測量》，分別練習用天平和排水法取得兩個數據。",
+      "tts_text": "接著看，質量與體積的測量，分別練習用天平和排水法取得兩個數據。",
+      "pause_after_ms": 6500,
+      "highlight_phrase": "",
+      "notes": "片尾第2課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 118.92
+    }
+  ]
+}

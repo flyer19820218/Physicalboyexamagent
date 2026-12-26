@@ -1,0 +1,268 @@
+{
+  "year": 111,
+  "batch": 4,
+  "question": 40,
+  "group_image": null,
+  "question_image": "111/111會考自然_第40題.png",
+  "source_slices": [
+    {
+      "path": "111/111會考自然_第40題.png",
+      "y_start": 0,
+      "y_end": null
+    }
+  ],
+  "topic": "岩脈的年齡上限",
+  "answer": "D",
+  "recommended_lesson": {
+    "file": "earth_strata_3.html",
+    "title": "岩層密碼與地球歷史",
+    "tag": "用切割關係排出幾個地質事件的順序",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/earth_strata_3.html"
+  },
+  "recommended_lessons": [
+    {
+      "file": "earth_strata_3.html",
+      "title": "岩層密碼與地球歷史",
+      "tag": "用切割關係排出幾個地質事件的順序",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/earth_strata_3.html"
+    },
+    {
+      "file": "earth_rocks_4.html",
+      "title": "岩石家族與變身循環",
+      "tag": "看看岩漿在地下冷卻後形成什麼岩石",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/earth_rocks_4.html"
+    }
+  ],
+  "diagram": "乙層年代帶→岩脈逐段侵入→獨立變式加錯移斷層",
+  "estimated_seconds": 131,
+  "lines": [
+    {
+      "id": "Q40_01",
+      "speaker": "曉臻",
+      "step": "1_暖場",
+      "emotion": "[好奇追問]",
+      "subtitle": "一條岩脈插到乙層裡，能不能直接說它一定比一萬年還年輕？",
+      "tts_text": "一條岩脈插到乙層裡，能不能直接說它一定比一萬年還年輕？",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "全題先入鏡，右側曉臻亮起，不透答案。",
+      "planned_start_s": 0
+    },
+    {
+      "id": "Q40_02",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "看第四十題。",
+      "tts_text": "看第四十題。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "未倒轉",
+      "notes": "原圖完整入鏡。定位「未倒轉」，保留單位及圖例。",
+      "planned_start_s": 7.01
+    },
+    {
+      "id": "Q40_03",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "題幹給乙層的沉積年代，在距今一萬五千年到一萬年之間。",
+      "tts_text": "題幹給乙層的沉積年代，在距今一萬五千年到一萬年之間。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 8.61
+    },
+    {
+      "id": "Q40_04",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "時間軸左邊放古老，右邊放現在，距今的數字愈大，年代愈早。",
+      "tts_text": "時間軸左邊放古老，右邊放現在，距今的數字愈大，年代愈早。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 15.01
+    },
+    {
+      "id": "Q40_05",
+      "speaker": "彥君",
+      "step": "3_觀察",
+      "emotion": "[引導思考]",
+      "subtitle": "拿一張紙當地層，剪刀要剪到這張紙，哪一樣東西必須先放好？",
+      "tts_text": "拿一張紙當弟層，剪刀要剪到這張紙，哪一樣東西必須先放好？",
+      "pause_after_ms": 3100,
+      "highlight_phrase": "",
+      "notes": "留給學生先猜，暫停標記動畫。",
+      "planned_start_s": 22.02
+    },
+    {
+      "id": "Q40_06",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "地層沒有倒轉，丙在最下面，比乙老，甲在上面，比乙年輕。",
+      "tts_text": "弟層沒有倒膞，丙在最下面，比乙老，甲在上面，比乙年輕。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "乙層年代帶。逐步作圖，保留對應原題小窗。",
+      "planned_start_s": 31.65
+    },
+    {
+      "id": "Q40_07",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "再沿著深色的火成岩脈往上走，它穿過丙，還切進乙層裡。",
+      "tts_text": "再沿著深色的火成岩脈往上走，它穿過丙，還切進乙層裡。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 37.92
+    },
+    {
+      "id": "Q40_08",
+      "speaker": "曉臻",
+      "step": "5_追問",
+      "emotion": "[疑惑追問]",
+      "subtitle": "那岩漿要切進去，被切到的那部分得先存在，對吧？",
+      "tts_text": "那岩漿要切進去，被切到的那部分得先存在，對吧？",
+      "pause_after_ms": 850,
+      "highlight_phrase": "",
+      "notes": "停在容易誤判處，先不公布答案。",
+      "planned_start_s": 44.56
+    },
+    {
+      "id": "Q40_09",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "對。",
+      "tts_text": "對。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "岩脈逐段侵入。對齊原題證據。",
+      "planned_start_s": 50.71
+    },
+    {
+      "id": "Q40_10",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "被切的乙層部分最早也只到一萬五千年前，岩脈比它晚，所以距今不到一萬五千年。",
+      "tts_text": "被切的乙層部分最早也只到一萬五千年前，岩脈比它晚，所以距今不到一萬五千年。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 51.32
+    },
+    {
+      "id": "Q40_11",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "圖上沒說岩脈切穿乙的最頂部，不能硬把一萬年當成確定分界。",
+      "tts_text": "圖上沒說岩脈切穿乙的最頂部，不能硬把一萬年當成確定分界。",
+      "pause_after_ms": 500,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 60.31
+    },
+    {
+      "id": "Q40_12",
+      "speaker": "彥君",
+      "step": "6_揭曉",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "所以，這題選 D。",
+      "tts_text": "所以，這題選 D。",
+      "pause_after_ms": 1250,
+      "highlight_phrase": "",
+      "notes": "此刻才框選 D，不可遮到相鄰文字。",
+      "planned_start_s": 67.47
+    },
+    {
+      "id": "Q40_13",
+      "speaker": "曉臻",
+      "step": "7_變式",
+      "emotion": "[邀請挑戰]",
+      "subtitle": "假設另有一條斷層，把這條岩脈也切成兩截，斷層活動跟岩脈形成，哪個事件比較晚？",
+      "tts_text": "假設另有一條斷層，把這條岩脈也切成兩截，斷層活動跟岩脈形成，哪個事件比較晚？",
+      "pause_after_ms": 5000,
+      "highlight_phrase": "",
+      "notes": "切到自編練習，僅顯示已知條件與問題。最後一字後留五秒。",
+      "planned_start_s": 70.44
+    },
+    {
+      "id": "Q40_14",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "先讓岩漿冷卻成岩脈，再把兩邊錯開。",
+      "tts_text": "先讓岩漿冷卻成岩脈，再把兩邊錯開。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "獨立變式加錯移斷層。逐步揭示理由，與原題分色。",
+      "planned_start_s": 84.32
+    },
+    {
+      "id": "Q40_15",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "被切斷的岩脈先存在，切開它的活動比較晚。",
+      "tts_text": "被切斷的岩脈先存在，切開它的活動比較晚。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 88.5
+    },
+    {
+      "id": "Q40_16",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "如果再有一層完整的新沉積物蓋住斷層，還能多排出一個事件。",
+      "tts_text": "如果再有一層完整的新沉積物蓋住斷層，還能多排出一個事件。",
+      "pause_after_ms": 800,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 93.43
+    },
+    {
+      "id": "Q40_17",
+      "speaker": "曉臻",
+      "step": "9_遷移",
+      "emotion": "[恍然大悟]",
+      "subtitle": "我懂了，先用上下關係排沉積，再用誰切到誰插入事件。",
+      "tts_text": "我懂了，先用上下關係排沉積，再用誰切到誰插入事件。",
+      "pause_after_ms": 900,
+      "highlight_phrase": "",
+      "notes": "原題與變式並列，亮出共同判準。",
+      "planned_start_s": 100.89
+    },
+    {
+      "id": "Q40_18",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想再練一次，到物理男孩看《岩層密碼與地球歷史》，用切割關係排出幾個地質事件的順序。",
+      "tts_text": "想再練一次，到物理男孩看，岩層密碼與弟球歷史，用切割關係排出幾個弟質事件的順序。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "片尾第1課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 107.58
+    },
+    {
+      "id": "Q40_19",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "接著看《岩石家族與變身循環》，看看岩漿在地下冷卻後形成什麼岩石。",
+      "tts_text": "接著看，岩石家族與變身循環，看看岩漿在弟下冷卻後形成什麼岩石。",
+      "pause_after_ms": 6500,
+      "highlight_phrase": "",
+      "notes": "片尾第2課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 117.55
+    }
+  ]
+}

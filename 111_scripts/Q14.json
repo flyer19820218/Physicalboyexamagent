@@ -1,0 +1,256 @@
+{
+  "year": 111,
+  "batch": 2,
+  "question": 14,
+  "group_image": null,
+  "question_image": "111/111會考自然_第14題.png",
+  "source_slices": [
+    {
+      "path": "111/111會考自然_第14題.png",
+      "y_start": 0,
+      "y_end": null
+    }
+  ],
+  "topic": "針孔為什麼能成像",
+  "answer": "A",
+  "recommended_lesson": {
+    "file": "optics_basic_1.html",
+    "title": "光的直進與反射",
+    "tag": "自己畫出針孔兩側的直線光路",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/optics_basic_1.html"
+  },
+  "recommended_lessons": [
+    {
+      "file": "optics_basic_1.html",
+      "title": "光的直進與反射",
+      "tag": "自己畫出針孔兩側的直線光路",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/optics_basic_1.html"
+    },
+    {
+      "file": "optics_basic_2.html",
+      "title": "面鏡與折射",
+      "tag": "對照光碰到鏡面和穿過介面的方向變化",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/optics_basic_2.html"
+    }
+  ],
+  "diagram": "紅藍端點直線穿孔→反射折射並列→屏幕後移相似三角形。日食只用投影示意，禁止直視",
+  "estimated_seconds": 124,
+  "lines": [
+    {
+      "id": "Q14_01",
+      "speaker": "曉臻",
+      "step": "1_暖場",
+      "emotion": "[好奇追問]",
+      "subtitle": "針孔投影明明上下顛倒，光線怎麼可能沒轉彎？",
+      "tts_text": "針孔投影明明上下顛倒，光線怎麼可能沒膞彎？",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "全題先入鏡，右側曉臻亮起，不透答案。",
+      "planned_start_s": 0
+    },
+    {
+      "id": "Q14_02",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "看第十四題。",
+      "tts_text": "看第十四題。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "不會",
+      "notes": "原圖完整入鏡。定位「不會」，保留單位及圖例。",
+      "planned_start_s": 5.53
+    },
+    {
+      "id": "Q14_03",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "注意題目問的是單一光線經過裝置前後的方向。",
+      "tts_text": "注意題目問的是單一光線經過裝置前後的方向。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 7.13
+    },
+    {
+      "id": "Q14_04",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "先把物體頂端塗成紅色，底端塗成藍色，只追其中一條光。",
+      "tts_text": "先把物體頂端塗成紅色，底端塗成藍色，只追其中一條光。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 12.42
+    },
+    {
+      "id": "Q14_05",
+      "speaker": "彥君",
+      "step": "3_觀察",
+      "emotion": "[引導思考]",
+      "subtitle": "先把下面那條光遮住，只留一條，穿過孔口的地方有沒有轉角？",
+      "tts_text": "先把下面那條光遮住，只留一條，穿過孔口的弟方有沒有膞角？",
+      "pause_after_ms": 3100,
+      "highlight_phrase": "",
+      "notes": "留給學生先猜，暫停標記動畫。",
+      "planned_start_s": 19.06
+    },
+    {
+      "id": "Q14_06",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "紅光從上方往下斜著走，穿過小孔後繼續沿直線走到屏幕下方。",
+      "tts_text": "紅光從上方往下斜著走，穿過小孔後繼續沿直線走到屏幕下方。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "紅藍端點直線穿孔。逐步作圖，保留對應原題小窗。",
+      "planned_start_s": 28.7
+    },
+    {
+      "id": "Q14_07",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "藍光從下方往上走，最後到達上方。",
+      "tts_text": "藍光從下方往上走，最後到達上方。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 35.6
+    },
+    {
+      "id": "Q14_08",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "兩條線在孔口交叉，各自都沒有折彎。",
+      "tts_text": "兩條線在孔口交叉，各自都沒有折彎。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 39.53
+    },
+    {
+      "id": "Q14_09",
+      "speaker": "曉臻",
+      "step": "5_追問",
+      "emotion": "[疑惑追問]",
+      "subtitle": "那放大鏡也能成像，跟針孔差在哪裡？",
+      "tts_text": "那放大鏡也能成像，跟針孔插在哪裡？",
+      "pause_after_ms": 850,
+      "highlight_phrase": "",
+      "notes": "停在容易誤判處，先不公布答案。",
+      "planned_start_s": 44.08
+    },
+    {
+      "id": "Q14_10",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "放大鏡和三稜鏡靠折射改變光路，後照鏡靠反射改變光路。",
+      "tts_text": "放大鏡和三稜鏡靠折射改變光路，後照鏡靠反射改變光路。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "反射折射並列。對齊原題證據。",
+      "planned_start_s": 48.87
+    },
+    {
+      "id": "Q14_11",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "針孔在這裡只擋掉大部分的光，讓少數方向合適的光通過，所以選針孔。",
+      "tts_text": "針孔在這裡只擋掉大部分的光，讓少數方向合適的光通過，所以選針孔。",
+      "pause_after_ms": 500,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 55.28
+    },
+    {
+      "id": "Q14_12",
+      "speaker": "彥君",
+      "step": "6_揭曉",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "回到原題，答案是 A。",
+      "tts_text": "回到原題，答案是 A。",
+      "pause_after_ms": 1250,
+      "highlight_phrase": "",
+      "notes": "此刻才框選 A，不可遮到相鄰文字。",
+      "planned_start_s": 63.3
+    },
+    {
+      "id": "Q14_13",
+      "speaker": "曉臻",
+      "step": "7_變式",
+      "emotion": "[邀請挑戰]",
+      "subtitle": "固定物體和小孔，把後面的屏幕移到原來兩倍遠，投影高度怎麼變，方向會翻回來嗎？",
+      "tts_text": "固定物體和小孔，把後面的屏幕移到原來兩倍遠，投影高度怎麼變，方向會翻回來嗎？",
+      "pause_after_ms": 5000,
+      "highlight_phrase": "",
+      "notes": "切到自編練習，僅顯示已知條件與問題。最後一字後留五秒。",
+      "planned_start_s": 66.76
+    },
+    {
+      "id": "Q14_14",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "沿剛才那兩條直線繼續延長，孔到屏幕的距離加倍，兩個光點的間隔也加倍。",
+      "tts_text": "沿剛才那兩條直線繼續延長，孔到屏幕的距離加倍，兩個光點的間隔也加倍。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "屏幕後移相似三角形。日食只用投影示意，禁止直視。逐步揭示理由，與原題分色。",
+      "planned_start_s": 80.64
+    },
+    {
+      "id": "Q14_15",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "紅點還是在下方，像放大成兩倍高，仍然倒立。",
+      "tts_text": "紅點還是在下方，像放大成兩倍高，仍然倒立。",
+      "pause_after_ms": 800,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 88.89
+    },
+    {
+      "id": "Q14_16",
+      "speaker": "曉臻",
+      "step": "9_遷移",
+      "emotion": "[恍然大悟]",
+      "subtitle": "下次我會這樣想，沿著同一條光線走，分清楚光線交叉和光線轉向。",
+      "tts_text": "下次我會這樣想，沿著同一條光線走，分清楚光線交叉和光線膞向。",
+      "pause_after_ms": 900,
+      "highlight_phrase": "",
+      "notes": "原題與變式並列，亮出共同判準。",
+      "planned_start_s": 94.5
+    },
+    {
+      "id": "Q14_17",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想再練一次，到物理男孩看《光的直進與反射》，自己畫出針孔兩側的直線光路。",
+      "tts_text": "想再練一次，到物理男孩看，光的直進與反射，自己畫出針孔兩側的直線光路。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "片尾第1課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 102.42
+    },
+    {
+      "id": "Q14_18",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "接著看《面鏡與折射》，對照光碰到鏡面和穿過介面的方向變化。",
+      "tts_text": "接著看，面鏡與折射，對照光碰到鏡面和穿過介面的方向變化。",
+      "pause_after_ms": 6500,
+      "highlight_phrase": "",
+      "notes": "片尾第2課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 111.16
+    }
+  ]
+}

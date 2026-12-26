@@ -1,0 +1,304 @@
+{
+  "year": 111,
+  "batch": 5,
+  "question": 48,
+  "group_image": "111/111會考自然_題組_47-48題.png",
+  "question_image": "111/111會考自然_第48題.png",
+  "source_slices": [
+    {
+      "path": "111/111會考自然_第48題.png",
+      "y_start": 0,
+      "y_end": null
+    }
+  ],
+  "topic": "安培計讀數合理嗎",
+  "answer": "D",
+  "recommended_lesson": {
+    "file": "electronics_3.html",
+    "title": "串並聯電路與電流",
+    "tag": "練到可以一眼認出哪一支表量總電流",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/electronics_3.html"
+  },
+  "recommended_lessons": [
+    {
+      "file": "electronics_3.html",
+      "title": "串並聯電路與電流",
+      "tag": "練到可以一眼認出哪一支表量總電流",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/electronics_3.html"
+    },
+    {
+      "file": "electronics_4.html",
+      "title": "電阻與歐姆定律",
+      "tag": "再從相同電壓下的電流大小反推電阻",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/electronics_4.html"
+    }
+  ],
+  "diagram": "表十二定位甲乙→分流粒子守恆→變式電流與電阻反比",
+  "estimated_seconds": 137,
+  "lines": [
+    {
+      "id": "Q48_01",
+      "speaker": "曉臻",
+      "step": "1_暖場",
+      "emotion": "[好奇追問]",
+      "subtitle": "甲讀兩百毫安培，乙只有一百，兩支電表都有數字，怎麼知道這份紀錄有問題？",
+      "tts_text": "甲讀兩百毫安培，乙只有一百，兩支電表都有數字，怎麼知道這份紀錄有問題？",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "全題先入鏡，右側曉臻亮起，不透答案。",
+      "planned_start_s": 0
+    },
+    {
+      "id": "Q48_02",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "看第四十八題。",
+      "tts_text": "看第四十八題。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "電流值",
+      "notes": "先帶題組，再回本題。定位「電流值」，保留單位及圖例。",
+      "planned_start_s": 8.73
+    },
+    {
+      "id": "Q48_03",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "先看電路圖，別急著比較誰離電池比較近。",
+      "tts_text": "先看電路圖，別急著比較誰離電池比較近。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 10.58
+    },
+    {
+      "id": "Q48_04",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "乙在電池旁的幹路，甲只跟電阻丙串聯。",
+      "tts_text": "乙在電池旁的幹路，甲只跟電阻丙串聯。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 15.25
+    },
+    {
+      "id": "Q48_05",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "還有一條通過丁的路，沒有裝電表。",
+      "tts_text": "還有一條通過丁的路，沒有裝電表。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 19.68
+    },
+    {
+      "id": "Q48_06",
+      "speaker": "彥君",
+      "step": "3_觀察",
+      "emotion": "[引導思考]",
+      "subtitle": "只要有一部分電流從旁邊那條路通過，幹路跟單一支路誰該比較大？",
+      "tts_text": "只要有一部分電流從旁邊那條路通過，幹路跟單一支路誰該比較大？",
+      "pause_after_ms": 3100,
+      "highlight_phrase": "",
+      "notes": "留給學生先猜，暫停標記動畫。",
+      "planned_start_s": 23.98
+    },
+    {
+      "id": "Q48_07",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "把接點想成一個路口。",
+      "tts_text": "把接點想成一個路口。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "表十二定位甲乙。逐步作圖，保留對應原題小窗。",
+      "planned_start_s": 34.23
+    },
+    {
+      "id": "Q48_08",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "每一秒走進路口的電量，要等於從兩條路離開的總電量。",
+      "tts_text": "每一秒走進路口的電量，要等於從兩條路離開的總電量。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 36.82
+    },
+    {
+      "id": "Q48_09",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "這就是為什麼乙的讀數要等於甲的讀數，再加上丁的電流。",
+      "tts_text": "這就是為什麼乙的讀數要等於甲的讀數，再加上丁的電流。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 42.98
+    },
+    {
+      "id": "Q48_10",
+      "speaker": "曉臻",
+      "step": "5_追問",
+      "emotion": "[疑惑追問]",
+      "subtitle": "照表格代進去，一百減兩百，丁就要倒著走一百毫安培嗎？",
+      "tts_text": "照表格代進去，一百減兩百，丁就要倒著走一百毫安培嗎？",
+      "pause_after_ms": 850,
+      "highlight_phrase": "",
+      "notes": "停在容易誤判處，先不公布答案。",
+      "planned_start_s": 49.74
+    },
+    {
+      "id": "Q48_11",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "這兩個電阻並聯在同一電源上，沒有另一個電源把丁的電流倒推回去。",
+      "tts_text": "這兩個電阻並聯在同一電源上，沒有另一個電源把丁的電流倒推回去。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "分流粒子守恆。對齊原題證據。",
+      "planned_start_s": 56.63
+    },
+    {
+      "id": "Q48_12",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "乙應該大於甲。",
+      "tts_text": "乙應該大於甲。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 64.27
+    },
+    {
+      "id": "Q48_13",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "紀錄不合理，正確理由是乙量到兩支路的總和，跟距離無關。",
+      "tts_text": "紀錄不合理，正確理由是乙良到兩支路的總和，跟距離無關。",
+      "pause_after_ms": 500,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 66.11
+    },
+    {
+      "id": "Q48_14",
+      "speaker": "彥君",
+      "step": "6_揭曉",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "對照選項，我們選 D。",
+      "tts_text": "對照選項，我們選 D。",
+      "pause_after_ms": 1250,
+      "highlight_phrase": "",
+      "notes": "此刻才框選 D，不可遮到相鄰文字。",
+      "planned_start_s": 72.9
+    },
+    {
+      "id": "Q48_15",
+      "speaker": "曉臻",
+      "step": "7_變式",
+      "emotion": "[邀請挑戰]",
+      "subtitle": "如果重新量到乙是三百毫安培，甲是兩百，通過丁的是多少？",
+      "tts_text": "如果重新良到乙是三百毫安培，甲是兩百，通過丁的是多少？",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "切到自編練習，僅顯示已知條件與問題。最後一字後留五秒。",
+      "planned_start_s": 76.36
+    },
+    {
+      "id": "Q48_16",
+      "speaker": "曉臻",
+      "step": "7_變式",
+      "emotion": "[邀請挑戰]",
+      "subtitle": "丙跟丁哪一個電阻大？",
+      "tts_text": "丙跟丁哪一個電阻大？",
+      "pause_after_ms": 5000,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 82.89
+    },
+    {
+      "id": "Q48_17",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "先相減，得到丁是一百毫安培。",
+      "tts_text": "先相減，得到丁是一百毫安培。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "變式電流與電阻反比。逐步揭示理由，與原題分色。",
+      "planned_start_s": 90.23
+    },
+    {
+      "id": "Q48_18",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "並聯兩端電壓相同，依歐姆定律，電流較小的那條電阻較大。",
+      "tts_text": "並聯兩端電壓相同，依歐姆定律，電流較小的那條電阻較大。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 93.67
+    },
+    {
+      "id": "Q48_19",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "丁的電流只有丙的一半，所以丁的電阻是丙的兩倍。",
+      "tts_text": "丁的電流只有丙的一半，所以丁的電阻是丙的兩倍。",
+      "pause_after_ms": 800,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 100.2
+    },
+    {
+      "id": "Q48_20",
+      "speaker": "曉臻",
+      "step": "9_遷移",
+      "emotion": "[恍然大悟]",
+      "subtitle": "我來整理一下，先用接點驗電流，再用並聯同電壓比較電阻。",
+      "tts_text": "我來整理一下，先用接點驗電流，再用並聯同電壓比較電阻。",
+      "pause_after_ms": 900,
+      "highlight_phrase": "",
+      "notes": "原題與變式並列，亮出共同判準。",
+      "planned_start_s": 106.43
+    },
+    {
+      "id": "Q48_21",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想再練一次，到物理男孩看《串並聯電路與電流》，練到可以一眼認出哪一支表量總電流。",
+      "tts_text": "想再練一次，到物理男孩看，串並聯電路與電流，練到可以一眼認出哪一支表量總電流。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "片尾第1課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 113.61
+    },
+    {
+      "id": "Q48_22",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "接著看《電阻與歐姆定律》，再從相同電壓下的電流大小反推電阻。",
+      "tts_text": "接著看，電阻與歐姆定律，再從相同電壓下的電流大小反推電阻。",
+      "pause_after_ms": 6500,
+      "highlight_phrase": "",
+      "notes": "片尾第2課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 123.33
+    }
+  ]
+}

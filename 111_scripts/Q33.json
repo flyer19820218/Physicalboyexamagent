@@ -1,0 +1,268 @@
+{
+  "year": 111,
+  "batch": 4,
+  "question": 33,
+  "group_image": null,
+  "question_image": "111/111會考自然_第33題.png",
+  "source_slices": [
+    {
+      "path": "111/111會考自然_第33題.png",
+      "y_start": 0,
+      "y_end": null
+    }
+  ],
+  "topic": "兩個力會抵消嗎",
+  "answer": "A",
+  "recommended_lesson": {
+    "file": "newton_5.html",
+    "title": "力矩與靜力平衡",
+    "tag": "分別畫出順時針與逆時針的力矩",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/newton_5.html"
+  },
+  "recommended_lessons": [
+    {
+      "file": "newton_5.html",
+      "title": "力矩與靜力平衡",
+      "tag": "分別畫出順時針與逆時針的力矩",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/newton_5.html"
+    },
+    {
+      "file": "mechanics_2.html",
+      "title": "力的合成、分解與平衡",
+      "tag": "再檢查合力為零還缺哪個平衡條件",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/mechanics_2.html"
+    }
+  ],
+  "diagram": "鎖轉軸單獨演示左右力→兩段力臂合成→翻轉左力箭頭",
+  "estimated_seconds": 130,
+  "lines": [
+    {
+      "id": "Q33_01",
+      "speaker": "曉臻",
+      "step": "1_暖場",
+      "emotion": "[好奇追問]",
+      "subtitle": "左邊往上推，右邊往下壓，力一樣大，這根桿子就不會轉嗎？",
+      "tts_text": "左邊往上推，右邊往下壓，力一樣大，這根桿子就不會膞嗎？",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "全題先入鏡，右側曉臻亮起，不透答案。",
+      "planned_start_s": 0
+    },
+    {
+      "id": "Q33_02",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "看第三十三題。",
+      "tts_text": "看第三十三題。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "合力矩",
+      "notes": "原圖完整入鏡。定位「合力矩」，保留單位及圖例。",
+      "planned_start_s": 6.76
+    },
+    {
+      "id": "Q33_03",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "先用手按住第一根桿子中間的轉軸。",
+      "tts_text": "先用手按住第一根桿子中間的膞軸。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 8.6
+    },
+    {
+      "id": "Q33_04",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "想像只有左邊的力，把左端往上抬，你的右端會往下走，整根桿子順時針轉。",
+      "tts_text": "想像只有左邊的力，把左端往上抬，你的右端會往下走，整根桿子順時針膞。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 12.66
+    },
+    {
+      "id": "Q33_05",
+      "speaker": "彥君",
+      "step": "3_觀察",
+      "emotion": "[引導思考]",
+      "subtitle": "拿一枝筆當槓桿，手指按住中心，另一手把左邊輕輕抬起來看看。",
+      "tts_text": "拿一枝筆當槓桿，手指按住中心，另一手把左邊輕輕抬起來看看。",
+      "pause_after_ms": 3100,
+      "highlight_phrase": "",
+      "notes": "留給學生先猜，暫停標記動畫。",
+      "planned_start_s": 21.15
+    },
+    {
+      "id": "Q33_06",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "現在只看右邊，右端往下壓，左端就往上，同樣是順時針。",
+      "tts_text": "現在只看右邊，右端往下壓，左端就往上，同樣是順時針。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "鎖轉軸單獨演示左右力。逐步作圖，保留對應原題小窗。",
+      "planned_start_s": 31.03
+    },
+    {
+      "id": "Q33_07",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "兩個力大小相等方向相反，合力雖然是零，轉動效果卻要相加。",
+      "tts_text": "兩個力大小相等方向相反，合力雖然是零，膞動效果卻要相加。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 37.18
+    },
+    {
+      "id": "Q33_08",
+      "speaker": "曉臻",
+      "step": "5_追問",
+      "emotion": "[疑惑追問]",
+      "subtitle": "一邊的力臂二十公分，兩邊加起來，跟第二張圖的四十公分有關嗎？",
+      "tts_text": "一邊的力臂二十公分，兩邊加起來，跟第二張圖的四十公分有關嗎？",
+      "pause_after_ms": 850,
+      "highlight_phrase": "",
+      "notes": "停在容易誤判處，先不公布答案。",
+      "planned_start_s": 44.32
+    },
+    {
+      "id": "Q33_09",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "每個力矩都是力乘以垂直力臂，第一張是兩份二十乘以同一個力。",
+      "tts_text": "每個力矩都是力乘以垂直力臂，第一張是兩份二十乘以同一個力。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "兩段力臂合成。對齊原題證據。",
+      "planned_start_s": 52.19
+    },
+    {
+      "id": "Q33_10",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "第二張只有一個力，力臂四十公分。",
+      "tts_text": "第二張只有一個力，力臂四十公分。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 59.34
+    },
+    {
+      "id": "Q33_11",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "兩邊合力矩大小完全相同。",
+      "tts_text": "兩邊合力矩大小完全相同。",
+      "pause_after_ms": 500,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 63.28
+    },
+    {
+      "id": "Q33_12",
+      "speaker": "彥君",
+      "step": "6_揭曉",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "對照選項，我們選 A。",
+      "tts_text": "對照選項，我們選 A。",
+      "pause_after_ms": 1250,
+      "highlight_phrase": "",
+      "notes": "此刻才框選 A，不可遮到相鄰文字。",
+      "planned_start_s": 66.61
+    },
+    {
+      "id": "Q33_13",
+      "speaker": "曉臻",
+      "step": "7_變式",
+      "emotion": "[邀請挑戰]",
+      "subtitle": "如果第一張圖改成兩端都往下壓，一樣用相同大小的力，對中央轉軸的合力矩又是多少？",
+      "tts_text": "如果第一張圖改成兩端都往下壓，一樣用相同大小的力，對中央膞軸的合力矩又是多少？",
+      "pause_after_ms": 5000,
+      "highlight_phrase": "",
+      "notes": "切到自編練習，僅顯示已知條件與問題。最後一字後留五秒。",
+      "planned_start_s": 70.08
+    },
+    {
+      "id": "Q33_14",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "左端往下造成逆時針，右端往下造成順時針。",
+      "tts_text": "左端往下造成逆時針，右端往下造成順時針。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "翻轉左力箭頭。逐步揭示理由，與原題分色。",
+      "planned_start_s": 84.33
+    },
+    {
+      "id": "Q33_15",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "力臂相同，大小相等，方向相反，合力矩變成零。",
+      "tts_text": "力臂相同，大小相等，方向相反，合力矩變成零。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 89.25
+    },
+    {
+      "id": "Q33_16",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "注意，這時兩個向下的施力本身可沒有互相抵消。",
+      "tts_text": "注意，這時兩個向下的施力本身可沒有互相抵消。",
+      "pause_after_ms": 800,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 94.42
+    },
+    {
+      "id": "Q33_17",
+      "speaker": "曉臻",
+      "step": "9_遷移",
+      "emotion": "[恍然大悟]",
+      "subtitle": "我來整理一下，力看上下左右，力矩看順時針和逆時針。",
+      "tts_text": "我來整理一下，力看上下左右，力矩看順時針和逆時針。",
+      "pause_after_ms": 900,
+      "highlight_phrase": "",
+      "notes": "原題與變式並列，亮出共同判準。",
+      "planned_start_s": 100.39
+    },
+    {
+      "id": "Q33_18",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想再練一次，到物理男孩看《力矩與靜力平衡》，分別畫出順時針與逆時針的力矩。",
+      "tts_text": "想再練一次，到物理男孩看，力矩與靜力平衡，分別畫出順時針與逆時針的力矩。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "片尾第1課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 107.09
+    },
+    {
+      "id": "Q33_19",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "接著看《力的合成、分解與平衡》，再檢查合力為零還缺哪個平衡條件。",
+      "tts_text": "接著看，力的合成、分解與平衡，再檢查合力為零還缺哪個平衡條件。",
+      "pause_after_ms": 6500,
+      "highlight_phrase": "",
+      "notes": "片尾第2課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 116.07
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "year": 111,
+  "batch": 2,
+  "question": 11,
+  "group_image": null,
+  "question_image": "111/111會考自然_第11題.png",
+  "source_slices": [
+    {
+      "path": "111/111會考自然_第11題.png",
+      "y_start": 0,
+      "y_end": null
+    }
+  ],
+  "topic": "血型能不能生出Ｏ型",
+  "answer": "C",
+  "recommended_lesson": {
+    "file": "biology_human_inheritance.html",
+    "title": "人類遺傳：各帶一份，怎麼組合？",
+    "tag": "把父母的血型還原成可能的基因型",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_human_inheritance.html"
+  },
+  "recommended_lessons": [
+    {
+      "file": "biology_human_inheritance.html",
+      "title": "人類遺傳：各帶一份，怎麼組合？",
+      "tag": "把父母的血型還原成可能的基因型",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_human_inheritance.html"
+    },
+    {
+      "file": "biology_mendel_inheritance.html",
+      "title": "遺傳：消失的表徵去哪了？",
+      "tag": "親手排一次四格遺傳棋盤",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_mendel_inheritance.html"
+    }
+  ],
+  "diagram": "表二與表三對齊→丙組分卡→變式四格棋盤",
+  "estimated_seconds": 138,
+  "lines": [
+    {
+      "id": "Q11_01",
+      "speaker": "曉臻",
+      "step": "1_暖場",
+      "emotion": "[好奇追問]",
+      "subtitle": "兩個人都不是Ｏ型，孩子卻是Ｏ型，這有可能嗎？",
+      "tts_text": "兩個人都不是O型，孩子卻是O型，這有可能嗎？",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "全題先入鏡，右側曉臻亮起，不透答案。",
+      "planned_start_s": 0
+    },
+    {
+      "id": "Q11_02",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "看第十一題。",
+      "tts_text": "看第十一題。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "不可能",
+      "notes": "原圖完整入鏡。定位「不可能」，保留單位及圖例。",
+      "planned_start_s": 5.65
+    },
+    {
+      "id": "Q11_03",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "翻到表二最後一列，Ｏ型的兩個遺傳因子都是小寫的英文字母 i。",
+      "tts_text": "翻到表二最後一列，O型的兩個遺傳因子都是小寫的英文字母 i。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 7.25
+    },
+    {
+      "id": "Q11_04",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "一個來自爸爸，一個來自媽媽。",
+      "tts_text": "一個來自爸爸，一個來自媽媽。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 14.39
+    },
+    {
+      "id": "Q11_05",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "題目問不可能，得找出一定給不出來的那個人。",
+      "tts_text": "題目問不可能，得找出一定給不出來的那個人。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 17.84
+    },
+    {
+      "id": "Q11_06",
+      "speaker": "彥君",
+      "step": "3_觀察",
+      "emotion": "[引導思考]",
+      "subtitle": "如果孩子一定要從兩個人手上各拿一張，哪一位連一張都拿不出來？",
+      "tts_text": "如果孩子一定要從兩個人手上各拿一張，哪一位連一張都拿不出來？",
+      "pause_after_ms": 3100,
+      "highlight_phrase": "",
+      "notes": "留給學生先猜，暫停標記動畫。",
+      "planned_start_s": 23.37
+    },
+    {
+      "id": "Q11_07",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "拿兩張卡代表每位家長。",
+      "tts_text": "拿兩張鉲代表每位家長。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "表二與表三對齊。逐步作圖，保留對應原題小窗。",
+      "planned_start_s": 33.62
+    },
+    {
+      "id": "Q11_08",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "Ａ型可以藏一張小 i，Ｂ型也可以。",
+      "tts_text": "A型可以藏一張小寫的 i，B型也可以。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 36.45
+    },
+    {
+      "id": "Q11_09",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "於是甲組兩位Ａ型，乙組Ａ型跟Ｂ型，只要雙方都帶著小 i，就有機會。",
+      "tts_text": "於是甲組兩位A型，乙組A型跟B型，只要雙方都帶著小寫的 i，就有機會。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 40.88
+    },
+    {
+      "id": "Q11_10",
+      "speaker": "曉臻",
+      "step": "5_追問",
+      "emotion": "[疑惑追問]",
+      "subtitle": "那丙組有一個Ｏ型，手裡明明有兩張小 i，不能都給孩子嗎？",
+      "tts_text": "那丙組有一個O型，手裡明明有兩張小寫的 i，不能都給孩子嗎？",
+      "pause_after_ms": 850,
+      "highlight_phrase": "",
+      "notes": "停在容易誤判處，先不公布答案。",
+      "planned_start_s": 49.37
+    },
+    {
+      "id": "Q11_11",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "形成生殖細胞時一對只能給一張。",
+      "tts_text": "形成生殖細胞時一對只能給一張。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "丙組分卡。對齊原題證據。",
+      "planned_start_s": 57
+    },
+    {
+      "id": "Q11_12",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "另一位是ＡＢ型，只能給Ａ或Ｂ，所以孩子只會是Ａ型或Ｂ型。",
+      "tts_text": "另一位是AB型，只能給A或B，所以孩子只會是A型或B型。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 60.81
+    },
+    {
+      "id": "Q11_13",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "丁組雙方都是Ｏ型，反而一定生出Ｏ型。",
+      "tts_text": "丁組雙方都是O型，反而一定生出O型。",
+      "pause_after_ms": 500,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 67.59
+    },
+    {
+      "id": "Q11_14",
+      "speaker": "彥君",
+      "step": "6_揭曉",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "回到原題，答案是 C。",
+      "tts_text": "回到原題，答案是 C。",
+      "pause_after_ms": 1250,
+      "highlight_phrase": "",
+      "notes": "此刻才框選 C，不可遮到相鄰文字。",
+      "planned_start_s": 72.28
+    },
+    {
+      "id": "Q11_15",
+      "speaker": "曉臻",
+      "step": "7_變式",
+      "emotion": "[邀請挑戰]",
+      "subtitle": "如果一位Ａ型和一位Ｂ型家長已經生過一個Ｏ型孩子，下一胎再生出Ｏ型的機率是多少？",
+      "tts_text": "如果一位A型和一位B型家長已經生過一個O型孩子，下一胎再生出O型的機率是多少？",
+      "pause_after_ms": 5000,
+      "highlight_phrase": "",
+      "notes": "切到自編練習，僅顯示已知條件與問題。最後一字後留五秒。",
+      "planned_start_s": 75.74
+    },
+    {
+      "id": "Q11_16",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "前一胎讓我們確定雙方都帶小 i。",
+      "tts_text": "前一胎讓我們確定雙方都帶小寫的 i。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "變式四格棋盤。逐步揭示理由，與原題分色。",
+      "planned_start_s": 90.12
+    },
+    {
+      "id": "Q11_17",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "各自傳出小 i 的機率都是二分之一，兩個條件同時發生就是四分之一。",
+      "tts_text": "各自傳出小寫的 i 的機率都是二分之一，兩個條件同時發生就是四分之一。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 94.43
+    },
+    {
+      "id": "Q11_18",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "上一胎的結果不會用掉一個名額。",
+      "tts_text": "上一胎的結果不會用掉一個名額。",
+      "pause_after_ms": 800,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 102.56
+    },
+    {
+      "id": "Q11_19",
+      "speaker": "曉臻",
+      "step": "9_遷移",
+      "emotion": "[恍然大悟]",
+      "subtitle": "下次我會這樣想，從子女需要的兩張卡，反查雙親各自能給什麼。",
+      "tts_text": "下次我會這樣想，從子女需要的兩張鉲，反查雙親各自能給什麼。",
+      "pause_after_ms": 900,
+      "highlight_phrase": "",
+      "notes": "原題與變式並列，亮出共同判準。",
+      "planned_start_s": 106.94
+    },
+    {
+      "id": "Q11_20",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想再練一次，到物理男孩看《人類遺傳：各帶一份，怎麼組合》，把父母的血型還原成可能的基因型。",
+      "tts_text": "想再練一次，到物理男孩看，人類遺傳：各帶一份，怎麼組合，把父母的血型還原成可能的基因型。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "片尾第1課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 114.62
+    },
+    {
+      "id": "Q11_21",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "接著看《遺傳：消失的表徵去哪了》，親手排一次四格遺傳棋盤。",
+      "tts_text": "接著看，遺傳：消失的表徵去哪了，親手排一次四格遺傳棋盤。",
+      "pause_after_ms": 6500,
+      "highlight_phrase": "",
+      "notes": "片尾第2課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 125.32
+    }
+  ]
+}

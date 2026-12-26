@@ -1,0 +1,280 @@
+{
+  "year": 111,
+  "batch": 5,
+  "question": 46,
+  "group_image": "111/111會考自然_題組_45-46題.png",
+  "question_image": "111/111會考自然_第46題.png",
+  "source_slices": [
+    {
+      "path": "111/111會考自然_第46題.png",
+      "y_start": 0,
+      "y_end": null
+    }
+  ],
+  "topic": "水和糖各走哪條路",
+  "answer": "D",
+  "recommended_lesson": {
+    "file": "biology_plant_structure.html",
+    "title": "植物的運輸構造",
+    "tag": "在切面找出木質部和韌皮部",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_plant_structure.html"
+  },
+  "recommended_lessons": [
+    {
+      "file": "biology_plant_structure.html",
+      "title": "植物的運輸構造",
+      "tag": "在切面找出木質部和韌皮部",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_plant_structure.html"
+    },
+    {
+      "file": "biology_plant_transport.html",
+      "title": "植物體內物質的運輸",
+      "tag": "追蹤水分和糖從來源到目的地的路線",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_plant_transport.html"
+    }
+  ],
+  "diagram": "原圖丙丁沿形成層放大→水與糖分管箭頭→環剝只截韌皮部",
+  "estimated_seconds": 133,
+  "lines": [
+    {
+      "id": "Q46_01",
+      "speaker": "曉臻",
+      "step": "1_暖場",
+      "emotion": "[好奇追問]",
+      "subtitle": "葉子做好的糖，如果要送往上面的嫩芽，運糖的管子能往上送嗎？",
+      "tts_text": "葉子做好的糖，如果要送往上面的嫩芽，運糖的管子能往上送嗎？",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "全題先入鏡，右側曉臻亮起，不透答案。",
+      "planned_start_s": 0
+    },
+    {
+      "id": "Q46_02",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "看第四十六題。",
+      "tts_text": "看第四十六題。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "運輸",
+      "notes": "先帶題組，再回本題。定位「運輸」，保留單位及圖例。",
+      "planned_start_s": 7.38
+    },
+    {
+      "id": "Q46_03",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "先看莖的切面，分清楚靠近中心和靠近外皮。",
+      "tts_text": "先看莖的切面，分清楚靠近中心和靠近外皮。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 9.22
+    },
+    {
+      "id": "Q46_04",
+      "speaker": "彥君",
+      "step": "2_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "找到白色形成層，丙在靠中心的內側，丁在靠外皮的外側。",
+      "tts_text": "找到白色形成層，丙在靠中心的內側，丁在靠外皮的外側。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 14.15
+    },
+    {
+      "id": "Q46_05",
+      "speaker": "彥君",
+      "step": "3_觀察",
+      "emotion": "[引導思考]",
+      "subtitle": "在同一片成熟葉的上下各放一個需要糖的地方，兩條路要怎麼畫？",
+      "tts_text": "在同一片成熟葉的上下各放一個需要糖的弟方，兩條路要怎麼畫？",
+      "pause_after_ms": 3100,
+      "highlight_phrase": "",
+      "notes": "留給學生先猜，暫停標記動畫。",
+      "planned_start_s": 20.78
+    },
+    {
+      "id": "Q46_06",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "丙是木質部，根吸收的水和礦物質，主要沿著木質部往上送。",
+      "tts_text": "丙是木質部，根吸收的水和礦物質，主要沿著木質部往上送。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "原圖丙丁沿形成層放大。逐步作圖，保留對應原題小窗。",
+      "planned_start_s": 30.79
+    },
+    {
+      "id": "Q46_07",
+      "speaker": "彥君",
+      "step": "4_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "把水的箭頭畫好，回到右邊的表格，先刪掉把水放錯地方的答案。",
+      "tts_text": "把水的箭頭畫好，回到右邊的表格，先刪掉把水放錯弟方的答案。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 37.32
+    },
+    {
+      "id": "Q46_08",
+      "speaker": "曉臻",
+      "step": "5_追問",
+      "emotion": "[疑惑追問]",
+      "subtitle": "丁是韌皮部，我一直記得葉子在上面，所以糖就是一直往下走啊！",
+      "tts_text": "丁是韌皮部，我一直記得葉子在上面，所以糖就是一直往下走啊！",
+      "pause_after_ms": 850,
+      "highlight_phrase": "",
+      "notes": "停在容易誤判處，先不公布答案。",
+      "planned_start_s": 44.7
+    },
+    {
+      "id": "Q46_09",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "成熟葉是製造糖的來源。",
+      "tts_text": "成熟葉是製造糖的來源。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "水與糖分管箭頭。對齊原題證據。",
+      "planned_start_s": 52.33
+    },
+    {
+      "id": "Q46_10",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "下面的根需要糖，上面的嫩芽也需要糖。",
+      "tts_text": "下面的根需要糖，上面的嫩芽也需要糖。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 55.16
+    },
+    {
+      "id": "Q46_11",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "不同的篩管可以朝不同目的地輸送。",
+      "tts_text": "不同的篩管可以朝不同目的弟輸送。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 59.59
+    },
+    {
+      "id": "Q46_12",
+      "speaker": "彥君",
+      "step": "6_辨析",
+      "emotion": "[轉折破題]",
+      "subtitle": "丙運水向上，丁運糖可以向上也可以向下，符合第四位同學。",
+      "tts_text": "丙運水向上，丁運糖可以向上也可以向下，符合第四位同學。",
+      "pause_after_ms": 500,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 63.65
+    },
+    {
+      "id": "Q46_13",
+      "speaker": "彥君",
+      "step": "6_揭曉",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "所以，這題選 D。",
+      "tts_text": "所以，這題選 D。",
+      "pause_after_ms": 1250,
+      "highlight_phrase": "",
+      "notes": "此刻才框選 D，不可遮到相鄰文字。",
+      "planned_start_s": 70.44
+    },
+    {
+      "id": "Q46_14",
+      "speaker": "曉臻",
+      "step": "7_變式",
+      "emotion": "[邀請挑戰]",
+      "subtitle": "如果把莖外圍一圈韌皮部移掉，保留木質部，短時間內葉子還能收到水嗎？",
+      "tts_text": "如果把莖外圍一圈韌皮部移掉，保留木質部，短時間內葉子還能收到水嗎？",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "切到自編練習，僅顯示已知條件與問題。最後一字後留五秒。",
+      "planned_start_s": 73.41
+    },
+    {
+      "id": "Q46_15",
+      "speaker": "曉臻",
+      "step": "7_變式",
+      "emotion": "[邀請挑戰]",
+      "subtitle": "糖會先累積在哪裡？",
+      "tts_text": "糖會先累積在哪裡？",
+      "pause_after_ms": 5000,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 81.42
+    },
+    {
+      "id": "Q46_16",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "水還能沿內側木質部上升。",
+      "tts_text": "水還能沿內側木質部上升。",
+      "pause_after_ms": 240,
+      "highlight_phrase": "",
+      "notes": "環剝只截韌皮部。逐步揭示理由，與原題分色。",
+      "planned_start_s": 88.51
+    },
+    {
+      "id": "Q46_17",
+      "speaker": "彥君",
+      "step": "8_驗證",
+      "emotion": "[逐步講解]",
+      "subtitle": "假設製造糖的葉片都在切口上方，往根部送糖的路被截斷，糖就容易累積在切口上方，久了可能看到那裡膨大。",
+      "tts_text": "假設製造糖的葉片都在切口上方，往根部送糖的路被截斷，糖就容易累積在切口上方，久了可能看到那裡膨大。",
+      "pause_after_ms": 800,
+      "highlight_phrase": "",
+      "notes": "沿用上鏡，依本句增亮對應局部。",
+      "planned_start_s": 91.59
+    },
+    {
+      "id": "Q46_18",
+      "speaker": "曉臻",
+      "step": "9_遷移",
+      "emotion": "[恍然大悟]",
+      "subtitle": "我懂了，先用內外認管道，再用來源和需求決定運輸方向。",
+      "tts_text": "我懂了，先用內外認管道，再用來源和需求決定運輸方向。",
+      "pause_after_ms": 900,
+      "highlight_phrase": "",
+      "notes": "原題與變式並列，亮出共同判準。",
+      "planned_start_s": 103.98
+    },
+    {
+      "id": "Q46_19",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想再練一次，到物理男孩看《植物的運輸構造》，在切面找出木質部和韌皮部。",
+      "tts_text": "想再練一次，到物理男孩看，植物的運輸構造，在切面找出木質部和韌皮部。",
+      "pause_after_ms": 600,
+      "highlight_phrase": "",
+      "notes": "片尾第1課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 110.92
+    },
+    {
+      "id": "Q46_20",
+      "speaker": "彥君",
+      "step": "10_加強",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "接著看《植物體內物質的運輸》，追蹤水分和糖從來源到目的地的路線。",
+      "tts_text": "接著看，植物體內物質的運輸，追蹤水分和糖從來源到目的弟的路線。",
+      "pause_after_ms": 6500,
+      "highlight_phrase": "",
+      "notes": "片尾第2課，亮課名、任務、完整網址與對應 QR。",
+      "planned_start_s": 119.4
+    }
+  ]
+}
