@@ -6,6 +6,12 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 **交件位置限定老師指定的學校 Google Drive（st.tc.edu.tw）。請先確認目前帳號是老師指定的學校帳號。不得使用個人 Gmail 的舊連結。若無法確認，請暫停上傳並向老師確認。**
 
+## 片尾與圖解規格（剪輯用，免配音）
+
+每題講解結束後保留 6 秒，顯示下列對應單元名稱、完整直達網址和同網址的 QR Code。改版時同步更新影片與本檔，核對落地單元。圖框須包含座標軸、刻度、單位、圖名，不得壓字。
+
+115 年以 Q03、Q11 試做延伸圖解。114 年每題依 [114 年會考自然科圖解製作規格](CAP114_TEACHING.md) 製作。
+
 ## 聲音與節奏
 
 - **Helio（彥君老師）** 負責帶讀、推理和解答。使用 Muse 的 Helio 原聲。像在學生身旁一起看圖，遇到問題先留一點思考時間，關鍵數據和選項放慢。
@@ -34,6 +40,8 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q01　上皿天平歸零
 
+**課後複習（免配音）**　[質量與體積的測量](https://physical-boys-web.flyer19820218.workers.dev/density_2.html)
+
 [交件到 Q01](https://drive.google.com/drive/folders/1sIGwNU_tXp1ZODwYsJ_soyt3unsU-HYz)　·　17 檔　·　答案 A（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
@@ -58,6 +66,8 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q02　物質的分類
 
+**課後複習（免配音）**　[純物質與元素](https://physical-boys-web.flyer19820218.workers.dev/atomics_1.html)
+
 [交件到 Q02](https://drive.google.com/drive/folders/10CPfpUU68mNqvpIQL5V8gJaKDL2v72Va)　·　15 檔　·　答案 C（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
@@ -79,6 +89,8 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 | Q02_15.wav | Helio | 想多看幾個例子，打開物理男孩的「純物質與元素」。 | 清楚收尾 |
 
 ## Q03　鈍氣的共同性質
+
+**課後複習（免配音）**　[原子模型與週期表](https://physical-boys-web.flyer19820218.workers.dev/atomics_2.html)
 
 [交件到 Q03](https://drive.google.com/drive/folders/1VIHaRUe_E3BchyKxP8-zLjilGAbUDcS6)　·　15 檔　·　答案 B（核對用）
 
@@ -102,6 +114,8 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q04　海岸線的變遷
 
+**課後複習（免配音）**　[地貌的改變與外營力](https://physical-boys-web.flyer19820218.workers.dev/earth_landforms_2.html)
+
 [交件到 Q04](https://drive.google.com/drive/folders/1NGInx3X93cSjpuA1SJYTLF5Mb0ErfDYN)　·　15 檔　·　答案 B（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
@@ -123,6 +137,8 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 | Q04_15.wav | Helio | 想複習，請看物理男孩的「地貌的改變與外營力」。 | 變讀ㄅㄧㄢˋ |
 
 ## Q05　平面鏡的反射
+
+**課後複習（免配音）**　[光的直進與反射](https://physical-boys-web.flyer19820218.workers.dev/optics_basic_1.html)
 
 [交件到 Q05](https://drive.google.com/drive/folders/1fgltoKRUz8q0M56Vs6CGUd4UebULI4oo)　·　17 檔　·　答案 C（核對用）
 
@@ -148,6 +164,8 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q06　顯微鏡下的大小
 
+**課後複習（免配音）**　[細胞與玻片製作](https://physical-boys-web.flyer19820218.workers.dev/biology_cells.html)
+
 [交件到 Q06](https://drive.google.com/drive/folders/1OWyVBYTmCOo3b2yy8Bx4bhJtXJGmfxV1)　·　15 檔　·　答案 D（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
@@ -170,6 +188,8 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q07　電路中的電流
 
+**課後複習（免配音）**　[串並聯電路與電流](https://physical-boys-web.flyer19820218.workers.dev/electronics_3.html)
+
 [交件到 Q07](https://drive.google.com/drive/folders/1VcaoEiE8pAzdGQsjvu7M7DMjJrtfFG8R)　·　14 檔　·　答案 B（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
@@ -190,6 +210,8 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 | Q07_14.wav | Helio | 想再練習，請看物理男孩的「串並聯電路與電流」。 | 清楚收尾 |
 
 ## Q08　地震預警
+
+**課後複習（免配音）**　[臺灣的板塊與地震](https://physical-boys-web.flyer19820218.workers.dev/earth_taiwan_quake_4.html)
 
 [交件到 Q08](https://drive.google.com/drive/folders/1weXyar3XywUJlZQaS_YWtQ_qQ3GqCSnB)　·　15 檔　·　答案 C（核對用）
 
@@ -213,6 +235,8 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q09　返潮與凝結
 
+**課後複習（免配音）**　[水氣與雲雨](https://physical-boys-web.flyer19820218.workers.dev/weather_cloud_rain_2.html)
+
 [交件到 Q09](https://drive.google.com/drive/folders/1p-MjgU2p3-6G-QxPebG7SWxisS_uSw2k)　·　14 檔　·　答案 C（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
@@ -233,6 +257,8 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 | Q09_14.wav | Helio | 想知道露點的意義，請看物理男孩的「水氣與雲雨」。 | 清楚收尾 |
 
 ## Q10　聽見槍聲與起跑
+
+**課後複習（免配音）**　[腦與反射：訊息怎麼走？](https://physical-boys-web.flyer19820218.workers.dev/biology_brain_reflex.html)
 
 [交件到 Q10](https://drive.google.com/drive/folders/1ru8Khg_FXnY4QeLG2xELcewhgZLaxYnH)　·　14 檔　·　答案 A（核對用）
 
@@ -255,6 +281,8 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q11　呼吸運動與胸腔變化
 
+**課後複習（免配音）**　[呼吸與氣體：空氣如何到達細胞？](https://physical-boys-web.flyer19820218.workers.dev/biology_respiration.html)
+
 [交件到 Q11](https://drive.google.com/drive/folders/1WNv9TtlBrcOgyEPQOrPfAEE-7dwYVc4h)　·　11 檔　·　答案 C（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
@@ -272,6 +300,8 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 | Q11_11.wav | Helio | 複習呼吸運動時，先用手摸摸看，吸氣時胸廓怎麼動。 | 清楚收尾 |
 
 ## Q12　皂化實驗與反應速率判讀
+
+**課後複習（免配音）**　[反應速率與碰撞學說](https://physical-boys-web.flyer19820218.workers.dev/chem_reaction_balance_1.html)
 
 [交件到 Q12](https://drive.google.com/drive/folders/1mjL3ABqYnpqJLwxGm4yvU8ncyTMNNASA)　·　11 檔　·　答案 D（核對用）
 
@@ -291,6 +321,8 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q13　玉米育種與有性生殖
 
+**課後複習（免配音）**　[開花植物生殖：從花到果實與種子](https://physical-boys-web.flyer19820218.workers.dev/biology_reproduction_flowers.html)
+
 [交件到 Q13](https://drive.google.com/drive/folders/1EtnZgZBJ9GBIMtNTc1qZulOuCaGpNwV8)　·　11 檔　·　答案 B（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
@@ -309,6 +341,8 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q14　月相盈虧變化規律
 
+**課後複習（免配音）**　[月相、日月食與潮汐](https://physical-boys-web.flyer19820218.workers.dev/astronomy_moon_phases_4.html)
+
 [交件到 Q14](https://drive.google.com/drive/folders/18ccl02SjcpVL9v18QdCYITEVHK-Wq2qa)　·　10 檔　·　答案 C（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
@@ -325,6 +359,8 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 | Q14_10.wav | Helio | 複習月相時，把第七天和第八天並排，最容易看出哪一組接得起來。 | 清楚收尾 |
 
 ## Q15　潮汐週期與退潮時間推算
+
+**課後複習（免配音）**　[月相、日月食與潮汐](https://physical-boys-web.flyer19820218.workers.dev/astronomy_moon_phases_4.html)
 
 [交件到 Q15](https://drive.google.com/drive/folders/1E6cm2AcLEXaajOMkLjEtGubrQiw_T-Lz)　·　10 檔　·　答案 B（核對用）
 
@@ -343,6 +379,8 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q16　聲音三要素與分貝單位
 
+**課後複習（免配音）**　[聲音三要素與共振](https://physical-boys-web.flyer19820218.workers.dev/waves_4.html)
+
 [交件到 Q16](https://drive.google.com/drive/folders/1ff6oRDg7uZVLZmeKKOlUrnLHB-ypehnP)　·　9 檔　·　答案 A（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
@@ -358,6 +396,8 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 | Q16_09.wav | Helio | 複習聲音三要素，先分清楚大聲和高音。 | 清楚收尾 |
 
 ## Q17　恆星、行星與衛星的區分
+
+**課後複習（免配音）**　[宇宙尺度與太陽系](https://physical-boys-web.flyer19820218.workers.dev/astronomy_universe_1.html)
 
 [交件到 Q17](https://drive.google.com/drive/folders/1o0a9ck974UCsnyi4n6FSewrvr2-u0dc0)　·　9 檔　·　答案 A（核對用）
 
@@ -375,6 +415,8 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q18　排水法測體積的適用條件
 
+**課後複習（免配音）**　[質量與體積的測量](https://physical-boys-web.flyer19820218.workers.dev/density_2.html)
+
 [交件到 Q18](https://drive.google.com/drive/folders/1IKgyCIfEgfmWiom0r23k8-6MPflERD8K)　·　9 檔　·　答案 A（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
@@ -390,6 +432,8 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 | Q18_09.wav | Helio | 所以選 A，銅片。複習排水法，記得先檢查物品和水的性質。 | 清楚收尾 |
 
 ## Q19　化學計量與分子量換算
+
+**課後複習（免配音）**　[化學計量與反應計算](https://physical-boys-web.flyer19820218.workers.dev/chem_reaction_4.html)
 
 [交件到 Q19](https://drive.google.com/drive/folders/1TVtrFvOyWCuOGAZzFSFcIYQATwotGTVx)　·　10 檔　·　答案 D（核對用）
 
@@ -408,6 +452,8 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q20　排泄作用與人體腎臟功能
 
+**課後複習（免配音）**　[排泄與水分：留下需要的，排出多餘的](https://physical-boys-web.flyer19820218.workers.dev/biology_excretion_water.html)
+
 [交件到 Q20](https://drive.google.com/drive/folders/15sZx3DSZxGmCfQM3RpD8N_uRugWq1ZhX)　·　9 檔　·　答案 C（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
@@ -424,6 +470,8 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q21　捉放法族群估算
 
+**課後複習（免配音）**　[生命住在多薄的一層？](https://physical-boys-web.flyer19820218.workers.dev/biology_ecology_environment.html)
+
 [交件到 Q21](https://drive.google.com/drive/folders/1uL2v2-_gIvZJ5djxNPIgnf9jLuvLL8Rs)　·　9 檔　·　答案 D（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
@@ -439,6 +487,8 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 | Q21_09.wav | Helio | 要選可能數量，答案是 D。複習族群估算，記得看清楚題目問的是哪一群。 | 清楚收尾 |
 
 ## Q22　槓桿平衡與科學論點修正
+
+**課後複習（免配音）**　[力矩與靜力平衡](https://physical-boys-web.flyer19820218.workers.dev/newton_5.html)
 
 [交件到 Q22](https://drive.google.com/drive/folders/1hr4BVPEA3SymOiTP6NJwjaxQo7J5u8m_)　·　11 檔　·　答案 D（核對用）
 
@@ -458,6 +508,8 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q23　控制變因法實驗設計
 
+**課後複習（免配音）**　[生命與科學方法](https://physical-boys-web.flyer19820218.workers.dev/biology_intro.html)
+
 [交件到 Q23](https://drive.google.com/drive/folders/16zhoMU8etW2yP5K7OljUsAM6VYbUhZyt)　·　8 檔　·　答案 C（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
@@ -472,6 +524,8 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 | Q23_08.wav | Helio | 所以選 C，第二組和第三組。複習實驗設計，先圈出每一對改變了幾個條件。 | 變讀ㄅㄧㄢˋ |
 
 ## Q24　光合作用與呼吸作用物質關係
+
+**課後複習（免配音）**　[植物的營養方式](https://physical-boys-web.flyer19820218.workers.dev/biology_photosynthesis.html)
 
 [交件到 Q24](https://drive.google.com/drive/folders/1VF1fWxqdeh9qdNRRKRxQECEunJcDJdmP)　·　10 檔　·　答案 D（核對用）
 
@@ -490,6 +544,8 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q25　孟德爾遺傳與機率模擬
 
+**課後複習（免配音）**　[遺傳：消失的表徵去哪了？](https://physical-boys-web.flyer19820218.workers.dev/biology_mendel_inheritance.html)
+
 [交件到 Q25](https://drive.google.com/drive/folders/1W16evGfkgTKsgTkj7yCFGyqX6TnaPyS_)　·　9 檔　·　答案 B（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
@@ -505,6 +561,8 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 | Q25_09.wav | Helio | 最接近預期的是七十八和二十二，選 B。複習遺傳，分清楚基因組合和表現型。 | 清楚收尾 |
 
 ## Q26　張裂性板塊邊界與中洋脊
+
+**課後複習（免配音）**　[板塊交界與地表變動](https://physical-boys-web.flyer19820218.workers.dev/earth_plates_2.html)
 
 [交件到 Q26](https://drive.google.com/drive/folders/1Z7630ju4GMrGihtFcqnTdppA8y8RFDBR)　·　9 檔　·　答案 A（核對用）
 
@@ -522,6 +580,8 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q27　大氣分層｜對流層與平流層
 
+**課後複習（免配音）**　[地球的大氣](https://physical-boys-web.flyer19820218.workers.dev/weather_atmosphere_1.html)
+
 [交件到 Q27](https://drive.google.com/drive/folders/1nhMfojJJCVGIYFEYh6MevX64ZfWqd1UK)　·　8 檔　·　答案 A（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
@@ -536,6 +596,8 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 | Q27_08.wav | Helio | 能用氣溫趨勢判斷的是甲圖，選 A。複習大氣分層，試著把兩條曲線畫出來。 | 清楚收尾 |
 
 ## Q28　家用電路與延長線超載保護
+
+**課後複習（免配音）**　[短路與用電安全](https://physical-boys-web.flyer19820218.workers.dev/electrical_safety_3.html)
 
 [交件到 Q28](https://drive.google.com/drive/folders/1f8fDsl85CKTZz_m0QyO6JXmvJy5Pz_zH)　·　9 檔　·　答案 C（核對用）
 
@@ -553,6 +615,8 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q29　植物分類｜被子植物特徵
 
+**課後複習（免配音）**　[植物：水、種子與果實的線索](https://physical-boys-web.flyer19820218.workers.dev/biology_plants_diversity.html)
+
 [交件到 Q29](https://drive.google.com/drive/folders/1Rho_qow2yYzdnRlvegQBejGN4-1qxhlW)　·　9 檔　·　答案 C（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
@@ -568,6 +632,8 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 | Q29_09.wav | Helio | 答案是 C，植株具有果實。複習植物分類，先找能區分類群的生殖構造。 | 清楚收尾 |
 
 ## Q30　熱量公式與比熱大小比較
+
+**課後複習（免配音）**　[比熱與圖形斜率分析](https://physical-boys-web.flyer19820218.workers.dev/thermo_3.html)
 
 [交件到 Q30](https://drive.google.com/drive/folders/1hQDABGKXZXHpUZhFQhpqT_VYYmW5EkbB)　·　9 檔　·　答案 A（核對用）
 
@@ -585,6 +651,8 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q31　電鍍裝置正負極與離子移動
 
+**課後複習（免配音）**　[電解與電鍍](https://physical-boys-web.flyer19820218.workers.dev/electrolysis_5.html)
+
 [交件到 Q31](https://drive.google.com/drive/folders/1nJlCZ1_-8CskzXSbfQKagaGB_v74ont3)　·　8 檔　·　答案 B（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
@@ -599,6 +667,8 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 | Q31_08.wav | Helio | 正負極和箭頭都正確的是 B。複習電鍍，先找出要鍍上金屬的物品。 | 清楚收尾 |
 
 ## Q32　均勻柱體固體壓力公式
+
+**課後複習（免配音）**　[壓力與液體壓力](https://physical-boys-web.flyer19820218.workers.dev/mechanics_4.html)
 
 [交件到 Q32](https://drive.google.com/drive/folders/12Oqrmsfw9DU93xYB0Gihv5qnT8NItX4I)　·　9 檔　·　答案 B（核對用）
 
@@ -615,6 +685,8 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 | Q32_09.wav | Helio | 選 B。複習固體壓力，記得重量和受力面積要一起看。 | 積讀ㄐㄧ |
 
 ## Q33　浮力與碗內外水面高度
+
+**課後複習（免配音）**　[大氣壓力與浮力](https://physical-boys-web.flyer19820218.workers.dev/mechanics_5.html)
 
 [交件到 Q33](https://drive.google.com/drive/folders/11r44h7_kT15oYWkMkMvTk8Fi0XaeVcUr)　·　10 檔　·　答案 B（核對用）
 
@@ -633,6 +705,8 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q34　太平洋高壓與滯留鋒梅雨
 
+**課後複習（免配音）**　[氣團與鋒面](https://physical-boys-web.flyer19820218.workers.dev/weather_airmass_front_4.html)
+
 [交件到 Q34](https://drive.google.com/drive/folders/1M37NzsIdn7I33HettBv4TLnxLG-yRfju)　·　9 檔　·　答案 D（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
@@ -648,6 +722,8 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 | Q34_09.wav | Helio | 複習梅雨季的天氣圖，試著指出冷暖空氣交會的區域。 | 清楚收尾 |
 
 ## Q35　安培右手定則與磁針偏轉
+
+**課後複習（免配音）**　[電生磁與電磁鐵](https://physical-boys-web.flyer19820218.workers.dev/electromagnetism_2.html)
 
 [交件到 Q35](https://drive.google.com/drive/folders/1bV0-oNzCDeg9pujxE91g2sj7DxubAKiQ)　·　9 檔　·　答案 C（核對用）
 
@@ -665,6 +741,8 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q36　重量百分率濃度計算
 
+**課後複習（免配音）**　[三大濃度的計算](https://physical-boys-web.flyer19820218.workers.dev/concerntration_2.html)
+
 [交件到 Q36](https://drive.google.com/drive/folders/1eT3mRhA7SQ6aJ8ejeIj309byYYcQFaJF)　·　8 檔　·　答案 D（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
@@ -680,6 +758,8 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q37　消化酵素與受質產物曲線
 
+**課後複習（免配音）**　[酵素與生命的反應](https://physical-boys-web.flyer19820218.workers.dev/biology_enzymes.html)
+
 [交件到 Q37](https://drive.google.com/drive/folders/1v0PbXoDGRCBeKG6v079fZnbfIQV4lTa4)　·　8 檔　·　答案 B（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
@@ -694,6 +774,8 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 | Q37_08.wav | Helio | 可能從胰液取得，選 B。複習消化作用，先確認酵素作用在哪一種物質上。 | 酵讀ㄒㄧㄠˋ（臺灣） |
 
 ## Q38　緯度與晝夜長短變化曲線
+
+**課後複習（免配音）**　[地球自轉、公轉與四季](https://physical-boys-web.flyer19820218.workers.dev/astronomy_earth_motion_2.html)
 
 [交件到 Q38](https://drive.google.com/drive/folders/1LXaTZjMa1JumnXxU0gwRlhQP2ZEPPnvV)　·　9 檔　·　答案 C（核對用）
 
@@ -711,6 +793,8 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q39　人體血液循環與心臟腔室
 
+**課後複習（免配音）**　[人體內物質的運輸](https://physical-boys-web.flyer19820218.workers.dev/biology_human_transport.html)
+
 [交件到 Q39](https://drive.google.com/drive/folders/1cQK7ew7_mpkPqzDz2V9TluHgMHoIYnFN)　·　8 檔　·　答案 D（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
@@ -725,6 +809,8 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 | Q39_08.wav | Helio | 甲、乙都錯，選 D。複習血液循環，從肺和肝各畫一條回心路線試試看。 | 清楚收尾 |
 
 ## Q40　酸鹼中和與旁觀離子濃度
+
+**課後複習（免配音）**　[酸鹼中和、滴定與常見鹽類](https://physical-boys-web.flyer19820218.workers.dev/electrolyte_4.html)
 
 [交件到 Q40](https://drive.google.com/drive/folders/1mQ99yTdhi5P9qBtxEmbqPdZf32fEFxJt)　·　9 檔　·　答案 A（核對用）
 
@@ -742,6 +828,8 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q41　牛頓運動定律與鉛直受力
 
+**課後複習（免配音）**　[牛頓第二運動定律與 F=ma](https://physical-boys-web.flyer19820218.workers.dev/newton_2.html)
+
 [交件到 Q41](https://drive.google.com/drive/folders/1EnjeSCgr8d7pj5aphwMHOLs5n9bbU8nE)　·　9 檔　·　答案 B（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
@@ -757,6 +845,8 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 | Q41_09.wav | Helio | 複習牛頓運動定律，判斷合力方向時，記得看加速度。 | 清楚收尾 |
 
 ## Q42　酸雨題組｜測站平均差異
+
+**課後複習（免配音）**　[生命與科學方法](https://physical-boys-web.flyer19820218.workers.dev/biology_intro.html)
 
 [交件到 Q42](https://drive.google.com/drive/folders/1Gyhl7lZEcPeKUvxJzu8gzAjK8xBMXZfA)　·　9 檔　·　答案 D（核對用）
 
@@ -774,6 +864,8 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q43　酸雨題組｜迎背風面分組目的
 
+**課後複習（免配音）**　[氣團與鋒面](https://physical-boys-web.flyer19820218.workers.dev/weather_airmass_front_4.html)
+
 [交件到 Q43](https://drive.google.com/drive/folders/1lvkrDfSsflpQsiYCLsdCvXV2LCQcfmlu)　·　9 檔　·　答案 B（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
@@ -790,6 +882,8 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q44　蒸散作用題組｜圖表判讀
 
+**課後複習（免配音）**　[植物體內物質的運輸](https://physical-boys-web.flyer19820218.workers.dev/biology_plant_transport.html)
+
 [交件到 Q44](https://drive.google.com/drive/folders/14LQsjmK3pA3zpDu3A90ZpBN7lrrQm9Ff)　·　9 檔　·　答案 C（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
@@ -805,6 +899,8 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 | Q44_09.wav | Helio | 平均蒸散速率最大的是十二到十三時，選 C。讀圖時要分清記錄時刻和測量時段。 | 散讀ㄙㄢˋ |
 
 ## Q45　蒸散作用題組｜水分運輸方向
+
+**課後複習（免配音）**　[植物體內物質的運輸](https://physical-boys-web.flyer19820218.workers.dev/biology_plant_transport.html)
 
 [交件到 Q45](https://drive.google.com/drive/folders/1yLzUo96VBMEQuSSywm2ayY9YugmmOQd8)　·　10 檔　·　答案 D（核對用）
 
@@ -823,6 +919,8 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q46　水滴衝擊題組｜自由落體速度
 
+**課後複習（免配音）**　[自由落體](https://physical-boys-web.flyer19820218.workers.dev/kinematics_5.html)
+
 [交件到 Q46](https://drive.google.com/drive/folders/1sN8pTuJHL_Eiy54TAMUmDzFXX_G4avzq)　·　9 檔　·　答案 C（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
@@ -838,6 +936,8 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 | Q46_09.wav | Helio | 所以選 C，改變針頭高度。複習自由落體，先找起始速度和落下高度。 | 變讀ㄅㄧㄢˋ |
 
 ## Q47　水滴衝擊題組｜作用力與反作用力
+
+**課後複習（免配音）**　[牛頓第三運動定律與視重](https://physical-boys-web.flyer19820218.workers.dev/newton_3.html)
 
 [交件到 Q47](https://drive.google.com/drive/folders/1nxd9RbUa6LspSEuJuX_U5NCFbCUidDun)　·　9 檔　·　答案 A（核對用）
 
@@ -855,6 +955,8 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q48　鐵生鏽題組｜氧氣與二氧化碳製備
 
+**課後複習（免配音）**　[空氣與氣體製備](https://physical-boys-web.flyer19820218.workers.dev/concerntration_4.html)
+
 [交件到 Q48](https://drive.google.com/drive/folders/1-gz9qZ-MjXdkU4sb4Om64sXlUbA80Hzz)　·　9 檔　·　答案 D（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
@@ -871,6 +973,8 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 
 ## Q49　鐵生鏽題組｜空氣中氧氣消耗比例
 
+**課後複習（免配音）**　[空氣與氣體製備](https://physical-boys-web.flyer19820218.workers.dev/concerntration_4.html)
+
 [交件到 Q49](https://drive.google.com/drive/folders/1R793sftAffLnBnY6pHAsvqhdybR45nKQ)　·　9 檔　·　答案 D（核對用）
 
 | WAV 檔名 | 聲線 | 只錄這一欄 | 提示，勿讀 |
@@ -886,6 +990,8 @@ Muse，請完成第 01～50 題，共 **519 個獨立人聲 WAV**。只朗讀各
 | Q49_09.wav | Helio | 所以選 D。碰到比例題，先說出分母代表哪一個總量。 | 清楚收尾 |
 
 ## Q50　鐵生鏽題組｜對氧活性與氧化還原
+
+**課後複習（免配音）**　[狹義的氧化還原與活性](https://physical-boys-web.flyer19820218.workers.dev/redox_1.html)
 
 [交件到 Q50](https://drive.google.com/drive/folders/13kwgTzt4a7pExBwmk-pM6ikbBVTtBEkI)　·　9 檔　·　答案 A（核對用）
 
