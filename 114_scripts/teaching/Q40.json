@@ -1,0 +1,245 @@
+{
+  "year": 114,
+  "batch": 4,
+  "question": 40,
+  "group_image": null,
+  "question_image": "114/114會考自然_第40題.png",
+  "subject": "理化-物理",
+  "topic": "冰塊降溫使水再沸騰（凝結、氣壓降低與汽化平衡）",
+  "answer": "A",
+  "recommended_lesson": {
+    "file": "thermo_5.html",
+    "title": "加熱之後，物質到底變了什麼？",
+    "tag": "三態變化、凝結與汽化",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/thermo_5.html"
+  },
+  "recommended_lessons": [
+    {
+      "file": "thermo_5.html",
+      "title": "加熱之後，物質到底變了什麼？",
+      "tag": "三態變化、凝結與汽化",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/thermo_5.html"
+    },
+    {
+      "file": "mechanics_5.html",
+      "title": "大氣壓力與浮力",
+      "tag": "氣壓的作用，延伸思考沸點如何改變",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/mechanics_5.html"
+    },
+    {
+      "file": "chem_reaction_balance_3.html",
+      "title": "可逆反應與動態平衡",
+      "tag": "物理動態平衡（水 ⇌ 水蒸氣）",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/chem_reaction_balance_3.html"
+    }
+  ],
+  "lines": [
+    {
+      "id": "Q40_01",
+      "speaker": "曉臻",
+      "step": "1_陪讀",
+      "emotion": "[引導思考]",
+      "subtitle": "水都已經停止加熱了，上面再放冰塊，怎麼反而冒出一串串氣泡？",
+      "tts_text": "水都已經停止加熱了，上面再放冰塊，怎麼反而冒出一串串氣泡？",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "先看圖（二十四），框出冰袋和水中的氣泡，暫不標原因。",
+      "planned_start_s": 0
+    },
+    {
+      "id": "Q40_02",
+      "speaker": "彥君",
+      "step": "1_陪讀",
+      "emotion": "[逐步講解]",
+      "subtitle": "看第四十題。水先煮開，停止加熱，塞住瓶口，再把燒瓶倒過來。",
+      "tts_text": "看第四十題。水先煮開，停止加熱，塞住瓶口，再把燒瓶倒過來。",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "完整原題，依序畫線「沸騰後」「停止加熱」「塞住瓶口」。",
+      "planned_start_s": 6.97
+    },
+    {
+      "id": "Q40_03",
+      "speaker": "彥君",
+      "step": "2_教看題",
+      "emotion": "[引導思考]",
+      "subtitle": "用手指找找看，冰袋隔著玻璃，最先冷卻的是上方的氣體，還是下面的水？",
+      "tts_text": "用手指找找看，冰袋隔著玻璃，最先冷卻的是上方的氣體，還是下面的水？",
+      "pause_after_ms": 3000,
+      "highlight_phrase": "",
+      "notes": "並排原圖，沿冰袋下緣描出接觸面。留三秒。",
+      "planned_start_s": 13.84
+    },
+    {
+      "id": "Q40_04",
+      "speaker": "曉臻",
+      "step": "2_教看題",
+      "emotion": "[引導思考]",
+      "subtitle": "是上面的氣體！可是下面的水要沸騰，不是得加熱到一百度嗎？",
+      "tts_text": "是上面的氣體！可是下面的水要沸騰，不是得加熱到一百度嗎？",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "上方淡藍色，下面熱水保留暖色。",
+      "planned_start_s": 24.26
+    },
+    {
+      "id": "Q40_05",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[逐步講解]",
+      "subtitle": "一大氣壓下，純水的沸點大約是攝氏一百度。壓力一變，沸點也會變。",
+      "tts_text": "一大氣壓下，純水的沸點大約是攝氏一百度。壓力一變，沸點也會變。",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "溫度尺的 100 °C 旁標「純水、1 atm」。",
+      "planned_start_s": 30.96
+    },
+    {
+      "id": "Q40_06",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[逐步講解]",
+      "subtitle": "想像水裡有個小氣泡。裡面的水蒸氣往外撐，周圍的水往內壓。撐不住，氣泡就縮小。",
+      "tts_text": "想像水裡有個小氣泡。裡面的水蒸氣往外撐，周圍的水往內壓。撐不住，氣泡就縮小。",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "放大液面下同一深度的氣泡。分色標出內外壓力，先畫縮小。",
+      "planned_start_s": 38.38
+    },
+    {
+      "id": "Q40_07",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[逐步講解]",
+      "subtitle": "現在看瓶頂。水蒸氣碰到冷的瓶壁，凝結成小水滴。還在氣體裡的水分子就變少了。",
+      "tts_text": "現在看瓶頂。水蒸氣碰到冷的瓶壁，凝結成小水滴。還在氣體裡的水分子就變少了。",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "逐顆追蹤蒸氣到瓶壁，空氣粒子仍在瓶內。",
+      "planned_start_s": 47.1
+    },
+    {
+      "id": "Q40_08",
+      "speaker": "曉臻",
+      "step": "5_圖解",
+      "emotion": "[逐步講解]",
+      "subtitle": "所以，水分子沒有消失，只是從氣體變成液體了。",
+      "tts_text": "所以，水分子沒有消失，只是從氣體變成液體了。",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "同色粒子守恆，標 H₂O（氣）→ H₂O（液）。",
+      "planned_start_s": 55.57
+    },
+    {
+      "id": "Q40_09",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[逐步講解]",
+      "subtitle": "對，瓶內氣壓降低，水的沸點也跟著降低。這時下方的水還很熱，已經足以在新的壓力下沸騰了。",
+      "tts_text": "對，瓶內氣壓降低，水的沸點也跟著降低。這時下方的水還很熱，已經足以在新的壓力下沸騰了。",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "在第三個燒瓶中畫出氣泡成長上浮，對照氣壓和沸點。",
+      "planned_start_s": 60.92
+    },
+    {
+      "id": "Q40_10",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[逐步講解]",
+      "subtitle": "氣泡裡主要是水蒸氣。液態水汽化，補回部分水蒸氣。等溫度穩定，汽化和凝結速率相同，就達到新的動態平衡。",
+      "tts_text": "氣泡裡主要是水蒸氣。液態水汽化，補回部分水蒸氣。等溫度穩定，汽化和凝結速率相同，就達到新的動態平衡。",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "先呈現大量汽化，再切到穩定後的雙向等粗箭頭。",
+      "planned_start_s": 70.88
+    },
+    {
+      "id": "Q40_11",
+      "speaker": "曉臻",
+      "step": "6_選項",
+      "emotion": "[核對選項]",
+      "subtitle": "所以看到氣泡，不能直接說水分解成氫氣和氧氣。題目還提醒我們，這是物理變化。",
+      "tts_text": "所以看到氣泡，不能直接說水分解成氫氣和氧氣。題目還提醒我們，這是物理變化。",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "回到四個選項，圈「物理變化」，淡化 C、D。",
+      "planned_start_s": 82.32
+    },
+    {
+      "id": "Q40_12",
+      "speaker": "彥君",
+      "step": "6_選項",
+      "emotion": "[核對選項]",
+      "subtitle": "再看Ｂ，蒸發要從液態開始。瓶頂的水蒸氣遇冷是凝結，接著熱水汽化，所以選Ａ。",
+      "tts_text": "再看B，蒸發要從液態開始。瓶頂的水蒸氣遇冷是凝結，接著熱水汽化，所以選A。",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "B 標出起始物態，A 依序亮「凝結」「汽化」。",
+      "planned_start_s": 90.96
+    },
+    {
+      "id": "Q40_13",
+      "speaker": "曉臻",
+      "step": "7_遷移練習",
+      "emotion": "[引導思考]",
+      "subtitle": "換個地方想。山上氣壓比較低，鍋裡的水明明一直滾，為什麼蛋反而比較慢熟？",
+      "tts_text": "換個地方想。山上氣壓比較低，鍋裡的水明明一直滾，為什麼蛋反而比較慢熟？",
+      "pause_after_ms": 4000,
+      "highlight_phrase": "",
+      "notes": "同樣的蛋和水，山上、平地兩鍋都正在沸騰。留四秒。",
+      "planned_start_s": 99.63
+    },
+    {
+      "id": "Q40_14",
+      "speaker": "彥君",
+      "step": "7_遷移練習",
+      "emotion": "[引導思考]",
+      "subtitle": "因為山上的沸點較低，水滾了，溫度還是比平地低。那壓力鍋把壓力升高，結果呢？",
+      "tts_text": "因為山上的沸點較低，水滾了，溫度還是比平地低。那壓力鍋把壓力升高，結果呢？",
+      "pause_after_ms": 3000,
+      "highlight_phrase": "",
+      "notes": "揭曉山上水溫較低，再加壓力鍋，先不顯示答案。留三秒。",
+      "planned_start_s": 111.46
+    },
+    {
+      "id": "Q40_15",
+      "speaker": "曉臻",
+      "step": "7_遷移練習",
+      "emotion": "[逐步講解]",
+      "subtitle": "沸點升高，水可以在更高的溫度沸騰，食物就能煮得更快！",
+      "tts_text": "沸點升高，水可以在更高的溫度沸騰，食物就能煮得更快！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "三鍋並列，沸點由低到高，火力圖示不代表溫度。",
+      "planned_start_s": 122.8
+    },
+    {
+      "id": "Q40_16",
+      "speaker": "彥君",
+      "step": "8_加強課",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "到物理男孩，先看「加熱之後，物質到底變了什麼？」分清凝結和汽化。再看「大氣壓力與浮力」，想想氣壓怎麼影響沸點。",
+      "tts_text": "到物理男孩，先看「加熱之後，物質到底變了什麼？」分清凝結和汽化。再看「大氣壓力與浮力」，想想氣壓怎麼影響沸點。",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "依說到的課名顯示複習卡，各自附網址和 QR Code。",
+      "planned_start_s": 129.08
+    },
+    {
+      "id": "Q40_17",
+      "speaker": "彥君",
+      "step": "8_加強課",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想知道平衡時，水分子還有沒有在動，就看「可逆反應與動態平衡」。試著畫出兩支箭頭。",
+      "tts_text": "想知道平衡時，水分子還有沒有在動，就看「可逆反應與動態平衡」。試著畫出兩支箭頭。",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "第三課亮起，片尾保留各課直達連結。",
+      "planned_start_s": 141.55
+    }
+  ],
+  "audio_dir": "114_audio/teaching/Q40/",
+  "target_seconds": 155,
+  "endcard_seconds": 6
+}

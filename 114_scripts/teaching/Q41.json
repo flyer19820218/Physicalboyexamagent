@@ -1,0 +1,239 @@
+{
+  "year": 114,
+  "batch": 5,
+  "question": 41,
+  "group_image": null,
+  "question_image": "114/114會考自然_第41題.png",
+  "subject": "理化-物理",
+  "topic": "燃料能量密度圖表判讀（單位質量與單位體積）",
+  "answer": "D",
+  "recommended_lesson": {
+    "file": "work_5.html",
+    "title": "能源與發電",
+    "tag": "燃料如何提供能量",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/work_5.html"
+  },
+  "lines": [
+    {
+      "id": "Q41_01",
+      "speaker": "曉臻",
+      "step": "1_陪讀",
+      "emotion": "[引導思考]",
+      "subtitle": "飛機需要的能量一樣，換一種燃料，竟然能少載幾公斤，卻得換更大的油箱？",
+      "tts_text": "飛機需要的能量一樣，換一種燃料，竟然能少載幾公斤，卻得換更大的油箱？",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "飛機旁並排秤和油箱，兩個問號。只比較燃料，暫不算容器。",
+      "planned_start_s": 0
+    },
+    {
+      "id": "Q41_02",
+      "speaker": "彥君",
+      "step": "1_陪讀",
+      "emotion": "[逐步講解]",
+      "subtitle": "第四十一題比較的是液化氫和其他燃料。先圈出「產生相同的能量」，這幾個字決定了怎麼讀圖。",
+      "tts_text": "第四十一題比較的是液化氫和其他燃料。先圈出「產生相同的能量」，這幾個字決定了怎麼讀圖。",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "原題與完整圖（二十五）同框。圈出固定條件。",
+      "planned_start_s": 7.97
+    },
+    {
+      "id": "Q41_03",
+      "speaker": "彥君",
+      "step": "2_教看題",
+      "emotion": "[逐步講解]",
+      "subtitle": "先把注意力放在橫軸。橫軸寫的是單位質量的燃料能產生多少能量。想像每種燃料都拿一公斤來比。",
+      "tts_text": "先把注意力放在橫軸。橫軸寫的是單位質量的燃料能產生多少能量。想像每種燃料都拿一公斤來比。",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "保留全部六個點，淡化縱軸，橫軸下方加「每公斤」。",
+      "planned_start_s": 17.9
+    },
+    {
+      "id": "Q41_04",
+      "speaker": "曉臻",
+      "step": "2_教看題",
+      "emotion": "[逐步講解]",
+      "subtitle": "液化氫在最右邊，所以一公斤液化氫，能提供的能量最多。",
+      "tts_text": "液化氫在最右邊，所以一公斤液化氫，能提供的能量最多。",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "向橫軸投影，與噴射機燃料比較。",
+      "planned_start_s": 28.08
+    },
+    {
+      "id": "Q41_05",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[引導思考]",
+      "subtitle": "把它想成裝電池。假設一顆能供應六格電，另一種一顆只有三格。要湊到十二格，各要幾顆？",
+      "tts_text": "把它想成裝電池。假設一顆能供應六格電，另一種一顆只有三格。要湊到十二格，各要幾顆？",
+      "pause_after_ms": 3000,
+      "highlight_phrase": "",
+      "notes": "獨立示意，兩種電池，先畫十二個空格。留三秒。",
+      "planned_start_s": 34.37
+    },
+    {
+      "id": "Q41_06",
+      "speaker": "曉臻",
+      "step": "5_圖解",
+      "emotion": "[逐步講解]",
+      "subtitle": "六格的只要兩顆，三格的要四顆。每顆給得多，達到同一個目標，需要的顆數就少。",
+      "tts_text": "六格的只要兩顆，三格的要四顆。每顆給得多，達到同一個目標，需要的顆數就少。",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "先填兩組六格，再填四組三格。",
+      "planned_start_s": 47.37
+    },
+    {
+      "id": "Q41_07",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[逐步講解]",
+      "subtitle": "套回燃料。總能量除以每公斤提供的能量，就得到需要的公斤數。液化氫每公斤給得最多，所以需要的質量最小。",
+      "tts_text": "套回燃料。總能量除以每公斤提供的能量，就得到需要的公斤數。液化氫每公斤給得最多，所以需要的質量最小。",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "寫 m＝E ÷ eₘ，標出 MJ ÷（MJ/kg）＝kg，秤上燃料變少。",
+      "planned_start_s": 56.04
+    },
+    {
+      "id": "Q41_08",
+      "speaker": "曉臻",
+      "step": "5_圖解",
+      "emotion": "[引導思考]",
+      "subtitle": "比較輕，那油箱是不是也能縮小？",
+      "tts_text": "比較輕，那油箱是不是也能縮小？",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "保留較輕的秤，油箱仍是問號。",
+      "planned_start_s": 67.43
+    },
+    {
+      "id": "Q41_09",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[逐步講解]",
+      "subtitle": "先別急。油箱裝得下幾公升，要換看縱軸。這一軸比的是每一公升能提供多少能量。",
+      "tts_text": "先別急。油箱裝得下幾公升，要換看縱軸。這一軸比的是每一公升能提供多少能量。",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "恢復完整圖，沿縱軸向上掃，標「每公升」。",
+      "planned_start_s": 71.33
+    },
+    {
+      "id": "Q41_10",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[逐步講解]",
+      "subtitle": "液化氫的位置最低，每公升給得最少。要湊到一樣多的能量，就得裝進更多公升。",
+      "tts_text": "液化氫的位置最低，每公升給得最少。要湊到一樣多的能量，就得裝進更多公升。",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "從液化氫向左投影。寫 V＝E ÷ eᵥ，標 MJ ÷（MJ/L）＝L。",
+      "planned_start_s": 80
+    },
+    {
+      "id": "Q41_11",
+      "speaker": "曉臻",
+      "step": "6_選項",
+      "emotion": "[核對選項]",
+      "subtitle": "原來秤的是質量，油箱看的是體積。所以需要的燃料比較輕，占的空間卻比較大。",
+      "tts_text": "原來秤的是質量，油箱看的是體積。所以需要的燃料比較輕，占的空間卻比較大。",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "相同總能量下，左右並排秤與透明量筒，分別標 kg、L。",
+      "planned_start_s": 88.54
+    },
+    {
+      "id": "Q41_12",
+      "speaker": "彥君",
+      "step": "6_選項",
+      "emotion": "[核對選項]",
+      "subtitle": "對，選Ｄ。選Ｃ的人，往往只看了橫軸，就順手把體積也判成比較小。",
+      "tts_text": "對，選D。選C的人，往往只看了橫軸，就順手把體積也判成比較小。",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "回原題，C、D 的差異只框「小」「大」。",
+      "planned_start_s": 96.89
+    },
+    {
+      "id": "Q41_13",
+      "speaker": "曉臻",
+      "step": "7_遷移練習",
+      "emotion": "[引導思考]",
+      "subtitle": "換你當工程師。現在油箱容量不能改，兩種燃料都裝滿。液化氫和噴射機燃料，哪個提供的能量多？",
+      "tts_text": "換你當工程師。現在油箱容量不能改，兩種燃料都裝滿。液化氫和噴射機燃料，哪個提供的能量多？",
+      "pause_after_ms": 4000,
+      "highlight_phrase": "",
+      "notes": "兩個等容油箱，液面同高，完整散點圖無答案。留四秒。",
+      "planned_start_s": 104.25
+    },
+    {
+      "id": "Q41_14",
+      "speaker": "彥君",
+      "step": "7_遷移練習",
+      "emotion": "[逐步講解]",
+      "subtitle": "這次固定的是公升數。看縱軸，噴射機燃料的位置比較高，每公升給得多，整箱提供的能量也更多。",
+      "tts_text": "這次固定的是公升數。看縱軸，噴射機燃料的位置比較高，每公升給得多，整箱提供的能量也更多。",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "同體積乘上每公升能量。先畫水平投影再揭曉。",
+      "planned_start_s": 118.03
+    },
+    {
+      "id": "Q41_15",
+      "speaker": "曉臻",
+      "step": "7_遷移練習",
+      "emotion": "[引導思考]",
+      "subtitle": "如果換成兩種燃料各載一百公斤呢？",
+      "tts_text": "如果換成兩種燃料各載一百公斤呢？",
+      "pause_after_ms": 3000,
+      "highlight_phrase": "",
+      "notes": "油箱換成兩個同讀數的秤。留三秒。",
+      "planned_start_s": 128.18
+    },
+    {
+      "id": "Q41_16",
+      "speaker": "彥君",
+      "step": "7_遷移練習",
+      "emotion": "[逐步講解]",
+      "subtitle": "這次改看橫軸，液化氫勝出。下次遇到這類圖，先問哪個量一樣，再選座標軸。",
+      "tts_text": "這次改看橫軸，液化氫勝出。下次遇到這類圖，先問哪個量一樣，再選座標軸。",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "等質量時比較橫軸，淡出縱軸。末尾並列三種固定條件。",
+      "planned_start_s": 134.98
+    },
+    {
+      "id": "Q41_17",
+      "speaker": "彥君",
+      "step": "8_加強課",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "到物理男孩的「能源與發電」看看燃料怎麼供應能量。要是還會把輕重和大小混在一起，就到「密度的核心意義與計算」，試試看把質量固定，體積怎麼變。",
+      "tts_text": "到物理男孩的「能源與發電」看看燃料怎麼供應能量。要是還會把輕重和大小混在一起，就到「密度的核心意義與計算」，試試看把質量固定，體積怎麼變。",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "各課附網址與 QR Code。提醒質量密度的單位和能量密度不同。",
+      "planned_start_s": 143.31
+    }
+  ],
+  "recommended_lessons": [
+    {
+      "file": "work_5.html",
+      "title": "能源與發電",
+      "tag": "燃料如何提供能量",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/work_5.html"
+    },
+    {
+      "file": "density_3.html",
+      "title": "密度的核心意義與計算",
+      "tag": "同質量與同體積的比較，分清 kg/L、MJ/kg 和 MJ/L",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/density_3.html"
+    }
+  ],
+  "audio_dir": "114_audio/teaching/Q41/",
+  "target_seconds": 162,
+  "endcard_seconds": 6
+}
