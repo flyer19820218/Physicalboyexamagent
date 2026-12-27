@@ -1,0 +1,183 @@
+{
+  "year": 113,
+  "batch": 5,
+  "question": 43,
+  "group_image": "113/113會考自然_題組_42-43題.png",
+  "layout_mode": "dual_column_loupe",
+  "needs_true_diagram": true,
+  "subject": "生物",
+  "topic": "題組（食蛇龜保育）：IUCN 滅絕風險評估流程圖判讀（EN 瀕危＝受脅物種）",
+  "core_takeaway": "看到複雜流程圖別從左到右迷路，學會「倒推法」！直接從最右邊找到食蛇龜的標籤 (EN) 瀕危，順著箭頭往左推回上層分支，1 秒就看到它屬於「生存受脅物種」！",
+  "answer": "D",
+  "recommended_lessons": [
+    {
+      "file": "biology_environmental_conservation.html",
+      "title": "保育與永續生活",
+      "tag": "認識 IUCN 紅皮書分級概念與物種保育急迫性",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_environmental_conservation.html"
+    },
+    {
+      "file": "biology_environmental_diversity.html",
+      "title": "生命的多樣，怎麼看、怎麼比？",
+      "tag": "理解維護物種多樣性對生態系穩定的重要性",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_environmental_diversity.html"
+    }
+  ],
+  "diagram_notes": "第13節雙欄零捲動＋放大鏡特寫：左欄全程完整呈現題組原文與圖(二十二)，先在原文畫亮「目前食蛇龜被歸類為(EN)物種」，再彈出放大鏡特寫圖(二十二)右半流程樹——高亮「EN 瀕危」向左倒推→「受脅物種？」→「物種是否生存受脅？（是）」→「是否已滅絕？（否）」；右欄繪製簡化路徑追蹤真圖，並於變式練習改考「LC 無危」與「DD 數據缺乏」該歸哪一類。",
+  "lines": [
+    {
+      "speaker": "曉臻",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "接著看第 43 題，一樣在食蛇龜題組裡！這次要挑戰右邊那張有好多箭頭跟英文代號的 IUCN 評估流程圖，教大家一個超好用的「倒推找路法」喔！",
+      "tts_text": "接著看第四十三題，一樣在食蛇龜題組裡！這次要挑戰右邊那張有好多箭頭跟英文代號的愛優西恩評估流程圖，教大家一個超好用的「倒推找路法」喔！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "雙欄零捲動呈現完整題組與第 43 題題幹選項，暫不彈放大鏡。",
+      "id": "Q43_01",
+      "planned_start_s": 0.0
+    },
+    {
+      "speaker": "彥君",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "我們看左欄第二段文字：國際自然保護聯盟 IUCN 為了維護生物多樣性，會評估生物的滅絕風險。圖(二十二)是簡略評估流程，文末直接告訴我們：「目前食蛇龜被歸類為 (EN) 物種」。",
+      "tts_text": "我們看左欄第二段文字：國際自然保護聯盟愛優西恩為了維護生物多樣性，會評估生物的滅絕風險。圖二十二是簡略評估流程，文末直接告訴我們：「目前食蛇龜被歸類為瀕危物種」。",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "陪讀第二段文字與第 43 題問句（可獨立播放）。",
+      "id": "Q43_02",
+      "planned_start_s": 13.41
+    },
+    {
+      "speaker": "彥君",
+      "step": "2_教看題",
+      "emotion": "[引導思考]",
+      "subtitle": "第 43 題問：關於食蛇龜在 IUCN 的分類，下列何者最合理？先別背任何英文縮寫，直接把目光鎖定在圖(二十二)最右邊那一整排灰底黑底的代號！",
+      "tts_text": "第四十三題問：關於食蛇龜在愛優西恩的分類，下列何者最合理？先別背任何英文縮寫，直接把目光鎖定在圖二十二最右邊那一整排灰底黑底的代號！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "引導學生先找圖中 EN 的位置。",
+      "id": "Q43_03",
+      "planned_start_s": 29.52
+    },
+    {
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "螢光筆先在左欄文末畫出「目前食蛇龜被歸類為(EN)物種」，拿到最關鍵的兩碼代號 EN！",
+      "tts_text": "螢光筆先在左欄文末畫出「目前食蛇龜被歸類為伊恩物種」，拿到最關鍵的兩碼代號！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "目前食蛇龜被歸類為(EN)物種",
+      "notes": "畫亮文末關鍵句，同步於左欄彈出放大鏡特寫圖(二十二)流程圖。",
+      "id": "Q43_04",
+      "planned_start_s": 43.08
+    },
+    {
+      "speaker": "曉臻",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "哇！放大鏡一照好清楚！從最右邊倒推回來超級快，我一眼就看到「EN 瀕危」這一個箭頭了！",
+      "tts_text": "哇！放大鏡一照好清楚！從最右邊倒推回來超級快，我一眼就看到「瀕危」這一個箭頭了！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "放大鏡中高亮「EN 瀕危」框。",
+      "id": "Q43_05",
+      "planned_start_s": 50.66
+    },
+    {
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "我們沿著箭頭從「EN 瀕危」一步步往左倒推，同時在右欄畫出完整評估路徑！EN 瀕危和 CR 極危、VU 易危三支箭頭，全部從同一個方框出來，叫「受脅物種？」。",
+      "tts_text": "我們沿著箭頭從「瀕危」一步步往左倒推，同時在右欄畫出完整評估路徑！瀕危和極危、易危三支箭頭，全部從同一個方框出來，叫「受脅物種？」。",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "真圖第1段：左欄放大鏡與右欄流程樹同步高亮 EN 瀕危 ← 受脅物種？",
+      "id": "Q43_06",
+      "planned_start_s": 58.49
+    },
+    {
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "再繼續往左倒推回每一道是非關卡：它從「物種是否生存受脅？」選了「是」；往左一格「物種是否已滅絕？」選了「否」；再往左「是否有足夠的資料進行評估？」選「是」；最前面「物種是否經過評估？」也是「是」！",
+      "tts_text": "再繼續往左倒推回每一道是非關鉲：它從「物種是否生存受脅？」選了「是」；往左一格「物種是否已滅絕？」選了「否」；再往左「是否有足夠的資料進行評估？」選「是」；最前面「物種是否經過評估？」也是「是」！",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "真圖第2段：整條綠線串起 經過評估(是)→足夠資料(是)→已滅絕(否)→生存受脅(是)→受脅物種→EN 瀕危。",
+      "id": "Q43_07",
+      "planned_start_s": 71.0
+    },
+    {
+      "speaker": "曉臻",
+      "step": "6_選項",
+      "emotion": "[核對選項]",
+      "subtitle": "放大鏡收起來核對四個選項，簡直送分！A 滅絕物種是 EX 或 EW，B 低風險物種是 NT 近危或 LC 無危，C 未做評估物種是最底下那個 NE，通通不是 EN，A、B、C 全刪掉！",
+      "tts_text": "放大鏡收起來河對四個選項，簡直送分！A 滅絕物種是上面的滅絕與野外滅絕，B 低風險物種是近危或無危，C 未做評估物種是最底下那一支，通通不是瀕危，A、B、C 全刪掉！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "放大鏡收合，叉除 A、B、C。",
+      "id": "Q43_08",
+      "planned_start_s": 87.51
+    },
+    {
+      "speaker": "彥君",
+      "step": "6_選項",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "只有 D「屬於生存受脅物種」跟流程圖 100% 吻合！第 43 題答案選 D！",
+      "tts_text": "只有 D「屬於生存受脅物種」跟流程圖百分之百吻合！第四十三題答案選 D！",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "D 套翠綠框＋答案徽章 (D)。",
+      "id": "Q43_09",
+      "planned_start_s": 103.29
+    },
+    {
+      "speaker": "曉臻",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "再練一次倒推找路法！假設有一種深海稀有魚類被 IUCN 歸類為「DD 數據缺乏」，請問根據圖(二十二)流程圖，它「有沒有經過評估」？而且它卡在哪一個問題回答了「否」呢？停三秒看圖回答！",
+      "tts_text": "再練一次倒推找路法！假設有一種深海稀有魚類被愛優西恩歸類為「數據缺乏」，請問根據圖二十二流程圖，它「有沒有經過評估」？而且它鉲在哪一個問題回答了「否」呢？停三秒看圖回答！",
+      "pause_after_ms": 3500,
+      "highlight_phrase": "",
+      "notes": "自編練習：左欄亮出「DD 數據缺乏」箭頭，留 3.5 秒讓學生沿線往左倒推。",
+      "id": "Q43_10",
+      "planned_start_s": 110.14
+    },
+    {
+      "speaker": "彥君",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "順著 DD 往左推！它在第一關「是否經過評估」是回答「是」的（有經過評估！），只是在第二關「是否有足夠的資料進行評估」回答了「否」，才會滑到 DD！記住心法：流程圖已知結果，從右邊「倒推」最不容易看錯線！",
+      "tts_text": "順著數據缺乏往左推！它在第一關「是否經過評估」是回答「是」的，只是在第二關「是否有足夠的資料進行評估」回答了「否」，才會滑到數據缺乏！記住心法：流程圖已知結果，從右邊「倒推」最不容易看錯線！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "揭曉 DD 路徑（經過評估:是 → 足夠資料:否 → DD），亮出心法卡。",
+      "id": "Q43_11",
+      "planned_start_s": 129.45
+    },
+    {
+      "speaker": "彥君",
+      "step": "8_加強課",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想了解更多保育分級與永續共存的做法，推薦去物理男孩複習「保育與永續生活」；也歡迎搭配「生命的多樣，怎麼看、怎麼比？」，看懂為什麼每個瀕危物種都值得保護喔！",
+      "tts_text": "想了解更多保育分級與永續共存的做法，推薦去物理男孩複習「保育與永續生活」；也歡迎搭配「生命的多樣，怎麼看、怎麼比？」，看懂為什麼每個瀕危物種都值得保護喔！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "亮出兩堂課直達網址與 QR Code，片尾停 6 秒。",
+      "id": "Q43_12",
+      "planned_start_s": 146.75
+    }
+  ],
+  "question_image": "113/113會考自然_第43題.png",
+  "recommended_lesson": {
+    "file": "biology_environmental_conservation.html",
+    "title": "保育與永續生活",
+    "tag": "認識 IUCN 紅皮書分級概念與物種保育急迫性",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_environmental_conservation.html"
+  },
+  "audio_dir": "113_audio/Q43/",
+  "endcard_seconds": 6,
+  "target_seconds": 168
+}

@@ -1,0 +1,195 @@
+{
+  "year": 113,
+  "batch": 4,
+  "question": 39,
+  "group_image": null,
+  "layout_mode": "single_column",
+  "needs_true_diagram": false,
+  "subject": "生物",
+  "topic": "林奈二名法學名規則（屬名＋種小名，第一個字相同＝同屬）",
+  "core_takeaway": "學名由「屬名（第一個字）＋種小名（第二個字）」組成！找同屬不同種的植物，鎖定學名第一個字（屬名）相同就對了，千萬別拿科名去當學名！",
+  "answer": "C",
+  "recommended_lessons": [
+    {
+      "file": "biology_naming_classification.html",
+      "title": "命名與分類：替生命找座標",
+      "tag": "熟練二名法學名結構（屬名＋種小名）與界門綱目科屬種階層",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_naming_classification.html"
+    },
+    {
+      "file": "biology_plants_diversity.html",
+      "title": "植物：水、種子與果實的線索",
+      "tag": "連結植物分類階層與常見原生植物實例",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_plants_diversity.html"
+    }
+  ],
+  "diagram_notes": "結構化二名法解剖卡：橫向拆解三個拉丁名詞——杜鵑花科 Ericaceae（科名，不在學名內）、金毛杜鵑學名 Rhododendron（第一個字＝屬名，首字母大寫，決定是否同屬！）＋ oldhamii（第二個字＝種小名，全小寫，不可單獨判親緣）；對照四選項一眼辨別。",
+  "lines": [
+    {
+      "speaker": "曉臻",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "第 39 題出現一堆長長的拉丁文，可是同學完全不用會唸英文也能拿滿分喔！只要認得林奈二名法的兩格結構，10 秒內就能搞定！",
+      "tts_text": "第三十九題出現一堆常常的拉丁文，可是同學完全不用會唸英文也能拿滿分喔！只要認得林奈二名法的兩格結構，十秒內就能搞定！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "滿版原題，先不畫線。",
+      "id": "Q39_01",
+      "planned_start_s": 0.0
+    },
+    {
+      "speaker": "彥君",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "我們看清楚題目裡的三個名字：杜鵑花科寫在前面括號裡，金毛杜鵑的學名則是後面那兩個拉丁字。小美想依照學名搜尋「與金毛杜鵑同屬但不同物種」的植物，該怎麼搜尋最準？",
+      "tts_text": "我們看清楚題目裡的三個名字：杜鵑花科寫在前面括號裡，金毛杜鵑的學名則是後面那兩個拉丁字。小美想依照學名搜尋「與金毛杜鵑同屬但不同物種」的植物，該怎麼搜尋最準？",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "陪讀完整題目，先不急看選項。",
+      "id": "Q39_02",
+      "planned_start_s": 11.95
+    },
+    {
+      "speaker": "彥君",
+      "step": "2_教看題",
+      "emotion": "[引導思考]",
+      "subtitle": "看到學名題先別被拉丁字嚇到！馬上問自己：林奈發明的「二名法」學名由哪兩個字組成？第一個字代表什麼？第二個字又代表什麼？",
+      "tts_text": "看到學名題先別被拉丁字嚇到！馬上問自己：林奈發明的「二名法」學名由哪兩個字組成？第一個字代表什麼？第二個字又代表什麼？",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "引導學生回想「屬名＋種小名」規則。",
+      "id": "Q39_03",
+      "planned_start_s": 27.75
+    },
+    {
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "螢光筆先畫「杜鵑花科(Ericaceae)」，特別註記這個是「科名」，它不在兩個字的學名裡面喔！",
+      "tts_text": "螢光筆先畫「杜鵑花科」，特別註記這個是「科名」，它不在兩個字的學名裡面喔！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "杜鵑花科(Ericaceae)",
+      "notes": "畫亮科名並標記防干擾。",
+      "id": "Q39_04",
+      "planned_start_s": 39.43
+    },
+    {
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "再畫「金毛杜鵑(Rhododendron oldhamii)」和「同屬但不同物種」，鎖定我們要找「屬名相同、但整串學名不完全一樣」的植物！",
+      "tts_text": "再畫「金毛杜鵑」的學名和「同屬但不同物種」，鎖定我們要找「屬名相同、但整串學名不完全一樣」的植物！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "同屬但不同物種",
+      "notes": "畫亮「同屬但不同物種」。",
+      "id": "Q39_05",
+      "planned_start_s": 46.28
+    },
+    {
+      "speaker": "曉臻",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "哈哈，把學名想成中文「姓氏＋名字」就超好記！第一個字「屬名」就像「姓氏」，同姓一家人就是同屬；第二個字「種小名」是形容詞特徵，光名字一樣不代表是一家人！",
+      "tts_text": "哈哈，把學名想成中文「姓氏加名字」就超好記！第一個字「屬名」就像「姓氏」，同姓一家人就是同屬；第二個字「種小名」是形容詞特徵，光名字一樣不代表是一家人！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "青綠卡亮起：「學名 ＝ 第一個字（屬名，首大寫）＋ 第二個字（種小名，全小寫）」。",
+      "id": "Q39_06",
+      "planned_start_s": 55.26
+    },
+    {
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "看這張二名法解剖卡！金毛杜鵑的學名裡，第一個字是首字母大寫的 R 開頭那個字（Rhododendron），這就是它的「屬名」，代表杜鵑花屬！",
+      "tts_text": "看這張二名法解剖鉲！金毛杜鵑的學名裡，第一個字是首字母大寫的開頭那個字，這就是它的「屬名」，代表杜鵑花屬！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "圖解第1段：標出 Rhododendron（第一個字＝屬名，決定是否同屬）。",
+      "id": "Q39_07",
+      "planned_start_s": 69.13
+    },
+    {
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "第二個字全小寫的 oldhamii 則是「種小名」，用來紀念採集者奧爾德姆，很多完全不同屬的臺灣植物（像臺灣百合或某些蕨類）也可能共用同一個種小名！所以找同屬一定要鎖定「第一個字＝屬名」！",
+      "tts_text": "第二個字全小寫的則是「種小名」，用來紀念採集者，很多完全不同屬的臺灣植物也可能共用同一個種小名！所以找同屬一定要鎖定「第一個字就是屬名」！",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "圖解第2段：標出 oldhamii（第二個字＝種小名，不能單獨判親緣）；Ericaceae（科名，非學名）。",
+      "id": "Q39_08",
+      "planned_start_s": 79.56
+    },
+    {
+      "speaker": "曉臻",
+      "step": "6_選項",
+      "emotion": "[核對選項]",
+      "subtitle": "對選項超俐落！A 把「科名」當成學名第一個字，錯！B 用「種小名」搜尋，只能找到同名特徵、不一定同屬，錯！D 搜尋整個完整學名，只會搜到金毛杜鵑「同一物種」自己，找不到不同物種，D 也錯！",
+      "tts_text": "對選項超俐落！A 把「科名」當成學名第一個字，錯！B 用「種小名」搜尋，只能找到同名特徵、不一定同屬，錯！D 搜尋整個完整學名，只會搜到金毛杜鵑「同一物種」自己，找不到不同物種，D 也錯！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "逐一叉除 A（誤用科名）、B（誤用種小名）、D（只搜到同種）。",
+      "id": "Q39_09",
+      "planned_start_s": 93.07
+    },
+    {
+      "speaker": "彥君",
+      "step": "6_選項",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "只有 C 搜尋「學名第一個字為 Rhododendron（杜鵑花屬）」才能把同屬的各種杜鵑花全部找出來！第 39 題答案選 C！",
+      "tts_text": "只有 C 搜尋「學名第一個字為杜鵑花屬的屬名」才能把同屬的各種杜鵑花全部找出來！第三十九題答案選 C！",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "C 亮翠綠框＋答案徽章 (C)。",
+      "id": "Q39_10",
+      "planned_start_s": 109.68
+    },
+    {
+      "speaker": "曉臻",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "換一組動物學名考考你！我們知道獅子跟老虎的學名第一個字都是豹屬（Panthera），但第二個字種小名不同；那請問獅子和老虎在分類階層上，有沒有「同科、同目、同綱」呢？停三秒判斷！",
+      "tts_text": "換一組動物學名考考你！我們知道獅子跟老虎的學名第一個字都是豹屬，但第二個字種小名不同；那請問獅子和老虎在分類階層上，有沒有「同科、同目、同綱」呢？停三秒判斷！",
+      "pause_after_ms": 3500,
+      "highlight_phrase": "",
+      "notes": "自編練習：畫界門綱目科屬種階梯，亮出獅子與老虎「同屬」位置，問上方科、目、綱是否相同，留 3.5 秒。",
+      "id": "Q39_11",
+      "planned_start_s": 119.45
+    },
+    {
+      "speaker": "彥君",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "答案是「一定全部相同」！在界、門、綱、目、科、屬、種的階層裡，只要「同屬」，比屬更大的科、目、綱、門、界通通保證一模一樣！記住心法：第一字屬名判同屬，同屬以上全相同！",
+      "tts_text": "答案是「一定全部相同」！在界、門、綱、目、科、屬、種的階層裡，只要「同屬」，比屬更大的科、目、綱、門、界通通保證一模一樣！記住心法：第一字屬名判同屬，同屬以上全相同！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "揭曉「同屬必同科、同目、同綱」，顯示心法卡。",
+      "id": "Q39_12",
+      "planned_start_s": 138.13
+    },
+    {
+      "speaker": "彥君",
+      "step": "8_加強課",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想把林奈二名法和七大分類階層徹底搞懂，推薦去物理男孩複習「命名與分類：替生命找座標」；也歡迎搭配「植物：水、種子與果實的線索」，多認識各種植物的分類特徵喔！",
+      "tts_text": "想把林奈二名法和七大分類階層徹底搞懂，推薦去物理男孩複習「命名與分類：替生命找座標」；也歡迎搭配「植物：水、種子與果實的線索」，多認識各種植物的分類特徵喔！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "亮出兩堂課直達網址與 QR Code，片尾停 6 秒。",
+      "id": "Q39_13",
+      "planned_start_s": 153.1
+    }
+  ],
+  "question_image": "113/113會考自然_第39題.png",
+  "recommended_lesson": {
+    "file": "biology_naming_classification.html",
+    "title": "命名與分類：替生命找座標",
+    "tag": "熟練二名法學名結構（屬名＋種小名）與界門綱目科屬種階層",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_naming_classification.html"
+  },
+  "audio_dir": "113_audio/Q39/",
+  "endcard_seconds": 6,
+  "target_seconds": 174
+}

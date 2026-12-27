@@ -1,0 +1,207 @@
+{
+  "year": 113,
+  "batch": 2,
+  "question": 12,
+  "group_image": null,
+  "layout_mode": "single_column",
+  "needs_true_diagram": false,
+  "subject": "生物",
+  "topic": "孟德爾遺傳法則與棋盤方格（Aa × Aa 表現型比例）",
+  "core_takeaway": "看到 Aa × Aa 馬上畫棋盤方格：基因型 1:2:1，表現型顯性對隱性約為 3:1，而且樣本數要夠大才接近理論比。",
+  "answer": "D",
+  "recommended_lessons": [
+    {
+      "file": "biology_mendel_inheritance.html",
+      "title": "遺傳：消失的表徵去哪了？",
+      "tag": "熟練顯隱性判斷與孟德爾棋盤方格比例計算",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_mendel_inheritance.html"
+    },
+    {
+      "file": "biology_human_inheritance.html",
+      "title": "人類遺傳：各帶一份，怎麼組合？",
+      "tag": "延伸練習配子隨機結合與大樣本機率的意義",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_human_inheritance.html"
+    }
+  ],
+  "diagram_notes": "結構化棋盤方格圖解：畫 2×2 孟德爾棋盤方格（親代雄 Aa × 雌 Aa），逐格填入 AA（長翅）、Aa（長翅）、Aa（長翅）、aa（短翅），右側統計 3 格長翅綠標 vs 1 格短翅橘標，對照 1000 隻理論值約 750:250 vs 小坪僅數 10 隻的抽樣誤差 400:600。",
+  "lines": [
+    {
+      "speaker": "曉臻",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "第 12 題是小坪偷懶數果蠅被老師抓包的故事！老師要數 1000 隻果蠅，小坪只看了 10 隻就拿去放大推估，結果表(二)寫長翅 400、短翅 600，老師一看就說不太可能！",
+      "tts_text": "第十二題是小坪偷懶數果蠅被老師抓包的故事！老師要數一千隻果蠅，小坪只看了十隻就拿去放大推估，結果表二寫長翅四百、短翅六百，老師一看就說不太可能！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "滿版原題與表(二)，暫不畫線。",
+      "id": "Q12_01",
+      "planned_start_s": 0.0
+    },
+    {
+      "speaker": "彥君",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "我們看清楚親代條件：老師選用「基因型皆為 Aa 的雄、雌長翅果蠅」進行交配，小坪只數了 4 隻長翅、6 隻短翅就推測出 1000 隻裡的數量。題目問：理論上第一子代長翅與短翅的比例較可能是多少？",
+      "tts_text": "我們看清楚親代條件：老師選用「基因型皆為大 A 小 a 的雄、雌長翅果蠅」進行交配，小坪只數了四隻長翅、六隻短翅就推測出一千隻裡的數量。題目問：理論上第一子代長翅與短翅的比例較可能是多少？",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "陪讀完整題幹，提醒注意大寫 A 與小寫 a。",
+      "id": "Q12_02",
+      "planned_start_s": 14.65
+    },
+    {
+      "speaker": "彥君",
+      "step": "2_教看題",
+      "emotion": "[引導思考]",
+      "subtitle": "先別急著選！拿到遺傳題，第一件事永遠是確認兩件事：第一，誰是顯性、誰是隱性？第二，親代的基因型組合是什麼？",
+      "tts_text": "先別急著選！拿到遺傳題，第一件事永遠是確認兩件事：第一，誰是顯性、誰是隱性？第二，親代的基因型組合是什麼？",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "建立遺傳題解題順序。",
+      "id": "Q12_03",
+      "planned_start_s": 32.52
+    },
+    {
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "螢光筆先畫「基因型皆為Aa的雄、雌長翅果蠅」，這一句同時給了我們兩個關鍵情報！",
+      "tts_text": "螢光筆先畫「基因型皆為大 A 小 a 的雄、雌長翅果蠅」，這一句同時給了我們兩個關鍵情報！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "基因型皆為Aa的雄、雌長翅果蠅",
+      "notes": "畫亮核心遺傳條件。",
+      "id": "Q12_04",
+      "planned_start_s": 43.05
+    },
+    {
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "再畫「理論上第一子代預測比例較可能為何」，提醒我們要算的是長翅對短翅的「表現型理論比」，別被小坪的 4 比 6 帶偏了！",
+      "tts_text": "再畫「理論上第一子代預測比例較可能為何」，提醒我們要算的是長翅對短翅的「表現型理論比」，別被小坪的四比六帶偏了！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "理論上第一子代預測比例較可能為何",
+      "notes": "畫亮問題焦點。",
+      "id": "Q12_05",
+      "planned_start_s": 51.15
+    },
+    {
+      "speaker": "曉臻",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "喔！因為基因型是 Aa 的親代表現出來是「長翅」，就代表大 A 的長翅是顯性，小 a 的短翅是隱性！",
+      "tts_text": "喔！因為基因型是大 A 小 a 的親代表現出來是「長翅」，就代表大 A 的長翅是顯性，小 a 的短翅是隱性！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "青綠卡亮起：「Aa 表現長翅 → 長翅為顯性（AA、Aa），短翅為隱性（aa）」。",
+      "id": "Q12_06",
+      "planned_start_s": 62.01
+    },
+    {
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "馬上畫出孟德爾棋盤方格！雄果蠅 Aa 產生的精子一半帶大 A、一半帶小 a；雌果蠅 Aa 產生的卵子也一半帶大 A、一半帶小 a。",
+      "tts_text": "馬上畫出孟德爾棋盤方格！雄果蠅大 A 小 a 產生的精子一半帶大 A、一半帶小 a；雌果蠅大 A 小 a 產生的卵子也一半帶大 A、一半帶小 a。",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "圖解第1段：畫 2×2 棋盤方格上緣與左緣配子 A、a。",
+      "id": "Q12_07",
+      "planned_start_s": 71.09
+    },
+    {
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "把四格通通配對填進去：會得到 1 格 AA、2 格 Aa、1 格 aa。只要帶有大 A 就是長翅，所以 AA 和兩個 Aa 共占 3 格長翅，只有 aa 這 1 格是短翅！",
+      "tts_text": "把四格通通配對填進去：會得到一格兩個大 A、兩格一大一小、一格兩個小 a。只要帶有大 A 就是長翅，所以有三個格子是長翅，只有兩個小 a 這一格是短翅！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "圖解第2段：逐格填色，3 格綠底標長翅（AA、Aa、Aa），1 格橘底標短翅（aa）。",
+      "id": "Q12_08",
+      "planned_start_s": 83.61
+    },
+    {
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "所以在 1000 隻這麼大的樣本數下，長翅與短翅的比例理論上應該非常接近 3 比 1，大約是 750 隻長翅對 250 隻短翅！難怪老師說小坪的 400 比 600 不太可能！",
+      "tts_text": "所以在一千隻這麼大的樣本數下，長翅與短翅的比例理論上應該非常接近三比一，大約是七百五十隻長翅對兩百五十隻短翅！難怪老師說小坪的四百比六百不太可能！",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "圖解第3段：並列顯示「理論約 750 : 250（3:1）」對比「小坪 10 隻小樣本誤差」。",
+      "id": "Q12_09",
+      "planned_start_s": 97.78
+    },
+    {
+      "speaker": "曉臻",
+      "step": "6_選項",
+      "emotion": "[核對選項]",
+      "subtitle": "核對選項超順手！A 說全為長翅、B 說全為短翅，可是明明兩種性狀都會出現，A、B 刪掉；C 把順序寫反成 1 比 3，長翅顯性明明比較多，C 也刪掉！",
+      "tts_text": "河對選項超順手！A 說全為長翅、B 說全為短翅，可是明明兩種性狀都會出現，A、B 刪掉；C 把順序寫反成一比三，長翅顯性明明比較多，C 也刪掉！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "依序叉除 A、B、C，特別提醒 C 是把 3:1 倒寫的陷阱。",
+      "id": "Q12_10",
+      "planned_start_s": 112.96
+    },
+    {
+      "speaker": "彥君",
+      "step": "6_選項",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "只有 D「長翅與短翅的比例應約為 3 比 1」完全正確！所以第 12 題答案選 D！",
+      "tts_text": "只有 D「長翅與短翅的比例應約為三比一」完全正確！所以第十二題答案選 D！",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "D 亮翠綠框＋答案徽章 (D)。",
+      "id": "Q12_11",
+      "planned_start_s": 126.24
+    },
+    {
+      "speaker": "曉臻",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "換一組親代考考你！如果老師把其中一隻親代換成「短翅果蠅 aa」，也就是拿 Aa 和 aa 來交配，那麼生出 1000 隻第一子代時，長翅和短翅的理論比例會變成幾比幾呢？留三秒畫個心算方格！",
+      "tts_text": "換一組親代考考你！如果老師把其中一隻親代換成「短翅果蠅兩個小 a」，也就是拿一大一小和兩個小 a 來交配，那麼生出一千隻第一子代時，長翅和短翅的理論比例會變成幾比幾呢？留三秒畫個心算方格！",
+      "pause_after_ms": 3500,
+      "highlight_phrase": "",
+      "notes": "自編練習：顯示空白棋盤方格「Aa × aa → 長翅：短翅 ＝ ？」，留 3.5 秒思考。",
+      "id": "Q12_12",
+      "planned_start_s": 133.3
+    },
+    {
+      "speaker": "彥君",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "時間到！Aa 給 A 或 a，aa 只給 a，組合出來是一半 Aa 長翅、一半 aa 短翅，所以比例會變成「1 比 1」，大約各 500 隻！記住心法：先認顯隱性、再畫棋盤格、數字順序別看反！",
+      "tts_text": "時間到！一大一小給大 A 或小 a，兩個小 a 只給小 a，組合出來是一半長翅、一半短翅，所以比例會變成「一比一」，大約各五百隻！記住心法：先認顯隱性、再畫棋盤格、數字順序別看反！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "揭曉 Aa × aa 棋盤格 2:2＝1:1，亮出心法卡。",
+      "id": "Q12_13",
+      "planned_start_s": 154.69
+    },
+    {
+      "speaker": "彥君",
+      "step": "8_加強課",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想把孟德爾豌豆實驗和各種棋盤方格算到零失誤，推薦去物理男孩複習「遺傳：消失的表徵去哪了？」；也歡迎進階看「人類遺傳：各帶一份，怎麼組合？」，練習更多真實遺傳機率喔！",
+      "tts_text": "想把孟德爾豌豆實驗和各種棋盤方格算到零失誤，推薦去物理男孩複習「遺傳：消失的表徵去哪了？」；也歡迎進階看「人類遺傳：各帶一份，怎麼組合？」，練習更多真實遺傳機率喔！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "亮出兩堂課直達網址與 QR Code，片尾停 6 秒。",
+      "id": "Q12_14",
+      "planned_start_s": 170.93
+    }
+  ],
+  "question_image": "113/113會考自然_第12題.png",
+  "recommended_lesson": {
+    "file": "biology_mendel_inheritance.html",
+    "title": "遺傳：消失的表徵去哪了？",
+    "tag": "熟練顯隱性判斷與孟德爾棋盤方格比例計算",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_mendel_inheritance.html"
+  },
+  "audio_dir": "113_audio/Q12/",
+  "endcard_seconds": 6,
+  "target_seconds": 193
+}

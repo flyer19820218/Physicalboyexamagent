@@ -1,0 +1,219 @@
+{
+  "year": 113,
+  "batch": 1,
+  "question": 10,
+  "group_image": null,
+  "layout_mode": "single_column",
+  "needs_true_diagram": true,
+  "subject": "地球科學",
+  "topic": "中洋脊海底擴張與海洋地殼年齡分布",
+  "core_takeaway": "中洋脊是海洋地殼的出生工廠，離中洋脊越近的地殼越年輕，被往外推得越遠就越老。",
+  "answer": "D",
+  "recommended_lessons": [
+    {
+      "file": "earth_plates_2.html",
+      "title": "板塊交界與地表變動",
+      "tag": "看懂張裂性板塊交界（中洋脊）與海底擴張方向",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/earth_plates_2.html"
+    },
+    {
+      "file": "earth_interior_1.html",
+      "title": "地球內部構造與板塊動力",
+      "tag": "理解軟流圈熱對流上升如何推動板塊向兩側張裂",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/earth_interior_1.html"
+    }
+  ],
+  "diagram_notes": "畫真圖：嚴格對照圖(八)左右方向（中洋脊偏左，X、Y、Z 依序向右排列，下方軟流圈）。第1段畫軟流圈岩漿沿中洋脊裂谷上湧冷卻成最新玄武岩地殼；第2段畫海洋地殼如輸送帶向右推進，X 剛出生最年輕、Y 較老、Z 最遠最老；第3段對應畫出縱軸下「年輕」上「老」的階梯遞增散點圖；變式練習在中洋脊左側與 X 等距處放 W 點比較年齡。",
+  "lines": [
+    {
+      "speaker": "曉臻",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "第 10 題潛進海底看中洋脊！圖(八)在海洋地殼上標了 X、Y、Z 三個點，到底誰剛出生最年輕，誰年紀最大呢？",
+      "tts_text": "第十題潛進海底看中洋脊！圖八在海洋弟咳上標了 X、Y、Z 三個點，到底誰剛出生最年輕，誰年紀最大呢？",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "滿版原題與圖(八)，暫不畫線。",
+      "id": "Q10_01",
+      "planned_start_s": 0.0
+    },
+    {
+      "speaker": "彥君",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "我們一起把題幹讀穩：圖(八)是中洋脊附近的剖面示意圖，標示了中洋脊旁的 X 處，還有離中洋脊較遠的 Y 處和 Z 處海洋地殼，問哪張圖最符合它們的年齡關係。",
+      "tts_text": "我們一起把題幹讀穩：圖八是中洋脊附近的剖面示意圖，標示了中洋脊旁的 X 處，還有離中洋脊較遠的 Y 處和 Z 處海洋弟咳，問哪張圖最符合它們的年齡關係。",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "陪讀題幹並引導看清 X→Y→Z 離中洋脊由近到遠。",
+      "id": "Q10_02",
+      "planned_start_s": 9.65
+    },
+    {
+      "speaker": "彥君",
+      "step": "2_教看題",
+      "emotion": "[引導思考]",
+      "subtitle": "先不要急著選圖，一定要先看清選項圖的「縱軸方向」！底下寫著「年輕」，越往上寫著「老」。這點沒看清很容易選反喔！",
+      "tts_text": "先不要急著選圖，一定要先看清選項圖的「縱軸方向」！底下寫著「年輕」，越往上寫著「老」。這點沒看清很容易選反喔！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "先提醒縱軸「下年輕、上老」的讀圖防雷點。",
+      "id": "Q10_03",
+      "planned_start_s": 23.99
+    },
+    {
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "螢光筆先畫「中洋脊旁的X處與離中洋脊較遠的Y處、Z處」，距離順序非常明確：X 最近，再來是 Y，最遠的是 Z。",
+      "tts_text": "螢光筆先畫「中洋脊旁的 X 處與離中洋脊較遠的 Y 處、Z 處」，距離順序非常明確：X 最近，再來是 Y，最遠的是 Z。",
+      "pause_after_ms": 300,
+      "highlight_phrase": "中洋脊旁的X處與離中洋脊較遠的Y處、Z處",
+      "notes": "在題幹畫亮距離關係。",
+      "id": "Q10_04",
+      "planned_start_s": 34.01
+    },
+    {
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "再畫「海洋地殼年齡關係」，接著我們就用海底擴張模型把年齡排出來！",
+      "tts_text": "再畫「海洋弟咳年齡關係」，接著我們就用海底擴張模型把年齡排出來！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "海洋地殼年齡關係",
+      "notes": "畫亮「海洋地殼年齡關係」。",
+      "id": "Q10_05",
+      "planned_start_s": 44.08
+    },
+    {
+      "speaker": "曉臻",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "中洋脊不就是海底山脈嗎？把它想像成「海洋地殼的出生工廠」是不是就超好記了？",
+      "tts_text": "中洋脊不就是海底山脈嗎？把它想像成「海洋弟咳的出生工廠」是不是就超好記了？",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "青綠卡亮起：「中洋脊＝張裂交界、新地殼誕生處」。",
+      "id": "Q10_06",
+      "planned_start_s": 50.46
+    },
+    {
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "這個比喻太棒了！看剖面真圖：下方軟流圈的熱對流向上湧升，滾燙岩漿從中洋脊裂口冒出來冷卻凝固，形成全新的海洋地殼。",
+      "tts_text": "這個比喻太棒了！看剖面真圖：下方軟流圈的熱對流向上湧升，滾燙岩漿從中洋脊裂口冒出來冷卻凝固，形成全新的海洋弟咳。",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "真圖第1段：畫軟流圈紅色熱對流上湧至中洋脊，冒出新岩漿。",
+      "id": "Q10_07",
+      "planned_start_s": 57.89
+    },
+    {
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "接著後面又源源不絕冒出新岩漿，就像迴轉壽司輸送帶一樣，把舊的地殼一路往兩側推開！所以緊貼中洋脊的 X 剛出生最年輕，被推遠的 Y 比較老，推最遠的 Z 年紀最大！",
+      "tts_text": "接著後面又源源不絕冒出新岩漿，就像迴膞壽司輸送帶一樣，把舊的弟咳一路往兩側推開！所以緊貼中洋脊的 X 剛出生最年輕，被推遠的 Y 比較老，推最遠的 Z 年紀最大！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "真圖第2段：畫板塊向右拉張箭頭，依序標 X（最年輕）→ Y（居中）→ Z（最老）。",
+      "id": "Q10_08",
+      "planned_start_s": 69.36
+    },
+    {
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "把「X 最年輕、Y 居中、Z 最老」畫到縱軸下年輕、上老的座標上，點的位置一定是由左到右一路往上升，像爬樓梯一樣！",
+      "tts_text": "把「X 最年輕、Y 居中、Z 最老」畫到縱軸下年輕、上老的座標上，點的位置一定是由左到右一路往上升，像爬樓梯一樣！",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "真圖第3段：對應畫出 X 低、Y 中、Z 高的遞增三點趨勢線。",
+      "id": "Q10_09",
+      "planned_start_s": 84.68
+    },
+    {
+      "speaker": "曉臻",
+      "step": "6_選項",
+      "emotion": "[核對選項]",
+      "subtitle": "對照四張圖超輕鬆！A 和 B 都呈現先降再升或先升再降，跟同側一直變遠的規律不合，直接刪掉！",
+      "tts_text": "對照四張圖超輕鬆！A 和 B 都呈現先降再升或先升再降，跟同側一直變遠的規律不合，直接刪掉！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "叉除 A、B。",
+      "id": "Q10_10",
+      "planned_start_s": 95.26
+    },
+    {
+      "speaker": "彥君",
+      "step": "6_選項",
+      "emotion": "[核對選項]",
+      "subtitle": "再比 C 和 D：C 畫成 X 最老、Z 最年輕，剛好把中洋脊產生地殼的方向搞反了，C 刪掉！只有 D 從 X 最年輕一路遞增到 Z 最老！",
+      "tts_text": "再比 C 和 D：C 畫成 X 最老、Z 最年輕，剛好把中洋脊產生弟咳的方向搞反了，C 刪掉！只有 D 從 X 最年輕一路遞增到 Z 最老！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "叉除 C，D 亮翠綠框。",
+      "id": "Q10_11",
+      "planned_start_s": 104.09
+    },
+    {
+      "speaker": "彥君",
+      "step": "6_選項",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "所以第 10 題標準答案就是 D！第 1 批十題全數過關！",
+      "tts_text": "所以第十題標準答案就是 D！第一批十題全數過關！",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "亮出答案徽章 (D)。",
+      "id": "Q10_12",
+      "planned_start_s": 115.41
+    },
+    {
+      "speaker": "曉臻",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "來一題延伸挑戰！如果在中洋脊的「左邊」，也找一個跟 Y 點距離中洋脊完全一樣遠的 W 點，請問 W 點和 Y 點的海洋地殼年齡誰比較老呢？留三秒想想看！",
+      "tts_text": "來一題延伸挑戰！如果在中洋脊的「左邊」，也找一個跟 Y 點距離中洋脊完全一樣遠的 W 點，請問 W 點和 Y 點的海洋弟咳年齡誰比較老呢？留三秒想想看！",
+      "pause_after_ms": 3500,
+      "highlight_phrase": "",
+      "notes": "自編練習：在剖面圖中洋脊左側對稱距離處標出 W 點，標兩側等距符號，留 3.5 秒。",
+      "id": "Q10_13",
+      "planned_start_s": 120.39
+    },
+    {
+      "speaker": "彥君",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "答案是「大致一樣老」！因為中洋脊同時把新地殼往左右兩側對稱推開，所以年齡分布以中洋脊為中心左右對稱！記住心法：中洋脊生新殼，越近越年輕、兩側對稱老！",
+      "tts_text": "答案是「大致一樣老」！因為中洋脊同時把新弟咳往左右兩側對稱推開，所以年齡分布以中洋脊為中心左右對稱！記住心法：中洋脊生新咳，越近越年輕、兩側對稱老！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "揭曉兩側對稱年齡色帶，顯示心法卡。",
+      "id": "Q10_14",
+      "planned_start_s": 137.1
+    },
+    {
+      "speaker": "彥君",
+      "step": "8_加強課",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想把張裂、聚合、錯動三種板塊交界一次看透，推薦到物理男孩複習「板塊交界與地表變動」；也歡迎回顧「地球內部構造與板塊動力」，看軟流圈熱對流怎麼推動整片板塊喔！",
+      "tts_text": "想把張裂、聚合、錯動三種板塊交界一次看透，推薦到物理男孩複習「板塊交界與弟表變動」；也歡迎回顧「弟球內部構造與板塊動力」，看軟流圈熱對流怎麼推動整片板塊喔！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "亮出兩堂課直達網址與 QR Code，片尾停 6 秒。",
+      "id": "Q10_15",
+      "planned_start_s": 151.69
+    }
+  ],
+  "question_image": "113/113會考自然_第10題.png",
+  "recommended_lesson": {
+    "file": "earth_plates_2.html",
+    "title": "板塊交界與地表變動",
+    "tag": "看懂張裂性板塊交界（中洋脊）與海底擴張方向",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/earth_plates_2.html"
+  },
+  "audio_dir": "113_audio/Q10/",
+  "endcard_seconds": 6,
+  "target_seconds": 173
+}

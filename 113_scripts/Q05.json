@@ -1,0 +1,231 @@
+{
+  "year": 113,
+  "batch": 1,
+  "question": 5,
+  "group_image": null,
+  "layout_mode": "single_column",
+  "needs_true_diagram": true,
+  "subject": "生物",
+  "topic": "內分泌系統運送途徑與副甲狀腺（血鈣調節）",
+  "core_takeaway": "所有內分泌腺的激素都是無管腺，一律靠血液運送；副甲狀腺管的是血液與骨骼之間的鈣離子平衡。",
+  "answer": "A",
+  "recommended_lessons": [
+    {
+      "file": "biology_endocrine.html",
+      "title": "內分泌：血液裡的協調訊息",
+      "tag": "認識內分泌腺靠血液運送與各腺體功能",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_endocrine.html"
+    },
+    {
+      "file": "biology_human_transport.html",
+      "title": "人體內物質的運輸",
+      "tag": "對照血漿運送激素、養分與廢物的循環路徑",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_human_transport.html"
+    }
+  ],
+  "diagram_notes": "畫真圖：頸部甲狀腺背面四顆小豆狀副甲狀腺 → 箭頭分泌激素進入微血管（標紅血球與血漿運送）→ 抵達骨骼示意圖，標出副甲狀腺素過多使骨中鈣釋出導致骨質疏鬆；變式練習問胰島素過少會影響血液中哪種物質濃度。",
+  "lines": [
+    {
+      "speaker": "曉臻",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "第 5 題來到生物的人體內分泌！常聽長輩說要補鈣才不會骨質疏鬆，沒想到這居然跟脖子後面小小的副甲狀腺有關耶！",
+      "tts_text": "第五題來到生物的人體內分泌！常聽長輩說要補鈣才不會骨質疏鬆，沒想到這居然跟脖子後面小小的副甲狀腺有關耶！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "滿版原題，曉臻帶入生活情境，暫不畫線。",
+      "id": "Q05_01",
+      "planned_start_s": 0.0
+    },
+    {
+      "speaker": "彥君",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "我們一起把題目讀清楚：人體副甲狀腺分泌的激素是經由 X 所運送，如果這種激素分泌過多，會影響骨骼中的 Y 含量，可能造成骨質疏鬆。請推論 X 和 Y 最可能是什麼？",
+      "tts_text": "我們一起把題目讀清楚：人體副甲狀腺分泌的激素是經由 X 所運送，如果這種激素分泌過多，會影響骨骼中的 Y 含量，可能造成骨質疏鬆。請推論 X 和 Y 最可能是什麼？",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "陪讀完整題幹，先不看選項。",
+      "id": "Q05_02",
+      "planned_start_s": 10.81
+    },
+    {
+      "speaker": "彥君",
+      "step": "2_教看題",
+      "emotion": "[引導思考]",
+      "subtitle": "這題其實是兩道基本題合體：第一關先問「激素靠什麼運送到全身」，第二關再問「副甲狀腺素和骨質疏鬆跟哪種礦物質有關」。我們一步步來！",
+      "tts_text": "這題其實是兩道基本題合體：第一關先問「激素靠什麼運送到全身」，第二關再問「副甲狀腺素和骨質疏鬆跟哪種礦物質有關」。我們一步步來！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "拆解成 X、Y 兩個獨立檢核點。",
+      "id": "Q05_03",
+      "planned_start_s": 25.88
+    },
+    {
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "螢光筆先畫「副甲狀腺分泌的激素」，只要看到「激素」兩個字，腦中就要立刻亮起內分泌系統的紅燈！",
+      "tts_text": "螢光筆先畫「副甲狀腺分泌的激素」，只要看到「激素」兩個字，腦中就要立刻亮起內分泌系統的紅燈！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "副甲狀腺分泌的激素",
+      "notes": "在題幹畫亮「副甲狀腺分泌的激素」。",
+      "id": "Q05_04",
+      "planned_start_s": 38.3
+    },
+    {
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "再畫「經由X所運送」，鎖定 X 是激素的運輸工具。",
+      "tts_text": "再畫「經由 X 所運送」，鎖定 X 是激素的運輸工具。",
+      "pause_after_ms": 300,
+      "highlight_phrase": "經由X所運送",
+      "notes": "畫亮「經由X所運送」。",
+      "id": "Q05_05",
+      "planned_start_s": 47.03
+    },
+    {
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "第三條畫出「影響骨骼中的Y含量，可能造成骨質疏鬆」，這句直接給了超大生活提示！",
+      "tts_text": "第三條畫出「影響骨骼中的 Y 含量，可能造成骨質疏鬆」，這句直接給了超大生活提示！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "影響骨骼中的Y含量，可能造成骨質疏鬆",
+      "notes": "畫亮第三條關鍵句。",
+      "id": "Q05_06",
+      "planned_start_s": 51.49
+    },
+    {
+      "speaker": "曉臻",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "等等，唾腺、胃腺會把消化液送進消化道，那副甲狀腺也是腺體，會不會也有專門的管子接到骨頭去呀？",
+      "tts_text": "等等，唾腺、胃腺會把消化液送進消化道，那副甲狀腺也是腺體，會不會也有專門的管子接到骨頭去呀？",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "紅卡對比迷思「以為內分泌腺和消化腺一樣靠導管運送」。",
+      "id": "Q05_07",
+      "planned_start_s": 59.22
+    },
+    {
+      "speaker": "彥君",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "問得好！消化腺是外分泌腺，有導管；但內分泌腺沒有專門導管，它分泌的激素一律直接倒進血管裡，搭著「血液」的順風車跑遍全身！",
+      "tts_text": "問得好！消化腺是外分泌腺，有導管；但內分泌腺沒有專門導管，它分泌的激素一律直接倒進寫管裡，搭著「寫液」的順風車跑遍全身！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "青綠卡亮起：「內分泌腺無導管 → 激素一律由血液（血漿）運送」。",
+      "id": "Q05_08",
+      "planned_start_s": 68.61
+    },
+    {
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "看這張人體內分泌示意圖！脖子裡甲狀腺的背面藏著四顆米粒大的副甲狀腺，它分泌的副甲狀腺素直接進入微血管，跟著血液循環送到目標器官，所以 X 一定是血液！",
+      "tts_text": "看這張人體內分泌示意圖！脖子裡甲狀腺的背面藏著四顆米粒大的副甲狀腺，它分泌的副甲狀腺素直接進入微寫管，跟著寫液循環送到目標器官，所以 X 一定是寫液！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "真圖第1段：畫甲狀腺背面四顆副甲狀腺，分泌激素顆粒進入血管隨血流移動，標註 X＝血液。",
+      "id": "Q05_09",
+      "planned_start_s": 80.39
+    },
+    {
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "接著看 Y：副甲狀腺素專門負責調節血液裡的鈣濃度。如果它分泌過多，就會一直叫骨骼把裡面的「鈣」釋放出來，骨頭裡的鈣流失太多，空洞變多，就會造成骨質疏鬆！所以 Y 是鈣！",
+      "tts_text": "接著看 Y：副甲狀腺素專門負責條節寫液裡的蓋濃度。如果它分泌過多，就會一直叫骨骼把裡面的「蓋」釋放出來，骨頭裡的蓋流失太多，空洞變多，就會造成骨質疏鬆！所以 Y 是蓋！",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "真圖第2段：血管連線至骨骼切面，標示 Ca²⁺ 由骨骼釋出至血液，骨質變疏鬆，標註 Y＝鈣。",
+      "id": "Q05_10",
+      "planned_start_s": 95.41
+    },
+    {
+      "speaker": "曉臻",
+      "step": "6_選項",
+      "emotion": "[核對選項]",
+      "subtitle": "回來看選項秒殺！C 和 D 說 X 是消化液，內分泌激素怎麼可能靠消化液運去骨頭呢？C、D 直接踢掉！",
+      "tts_text": "回來看選項秒殺！C 和 D 說 X 是消化液，內分泌激素怎麼可能靠消化液運去骨頭呢？C、D 直接踢掉！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "叉除 C、D。",
+      "id": "Q05_11",
+      "planned_start_s": 111.4
+    },
+    {
+      "speaker": "彥君",
+      "step": "6_選項",
+      "emotion": "[核對選項]",
+      "subtitle": "再比 A 和 B：B 寫 Y 是鉀，但構成骨骼硬度和副甲狀腺素調節的主角是鈣，不是鉀，所以 B 也刪掉！只有 A「X 為血液，Y 為鈣」完全正確！",
+      "tts_text": "再比 A 和 B：B 寫 Y 是甲，但構成骨骼硬度和副甲狀腺素條節的主角是蓋，不是甲，所以 B 也刪掉！只有 A「X 為寫液，Y 為蓋」完全正確！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "叉除 B，A 亮翠綠框。",
+      "id": "Q05_12",
+      "planned_start_s": 120.53
+    },
+    {
+      "speaker": "彥君",
+      "step": "6_選項",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "所以第 5 題穩穩選出 A！",
+      "tts_text": "所以第五題穩穩選出 A！",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "亮出答案徽章 (A)。",
+      "id": "Q05_13",
+      "planned_start_s": 132.57
+    },
+    {
+      "speaker": "曉臻",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "換另一個內分泌腺來試試看！請問胰島分泌的「胰島素」，一樣是靠什麼運送？如果胰島素分泌過少，會讓血液裡哪種物質的濃度居高不下呢？停三秒作答！",
+      "tts_text": "換另一個內分泌腺來試試看！請問胰島分泌的「胰島素」，一樣是靠什麼運送？如果胰島素分泌過少，會讓寫液裡哪種物質的濃度居高不下呢？停三秒作答！",
+      "pause_after_ms": 3500,
+      "highlight_phrase": "",
+      "notes": "自編練習：顯示胰島 → ？（運送）→ 血液中 ？ 濃度過高，留 3.5 秒思考。",
+      "id": "Q05_14",
+      "planned_start_s": 135.15
+    },
+    {
+      "speaker": "彥君",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "公布答案：只要是激素，一樣靠「血液」運送！而胰島素負責降血糖，分泌過少就會讓血液裡的「葡萄糖」濃度過高，也就是糖尿病的成因。記住心法：激素搭血液、副甲管血鈣！",
+      "tts_text": "公布答案：只要是激素，一樣靠「寫液」運送！而胰島素負責降寫糖，分泌過少就會讓寫液裡的「葡萄糖」濃度過高，也就是糖尿病的成因。記住心法：激素搭寫液、副甲管寫蓋！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "揭曉答案：血液、葡萄糖（血糖），亮出心法卡。",
+      "id": "Q05_15",
+      "planned_start_s": 151.96
+    },
+    {
+      "speaker": "彥君",
+      "step": "8_加強課",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想把腦垂腺、甲狀腺、副甲狀腺到胰島一次整理清楚，推薦到物理男孩複習「內分泌：血液裡的協調訊息」；也歡迎搭配「人體內物質的運輸」，看懂血漿怎麼把激素送到全身喔！",
+      "tts_text": "想把腦垂腺、甲狀腺、副甲狀腺到胰島一次整理清楚，推薦到物理男孩複習「內分泌：寫液裡的協條訊息」；也歡迎搭配「人體內物質的運輸」，看懂寫漿怎麼把激素送到全身喔！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "亮出兩堂課直達網址與 QR Code，片尾停 6 秒。",
+      "id": "Q05_16",
+      "planned_start_s": 166.96
+    }
+  ],
+  "question_image": "113/113會考自然_第05題.png",
+  "recommended_lesson": {
+    "file": "biology_endocrine.html",
+    "title": "內分泌：血液裡的協調訊息",
+    "tag": "認識內分泌腺靠血液運送與各腺體功能",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_endocrine.html"
+  },
+  "audio_dir": "113_audio/Q05/",
+  "endcard_seconds": 6,
+  "target_seconds": 188
+}
