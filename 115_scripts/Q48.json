@@ -31,7 +31,7 @@
       "step": "1_陪讀",
       "emotion": "[暖場陪讀]",
       "subtitle": "第四十八題進入最後一個壓軸的鐵粉生鏽題組！小仲在針筒裡輪流灌進四種不同氣體，第48題問組別一跟組別四的氣體，在實驗室要怎麼製備出來呀？",
-      "tts_text": "第四十八題進入最後一個壓軸的帖粉生鏽題組！小仲在針筒裡輪流灌進四種不同氣體，第48題問組別一跟組別四的氣體，在實驗室要怎麼製備出來呀？",
+      "tts_text": "第四十八題進入最後一個壓軸的帖粉生鏽題組！小仲在針筒裡輪流灌進四種不同氣體，第四十八題問組別一跟組別四的氣體，在實驗室要怎麼製備出來呀？",
       "pause_after_ms": 300,
       "highlight_phrase": "",
       "notes": "雙欄呈現題組48-50＋第48題。",
@@ -43,12 +43,12 @@
       "step": "1_陪讀",
       "emotion": "[暖場陪讀]",
       "subtitle": "這題考國中實驗室最基本也最必考的三大氣體製備！先看表四：組別一是氧氣，組別二是空氣，組別三是氮氣，組別四是二氧化碳；第48題問組別一、四可依序用何種反應製備？",
-      "tts_text": "這題考國中實驗室最基本也最必考的三大氣體製備！先看表四：組別一是養氣，組別二是空氣，組別三是但氣，組別四是二養化探；第48題問組別一、四可依序用何種反應製備？",
+      "tts_text": "這題考國中實驗室最基本也最必考的三大氣體製備！先看表四：組別一是養氣，組別二是空氣，組別三是但氣，組別四是二養化探；第四十八題問組別一、四可依序用何種反應製備？",
       "pause_after_ms": 300,
       "highlight_phrase": "",
       "notes": "陪讀表四與第48題。",
       "id": "Q48_02",
-      "planned_start_s": 15.3
+      "planned_start_s": 15.54
     },
     {
       "speaker": "彥君",
@@ -60,7 +60,7 @@
       "highlight_phrase": "",
       "notes": "提醒對照組別順序一→四。",
       "id": "Q48_03",
-      "planned_start_s": 32.5
+      "planned_start_s": 32.98
     },
     {
       "speaker": "彥君",
@@ -72,7 +72,7 @@
       "highlight_phrase": "組別一",
       "notes": "高亮組別一 O₂ 與組別四 CO₂。",
       "id": "Q48_04",
-      "planned_start_s": 45.0
+      "planned_start_s": 45.47
     },
     {
       "speaker": "彥君",
@@ -84,7 +84,7 @@
       "highlight_phrase": "依序使用",
       "notes": "高亮三個候選製氣反應。",
       "id": "Q48_05",
-      "planned_start_s": 58.15
+      "planned_start_s": 58.63
     },
     {
       "speaker": "曉臻",
@@ -96,7 +96,7 @@
       "highlight_phrase": "",
       "notes": "曉臻點出鹽酸+鎂帶=氫氣。",
       "id": "Q48_06",
-      "planned_start_s": 69.93
+      "planned_start_s": 70.41
     },
     {
       "speaker": "彥君",
@@ -108,7 +108,7 @@
       "highlight_phrase": "",
       "notes": "整理國中三大氣體製備口訣。",
       "id": "Q48_07",
-      "planned_start_s": 82.43
+      "planned_start_s": 82.9
     },
     {
       "speaker": "彥君",
@@ -120,7 +120,7 @@
       "highlight_phrase": "",
       "notes": "圖解第1段：2 H₂O₂ → 2 H₂O + O₂（組別一）。",
       "id": "Q48_08",
-      "planned_start_s": 97.54
+      "planned_start_s": 98.01
     },
     {
       "speaker": "彥君",
@@ -132,7 +132,7 @@
       "highlight_phrase": "",
       "notes": "圖解第2段：CaCO₃ + 2 HCl → CaCl₂ + H₂O + CO₂（組別四）。",
       "id": "Q48_09",
-      "planned_start_s": 109.27
+      "planned_start_s": 109.74
     },
     {
       "speaker": "彥君",
@@ -144,7 +144,7 @@
       "highlight_phrase": "",
       "notes": "圖解第3段：Mg + 2 HCl → MgCl₂ + H₂（干擾項）。",
       "id": "Q48_10",
-      "planned_start_s": 120.76
+      "planned_start_s": 121.23
     },
     {
       "speaker": "曉臻",
@@ -156,7 +156,7 @@
       "highlight_phrase": "",
       "notes": "淘汰 A、B、C。",
       "id": "Q48_11",
-      "planned_start_s": 133.73
+      "planned_start_s": 134.2
     },
     {
       "speaker": "彥君",
@@ -168,7 +168,7 @@
       "highlight_phrase": "",
       "notes": "亮出標準答案 D。",
       "id": "Q48_12",
-      "planned_start_s": 142.36
+      "planned_start_s": 142.84
     },
     {
       "speaker": "曉臻",
@@ -180,7 +180,7 @@
       "highlight_phrase": "",
       "notes": "延伸練習停頓 4 秒。",
       "id": "Q48_13",
-      "planned_start_s": 152.76
+      "planned_start_s": 153.24
     },
     {
       "speaker": "彥君",
@@ -192,7 +192,7 @@
       "highlight_phrase": "",
       "notes": "揭曉答案與心法卡。",
       "id": "Q48_14",
-      "planned_start_s": 172.27
+      "planned_start_s": 172.75
     },
     {
       "speaker": "彥君",
@@ -204,7 +204,7 @@
       "highlight_phrase": "",
       "notes": "推薦兩堂物理男孩課程。",
       "id": "Q48_15",
-      "planned_start_s": 188.81
+      "planned_start_s": 189.29
     }
   ]
 }

@@ -43,7 +43,7 @@
       "step": "1_陪讀",
       "emotion": "[暖場陪讀]",
       "subtitle": "伽利略聽到這句話又要笑出來了！先看題組：水滴從針頭「由靜止自由落下」撞擊石英板，第46題問不考慮空氣阻力下，想改變水滴撞擊速度，調整哪項條件最合理？",
-      "tts_text": "伽利略聽到這句話又要笑出來了！先看題組：水滴從針頭「由靜止自由落下」撞擊石英板，第46題問不考慮空氣阻力下，想改變水滴撞擊速度，調整哪項條件最合理？",
+      "tts_text": "伽利略聽到這句話又要笑出來了！先看題組：水滴從針頭「由靜止自由落下」撞擊石英板，第四十六題問不考慮空氣阻力下，想改變水滴撞擊速度，調整哪項條件最合理？",
       "pause_after_ms": 300,
       "highlight_phrase": "",
       "notes": "陪讀題組背景與第46題。",
@@ -60,19 +60,19 @@
       "highlight_phrase": "",
       "notes": "點出自由落體加速度與質量無關。",
       "id": "Q46_03",
-      "planned_start_s": 30.84
+      "planned_start_s": 31.08
     },
     {
       "speaker": "彥君",
       "step": "3_螢光筆",
       "emotion": "[畫重點]",
       "subtitle": "左欄放大鏡先畫「由靜止自由落下至石英板」，再畫第46題的「不考慮空氣阻力」和「以不同的速度」！這代表完全套用理想自由落體公式！",
-      "tts_text": "左欄放大鏡先畫「由靜止自由落下至石英板」，再畫第46題的「不考慮空氣阻力」和「以不同的速度」！這代表完全套用理想自由落體公式！",
+      "tts_text": "左欄放大鏡先畫「由靜止自由落下至石英板」，再畫第四十六題的「不考慮空氣阻力」和「以不同的速度」！這代表完全套用理想自由落體公式！",
       "pause_after_ms": 300,
       "highlight_phrase": "由靜止自由落下",
       "notes": "高亮自由落下與不計阻力。",
       "id": "Q46_04",
-      "planned_start_s": 44.28
+      "planned_start_s": 44.52
     },
     {
       "speaker": "彥君",
@@ -84,7 +84,7 @@
       "highlight_phrase": "不同的速度",
       "notes": "高亮針頭高度與速度關聯。",
       "id": "Q46_05",
-      "planned_start_s": 57.44
+      "planned_start_s": 57.92
     },
     {
       "speaker": "曉臻",
@@ -96,7 +96,7 @@
       "highlight_phrase": "",
       "notes": "曉臻連結羽毛與鉛球實驗。",
       "id": "Q46_06",
-      "planned_start_s": 71.12
+      "planned_start_s": 71.6
     },
     {
       "speaker": "彥君",
@@ -108,7 +108,7 @@
       "highlight_phrase": "",
       "notes": "用位能轉動能約掉質量驗證。",
       "id": "Q46_07",
-      "planned_start_s": 82.9
+      "planned_start_s": 83.38
     },
     {
       "speaker": "彥君",
@@ -120,7 +120,7 @@
       "highlight_phrase": "",
       "notes": "圖解第1段：同高度大水滴與小水滴末速相等。",
       "id": "Q46_08",
-      "planned_start_s": 95.87
+      "planned_start_s": 96.35
     },
     {
       "speaker": "彥君",
@@ -132,7 +132,7 @@
       "highlight_phrase": "",
       "notes": "圖解第2段：調高針頭高度 h → 撞擊速度 v 變大。",
       "id": "Q46_09",
-      "planned_start_s": 111.65
+      "planned_start_s": 112.12
     },
     {
       "speaker": "彥君",
@@ -144,7 +144,7 @@
       "highlight_phrase": "",
       "notes": "圖解第3段：攝影機格率不改變真實速度。",
       "id": "Q46_10",
-      "planned_start_s": 124.09
+      "planned_start_s": 124.57
     },
     {
       "speaker": "曉臻",
@@ -156,7 +156,7 @@
       "highlight_phrase": "",
       "notes": "淘汰 A、B、D。",
       "id": "Q46_11",
-      "planned_start_s": 135.63
+      "planned_start_s": 136.11
     },
     {
       "speaker": "彥君",
@@ -168,7 +168,7 @@
       "highlight_phrase": "",
       "notes": "亮出標準答案 C。",
       "id": "Q46_12",
-      "planned_start_s": 150.69
+      "planned_start_s": 151.17
     },
     {
       "speaker": "曉臻",
@@ -180,7 +180,7 @@
       "highlight_phrase": "",
       "notes": "延伸練習停頓 4 秒。",
       "id": "Q46_13",
-      "planned_start_s": 159.9
+      "planned_start_s": 160.38
     },
     {
       "speaker": "彥君",
@@ -192,7 +192,7 @@
       "highlight_phrase": "",
       "notes": "揭曉答案與心法卡。",
       "id": "Q46_14",
-      "planned_start_s": 177.75
+      "planned_start_s": 178.23
     },
     {
       "speaker": "彥君",
@@ -204,7 +204,7 @@
       "highlight_phrase": "",
       "notes": "推薦兩堂物理男孩課程。",
       "id": "Q46_15",
-      "planned_start_s": 190.48
+      "planned_start_s": 190.96
     }
   ]
 }

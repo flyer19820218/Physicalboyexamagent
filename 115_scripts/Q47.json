@@ -43,7 +43,7 @@
       "step": "1_陪讀",
       "emotion": "[暖場陪讀]",
       "subtitle": "這題其實是送分神題！先讀題目：圖三十一縱軸是水滴作用在石英板上的力 F，第47題已知石英板作用在水滴的力為 F 撇，即 F 的反作用力，問四個狀態哪個 F 撇最大？",
-      "tts_text": "這題其實是送分神題！先讀題目：圖三十一縱軸是水滴作用在石英板上的力 F，第47題已知石英板作用在水滴的力為 F 撇，即 F 的反作用力，問四個狀態哪個 F 撇最大？",
+      "tts_text": "這題其實是送分神題！先讀題目：圖三十一縱軸是水滴作用在石英板上的力 F，第四十七題已知石英板作用在水滴的力為 F 撇，即 F 的反作用力，問四個狀態哪個 F 撇最大？",
       "pause_after_ms": 300,
       "highlight_phrase": "",
       "notes": "陪讀第47題與圖三十一縱軸。",
@@ -60,19 +60,19 @@
       "highlight_phrase": "",
       "notes": "連結牛頓第三定律 |F'| = |F|。",
       "id": "Q47_03",
-      "planned_start_s": 31.55
+      "planned_start_s": 31.79
     },
     {
       "speaker": "彥君",
       "step": "3_螢光筆",
       "emotion": "[畫重點]",
       "subtitle": "左欄放大鏡先畫「作用在石英板上的力 F」，再畫第47題的「F 撇即 F 的反作用力」和「哪一個狀態下 F 撇的大小最大」！",
-      "tts_text": "左欄放大鏡先畫「作用在石英板上的力 F」，再畫第47題的「F 撇即 F 的反作用力」和「哪一個狀態下 F 撇的大小最大」！",
+      "tts_text": "左欄放大鏡先畫「作用在石英板上的力 F」，再畫第四十七題的「F 撇即 F 的反作用力」和「哪一個狀態下 F 撇的大小最大」！",
       "pause_after_ms": 300,
       "highlight_phrase": "F'即F的反作用力",
       "notes": "高亮 F 與 F' 的作用反作用關係。",
       "id": "Q47_04",
-      "planned_start_s": 46.43
+      "planned_start_s": 46.66
     },
     {
       "speaker": "彥君",
@@ -84,7 +84,7 @@
       "highlight_phrase": "大小最大",
       "notes": "引導看圖三十一的垂直虛線對位。",
       "id": "Q47_05",
-      "planned_start_s": 57.92
+      "planned_start_s": 58.39
     },
     {
       "speaker": "曉臻",
@@ -96,7 +96,7 @@
       "highlight_phrase": "",
       "notes": "點破憑照片猜最扁或最高彈跳的直覺誤區。",
       "id": "Q47_06",
-      "planned_start_s": 70.89
+      "planned_start_s": 71.36
     },
     {
       "speaker": "彥君",
@@ -108,7 +108,7 @@
       "highlight_phrase": "",
       "notes": "物理機制＋讀圖雙重印證。",
       "id": "Q47_07",
-      "planned_start_s": 83.14
+      "planned_start_s": 83.62
     },
     {
       "speaker": "彥君",
@@ -120,7 +120,7 @@
       "highlight_phrase": "",
       "notes": "圖解第1段：A 對應 F ≈ 0.0052 N（全場最高峰）。",
       "id": "Q47_08",
-      "planned_start_s": 97.3
+      "planned_start_s": 97.78
     },
     {
       "speaker": "彥君",
@@ -132,7 +132,7 @@
       "highlight_phrase": "",
       "notes": "圖解第2段：B ≈ 0.0005 N、C ≈ 0.0023 N、D ≈ 0.0001 N。",
       "id": "Q47_09",
-      "planned_start_s": 109.74
+      "planned_start_s": 110.22
     },
     {
       "speaker": "彥君",
@@ -144,7 +144,7 @@
       "highlight_phrase": "",
       "notes": "圖解第3段：|F'| = |F| → A 最大。",
       "id": "Q47_10",
-      "planned_start_s": 125.76
+      "planned_start_s": 126.23
     },
     {
       "speaker": "曉臻",
@@ -156,7 +156,7 @@
       "highlight_phrase": "",
       "notes": "淘汰 B、C、D。",
       "id": "Q47_11",
-      "planned_start_s": 139.44
+      "planned_start_s": 139.92
     },
     {
       "speaker": "彥君",
@@ -168,7 +168,7 @@
       "highlight_phrase": "",
       "notes": "亮出標準答案 A。",
       "id": "Q47_12",
-      "planned_start_s": 148.55
+      "planned_start_s": 149.03
     },
     {
       "speaker": "曉臻",
@@ -180,7 +180,7 @@
       "highlight_phrase": "",
       "notes": "延伸練習停頓 4 秒。",
       "id": "Q47_13",
-      "planned_start_s": 155.85
+      "planned_start_s": 156.33
     },
     {
       "speaker": "彥君",
@@ -192,7 +192,7 @@
       "highlight_phrase": "",
       "notes": "揭曉答案與心法卡。",
       "id": "Q47_14",
-      "planned_start_s": 173.46
+      "planned_start_s": 173.94
     },
     {
       "speaker": "彥君",
@@ -204,7 +204,7 @@
       "highlight_phrase": "",
       "notes": "推薦兩堂物理男孩課程。",
       "id": "Q47_15",
-      "planned_start_s": 188.34
+      "planned_start_s": 188.81
     }
   ]
 }
