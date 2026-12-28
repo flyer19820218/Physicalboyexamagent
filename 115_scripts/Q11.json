@@ -1,0 +1,209 @@
+{
+  "year": 115,
+  "question": 11,
+  "subject": "生物",
+  "topic": "呼吸運動與胸腔變化（動作甲吸氣：橫膈下降肋骨上舉；動作乙呼氣：橫膈上升肋骨下降）",
+  "answer": "C",
+  "question_image": "115/115會考自然_第11題.png",
+  "group_image": null,
+  "layout_mode": "single_column",
+  "core_takeaway": "肺自己不會收縮！吸氣時胸腔要變大：橫膈下降、肋骨上舉；呼氣時胸腔要變小把氣擠出去：橫膈上升、肋骨下降！",
+  "recommended_lessons": [
+    {
+      "file": "biology_respiration.html",
+      "title": "呼吸與氣體：空氣如何到達細胞？",
+      "tag": "用 3D 胸腔動畫看橫膈與肋骨如何上下聯動完成吸氣與呼氣",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_respiration.html"
+    },
+    {
+      "file": "biology_organization.html",
+      "title": "生物體的組成層次",
+      "tag": "複習呼吸系統中氣管、支氣管與肺泡的器官分工",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_organization.html"
+    }
+  ],
+  "endcard_seconds": 6,
+  "lines": [
+    {
+      "id": "Q11_01",
+      "speaker": "曉臻",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "第十一題的答案其實就藏在我們自己的胸口裡！先深吸一口氣再吐氣，可是考試常常把橫膈跟肋骨的上下方向搞混耶！",
+      "tts_text": "第十一題的答案其實就藏在我們自己的胸口裡！先深吸一口氣再吐氣，可是考試常常把橫膈跟肋骨的上下方向搞溷耶！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 0.0
+    },
+    {
+      "id": "Q11_02",
+      "speaker": "彥君",
+      "step": "1_陪讀",
+      "emotion": "[從容讀題]",
+      "subtitle": "沒錯！題目說圖八記錄了某人盡力吸氣後、盡力呼氣後，肺部中分別容納的氣體量，問依此圖判斷胸腔變化，何者正確？",
+      "tts_text": "沒錯！題目說圖八記錄了某人盡力吸氣後、盡力呼氣後，肺部忠分別容納的氣體量，問依此圖判斷胸腔變化，何者正確？",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 11.97
+    },
+    {
+      "id": "Q11_03",
+      "speaker": "彥君",
+      "step": "2_教看題",
+      "emotion": "[教看題]",
+      "subtitle": "解這題分兩步：先從長條圖高度認出動作甲和動作乙誰是吸氣、誰是呼氣，再對照胸腔體積變大或變小，推出橫膈與肋骨的方向！",
+      "tts_text": "解這題分兩步：先從長條圖高度認出動作甲和動作椅誰是吸氣、誰是呼氣，再對照胸腔體積變大或變小，推出橫膈與肋骨的方向！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 23.46
+    },
+    {
+      "id": "Q11_04",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[劃重點]",
+      "subtitle": "螢光筆先畫「盡力吸氣後、盡力呼氣後」和「肺部中分別容納」，肺裡氣體多就是吸氣後，氣體少就是呼氣後！",
+      "tts_text": "螢光筆先畫「盡力吸氣後、盡力呼氣後」和「肺部忠分別容納」，肺裡氣體多就是吸氣後，氣體少就是呼氣後！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 36.19
+    },
+    {
+      "id": "Q11_05",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[劃重點]",
+      "subtitle": "再畫「胸腔變化」和圖上的「動作甲、動作乙」！甲將近六公升是盡力吸氣，乙剩一點二公升是盡力呼氣！",
+      "tts_text": "再畫「胸腔變化」和圖上的「動作甲、動作椅」！甲將近六公升是盡力吸氣，椅剩一點二公升是盡力呼氣！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 46.25
+    },
+    {
+      "id": "Q11_06",
+      "speaker": "曉臻",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "好多同學以為吸氣時橫膈跟肋骨會「一起往上提」，難怪一選就掉進 A 的陷阱裡！",
+      "tts_text": "好多同學以為吸氣時橫膈跟肋骨會「一起往上提」，難怪一選就掉進 A 的陷阱裡！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 55.89
+    },
+    {
+      "id": "Q11_07",
+      "speaker": "彥君",
+      "step": "4_想方向",
+      "emotion": "[核心策略]",
+      "subtitle": "突破口超好記：把胸腔想像成一個盒子！吸氣要撐大盒子，上面肋骨上舉、下面橫膈下降；呼氣要壓扁盒子，方向剛好完全相反！",
+      "tts_text": "突破口超好記：把胸腔想像成一個盒子！吸氣要撐大盒子，上面肋骨上舉、下面橫膈下降；呼氣要壓扁盒子，方向剛好完全相反！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 63.85
+    },
+    {
+      "id": "Q11_08",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "直接看物理男孩的 3D 胸腔呼吸互動動畫！吸氣時肋骨往上往外撐開，底部橫膈收縮往下拉平，胸腔體積瞬間變大，空氣就被吸進肺裡！",
+      "tts_text": "直接看物理男孩的 3D 胸腔呼吸互動動畫！吸氣時肋骨往上往外撐開，底部橫膈收縮往下拉平，胸腔體積瞬間變大，空氣就被吸進肺裡！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 76.11
+    },
+    {
+      "id": "Q11_09",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "接著切換成呼氣！你看肋骨往下降回來，橫膈也放鬆往上頂回去，胸腔空間一縮小，氣壓升高就把肺裡氣體擠出去！",
+      "tts_text": "接著切換成呼氣！你看肋骨往下降回來，橫膈也放鬆往上頂回去，胸腔空間一縮小，氣壓升高就把肺裡氣體擠出去！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 89.5
+    },
+    {
+      "id": "Q11_10",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "對照圖八：動作甲約五點八公升是盡力吸氣，對應橫膈下降且肋骨上舉；動作乙約一點二公升是盡力呼氣，對應橫膈上升且肋骨下降！",
+      "tts_text": "對照圖八：動作甲約五點八公升是盡力吸氣，對應橫膈下降且肋骨上舉；動作椅約一點二公升是盡力呼氣，對應橫膈上升且肋骨下降！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 100.76
+    },
+    {
+      "id": "Q11_11",
+      "speaker": "曉臻",
+      "step": "6_選項",
+      "emotion": "[核對選項]",
+      "subtitle": "核對四個選項！A 和 B 把橫膈和肋骨寫成同方向升降，胸腔根本沒辦法撐大或壓小；D 把動作乙寫成吸氣的動作，通通刪掉！",
+      "tts_text": "河對四個選項！A 和 B 把橫膈和肋骨寫成同方向升降，胸腔根本沒辦法撐大或壓小；D 把動作椅寫成吸氣的動作，通通刪掉！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 113.96
+    },
+    {
+      "id": "Q11_12",
+      "speaker": "彥君",
+      "step": "6_選項",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "只有 C「動作乙：橫膈上升且肋骨下降」完全符合呼氣機制！第十一題答案選 C！",
+      "tts_text": "只有 C「動作椅：橫膈上升且肋骨下降」完全符合呼氣機制！第十一題答案選 C！",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 126.17
+    },
+    {
+      "id": "Q11_13",
+      "speaker": "曉臻",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "進階加碼題！吸氣的瞬間，肺裡面的氣體壓力是「大於」還是「小於」外界大氣壓呢？停四秒想一想！",
+      "tts_text": "進階加碼題！吸氣的瞬間，肺裡面的氣體壓力是「大於」還是「小於」外界大氣壓呢？停四秒想一想！",
+      "pause_after_ms": 3800,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 133.95
+    },
+    {
+      "id": "Q11_14",
+      "speaker": "彥君",
+      "step": "7_遷移練習",
+      "emotion": "[遷移揭曉]",
+      "subtitle": "答案是「小於」！胸腔先變大讓肺內氣壓小於大氣壓，外界空氣才會自動灌進來！記住心法：上下相反才能縮放，吸大下上、呼小上下！",
+      "tts_text": "答案是「小於」！胸腔先變大讓肺內氣壓小於大氣壓，外界空氣才會自動灌進來！記住心法：上下相反才能縮放，吸大下上、呼小上下！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 146.56
+    },
+    {
+      "id": "Q11_15",
+      "speaker": "彥君",
+      "step": "8_加強課",
+      "emotion": "[課程推薦]",
+      "subtitle": "想自己點點看 3D 胸腔吸氣呼氣聯動與寶特瓶肺模型，推薦到物理男孩複習「呼吸與氣體」以及「生物體的組成層次」這兩堂課！",
+      "tts_text": "想自己點點看 3D 胸腔吸氣呼氣聯動與寶特瓶肺模型，推薦到物理男孩複習呼吸與氣體以及生物體的組成層次這兩堂課！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 159.05
+    }
+  ],
+  "batch": 2
+}

@@ -1,0 +1,217 @@
+{
+  "year": 115,
+  "batch": 3,
+  "question": 21,
+  "question_image": "115/115會考自然_第21題.png",
+  "group_image": null,
+  "layout_mode": "single_column",
+  "needs_true_diagram": true,
+  "subject": "生物",
+  "topic": "捉放法估算族群數量（先算池中總數 500 隻，扣掉紅鯉魚 50 隻＝黑鯉魚 450 隻，且為可能數量）",
+  "core_takeaway": "捉放法兩大必避陷阱：① 比例算出來的是「池中總數」(500)，問原黑鯉魚一定要扣掉新放入的 50 隻紅鯉魚(=450)！② 抽樣估算永遠是「可能數量」，不是精確實際數量！",
+  "answer": "D",
+  "recommended_lessons": [
+    {
+      "file": "biology_ecology_habitats.html",
+      "title": "換個環境，誰能住下來？",
+      "tag": "掌握族群大小調查與捉放法估算原則與誤差概念",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_ecology_habitats.html"
+    },
+    {
+      "file": "biology_ecology_interactions.html",
+      "title": "一起生活，一定互相幫忙嗎？",
+      "tag": "延伸理解族群動態變化與遷入遷出、出生死亡的關係",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_ecology_interactions.html"
+    }
+  ],
+  "recommended_lesson": {
+    "file": "biology_ecology_habitats.html",
+    "title": "換個環境，誰能住下來？",
+    "tag": "掌握族群大小調查與捉放法估算原則與誤差概念",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_ecology_habitats.html"
+  },
+  "audio_dir": "115_audio/Q21/",
+  "endcard_seconds": 6,
+  "lines": [
+    {
+      "id": "Q21_01",
+      "speaker": "曉臻",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "第 21 題是會考超級常出現的「捉放法」陷阱題！好多同學算出 500 隻就直接選了，結果剛好中計，到底是哪裡少算一步呢？",
+      "tts_text": "第二十一題是會考超級常出現的「捉放法」陷阱題！好多同學算出五百隻就直接選了，結果剛好中計，到底是哪裡少算一步呢？",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "滿版原題。",
+      "planned_start_s": 0.0
+    },
+    {
+      "id": "Q21_02",
+      "speaker": "彥君",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "我們仔細讀題：魚池中原本只有黑色鯉魚，小瑛放入 50 隻紅色鯉魚；一段時間後隨機捕捉 50 隻，其中 5 隻是紅鯉魚。無遷入遷出出生死亡，捉放法算出黑鯉魚為 X，問何者正確？",
+      "tts_text": "我們仔細讀題：魚池忠原本只有黑色鯉魚，小瑛放入五十隻紅色鯉魚；一段時間後隨機捕捉五十隻，其忠五隻是紅鯉魚。無遷入遷出出生死亡，捉放法算出黑鯉魚為 X，問何者正確？",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "完整陪讀。",
+      "planned_start_s": 12.2
+    },
+    {
+      "id": "Q21_03",
+      "speaker": "彥君",
+      "step": "2_教看題",
+      "emotion": "[引導思考]",
+      "subtitle": "捉放法題目有兩個大關卡：第一，看清楚這 50 隻記號魚是「原本捉來做記號」，還是「另外新放進去的」；第二，分清「估算的可能數量」和「精確實際數量」！",
+      "tts_text": "捉放法題目有兩個大關鉲：第一，看清楚這五十隻記號魚是「原本捉來做記號」，還是「另外新放進去的」；第二，分清「估算的可能數量」和「精確實際數量」！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "指出外加紅魚與估算兩考點。",
+      "planned_start_s": 29.65
+    },
+    {
+      "id": "Q21_04",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "螢光筆先畫「將50隻紅色鯉魚放入此魚池」，注意這 50 隻紅鯉魚是額外放進去的，所以池中總魚數變成「X 加 50」隻！",
+      "tts_text": "螢光筆先畫「將五十隻紅色鯉魚放入此魚池」，注意這五十隻紅鯉魚是額外放進去的，所以池忠總魚數變成「X 加五十」隻！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "將50隻紅色鯉魚放入此魚池",
+      "notes": "畫亮額外放入50隻紅鯉魚。",
+      "planned_start_s": 43.81
+    },
+    {
+      "id": "Q21_05",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "再畫「黑色鯉魚數量為X」，題目問的 X 是「黑色鯉魚」，不是整池的總魚數喔！",
+      "tts_text": "再畫「黑色鯉魚數量為X」，題目問的 X 是「黑色鯉魚」，不是整池的總魚數喔！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "黑色鯉魚數量為X",
+      "notes": "畫亮目標為黑色鯉魚X。",
+      "planned_start_s": 55.54
+    },
+    {
+      "id": "Q21_06",
+      "speaker": "曉臻",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "啊！我抓到陷阱了！重捉 50 隻有 5 隻紅魚，紅魚佔十分之一，所以全池「總數」是 500 隻，扣掉那 50 隻紅鯉魚，黑鯉魚 X 其實是 450 隻才對！",
+      "tts_text": "啊！我抓到陷阱了！崇捉五十隻有五隻紅魚，紅魚佔十分之一，所以全池「總數」是五百隻，扣掉那五十隻紅鯉魚，黑鯉魚 X 其實是四百五十隻才對！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "點破 500 vs 450 陷阱。",
+      "planned_start_s": 62.79
+    },
+    {
+      "id": "Q21_07",
+      "speaker": "彥君",
+      "step": "4_想方向",
+      "emotion": "[引導思考]",
+      "subtitle": "完全命中！而且隨機撈 50 隻有可能運氣好撈多一點紅魚、或少一點紅魚，所以捉放法算出來的永遠只是「估算的可能數量」，不是 100% 精準的實際數量！",
+      "tts_text": "完全命中！而且隨機撈五十隻有可能運氣好撈多一點紅魚、或少一點紅魚，所以捉放法算出來的永遠只是「估算的可能數量」，不是百分之百精準的實際數量！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "點破可能數量 vs 實際數量。",
+      "planned_start_s": 76.71
+    },
+    {
+      "id": "Q21_08",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "看我們的捉放法魚池比例真圖！池子裡現在裝著「X 隻黑鯉魚＋50 隻紅鯉魚」，總共是 (X＋50) 隻魚。",
+      "tts_text": "看我們的捉放法魚池比例真圖！池子裡現在裝著「X 隻黑鯉魚加五十隻紅鯉魚」，總共是 X 加五十隻魚。",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "圖解第1段：池中組成 X + 50。",
+      "planned_start_s": 92.06
+    },
+    {
+      "id": "Q21_09",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "列比例式：全池紅魚比例「50 ÷ (X＋50)」等於重捉樣本比例「5 ÷ 50」也就是十分之一！交叉相乘立刻算出全池總數 X＋50 ＝ 500 隻！",
+      "tts_text": "列比例式：全池紅魚比例「五十除以括號 X 加五十」等於崇捉樣本比例「五除以五十」，也就是十分之一！交叉相乘立刻算出全池總數等於五百隻！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "圖解第2段：列式解出總數500。",
+      "planned_start_s": 102.12
+    },
+    {
+      "id": "Q21_10",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "最後關鍵一減：500 減掉 50 隻紅鯉魚，得到黑鯉魚 X ＝ 450 隻！因為是隨機抽樣推估，這是一個「可能數量」而非實際數量！",
+      "tts_text": "最後關鍵一減：五百減掉五十隻紅鯉魚，得到黑鯉魚 X 等於四百五十隻！因為是隨機抽樣推估，這是一個「可能數量」而非實際數量！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "圖解第3段：X=450 且為可能數量。",
+      "planned_start_s": 116.0
+    },
+    {
+      "id": "Q21_11",
+      "speaker": "曉臻",
+      "step": "6_選項",
+      "emotion": "[核對選項]",
+      "subtitle": "核對四個選項超清楚！A、B 寫 500 隻都是忘了扣掉紅鯉魚；C 雖然算對 450 隻，但寫「實際數量」錯了！A、B、C 全刪！",
+      "tts_text": "河對四個選項超清楚！A、B 寫五百隻都是忘了扣掉紅鯉魚；C 雖然算對四百五十隻，但寫「實際數量」錯了！A、B、C 全刪！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "排除 A、B、C。",
+      "planned_start_s": 128.73
+    },
+    {
+      "id": "Q21_12",
+      "speaker": "彥君",
+      "step": "6_選項",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "只有 D「X 為 450 隻，此數值為黑色鯉魚的可能數量」完全正確！第 21 題答案選 D！",
+      "tts_text": "只有 D「X 為四百五十隻，此數值為黑色鯉魚的可能數量」完全正確！第二十一題答案選 D！",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "D 亮翠綠框＋答案徽章。",
+      "planned_start_s": 140.22
+    },
+    {
+      "id": "Q21_13",
+      "speaker": "曉臻",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "換個常見變式！如果改從原池裡先撈出 50 隻「黑鯉魚」做記號再放回池中，後來重捉 50 隻裡有 5 隻有記號，那原池黑鯉魚估算會是 500 隻還是 450 隻呢？停四秒想清楚！",
+      "tts_text": "換個常見變式！如果改從原池裡先撈出五十隻「黑鯉魚」做記號再放回池忠，後來崇捉五十隻裡有五隻有記號，那原池黑鯉魚估算會是五百隻還是四百五十隻呢？停四秒想清楚！",
+      "pause_after_ms": 3800,
+      "highlight_phrase": "",
+      "notes": "變式：原魚標記 vs 外加紅魚。",
+      "planned_start_s": 149.19
+    },
+    {
+      "id": "Q21_14",
+      "speaker": "彥君",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "答案就會是「500 隻」！因為那 50 隻做記號的本來就是池裡的黑鯉魚，沒有額外加魚，不必減 50！記住心法：外加記號魚要減掉，原魚做記號不必減，結果永遠是可能數量！",
+      "tts_text": "答案就會是「五百隻」！因為那五十隻做記號的本來就是池裡的黑鯉魚，沒有額外加魚，不必減五十！記住心法：外加記號魚要減掉，原魚做記號不必減，結果永遠是可能數量！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "揭曉變式答案。",
+      "planned_start_s": 169.89
+    },
+    {
+      "id": "Q21_15",
+      "speaker": "彥君",
+      "step": "8_加強課",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想把族群估算與生態調查方法徹底練熟，推薦到物理男孩複習「換個環境，誰能住下來？」和「一起生活，一定互相幫忙嗎？」！",
+      "tts_text": "想把族群估算與生態調查方法徹底練熟，推薦到物理男孩複習「換個環境，誰能住下來？」和「一起生活，一定互相幫忙嗎？」！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "片尾 QR Code 6 秒。",
+      "planned_start_s": 186.43
+    }
+  ]
+}

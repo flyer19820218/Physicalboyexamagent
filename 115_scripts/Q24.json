@@ -1,0 +1,217 @@
+{
+  "year": 115,
+  "batch": 3,
+  "question": 24,
+  "question_image": "115/115會考自然_第24題.png",
+  "group_image": null,
+  "layout_mode": "single_column",
+  "needs_true_diagram": true,
+  "subject": "生物",
+  "topic": "光合作用與呼吸作用物質循環（甲＝CO₂由氣孔吸收；乙、丙＝葡萄糖與O₂，皆為呼吸作用反應物）",
+  "core_takeaway": "光合作用「水＋CO₂ → 葡萄糖＋O₂＋水」與呼吸作用「葡萄糖＋O₂ → CO₂＋水＋能量」正好互為原料與產物！所以不論乙、丙誰是葡萄糖或氧氣，兩者都可作為呼吸作用的反應物！",
+  "answer": "D",
+  "recommended_lessons": [
+    {
+      "file": "biology_photosynthesis.html",
+      "title": "植物的營養方式",
+      "tag": "看懂葉綠體光反應、碳反應與光合作用進出氣體",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_photosynthesis.html"
+    },
+    {
+      "file": "biology_respiration.html",
+      "title": "呼吸與氣體：空氣如何到達細胞？",
+      "tag": "比較光合作用與細胞呼吸作用的原料、產物與場所",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_respiration.html"
+    }
+  ],
+  "recommended_lesson": {
+    "file": "biology_photosynthesis.html",
+    "title": "植物的營養方式",
+    "tag": "看懂葉綠體光反應、碳反應與光合作用進出氣體",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_photosynthesis.html"
+  },
+  "audio_dir": "115_audio/Q24/",
+  "endcard_seconds": 6,
+  "lines": [
+    {
+      "id": "Q24_01",
+      "speaker": "曉臻",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "第 24 題把光合作用方程式裡的物質藏成甲、乙、丙！可是題目完全沒說乙跟丙哪一個是葡萄糖、哪一個是氧氣，這樣真的能選出唯一答案嗎？",
+      "tts_text": "第二十四題把光合作用方程式裡的物質藏成甲、椅、丙！可是題目完全沒說椅跟丙哪一個是葡萄糖、哪一個是氧氣，這樣真的能選出唯一答案嗎？",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "滿版原題。",
+      "planned_start_s": 0.0
+    },
+    {
+      "id": "Q24_02",
+      "speaker": "彥君",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "這正是出題老師最巧妙的地方！題目給了「水＋甲，經光與葉綠體變成乙＋丙＋水」，問關於甲、乙、丙三種物質的敘述，下列何者最合理？",
+      "tts_text": "這正是出題老師最巧妙的弟方！題目給了「水加甲，經光與葉綠體變成椅加丙加水」，問關於甲、椅、丙三種物質的敘述，下列何者最合理？",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "完整陪讀。",
+      "planned_start_s": 14.11
+    },
+    {
+      "id": "Q24_03",
+      "speaker": "彥君",
+      "step": "2_教看題",
+      "emotion": "[引導思考]",
+      "subtitle": "先別擔心乙跟丙誰是誰！先把唯一確定的「甲」寫出來，再把「乙、丙」當成一組「光合作用產物（葡萄糖與氧氣）」，一起跟呼吸作用對照就知道答案了！",
+      "tts_text": "先別擔心椅跟丙誰是誰！先把唯一確定的「甲」寫出來，再把「椅、丙」當成一組「光合作用產物，也就是葡萄糖與氧氣」，一起跟呼吸作用對照就知道答案了！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "引導把乙丙視為一組產物。",
+      "planned_start_s": 27.03
+    },
+    {
+      "id": "Q24_04",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "螢光筆先畫「同時進行光合作用與呼吸作用」，提醒我們要把這兩個反應的箭頭方向並排比較！",
+      "tts_text": "螢光筆先畫「同時進行光合作用與呼吸作用」，提醒我們要把這兩個反應的箭頭方向並排比較！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "同時進行光合作用與呼吸作用",
+      "notes": "畫亮雙反應對照。",
+      "planned_start_s": 41.43
+    },
+    {
+      "id": "Q24_05",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "再畫方程式右邊的「乙+丙+水」，既然左邊有水，甲一定是二氧化碳 CO₂，右邊的乙和丙就一定是葡萄糖和氧氣！",
+      "tts_text": "再畫方程式右邊的「椅加丙加水」，既然左邊有水，甲一定是二氧化碳，右邊的椅和丙就一定是葡萄糖和氧氣！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "乙+丙+水",
+      "notes": "畫亮產物乙丙水。",
+      "planned_start_s": 50.77
+    },
+    {
+      "id": "Q24_06",
+      "speaker": "曉臻",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "喔！！我想通了！呼吸作用是「葡萄糖＋氧氣 → 二氧化碳＋水＋能量」！所以不管丙是葡萄糖還是氧氣，它百分之百都是呼吸作用的反應物耶！",
+      "tts_text": "喔！我想通了！呼吸作用是「葡萄糖加氧氣，變成二氧化碳加水加能量」！所以不管丙是葡萄糖還是氧氣，它百分之百都是呼吸作用的反應物耶！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "點破乙丙對稱設計。",
+      "planned_start_s": 61.36
+    },
+    {
+      "id": "Q24_07",
+      "speaker": "彥君",
+      "step": "4_想方向",
+      "emotion": "[引導思考]",
+      "subtitle": "完全答對！而且甲是二氧化碳，是從空氣經過葉片「氣孔」進去的，可不是根部從土壤吸收的喔！",
+      "tts_text": "完全答對！而且甲是二氧化碳，是從空氣經過葉片「氣孔」進去的，可不是根部從土壤吸收的喔！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "點破甲由氣孔吸收。",
+      "planned_start_s": 75.05
+    },
+    {
+      "id": "Q24_08",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "看我們的光合與呼吸雙循環真圖！上方葉綠體進行光合作用：根吸收水、葉片氣孔吸收甲(CO₂)，照光合成乙與丙（葡萄糖和氧氣）並產生水！",
+      "tts_text": "看我們的光合與呼吸雙循環真圖！上方葉綠體進行光合作用：根吸收水、葉片氣孔吸收甲二氧化碳，照光合成椅與丙，也就是葡萄糖和氧氣，並產生水！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "圖解第1段：光合作用。",
+      "planned_start_s": 84.2
+    },
+    {
+      "id": "Q24_09",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "下方粒線體進行呼吸作用，箭頭剛好倒過來：吃進「葡萄糖＋氧氣」，分解產生「二氧化碳＋水＋能量」！",
+      "tts_text": "下方粒線體進行呼吸作用，箭頭剛好倒過來：吃進「葡萄糖和氧氣」，分解產生「二氧化碳、水、和能量」！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "圖解第2段：呼吸作用。",
+      "planned_start_s": 98.79
+    },
+    {
+      "id": "Q24_10",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "兩個箭頭上下一對齊：光合作用的產物「乙、丙」正好就是呼吸作用的「反應物」；所以不管丙是誰，都一定能當呼吸作用的反應物！",
+      "tts_text": "兩個箭頭上下一對齊：光合作用的產物「椅、丙」正好就是呼吸作用的「反應物」；所以不管丙是誰，都一定能當呼吸作用的反應物！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "圖解第3段：產物與反應物互換。",
+      "planned_start_s": 108.14
+    },
+    {
+      "id": "Q24_11",
+      "speaker": "曉臻",
+      "step": "6_選項",
+      "emotion": "[核對選項]",
+      "subtitle": "核對選項：A 甲(CO₂)由氣孔從空氣吸收，非土壤；B 葡萄糖留植物體內、氧氣由氣孔排出，都不是根排到土壤；C 呼吸產物是 CO₂ 與水，不是乙！A、B、C 全刪！",
+      "tts_text": "河對選項：A 甲二氧化碳由氣孔從空氣吸收，非土壤；B 葡萄糖留植物體內、氧氣由氣孔排出，都不是根排到土壤；C 呼吸產物是二氧化碳與水，不是椅！A、B、C 全刪！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "排除 A、B、C。",
+      "planned_start_s": 120.39
+    },
+    {
+      "id": "Q24_12",
+      "speaker": "彥君",
+      "step": "6_選項",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "只有 D「丙可作為呼吸作用的反應物」無論丙是氧氣或葡萄糖都成立！第 24 題答案選 D！",
+      "tts_text": "只有 D「丙可作為呼吸作用的反應物」無論丙是氧氣或葡萄糖都成立！第二十四題答案選 D！",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "D 亮翠綠框＋答案徽章。",
+      "planned_start_s": 136.17
+    },
+    {
+      "id": "Q24_13",
+      "speaker": "曉臻",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "加碼追問！到了完全沒有陽光的深夜，綠色植物還會進行「光合作用」還是「呼吸作用」？此時葉片氣孔主要是淨吸收哪一種氣體、淨排出哪一種氣體呢？停四秒想想看！",
+      "tts_text": "加碼追問！到了完全沒有陽光的深夜，綠色植物還會進行「光合作用」還是「呼吸作用」？此時葉片氣孔主要是淨吸收哪一種氣體、淨排出哪一種氣體呢？停四秒想想看！",
+      "pause_after_ms": 3800,
+      "highlight_phrase": "",
+      "notes": "變式：夜晚植物氣體進出。",
+      "planned_start_s": 145.38
+    },
+    {
+      "id": "Q24_14",
+      "speaker": "彥君",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "深夜無光會停止光合作用，但細胞 24 小時都在進行「呼吸作用」！所以夜晚主要是吸收「氧氣」、排出「二氧化碳」！記住心法：呼吸全天不斷線，光合與呼吸原料產物剛剛好互換！",
+      "tts_text": "深夜無光會停止光合作用，但細胞二十四小時都在進行「呼吸作用」！所以夜晚主要是吸收「氧氣」、排出「二氧化碳」！記住心法：呼吸全天不斷線，光合與呼吸原料產物剛剛好互換！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "揭曉變式答案。",
+      "planned_start_s": 164.65
+    },
+    {
+      "id": "Q24_15",
+      "speaker": "彥君",
+      "step": "8_加強課",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想把葉綠體光合作用與粒線體呼吸作用的細節一次複習清楚，推薦到物理男孩複習「植物的營養方式」和「呼吸與氣體：空氣如何到達細胞？」！",
+      "tts_text": "想把葉綠體光合作用與粒線體呼吸作用的細節一次複習清楚，推薦到物理男孩複習「植物的營養方式」和「呼吸與氣體：空氣如何到達細胞？」！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "片尾 QR Code 6 秒。",
+      "planned_start_s": 181.43
+    }
+  ]
+}

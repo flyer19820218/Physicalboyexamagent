@@ -1,0 +1,209 @@
+{
+  "year": 115,
+  "question": 14,
+  "subject": "地科",
+  "topic": "月相盈虧變化規律（第 8～14 天為下弦月→殘月→新月，往前推前 7 天必為滿月→虧凸月→下弦月）",
+  "answer": "C",
+  "question_image": "115/115會考自然_第14題.png",
+  "group_image": null,
+  "layout_mode": "single_column",
+  "core_takeaway": "月相口訣「上上上西西，下下下東東」！北半球朝南看，左東右西：亮左半是下弦月（農曆 22～23），前 7 天一定是從滿月右側漸漸變暗！",
+  "recommended_lessons": [
+    {
+      "file": "astronomy_moon_phases_4.html",
+      "title": "月相、日月食與潮汐",
+      "tag": "自己拖曳農曆日期滑桿，親眼看滿月到下弦月再到新月的亮面變化",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/astronomy_moon_phases_4.html"
+    },
+    {
+      "file": "astronomy_earth_motion_2.html",
+      "title": "地球自轉、公轉與四季",
+      "tag": "鞏固北半球朝南觀測時左東右西的方位判讀基礎",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/astronomy_earth_motion_2.html"
+    }
+  ],
+  "endcard_seconds": 6,
+  "lines": [
+    {
+      "id": "Q14_01",
+      "speaker": "曉臻",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "第十四題全都是月亮圖，看得眼睛都花了！圖九只給第 8 天到第 14 天，題目竟然要我們倒推回第 1 天到第 7 天長怎樣耶！",
+      "tts_text": "第十四題全都是月亮圖，看得眼睛都花了！圖九只給第 8 天到第 14 天，題目竟然要我們倒推回第 1 天到第 7 天長怎樣耶！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 0.0
+    },
+    {
+      "id": "Q14_02",
+      "speaker": "彥君",
+      "step": "1_陪讀",
+      "emotion": "[從容讀題]",
+      "subtitle": "一點都不難！題目說小芳連續 14 天朝南方觀察月相，第 8 天到第 14 天如圖九，從左半圓一路變細到快全黑，問前 7 天最可能是哪一排？",
+      "tts_text": "一點都不難！題目說小芳連續 14 天朝南方觀察月相，第 8 天到第 14 天如圖九，從左半圓一路變細到快全黑，問前 7 天最可能是哪一排？",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 12.2
+    },
+    {
+      "id": "Q14_03",
+      "speaker": "彥君",
+      "step": "2_教看題",
+      "emotion": "[教看題]",
+      "subtitle": "這題甚至不用死背農曆幾號，只要抓兩個關鍵：第一，月相變化是連續平滑的；第二，圖九裡亮面一直在左邊，而且越變越細！",
+      "tts_text": "這題甚至不用死背農曆幾號，只要抓兩個關鍵：第一，月相變化是連續平滑的；第二，圖九裡亮面一直在左邊，而且越變越細！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 25.84
+    },
+    {
+      "id": "Q14_04",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[劃重點]",
+      "subtitle": "螢光筆先畫「連續 14 天朝南方觀察」和「第 8 天到第 14 天的月相」！看圖九第 8 天亮左半邊，代表下弦月，一路虧到第 14 天接近新月！",
+      "tts_text": "螢光筆先畫「連續 14 天朝南方觀察」和「第 8 天到第 14 天的月相」！看圖九第 8 天亮左半邊，代表下弦月，一路虧到第 14 天接近新月！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 37.85
+    },
+    {
+      "id": "Q14_05",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[劃重點]",
+      "subtitle": "再畫「前 7 天所觀察到的月相變化」！既然第 8 天是下弦月、第 14 天是新月，那倒退 7 天，第 1 天一定是滿月！",
+      "tts_text": "再畫「前 7 天所觀察到的月相變化」！既然第 8 天是下弦月、第 14 天是新月，那倒退 7 天，第 1 天一定是滿月！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 51.01
+    },
+    {
+      "id": "Q14_06",
+      "speaker": "曉臻",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "喔！滿月到下弦月大約就是 7 天，下弦月到新月也是大約 7 天！所以前 7 天一定是從大圓滿月開始，而且右邊慢慢變暗，亮面越變越小！",
+      "tts_text": "喔！滿月到下弦月大約就是 7 天，下弦月到新月也是大約 7 天！所以前 7 天一定是從大圓滿月開始，而且右邊慢慢變暗，亮面越變越小！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 61.6
+    },
+    {
+      "id": "Q14_07",
+      "speaker": "彥君",
+      "step": "4_想方向",
+      "emotion": "[核心策略]",
+      "subtitle": "沒錯！另一個超快檢查法是「接縫比對」：第 7 天一定要比第 8 天的左半圓「稍微胖一點點」，才接得上由胖變瘦的連續變化！",
+      "tts_text": "沒錯！另一個超快檢查法是「接縫比對」：第 7 天一定要比第 8 天的左半圓「稍微胖一點點」，才接得上由胖變瘦的連續變化！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 74.81
+    },
+    {
+      "id": "Q14_08",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "直接來看物理男孩「月相、日月食與潮汐」的實機互動動畫！我們把農曆日期從十五號滿月一路往後推到二十九號！",
+      "tts_text": "直接來看物理男孩「月相、日月食與潮細」的實機互動動畫！我們把農曆日期從十五號滿月一路往後推到二十九號！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 86.59
+    },
+    {
+      "id": "Q14_09",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "你看左上角地面視角：農曆十五是滿月，接著十六到二十一號，月亮右側一點一點缺進去變成虧凸月，剛好對應這題的第 1 天到第 7 天！",
+      "tts_text": "你看左上角弟面視角：農曆十五是滿月，接著十六到二十一號，月亮右側一點一點缺進去變成虧凸月，剛好對應這題的第 1 天到第 7 天！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 97.84
+    },
+    {
+      "id": "Q14_10",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "過了二十二號下弦月，就進入題目圖九的第 8 天到第 14 天，從左半圓一路虧成細細的殘月再到新月，前後 14 天完美接軌！",
+      "tts_text": "過了二十二號下弦月，就進入題目圖九的第 8 天到第 14 天，從左半圓一路虧成細細的殘月再到新月，前後 14 天完美接軌！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 111.23
+    },
+    {
+      "id": "Q14_11",
+      "speaker": "曉臻",
+      "step": "6_選項",
+      "emotion": "[核對選項]",
+      "subtitle": "核對四個選項超好選！A 是反過來從新月變胖，違反規律；B 亮的是右半邊上弦月方向；D 竟然跟圖九長得一模一樣，全刪！",
+      "tts_text": "河對四個選項超好選！A 是反過來從新月變胖，違反規律；B 亮的是右半邊上弦月方向；D 竟然跟圖九長得一模一樣，全刪！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 123.73
+    },
+    {
+      "id": "Q14_12",
+      "speaker": "彥君",
+      "step": "6_選項",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "只有 C 從第 1 天滿月開始、右側慢慢變暗，第 7 天剛好銜接第 8 天的下弦月！第十四題答案選 C！",
+      "tts_text": "只有 C 從第 1 天滿月開始、右側慢慢變暗，第 7 天剛好銜接第 8 天的下弦月！第十四題答案選 C！",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 135.69
+    },
+    {
+      "id": "Q14_13",
+      "speaker": "曉臻",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "延伸思考！如果是從「新月」往後連續觀察 7 天，朝南方看月亮，這 7 天亮起來的是「左半邊」還是「右半邊」呢？停四秒想想！",
+      "tts_text": "延伸思考！如果是從「新月」往後連續觀察 7 天，朝南方看月亮，這 7 天亮起來的是「左半邊」還是「右半邊」呢？停四秒想想！",
+      "pause_after_ms": 3800,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 145.38
+    },
+    {
+      "id": "Q14_14",
+      "speaker": "彥君",
+      "step": "7_遷移練習",
+      "emotion": "[遷移揭曉]",
+      "subtitle": "答案是「右半邊」！朝南看左東右西，新月到上弦月亮西側也就是右半邊！記住心法：滿月前亮右邊漸胖，滿月後亮左邊漸瘦！",
+      "tts_text": "答案是「右半邊」！朝南看左東右西，新月到上弦月亮西側也就是右半邊！記住心法：滿月前亮右邊漸胖，滿月後亮左邊漸瘦！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 160.13
+    },
+    {
+      "id": "Q14_15",
+      "speaker": "彥君",
+      "step": "8_加強課",
+      "emotion": "[課程推薦]",
+      "subtitle": "想自己拖曳月球公轉軌道，親眼看每一天的月相亮面怎麼變，推薦到物理男孩複習「月相、日月食與潮汐」和「地球自轉、公轉與四季」！",
+      "tts_text": "想自己拖曳月球公賺軌道，親眼看每一天的月相亮面怎麼變，推薦到物理男孩複習月相、日月食與潮細和弟球自賺、公賺與四季！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 171.91
+    }
+  ],
+  "batch": 2
+}

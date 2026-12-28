@@ -1,0 +1,217 @@
+{
+  "year": 115,
+  "batch": 3,
+  "question": 25,
+  "question_image": "115/115會考自然_第25題.png",
+  "group_image": null,
+  "layout_mode": "single_column",
+  "needs_true_diagram": true,
+  "subject": "生物",
+  "topic": "孟德爾單性狀遺傳模擬（50黑50白＝Aa×Aa，顯性黑：隱性白理論比 3:1 ≈ 75:25）",
+  "core_takeaway": "看到「兩袋各放 50 黑 50 白、各抽一顆配對」，立刻翻譯成親代基因型「Aa × Aa」！畫棋盤格 AA：Aa：aa＝1：2：1，顯性(黑)佔 3/4 ≈ 75、隱性(白)佔 1/4 ≈ 25！",
+  "answer": "B",
+  "recommended_lessons": [
+    {
+      "file": "biology_mendel_inheritance.html",
+      "title": "遺傳：消失的表徵去哪了？",
+      "tag": "互動操作棋盤格與 3:1 分離律，看懂顯隱性遺傳機率",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_mendel_inheritance.html"
+    },
+    {
+      "file": "biology_human_inheritance.html",
+      "title": "人類遺傳：各帶一份，怎麼組合？",
+      "tag": "進階練習人類單基因遺傳與機率計算題型",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_human_inheritance.html"
+    }
+  ],
+  "recommended_lesson": {
+    "file": "biology_mendel_inheritance.html",
+    "title": "遺傳：消失的表徵去哪了？",
+    "tag": "互動操作棋盤格與 3:1 分離律，看懂顯隱性遺傳機率",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_mendel_inheritance.html"
+  },
+  "audio_dir": "115_audio/Q25/",
+  "endcard_seconds": 6,
+  "lines": [
+    {
+      "id": "Q25_01",
+      "speaker": "曉臻",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "第 25 題用黑棋跟白棋模擬動物毛色遺傳！兩袋都放 50 黑 50 白，各抽一顆抽 100 次，為什麼黑毛跟白毛不是 50 比 50，而是大約 75 比 25 呢？",
+      "tts_text": "第二十五題用黑棋跟白棋模擬動物毛色遺傳！兩袋都放五十黑五十白，各抽一顆抽一百次，為什麼黑毛跟白毛不是五十比五十，而是大約七十五比二十五呢？",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "滿版原題。",
+      "planned_start_s": 0.0
+    },
+    {
+      "id": "Q25_02",
+      "speaker": "彥君",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "我們先把實驗條件讀清楚：黑色為顯性、白色為隱性，甲、乙兩袋皆放 50 黑棋與 50 白棋，各隨機抽一顆配對並放回，反覆 100 次，問黑毛、白毛子代數量最可能依序為何？",
+      "tts_text": "我們先把實驗條件讀清楚：黑色為顯性、白色為隱性，甲、椅兩袋皆放五十黑棋與五十白棋，各隨機抽一顆配對並放回，反覆一百次，問黑毛、白毛子代數量最可能依序為何？",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "完整陪讀。",
+      "planned_start_s": 15.54
+    },
+    {
+      "id": "Q25_03",
+      "speaker": "彥君",
+      "step": "2_教看題",
+      "emotion": "[引導思考]",
+      "subtitle": "看到抽棋子模擬遺傳，第一步就是把「袋子」翻譯成「親代基因型」！50 黑配 50 白就是 1 比 1，代表親代產生顯性 A 與隱性 a 配子的機率各半，也就是 Aa × Aa！",
+      "tts_text": "看到抽棋子模擬遺傳，第一步就是把「袋子」翻譯成「親代基因型」！五十黑配五十白就是一比一，代表親代產生顯性大A 與隱性小a 配子的機率各半，也就是 大A小a 乘 大A小a！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "把袋子翻譯成 Aa × Aa。",
+      "planned_start_s": 32.03
+    },
+    {
+      "id": "Q25_04",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "螢光筆先畫「黑色為顯性的特徵、白色為隱性的特徵」，記住只要抽到至少一顆黑棋（AA 或 Aa），子代就會表現顯性的黑色！",
+      "tts_text": "螢光筆先畫「黑色為顯性的特徵、白色為隱性的特徵」，記住只要抽到至少一顆黑棋，也就是 大A大A 或 大A小a，子代就會表現顯性的黑色！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "黑色為顯性的特徵、白色為隱性的",
+      "notes": "畫亮顯隱性規則。",
+      "planned_start_s": 49.28
+    },
+    {
+      "id": "Q25_05",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "再畫「50顆黑棋與50顆白棋」，而且每次抽完都「放回原袋中混勻」，保證每一次配對都是獨立的 Aa × Aa 機率！",
+      "tts_text": "再畫「五十顆黑棋與五十顆白棋」，而且每次抽完都「放回原袋忠混勻」，保證每一次配對都是獨立的 大A小a 乘 大A小a 機率！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "50顆黑棋與50顆白棋",
+      "notes": "畫亮50黑50白。",
+      "planned_start_s": 62.92
+    },
+    {
+      "id": "Q25_06",
+      "speaker": "曉臻",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "原來如此！兩袋各抽一顆共有四種等機率組合：「黑黑、黑白、白黑、白白」；前三種都有黑棋表現黑毛，只有「白白」才是白毛，所以黑毛佔四分之三！",
+      "tts_text": "原來如此！兩袋各抽一顆共有四種等機率組合：「黑黑、黑白、白黑、白白」；前三種都有黑棋表現黑毛，只有「白白」才是白毛，所以黑毛佔四分之三！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "點破四種組合 3:1。",
+      "planned_start_s": 75.17
+    },
+    {
+      "id": "Q25_07",
+      "speaker": "彥君",
+      "step": "4_想方向",
+      "emotion": "[引導思考]",
+      "subtitle": "沒錯！抽 100 次的理論期望值是黑毛 75 次、白毛 25 次；實際隨機抽樣會有一點小誤差，所以找最接近 75 與 25 的選項！",
+      "tts_text": "沒錯！抽一百次的理論期望值是黑毛七十五次、白毛二十五次；實際隨機抽樣會有一點小誤插，所以找最接近七十五與二十五的選項！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "說明 75:25 與隨機誤差。",
+      "planned_start_s": 88.62
+    },
+    {
+      "id": "Q25_08",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "來看物理男孩《遺傳：消失的表徵去哪了？》的實機互動畫面！當兩個雜合親代 Aa × Aa 配對時，配子分離再隨機結合，形成標準棋盤格！",
+      "tts_text": "來看物理男孩《遺傳：消失的表徵去哪了？》的實機互動畫面！當兩個雜合親代 大A小a 乘 大A小a 配對時，配子分離再隨機結合，形成標準棋盤格！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "實機動畫第1段：Aa x Aa 棋盤格。",
+      "planned_start_s": 101.82
+    },
+    {
+      "id": "Q25_09",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "看右側分析卡：四格裡面 AA 佔 1 格、Aa 佔 2 格，合計 3 格（75%）全都是顯性黑毛；只有右下角 aa 佔 1 格（25%）表現隱性白毛！",
+      "tts_text": "看右側分析鉲：四格裡面 大A大A 佔一格、大A小a 佔兩格，合計三格也就是百分之七十五全都是顯性黑毛；只有右下角 小a小a 佔一格表現隱性白毛！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "實機動畫第2段：3:1 機率比例。",
+      "planned_start_s": 115.93
+    },
+    {
+      "id": "Q25_10",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "反覆抽 100 次時，黑毛落在 75 附近、白毛落在 25 附近，對應選項 (B) 78 與 22，完全符合隨機抽樣的正常浮動！",
+      "tts_text": "反覆抽一百次時，黑毛落在七十五附近、白毛落在二十五附近，對應選項 B 七十八與二十二，完全符合隨機抽樣的正常浮動！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "實機動畫第3段：對應 78 與 22。",
+      "planned_start_s": 131.0
+    },
+    {
+      "id": "Q25_11",
+      "speaker": "曉臻",
+      "step": "6_選項",
+      "emotion": "[核對選項]",
+      "subtitle": "核對四個選項：A 的 49、51 是 1 比 1（Aa × aa 才會出現）；C 的 26、74 把黑白寫反了；D 的 100、0 不可能完全抽不到白白！A、C、D 全刪！",
+      "tts_text": "河對四個選項：A 的四十九、五十一是一比一；C 的二十六、七十四把黑白寫反了；D 的一百、零不可能完全抽不到白白！A、C、D 全刪！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "排除 A、C、D。",
+      "planned_start_s": 143.25
+    },
+    {
+      "id": "Q25_12",
+      "speaker": "彥君",
+      "step": "6_選項",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "只有 B「78、22」最接近理論比 3 比 1（75 與 25）！第 25 題答案選 B！",
+      "tts_text": "只有 B「七十八、二十二」最接近理論比三比一，也就是七十五與二十五！第二十五題答案選 B！",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "B 亮翠綠框＋答案徽章。",
+      "planned_start_s": 155.93
+    },
+    {
+      "id": "Q25_13",
+      "speaker": "曉臻",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "換袋子考考你！如果把乙袋改成「100 顆全是白棋（aa）」，甲袋維持 50 黑 50 白（Aa），一樣抽 100 次，黑毛與白毛數量最接近哪一個選項呢？停四秒算算看！",
+      "tts_text": "換袋子考考你！如果把椅袋改成「一百顆全是白棋」，甲袋維持五十黑五十白，一樣抽一百次，黑毛與白毛數量最接近哪一個選項呢？停四秒算算看！",
+      "pause_after_ms": 3800,
+      "highlight_phrase": "",
+      "notes": "變式：Aa × aa 測交 1:1。",
+      "planned_start_s": 165.14
+    },
+    {
+      "id": "Q25_14",
+      "speaker": "彥君",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "答案會變 (A)「49、51」附近！因 Aa×aa 子代為 Aa(黑) 與 aa(白) 各半，比例 1：1！心法：Aa×Aa 是 3：1，Aa×aa 是 1：1！",
+      "tts_text": "答案會變 A 四十九、五十一附近！大A小a 乘 小a小a 子代是 大A小a 黑毛和 小a小a 白毛各半！心法：大A小a 乘 大A小a 是三比一，大A小a 乘 小a小a 是一比一！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "揭曉變式答案。",
+      "planned_start_s": 182.75
+    },
+    {
+      "id": "Q25_15",
+      "speaker": "彥君",
+      "step": "8_加強課",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想親手點點看孟德爾豌豆棋盤格與顯隱性遺傳機率，推薦到物理男孩複習「遺傳：消失的表徵去哪了？」和「人類遺傳：各帶一份，怎麼組合？」！",
+      "tts_text": "想親手點點看孟德爾豌豆棋盤格與顯隱性遺傳機率，推薦到物理男孩複習「遺傳：消失的表徵去哪了？」和「人類遺傳：各帶一份，怎麼組合？」！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "片尾 QR Code 6 秒。",
+      "planned_start_s": 199.29
+    }
+  ]
+}

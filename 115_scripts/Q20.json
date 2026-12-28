@@ -1,0 +1,209 @@
+{
+  "year": 115,
+  "question": 20,
+  "subject": "生物",
+  "topic": "排泄作用與人體腎臟功能（觸角腺過濾液體、重吸收有用物質、排出含氮廢物＝對應人體腎臟）",
+  "answer": "C",
+  "question_image": "115/115會考自然_第20題.png",
+  "group_image": null,
+  "layout_mode": "single_column",
+  "core_takeaway": "看到「過濾體液＋再吸收有用物質＋排出含氮廢物」，就是標準泌尿核心器官「腎臟」！肝臟是解毒轉尿素、大腸排糞便、尿道只管輸送！",
+  "recommended_lessons": [
+    {
+      "file": "biology_excretion_water.html",
+      "title": "排泄與水分：留下需要的，排出多餘的",
+      "tag": "看懂腎臟與腎元如何過濾血液、再吸收養分並形成尿液排出含氮廢物",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_excretion_water.html"
+    },
+    {
+      "file": "biology_glucose_homeostasis.html",
+      "title": "血糖恆定與肝臟功能",
+      "tag": "區分肝臟（解毒、將氨轉尿素）與腎臟（過濾血液造尿）的分工",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_glucose_homeostasis.html"
+    }
+  ],
+  "endcard_seconds": 6,
+  "lines": [
+    {
+      "id": "Q20_01",
+      "speaker": "曉臻",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "第二十題說蝦子頭上有個「觸角腺」，課本從來沒教過這個名詞耶！不過仔細讀它的功能介紹，好像跟人體某個重要器官一模一樣！",
+      "tts_text": "第二十題說蝦子頭上有個「觸角腺」，課本從來沒教過這個名詞耶！不過仔細讀它的功能介紹，好像跟人體某個重要器官一模一樣！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 0.0
+    },
+    {
+      "id": "Q20_02",
+      "speaker": "彥君",
+      "step": "1_陪讀",
+      "emotion": "[從容讀題]",
+      "subtitle": "沒錯，會考最愛考陌生生物構造配對人體功能！題目說觸角腺可以過濾體內液體、把有用物質吸收回來，並排出多餘含氮廢物，問最像哪個器官？",
+      "tts_text": "沒錯，會考最愛考陌生生物構造配對人體功能！題目說觸角腺可以過濾體內液體、把有用物質吸收回來，並排出多餘含氮廢物，問最像哪個器官？",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 12.68
+    },
+    {
+      "id": "Q20_03",
+      "speaker": "彥君",
+      "step": "2_教看題",
+      "emotion": "[教看題]",
+      "subtitle": "遇到沒學過的新名詞完全不用慌，把「觸角腺」三個字遮起來，直接看它做的三件事：過濾液體、吸收有用物質、排出含氮廢物！",
+      "tts_text": "遇到沒學過的新名詞完全不用慌，把「觸角腺」三個字遮起來，直接看它做的三件事：過濾液體、吸收有用物質、排出含氮廢物！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 26.79
+    },
+    {
+      "id": "Q20_04",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[劃重點]",
+      "subtitle": "螢光筆先畫「過濾體內的液體」和「將其中有用的物質吸收」！這就像先把血液過濾一遍，再把葡萄糖跟大部分水分回收回來！",
+      "tts_text": "螢光筆先畫「過濾體內的液體」和「將其忠有用的物質吸收」！這就像先把血液過濾一遍，再把葡萄糖跟大部分水分回收回來！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 38.81
+    },
+    {
+      "id": "Q20_05",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[劃重點]",
+      "subtitle": "再畫「排出多餘的含氮廢物」！把氨或尿素這類含氮廢物過濾成尿液排出去，這三個步驟合在一起就是標準的腎臟工作流程！",
+      "tts_text": "再畫「排出多餘的含氮廢物」！把氨或尿素這類含氮廢物過濾成尿液排出去，這三個步驟合在一起就是標準的腎臟工作流程！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 50.77
+    },
+    {
+      "id": "Q20_06",
+      "speaker": "曉臻",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "好多同學會把「肝臟」跟「腎臟」搞混，還有人以為排糞便的大腸也是排泄含氮廢物！這四個選項剛好都是超經典的混淆配對！",
+      "tts_text": "好多同學會把「肝臟」跟「腎臟」搞溷，還有人以為排糞便的大腸也是排泄含氮廢物！這四個選項剛好都是超經典的混淆配對！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 63.03
+    },
+    {
+      "id": "Q20_07",
+      "speaker": "彥君",
+      "step": "4_想方向",
+      "emotion": "[核心策略]",
+      "subtitle": "我們用工廠分工一秒拆解：肝臟負責加工解毒，把劇毒的氨轉成尿素；真正負責「過濾、重吸收、造尿排廢」的淨水廠，就是腎臟！",
+      "tts_text": "我們用工廠分工一秒拆解：肝臟負責加工解毒，把劇毒的氨轉成尿素；真正負責「過濾、崇吸收、造尿排廢」的淨水廠，就是腎臟！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 75.05
+    },
+    {
+      "id": "Q20_08",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "直接來看物理男孩高解析度的腎臟與腎元解剖真圖！血液從腎動脈流進腎臟裡上百萬個微小的過濾單元，也就是右邊這個腎元！",
+      "tts_text": "直接來看物理男孩高解析度的腎臟與腎元解剖真圖！血液從腎動脈流進腎臟裡上百萬個微小的過濾單元，也就是右邊這個腎元！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 87.06
+    },
+    {
+      "id": "Q20_09",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "第一關先過濾血液裡的小分子；第二關在蜿蜒的腎小管把有用的葡萄糖、胺基酸和大部分水分重新吸收回血管裡，一點都不浪費！",
+      "tts_text": "第一關先過濾血液裡的小分子；第二關在蜿蜒的腎小管把有用的葡萄糖、胺基酸和大部分水分崇新吸收回血管裡，一點都不浪費！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 99.98
+    },
+    {
+      "id": "Q20_10",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "剩下的多餘水分、鹽類和尿素等含氮廢物就形成尿液，經由輸尿管送到膀胱暫存，最後由尿道排出體外，完美對應蝦子的觸角腺！",
+      "tts_text": "剩下的多餘水分、鹽類和尿素等含氮廢物就形成尿液，經由輸尿管送到膀胱暫存，最後由尿道排出體外，完美對應蝦子的觸角腺！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 112.9
+    },
+    {
+      "id": "Q20_11",
+      "speaker": "曉臻",
+      "step": "6_選項",
+      "emotion": "[核對選項]",
+      "subtitle": "逐一核對四個器官！A 肝臟是把氨轉成尿素不是過濾造尿；B 大腸是吸收水分排糞便屬於排遺；D 尿道只負責輸送尿液出體外，全刪！",
+      "tts_text": "逐一河對四個器官！A 肝臟是把氨轉成尿素不是過濾造尿；B 大腸是吸收水分排糞便屬於排遺；D 尿道只負責輸送尿液出體外，全刪！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 125.63
+    },
+    {
+      "id": "Q20_12",
+      "speaker": "彥君",
+      "step": "6_選項",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "只有 C「腎臟」同時負責過濾液體、重吸收有用物質與排出含氮廢物！第二十題答案選 C！",
+      "tts_text": "只有 C「腎臟」同時負責過濾液體、崇吸收有用物質與排出含氮廢物！第二十題答案選 C！",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 138.79
+    },
+    {
+      "id": "Q20_13",
+      "speaker": "曉臻",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "經典陷阱加碼題！請問人體的尿素是在「肝臟」還是「腎臟」製造出來的？停四秒，千萬別答反囉！",
+      "tts_text": "經典陷阱加碼題！請問人體的尿素是在「肝臟」還是「腎臟」製造出來的？停四秒，千萬別答反囉！",
+      "pause_after_ms": 3800,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 147.52
+    },
+    {
+      "id": "Q20_14",
+      "speaker": "彥君",
+      "step": "7_遷移練習",
+      "emotion": "[遷移揭曉]",
+      "subtitle": "答案是「肝臟」！肝臟把氨轉成尿素，再交給腎臟過濾成尿液排出！記住心法：肝臟造尿素、腎臟造尿液，過濾重吸收找腎臟！",
+      "tts_text": "答案是「肝臟」！肝臟把氨轉成尿素，再交給腎臟過濾成尿液排出！記住心法：肝臟造尿素、腎臟造尿液，過濾崇吸收找腎臟！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 159.89
+    },
+    {
+      "id": "Q20_15",
+      "speaker": "彥君",
+      "step": "8_加強課",
+      "emotion": "[課程推薦]",
+      "subtitle": "想把腎臟、腎元與各種動物怎麼排掉含氮廢物一次看懂，推薦到物理男孩複習「排泄與水分」以及「血糖恆定與肝臟功能」這兩堂課！",
+      "tts_text": "想把腎臟、腎元與各種動物怎麼排掉含氮廢物一次看懂，推薦到物理男孩複習排泄與水分以及血糖恆定與肝臟功能這兩堂課！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 171.43
+    }
+  ],
+  "batch": 2
+}

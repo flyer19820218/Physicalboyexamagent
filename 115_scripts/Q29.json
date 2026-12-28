@@ -1,0 +1,217 @@
+{
+  "year": 115,
+  "batch": 3,
+  "question": 29,
+  "question_image": "115/115會考自然_第29題.png",
+  "group_image": null,
+  "layout_mode": "single_column",
+  "needs_true_diagram": true,
+  "subject": "生物",
+  "topic": "植物分類與被子植物特徵（「花朵為白色、種子具翅」＝會開花有種子＝被子植物→必有果實）",
+  "core_takeaway": "植物四大類秒判法：蘚苔(無維管束)、蕨類(孢子囊堆)、裸子(有種子有毬果不開花)、被子(會開花＋有果實包覆種子)！題目看到「花朵」兩個字，直接鎖定被子植物有果實！",
+  "answer": "C",
+  "recommended_lessons": [
+    {
+      "file": "biology_plants_diversity.html",
+      "title": "植物：水、種子與果實的線索",
+      "tag": "用維管束、孢子、種子、毬果與開花果實快速分辨四大植物界群",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_plants_diversity.html"
+    },
+    {
+      "file": "biology_reproduction_flowers.html",
+      "title": "開花植物生殖：從花到果實與種子",
+      "tag": "看懂花朵受精後子房發育成「果實」、胚珠發育成「種子」",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_reproduction_flowers.html"
+    }
+  ],
+  "recommended_lesson": {
+    "file": "biology_plants_diversity.html",
+    "title": "植物：水、種子與果實的線索",
+    "tag": "用維管束、孢子、種子、毬果與開花果實快速分辨四大植物界群",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_plants_diversity.html"
+  },
+  "audio_dir": "115_audio/Q29/",
+  "endcard_seconds": 6,
+  "lines": [
+    {
+      "id": "Q29_01",
+      "speaker": "曉臻",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "第 29 題出現一種大家沒聽過的藥用植物叫「穿山龍」，又俗稱棒槌瓜！沒聽過名字別慌，題幹早就把它的植物分類身分證藏在句子裡了！",
+      "tts_text": "第二十九題出現一種大家沒聽過的藥用植物叫「穿山龍」，又俗稱棒槌瓜！沒聽過名字別慌，題幹早就把它的植物分類身分證藏在句子裡了！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "滿版原題。",
+      "planned_start_s": 0.0
+    },
+    {
+      "id": "Q29_02",
+      "speaker": "彥君",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "我們一起找線索：穿山龍為一種藥用植物，也俗稱棒槌瓜，葉呈掌狀，花朵為白色，種子的構造具有翅。問根據上述資訊，下列推論何者最合理？",
+      "tts_text": "我們一起找線索：穿山龍為一種藥用植物，也俗稱棒槌瓜，葉呈掌狀，花朵為白色，種子的構造具有翅。問根據上述資訊，下列推論何者最合理？",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "完整陪讀。",
+      "planned_start_s": 13.63
+    },
+    {
+      "id": "Q29_03",
+      "speaker": "彥君",
+      "step": "2_教看題",
+      "emotion": "[引導思考]",
+      "subtitle": "遇到陌生物種題，千萬不要嚇到！立刻把眼睛掃向「生殖構造」關鍵字：有孢子、有毬果，還是有「花朵」跟「種子」？只要抓到這兩個字就秒殺！",
+      "tts_text": "遇到陌生物種題，千萬不要嚇到！立刻把眼睛掃向「生殖構造」關鍵字：有孢子、有球果，還是有「花朵」跟「種子」？只要抓到這兩個字就秒殺！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "教學生掃描生殖構造。",
+      "planned_start_s": 27.27
+    },
+    {
+      "id": "Q29_04",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "螢光筆先畫「花朵為白色」，四大類植物裡唯一會開「花」的就是「被子植物（開花植物）」！",
+      "tts_text": "螢光筆先畫「花朵為白色」，四大類植物裡唯一會開「花」的就是「被子植物，也就是開花植物」！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "花朵為白色",
+      "notes": "畫亮花朵為白色。",
+      "planned_start_s": 40.0
+    },
+    {
+      "id": "Q29_05",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "再畫「種子的構造具有翅」，會開花又有種子，100% 確認是被子植物，而花朵受精後子房會發育成「果實」包住種子！",
+      "tts_text": "再畫「種子的構造具有翅」，會開花又有種子，百分之百確認是被子植物，而花朵受精後子房會發育成「果實」包住種子！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "種子的構造具有翅",
+      "notes": "畫亮種子具翅。",
+      "planned_start_s": 48.63
+    },
+    {
+      "id": "Q29_06",
+      "speaker": "曉臻",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "對耶！而且 A 選項說「棒槌瓜的學名為穿山龍」也是經典陷阱！學名一定要用拉丁文二名法（屬名＋種小名）寫，中文的穿山龍跟棒槌瓜全都是「俗名」！",
+      "tts_text": "對耶！而且 A 選項說「棒槌瓜的學名為穿山龍」也是經典陷阱！學名一定要用拉丁文二名法，屬名加種小名寫，中文的穿山龍跟棒槌瓜全都是「俗名」！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "點破中文俗名 ≠ 學名。",
+      "planned_start_s": 59.93
+    },
+    {
+      "id": "Q29_07",
+      "speaker": "彥君",
+      "step": "4_想方向",
+      "emotion": "[引導思考]",
+      "subtitle": "另外種子有翅是幫助靠風力傳播，不代表裸子植物！裸子植物長的是「毬果」不會開花；會開白色花朵，就一定屬於有果實的被子植物！",
+      "tts_text": "另外種子有翅是幫助靠風力傳播，不代表裸子植物！裸子植物長的是「球果」不會開花；會開白色花朵，就一定屬於有果實的被子植物！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "釐清種子有翅與裸子/被子區別。",
+      "planned_start_s": 74.09
+    },
+    {
+      "id": "Q29_08",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "看物理男孩《植物：水、種子與果實的線索》實機圖解！植物四大類由簡到繁：蘚苔無維管束、蕨類靠葉背孢子囊堆繁殖，都沒有種子！",
+      "tts_text": "看物理男孩《植物：水、種子與果實的線索》實機圖解！植物四大類由簡到繁：蘚苔無維管束、蕨類靠葉背包子囊堆繁殖，都沒有種子！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "實機圖解第1段：蘚苔與蕨類。",
+      "planned_start_s": 87.06
+    },
+    {
+      "id": "Q29_09",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "往右看種子植物分成兩大門派：裸子植物（像松、柏）長的是「毬果」、種子裸露「不開花」；被子植物才會「開花」並由子房發育成「果實」！",
+      "tts_text": "往右看種子植物分成兩大門派：裸子植物像松、柏，長的是「球果」、種子裸露「不開花」；被子植物才會「開花」並由子房發育成「果實」！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "實機圖解第2段：裸子 vs 被子。",
+      "planned_start_s": 99.5
+    },
+    {
+      "id": "Q29_10",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "穿山龍既然有「白色花朵」與「種子」，精準落在最右側「被子植物」，因此植株必定具有「果實」構造！",
+      "tts_text": "穿山龍既然有「白色花朵」與「種子」，精準落在最右側「被子植物」，因此植株必定具有「果實」構造！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "實機圖解第3段：命中被子植物與果實。",
+      "planned_start_s": 111.47
+    },
+    {
+      "id": "Q29_11",
+      "speaker": "曉臻",
+      "step": "6_選項",
+      "emotion": "[核對選項]",
+      "subtitle": "核對四個選項超清楚！A 穿山龍是中文俗名不是拉丁文學名；B 葉背孢子囊堆是蕨類特徵；D 毬果是裸子植物特徵！A、B、D 全刪！",
+      "tts_text": "河對四個選項超清楚！A 穿山龍是中文俗名不是拉丁文學名；B 葉背包子囊堆是蕨類特徵；D 球果是裸子植物特徵！A、B、D 全刪！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "排除 A、B、D。",
+      "planned_start_s": 120.39
+    },
+    {
+      "id": "Q29_12",
+      "speaker": "彥君",
+      "step": "6_選項",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "只有 C「其植株具有果實的構造」完全正確！第 29 題答案選 C！",
+      "tts_text": "只有 C「其植株具有果實的構造」完全正確！第二十九題答案選 C！",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "C 亮翠綠框＋答案徽章。",
+      "planned_start_s": 133.07
+    },
+    {
+      "id": "Q29_13",
+      "speaker": "曉臻",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "分類快問快答！如果另一種陌生植物「沒有花朵、具有木質毬果、種子裸露在外且具翅」，那它屬於四大類植物的哪一類？會有維管束嗎？停四秒想清楚！",
+      "tts_text": "分類快問快答！如果另一種陌生植物「沒有花朵、具有木質球果、種子裸露在外且具翅」，那它屬於四大類植物的哪一類？會有維管束嗎？停四秒想清楚！",
+      "pause_after_ms": 3800,
+      "highlight_phrase": "",
+      "notes": "變式：裸子植物與維管束判斷。",
+      "planned_start_s": 139.66
+    },
+    {
+      "id": "Q29_14",
+      "speaker": "彥君",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "答案是「裸子植物」，而且「具有維管束」！除了蘚苔沒有維管束，蕨類、裸子、被子全都有維管束！記住心法：見花選被子必有果，見毬果選裸子不開花！",
+      "tts_text": "答案是「裸子植物」，而且「具有維管束」！除了蘚苔沒有維管束，蕨類、裸子、被子全都有維管束！記住心法：見花選被子必有果，見球果選裸子不開花！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "揭曉變式答案。",
+      "planned_start_s": 157.51
+    },
+    {
+      "id": "Q29_15",
+      "speaker": "彥君",
+      "step": "8_加強課",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想把四大植物分類特徵與從花到果實的構造一次看懂，推薦到物理男孩複習「植物：水、種子與果實的線索」和「開花植物生殖：從花到果實與種子」！",
+      "tts_text": "想把四大植物分類特徵與從花到果實的構造一次看懂，推薦到物理男孩複習「植物：水、種子與果實的線索」和「開花植物生殖：從花到果實與種子」！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "片尾 QR Code 6 秒。",
+      "planned_start_s": 171.2
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "year": 115,
+  "batch": 3,
+  "question": 30,
+  "question_image": "115/115會考自然_第30題.png",
+  "group_image": null,
+  "layout_mode": "single_column",
+  "needs_true_diagram": true,
+  "subject": "理化-物理",
+  "topic": "比熱比較與 T–t 關係圖（等質量等熱源看溫差 ΔT：甲 60℃ ＝ 乙 60℃ ＞ 丙 50℃ → S甲＝S乙＜S丙）",
+  "core_takeaway": "比熱圖題最大陷阱就是「只看最後溫度、忘了扣掉初溫」！先算 ΔT＝終溫－初溫：甲(100-40=60) ＝ 乙(80-20=60) ＞ 丙(70-20=50)；吸熱與質量相同時，ΔT 越大、比熱 S 越小！",
+  "answer": "A",
+  "recommended_lessons": [
+    {
+      "file": "thermo_3.html",
+      "title": "為什麼海水不容易變熱？｜比熱與熱平衡",
+      "tag": "動手加熱不同比熱物質，親眼比較 T–t 曲線斜率與 ΔT 關係",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/thermo_3.html"
+    },
+    {
+      "file": "thermo_2.html",
+      "title": "熱到底跑去哪裡了？｜熱傳遞與熱平衡",
+      "tag": "熟練 H＝m×S×ΔT 計算與穩定熱源加熱時間換算",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/thermo_2.html"
+    }
+  ],
+  "recommended_lesson": {
+    "file": "thermo_3.html",
+    "title": "為什麼海水不容易變熱？｜比熱與熱平衡",
+    "tag": "動手加熱不同比熱物質，親眼比較 T–t 曲線斜率與 ΔT 關係",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/thermo_3.html"
+  },
+  "audio_dir": "115_audio/Q30/",
+  "endcard_seconds": 6,
+  "lines": [
+    {
+      "id": "Q30_01",
+      "speaker": "曉臻",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "第 30 題的 T–t 圖藏了一個超壞心的起點陷阱！甲最後升到 100 度最高、乙只有 80 度，好多同學以為甲升溫最快比熱最小，可是甲跟乙的斜線竟然是平行的耶！",
+      "tts_text": "第三十題的溫度時間圖藏了一個超壞心的起點陷阱！甲最後升到一百度最高、椅只有八十度，好多同學以為甲升溫最快比熱最小，可是甲跟椅的斜線竟然是平行的耶！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "滿版原題。",
+      "planned_start_s": 0.0
+    },
+    {
+      "id": "Q30_02",
+      "speaker": "彥君",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "眼睛超尖！題目說甲、乙、丙三個質量相等的金屬塊，以相同穩定熱源加熱、無熱量散失，溫度 T 與加熱時間 t 如圖(十七)，問比熱 S甲、S乙、S丙大小關係為何？",
+      "tts_text": "眼睛超尖！題目說甲、椅、丙三個質量相等的金屬塊，以相同穩定熱源加熱、無熱量散失，溫度 T 與加熱時間 t 如圖十七，問比熱 S甲、S椅、S丙大小關係為何？",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "完整陪讀。",
+      "planned_start_s": 16.49
+    },
+    {
+      "id": "Q30_03",
+      "speaker": "彥君",
+      "step": "2_教看題",
+      "emotion": "[引導思考]",
+      "subtitle": "看到比熱圖表題，先把公式 H＝m×S×ΔT 寫出來！質量 m 相等、加熱 500 秒吸熱 H 相等，所以比熱 S 只看「溫度變化量 ΔT」，絕對不是看最終溫度！",
+      "tts_text": "看到比熱圖表題，先把公式 H 等於 m 乘 S 乘 ΔT 寫出來！質量相等、加熱五百秒吸熱相等，所以比熱只看「溫度變化量」，絕對不是看最終溫度！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "點出只看 ΔT 不看終溫。",
+      "planned_start_s": 31.55
+    },
+    {
+      "id": "Q30_04",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "螢光筆先畫「質量相等的金屬塊，分別以相同的穩定熱源加熱」，鎖定 m 相同、相同時間內吸收的熱量 H 也完全相同！",
+      "tts_text": "螢光筆先畫「質量相等的金屬塊，分別以相同的穩定熱源加熱」，鎖定質量相同、相同時間內吸收的熱量也完全相同！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "質量相等的金屬塊，分別以相同",
+      "notes": "畫亮等質量等熱源。",
+      "planned_start_s": 45.0
+    },
+    {
+      "id": "Q30_05",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "再畫「比熱的大小關係」，記住反比原則：同樣吸熱 500 秒，溫度變化 ΔT 越小（越難升溫），代表它的比熱 S 越大！",
+      "tts_text": "再畫「比熱的大小關係」，記住反比原則：同樣吸熱五百秒，溫度變化越小、越難升溫，代表它的比熱越大！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "比熱的大小關係",
+      "notes": "畫亮比熱大小關係。",
+      "planned_start_s": 56.25
+    },
+    {
+      "id": "Q30_06",
+      "speaker": "曉臻",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "我來算三個溫差 ΔT！甲從 40 升到 100 度，上升 60 度；乙從 20 升到 80 度，也是上升 60 度；丙從 20 升到 70 度，只上升 50 度！",
+      "tts_text": "我來算三個溫插！甲從四十升到一百度，上升六十度；椅從二十升到八十度，也是上升六十度；丙從二十升到七十度，只上升五十度！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "精準算出 ΔT甲=60, ΔT乙=60, ΔT丙=50。",
+      "planned_start_s": 66.12
+    },
+    {
+      "id": "Q30_07",
+      "speaker": "彥君",
+      "step": "4_想方向",
+      "emotion": "[引導思考]",
+      "subtitle": "太棒了！甲跟乙都是上升 60 度，所以兩條直線完全平行、比熱相等（S甲＝S乙）；丙只上升 50 度最難升溫，所以丙的比熱最大！",
+      "tts_text": "太棒了！甲跟椅都是上升六十度，所以兩條直線完全平行、比熱相等；丙只上升五十度最難升溫，所以丙的比熱最大！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "得出 S甲 = S乙 < S丙。",
+      "planned_start_s": 78.85
+    },
+    {
+      "id": "Q30_08",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "看我們 1 比 1 還原的圖(十七) T–t 溫差真圖！先看縱軸起點：甲從 40℃ 出發，乙、丙從 20℃ 出發，千萬別被甲高 20 度的起跑點騙了！",
+      "tts_text": "看我們一比一還原的圖十七溫插真圖！先看縱軸起點：甲從四十度出發，椅、丙從二十度出發，千萬別被甲高二十度的起跑點騙了！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "圖解第1段：標示三者初溫。",
+      "planned_start_s": 90.16
+    },
+    {
+      "id": "Q30_09",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "加熱 500 秒後拉出垂直溫差箭頭：ΔT甲＝100－40＝60℃，ΔT乙＝80－20＝60℃，兩條線斜率完全相同；ΔT丙＝70－20＝50℃ 最小！",
+      "tts_text": "加熱五百秒後拉出垂直溫插箭頭：甲上升六十度，椅也上升六十度，兩條線斜率完全相同；丙只上升五十度最小！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "圖解第2段：ΔT 60 / 60 / 50。",
+      "planned_start_s": 102.84
+    },
+    {
+      "id": "Q30_10",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "代回比熱公式 S＝H÷(m×ΔT)：H 與 m 相同，S 與 ΔT 成反比！因為 ΔT甲＝ΔT乙＞ΔT丙，倒過來立刻得到 S甲＝S乙＜S丙！",
+      "tts_text": "代回比熱公式：吸熱與質量相同，比熱與溫插成反比！因為甲等於椅大於丙的溫插，倒過來立刻得到比熱 S甲等於 S椅小於 S丙！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "圖解第3段：反比得 S甲=S乙<S丙。",
+      "planned_start_s": 113.85
+    },
+    {
+      "id": "Q30_11",
+      "speaker": "曉臻",
+      "step": "6_選項",
+      "emotion": "[核對選項]",
+      "subtitle": "核對四個選項超清楚！B 把反比寫反了（以為升溫大比熱大）；C、D 誤以為乙跟丙一樣或沒發現甲乙平行！B、C、D 全刪！",
+      "tts_text": "河對四個選項超清楚！B 把反比寫反了，以為升溫大比熱大；C、D 誤以為椅跟丙一樣或沒發現甲椅平行！B、C、D 全刪！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "排除 B、C、D。",
+      "planned_start_s": 126.58
+    },
+    {
+      "id": "Q30_12",
+      "speaker": "彥君",
+      "step": "6_選項",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "只有 A「S甲＝S乙＜S丙」完全正確！第 30 題答案選 A！",
+      "tts_text": "只有 A「S甲等於 S椅小於 S丙」完全正確！第三十題答案選 A！",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "A 亮翠綠框＋答案徽章。",
+      "planned_start_s": 138.07
+    },
+    {
+      "id": "Q30_13",
+      "speaker": "曉臻",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "比熱比值變式題！根據剛剛算出的 ΔT乙＝60℃、ΔT丙＝50℃，請問乙與丙的比熱比值「S乙：S丙」是多少比多少呢？停四秒算算看！",
+      "tts_text": "比熱比值變式題！根據剛剛算出的椅上升六十度、丙上升五十度，請問椅與丙的比熱比值「S椅比 S丙」是多少比多少呢？停四秒算算看！",
+      "pause_after_ms": 3800,
+      "highlight_phrase": "",
+      "notes": "變式：S乙 : S丙 = 5 : 6。",
+      "planned_start_s": 144.43
+    },
+    {
+      "id": "Q30_14",
+      "speaker": "彥君",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "答案是「5 比 6」！因為等質量等吸熱時，比熱和溫差成反比：ΔT乙：ΔT丙＝60：50＝6：5，倒過來 S乙：S丙＝5：6！記住心法：比熱看斜率不看終溫，越平緩比熱越大！",
+      "tts_text": "答案是「五比六」！因為等質量等吸熱時，比熱和溫插成反比：溫插六比五，倒過來比熱就是五比六！記住心法：比熱看斜率不看終溫，越平緩比熱越大！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "揭曉變式答案。",
+      "planned_start_s": 161.08
+    },
+    {
+      "id": "Q30_15",
+      "speaker": "彥君",
+      "step": "8_加強課",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想動手加熱海水與沙子比較比熱和斜率差異，推薦到物理男孩複習「為什麼海水不容易變熱？｜比熱與熱平衡」和「熱到底跑去哪裡了？」！",
+      "tts_text": "想動手加熱海水與沙子比較比熱和斜率插異，推薦到物理男孩複習「為什麼海水不容易變熱？｜比熱與熱平衡」和「熱到底跑去哪裡了？」！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "片尾 QR Code 6 秒。",
+      "planned_start_s": 175.24
+    }
+  ]
+}

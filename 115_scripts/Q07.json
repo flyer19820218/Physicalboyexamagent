@@ -1,0 +1,217 @@
+{
+  "year": 115,
+  "batch": 1,
+  "question": 7,
+  "question_image": "115/115會考自然_第07題.png",
+  "group_image": null,
+  "layout_mode": "single_column",
+  "needs_true_diagram": true,
+  "subject": "理化-物理",
+  "topic": "串並聯電路電流分配（先找總幹路！A₁ 與 A₃ 都在主幹路上讀數相等）",
+  "core_takeaway": "電路電流題第一步不是加減數字，而是「順著電池描出主幹路與分支路」！只要兩個安培計都串在主幹路上，不管中間分了幾條支路，總電流永遠一樣大！",
+  "answer": "B",
+  "recommended_lessons": [
+    {
+      "file": "electronics_2.html",
+      "title": "基礎電學：電路與電壓本質",
+      "tag": "看懂主幹路與並聯支路的電流分流、合流規律",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/electronics_2.html"
+    },
+    {
+      "file": "electronics_3.html",
+      "title": "歐姆定律與電阻",
+      "tag": "綜合練習串並聯電路的電流、電壓與電阻關係",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/electronics_3.html"
+    }
+  ],
+  "recommended_lesson": {
+    "file": "electronics_2.html",
+    "title": "基礎電學：電路與電壓本質",
+    "tag": "看懂主幹路與並聯支路的電流分流、合流規律",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/electronics_2.html"
+  },
+  "audio_dir": "115_audio/Q07/",
+  "endcard_seconds": 6,
+  "lines": [
+    {
+      "id": "Q07_01",
+      "speaker": "曉臻",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "第 7 題給了 500 mA 和 300 mA 兩個數字，好多同學看到就忍不住想把它們相加變 800，或相減變 200 耶！等等，真的要加減嗎？",
+      "tts_text": "第七題給了五百毫安培和三百毫安培兩個數字，好多同學看到就忍不住想把它們相加變八百，或相減變兩百耶！等等，真的要加減嗎？",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "滿版原題。",
+      "planned_start_s": 0.0
+    },
+    {
+      "id": "Q07_02",
+      "speaker": "彥君",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "先別急著動筆算！題目說將燈泡、毫安培計、電池連接成圖(五)的電路裝置，已知毫安培計 A₁、A₂ 的讀數分別為 500 mA、300 mA，問毫安培計 A₃ 的讀數最接近下列何者？",
+      "tts_text": "先別急著動筆算！題目說將燈泡、毫安培計、電池連接成圖五的電路裝置，已知毫安培計 A一、A二的讀數分別為五百毫安培、三百毫安培，問毫安培計 A三的讀數最接近下列何者？",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "完整陪讀。",
+      "planned_start_s": 13.16
+    },
+    {
+      "id": "Q07_03",
+      "speaker": "彥君",
+      "step": "2_教看題",
+      "emotion": "[引導思考]",
+      "subtitle": "解電路電流題只有一招必殺技：先從電池出發，拿手指順著導線走一圈，分辨出哪裡是「主幹路（總水流）」、哪裡是「分岔的支路」！",
+      "tts_text": "解電路電流題只有一招必殺技：先從電池出發，拿手指順著導線走一圈，分辨出哪裡是「主幹路，也就是總水流」、哪裡是「分岔的支路」！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "引導描路線。",
+      "planned_start_s": 30.6
+    },
+    {
+      "id": "Q07_04",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "螢光筆先畫「A₁、A₂的讀數分別為500 mA、300 mA」，看圖(五)確認位置：A₁ 在右邊主幹路上，A₂ 在下方並聯支路上！",
+      "tts_text": "螢光筆先畫「A一、A二的讀數分別為五百毫安培、三百毫安培」，看圖五確認位置：A一在右邊主幹路上，A二在下方並聯支路上！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "500 mA、300 mA",
+      "notes": "畫亮已知讀數。",
+      "planned_start_s": 43.33
+    },
+    {
+      "id": "Q07_05",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "再畫「毫安培計A₃的讀數」，看看 A₃ 躲在哪裡？它直接連在電池左端，還沒分岔之前，所以 A₃ 也在「主幹路」上！",
+      "tts_text": "再畫「毫安培計A三的讀數」，看看 A三躲在哪裡？它直接連在電池左端，還沒分岔之前，所以 A三也在「主幹路」上！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "毫安培計A",
+      "notes": "畫亮目標 A3。",
+      "planned_start_s": 55.77
+    },
+    {
+      "id": "Q07_06",
+      "speaker": "曉臻",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "喔！！我看出來了！這就像一條大河從電池出發，先經過 A₃，分成上下兩條小溪，其中下面那條 A₂ 流過 300 mA，最後兩條小溪又匯合回大河經過 A₁！",
+      "tts_text": "喔！我看出來了！這就像一條大河從電池出發，先經過 A三，分成上下兩條小溪，其忠下面那條 A二流過三百毫安培，最後兩條小溪又匯合回大河經過 A一！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "水流類比點破結構。",
+      "planned_start_s": 66.6
+    },
+    {
+      "id": "Q07_07",
+      "speaker": "彥君",
+      "step": "4_想方向",
+      "emotion": "[引導思考]",
+      "subtitle": "太精準了！大河分流前和合流後的總水量一定要相等，所以主幹路上的 A₃ 跟 A₁ 讀數根本一模一樣，都是總電流 500 mA！",
+      "tts_text": "太精準了！大河分流前和合流後的總水量一定要相等，所以主幹路上的 A三跟 A一讀數根本一模一樣，都是總電流五百毫安培！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "確認總電流守恆。",
+      "planned_start_s": 81.71
+    },
+    {
+      "id": "Q07_08",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "看我們 1 比 1 還原的圖(五)電路水流真圖！先看橘紅色粗線標出的主幹路：電池左端出來先過 A₃，繞一圈合流後經過 A₁ 與右側燈泡回電池！",
+      "tts_text": "看我們一比一還原的圖五電路水流真圖！先看橘紅色粗線標出的主幹路：電池左端出來先過 A三，繞一圈合流後經過 A一與右側燈泡回電池！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "圖解第1段：標出主幹路。",
+      "planned_start_s": 94.44
+    },
+    {
+      "id": "Q07_09",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "中間並聯分岔區：總電流 500 mA 在左側節點分成兩路——下方支路經 A₂ 是 300 mA，那麼上方支路燈泡流過的就是 500 減 300 等於 200 mA！",
+      "tts_text": "中間並聯分岔區：總電流五百毫安培在左側節點分成兩路——下方支路經 A二是三百毫安培，那麼上方支路燈泡流過的就是五百減三百等於兩百毫安培！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "圖解第2段：分流 200 + 300 = 500。",
+      "planned_start_s": 108.55
+    },
+    {
+      "id": "Q07_10",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "兩條支路在右側節點匯合：200 加 300 剛好又回到 500 mA 通過 A₁！所以不論在分流前 A₃ 還是合流後 A₁，總電流穩穩都是 500 mA！",
+      "tts_text": "兩條支路在右側節點匯合：兩百加三百剛好又回到五百毫安培通過 A一！所以不論在分流前 A三還是合流後 A一，總電流穩穩都是五百毫安培！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "圖解第3段：合流 500 mA，A3 = A1。",
+      "planned_start_s": 123.61
+    },
+    {
+      "id": "Q07_11",
+      "speaker": "曉臻",
+      "step": "6_選項",
+      "emotion": "[核對選項]",
+      "subtitle": "回頭看誘答選項超有感！A 的 200 mA 是上方支路的電流，不是 A₃；C 的 800 mA 是誤把總電流和支路相加；D 的 1000 mA 更是亂乘兩倍，A、C、D 全刪！",
+      "tts_text": "回頭看誘答選項超有感！A 的兩百毫安培是上方支路的電流，不是 A三；C 的八百毫安培是誤把總電流和支路相加；D 的一千毫安培更是亂乘兩倍，A、C、D 全刪！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "排除 A、C、D。",
+      "planned_start_s": 138.01
+    },
+    {
+      "id": "Q07_12",
+      "speaker": "彥君",
+      "step": "6_選項",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "只有 B「500 mA」正確反映主幹路總電流！第 7 題答案選 B！",
+      "tts_text": "只有 B「五百毫安培」正確反映主幹路總電流！第七題答案選 B！",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "B 亮翠綠框＋答案徽章。",
+      "planned_start_s": 153.79
+    },
+    {
+      "id": "Q07_13",
+      "speaker": "曉臻",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "趁熱打鐵追問一題！請問這張電路圖裡，最上面那顆燈泡流過的電流是多少 mA？還有，如果上方那顆燈泡突然燒斷了，A₁ 跟 A₃ 的讀數會一樣還是不一樣呢？停四秒想清楚！",
+      "tts_text": "趁熱打鐵追問一題！請問這張電路圖裡，最上面那顆燈泡流過的電流是多少毫安培？還有，如果上方那顆燈泡突然燒斷了，A一跟 A三的讀數會一樣還是不一樣呢？停四秒想清楚！",
+      "pause_after_ms": 3800,
+      "highlight_phrase": "",
+      "notes": "變式：上支路電流與斷路後 A1/A3 比較。",
+      "planned_start_s": 160.14
+    },
+    {
+      "id": "Q07_14",
+      "speaker": "彥君",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "揭曉！上方燈泡是 500 減 300 等於 200 mA！若燒斷就成單一串聯迴路，總電流變小但 A₁、A₂、A₃ 讀數依然全相等！心法：分清主幹與支路，主幹電流處處相等！",
+      "tts_text": "揭曉！上方燈泡是五百減三百等於兩百毫安培！若燒斷就成單一串聯迴路，總電流變小但 A一、A二、A三讀數依然全相等！心法：分清主幹與支路，主幹電流處處相等！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "揭曉變式答案。",
+      "planned_start_s": 181.08
+    },
+    {
+      "id": "Q07_15",
+      "speaker": "彥君",
+      "step": "8_加強課",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想親眼看電子在主幹路分流又合流的互動動畫，推薦到物理男孩複習「基礎電學：電路與電壓本質」和「歐姆定律與電阻」！",
+      "tts_text": "想親眼看電子在主幹路分流又合流的互動動畫，推薦到物理男孩複習「基礎電學：電路與電壓本質」和「歐姆定律與電阻」！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "片尾 QR Code 6 秒。",
+      "planned_start_s": 197.15
+    }
+  ]
+}

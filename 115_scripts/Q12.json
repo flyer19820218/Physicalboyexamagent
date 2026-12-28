@@ -1,0 +1,209 @@
+{
+  "year": 115,
+  "question": 12,
+  "subject": "理化",
+  "topic": "皂化實驗與反應速率判讀（表一只有濃度與肥皂質量，完全沒有記錄反應時間→無法得知反應速率）",
+  "answer": "D",
+  "question_image": "115/115會考自然_第12題.png",
+  "group_image": null,
+  "layout_mode": "single_column",
+  "core_takeaway": "反應速率＝反應物或產物變化量 ÷ 時間！實驗表格若只測最終產量、完全沒記錄各組花了多久時間，就絕對不能判斷反應快慢！",
+  "recommended_lessons": [
+    {
+      "file": "chem_reaction_balance_1.html",
+      "title": "反應速率與碰撞學說",
+      "tag": "看懂反應速率怎麼測量（產量÷時間）以及濃度對碰撞的影響",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/chem_reaction_balance_1.html"
+    },
+    {
+      "file": "organics_4.html",
+      "title": "食品化學與清潔劑",
+      "tag": "複習油脂加氫氧化鈉進行皂化反應製造肥皂的原理與步驟",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/organics_4.html"
+    }
+  ],
+  "endcard_seconds": 6,
+  "lines": [
+    {
+      "id": "Q12_01",
+      "speaker": "曉臻",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "第十二題看到表一的數字好整齊喔！濃度十變二十的時候，肥皂質量從五點一變成二十點四剛好四倍，差點就要直接選 A 了耶！",
+      "tts_text": "第十二題看到表一的數字好整齊喔！濃度十變二十的時候，肥皂質量從五點一變成二十點四剛好四倍，插點就要直接選 A 了耶！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 0.0
+    },
+    {
+      "id": "Q12_02",
+      "speaker": "彥君",
+      "step": "1_陪讀",
+      "emotion": "[從容讀題]",
+      "subtitle": "小心別被數字騙了！題目做四組不同濃度的氫氧化鈉皂化實驗，加熱攪拌到黏稠為止，測出表一肥皂質量，問能否知道鹼濃度與反應速率的關係？",
+      "tts_text": "小心別被數字騙了！題目做四組不同濃度的氫氧化鈉皂化實驗，加熱攪拌到黏稠為止，測出表一肥皂質量，問能否知道鹼濃度與反應速率的關係？",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 12.68
+    },
+    {
+      "id": "Q12_03",
+      "speaker": "彥君",
+      "step": "2_教看題",
+      "emotion": "[教看題]",
+      "subtitle": "這種探究實作題一定要先盯緊問句最後四個字：「反應速率」！只要問反應快慢，立刻回頭檢查實驗有沒有碼表或計時紀錄！",
+      "tts_text": "這種探究實作題一定要先盯緊問句最後四個字：「反應速率」！只要問反應快慢，立刻回頭檢查實驗有沒有碼表或計時紀錄！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 27.03
+    },
+    {
+      "id": "Q12_04",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[劃重點]",
+      "subtitle": "螢光筆先畫步驟三「黏稠狀態為止，並停止實驗」，它只管做到黏稠就停，完全沒規定每組加熱幾分鐘！",
+      "tts_text": "螢光筆先畫步驟三「黏稠狀態為止，並停止實驗」，它只管做到黏稠就停，完全沒規定每組加熱幾分鐘！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 39.05
+    },
+    {
+      "id": "Q12_05",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[劃重點]",
+      "subtitle": "再畫表一的「氫氧化鈉溶液濃度」與「肥皂質量」，還有問句的「鹼的濃度與反應速率之關係」，裡面根本找不到時間！",
+      "tts_text": "再畫表一的「氫氧化鈉溶液濃度」與「肥皂質量」，還有問句的「鹼的濃度與反應速率之關係」，裡面根本找不到時間！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 48.87
+    },
+    {
+      "id": "Q12_06",
+      "speaker": "曉臻",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "原來如此！產物比較多不代表跑得比較快，搞不好二十趴那組煮了三十分鐘、四十趴那組五分鐘就變黏稠了！",
+      "tts_text": "原來如此！產物比較多不代表跑得比較快，搞不好二十趴那組煮了三十分鐘、四十趴那組五分鐘就變黏稠了！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 59.7
+    },
+    {
+      "id": "Q12_07",
+      "speaker": "彥君",
+      "step": "4_想方向",
+      "emotion": "[核心策略]",
+      "subtitle": "一針見血！表一測到的其實是「產率」或「產物總質量」，少了分母「反應所需時間」，就像只知道跑了幾公尺卻沒按碼表，算不出速度！",
+      "tts_text": "一針見血！表一測到的其實是「產率」或「產物總質量」，少了分母「反應所需時間」，就像只知道跑了幾公尺卻沒按碼表，算不出速度！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 70.52
+    },
+    {
+      "id": "Q12_08",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "直接來看物理男孩「反應速率與碰撞學說」的實機互動動畫！要量化學反應有多快，一定要一邊測產物生成量，一邊用碼表記錄時間！",
+      "tts_text": "直接來看物理男孩「反應速率與碰撞學說」的實機互動動畫！要量化學反應有多快，一定要一邊測產物生成量，一邊用碼表記錄時間！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 82.78
+    },
+    {
+      "id": "Q12_09",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "你看動畫第三步寫得很清楚：反應速率等於產物變化量除以時間！要嘛固定相同時間比誰產得多，要嘛做到相同產量比誰花的時間短！",
+      "tts_text": "你看動畫第三步寫得很清楚：反應速率等於產物變化量除以時間！要嘛固定相同時間比誰產得多，要嘛做到相同產量比誰花的時間短！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 95.7
+    },
+    {
+      "id": "Q12_10",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "回頭對照第十二題：四組沒有固定加熱時間，也沒記錄每組變成黏稠花了幾秒，只測最後肥皂克數，所以根本無從比較反應速率！",
+      "tts_text": "回頭對照第十二題：四組沒有固定加熱時間，也沒記錄每組變成黏稠花了幾秒，只測最後肥皂克數，所以根本無從比較反應速率！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 109.09
+    },
+    {
+      "id": "Q12_11",
+      "speaker": "曉臻",
+      "step": "6_選項",
+      "emotion": "[核對選項]",
+      "subtitle": "核對四個選項超好刪！A 跟 B 都誤把肥皂質量當成反應速率，直接淘汰；C 說濃度不同不行更好笑，濃度本來就是要改變的操作變因！",
+      "tts_text": "河對四個選項超好刪！A 跟 B 都誤把肥皂質量當成反應速率，直接淘汰；C 說濃度不同不行更好笑，濃度本來就是要改變的操作變因！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 121.82
+    },
+    {
+      "id": "Q12_12",
+      "speaker": "彥君",
+      "step": "6_選項",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "只有 D「不行，因為實驗並未記錄各組反應所需的時間」完全命中核心！第十二題答案選 D！",
+      "tts_text": "只有 D「不行，因為實驗並未記錄各組反應所需的時間」完全命中河心！第十二題答案選 D！",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 134.98
+    },
+    {
+      "id": "Q12_13",
+      "speaker": "曉臻",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "實驗改良題！如果老師想把這個皂化實驗改成「真的能比較反應速率」，步驟三最少要加上哪一個動作呢？停四秒想想！",
+      "tts_text": "實驗改良題！如果老師想把這個皂化實驗改成「真的能比較反應速率」，步驟三最少要加上哪一個動作呢？停四秒想想！",
+      "pause_after_ms": 3800,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 143.95
+    },
+    {
+      "id": "Q12_14",
+      "speaker": "彥君",
+      "step": "7_遷移練習",
+      "emotion": "[遷移揭曉]",
+      "subtitle": "只要加上「記錄各組達到黏稠狀態所需的時間」，時間越短速率越快；或「固定加熱相同時間再秤肥皂質量」！記住心法：速率必有時間！",
+      "tts_text": "只要加上「記錄各組達到黏稠狀態所需的時間」，時間越短速率越快；或「固定加熱相同時間再秤肥皂質量」！記住心法：速率必有時間！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 158.94
+    },
+    {
+      "id": "Q12_15",
+      "speaker": "彥君",
+      "step": "8_加強課",
+      "emotion": "[課程推薦]",
+      "subtitle": "想自己體驗反應速率測量與分子有效碰撞動畫，推薦到物理男孩複習「反應速率與碰撞學說」和「食品化學與清潔劑」！",
+      "tts_text": "想自己體驗反應速率測量與分子有效碰撞動畫，推薦到物理男孩複習反應速率與碰撞學說和食品化學與清潔劑！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 171.67
+    }
+  ],
+  "batch": 2
+}

@@ -1,0 +1,217 @@
+{
+  "year": 115,
+  "batch": 1,
+  "question": 5,
+  "question_image": "115/115會考自然_第05題.png",
+  "group_image": null,
+  "layout_mode": "single_column",
+  "needs_true_diagram": true,
+  "subject": "理化-物理",
+  "topic": "光的反射定律與方格光路追蹤（入射角＝反射角，用格子比例秒畫反射線）",
+  "core_takeaway": "方格紙上的平面鏡反射題，不用量角器！只要用「左右對稱、上下斜率不變」數格子，反射線就能精準畫出落點，看看有沒有超過牆壁寬度 5 格！",
+  "answer": "C",
+  "recommended_lessons": [
+    {
+      "file": "optics_2.html",
+      "title": "平面鏡成像與反射定律",
+      "tag": "掌握反射定律與對稱格線作圖技巧，秒殺光路題",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/optics_2.html"
+    },
+    {
+      "file": "mirrior_1.html",
+      "title": "全度數平面鏡成像模擬器",
+      "tag": "互動拖曳光源與平面鏡角度，親眼驗證反射光路",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/mirrior_1.html"
+    }
+  ],
+  "recommended_lesson": {
+    "file": "optics_2.html",
+    "title": "平面鏡成像與反射定律",
+    "tag": "掌握反射定律與對稱格線作圖技巧，秒殺光路題",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/optics_2.html"
+  },
+  "audio_dir": "115_audio/Q05/",
+  "endcard_seconds": 6,
+  "lines": [
+    {
+      "id": "Q05_01",
+      "speaker": "曉臻",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "第 5 題是方格紙上的雷射光反射題！圖(二)裡有平面鏡、牆壁，還有 P、Q、R、S、T 五個點，不用量角器也能準確知道哪一條光「不會」照到牆壁上嗎？",
+      "tts_text": "第五題是方格紙上的雷射光反設題！圖二裡有平面鏡、牆壁，還有 P、Q、R、S、T 五個點，不用量角器也能準確知道哪一條光「不會」照到牆壁上嗎？",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "滿版原題。",
+      "planned_start_s": 0.0
+    },
+    {
+      "id": "Q05_02",
+      "speaker": "彥君",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "把條件讀仔細：水平地面畫正方形方格，左側平面鏡與上方牆壁垂直；雷射筆從 S 或 T 點射向鏡上 P、Q、R 三點，問何種方式反射光「不會」照到牆壁？",
+      "tts_text": "把條件讀仔細：水平弟面畫正方形方格，左側平面鏡與上方牆壁垂直；雷射筆從 S 或 T 點射向鏡上 P、Q、R 三點，問何種方式反設光「不會」照到牆壁？",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "完整陪讀。",
+      "planned_start_s": 13.87
+    },
+    {
+      "id": "Q05_03",
+      "speaker": "彥君",
+      "step": "2_教看題",
+      "emotion": "[引導思考]",
+      "subtitle": "先看清楚兩個細節！第一，題目問的是「不會」照到牆壁上，千萬別選成會照到的；第二，仔細數圖(二)最上方牆壁只有 5 格寬，最右邊第 6 格是空的沒有牆！",
+      "tts_text": "先看清楚兩個細節！第一，題目問的是「不會」照到牆壁上，千萬別選成會照到的；第二，仔細數圖二最上方牆壁只有五格寬，最右邊第六格是空的沒有牆！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "提醒「不會」與牆壁寬度5格。",
+      "planned_start_s": 28.22
+    },
+    {
+      "id": "Q05_04",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "螢光筆先畫「平面鏡與牆壁互相垂直」，這表示平面鏡的法線就是水平線，格子邊剛好幫我們當參考軸！",
+      "tts_text": "螢光筆先畫「平面鏡與牆壁互相垂直」，這表示平面鏡的法線就是水平線，格子邊剛好幫我們當參考軸！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "平面鏡與牆壁互相垂直",
+      "notes": "畫亮垂直關係。",
+      "planned_start_s": 42.85
+    },
+    {
+      "id": "Q05_05",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "再畫「不會照射到牆壁上」，反射光衝到最上方這條線時，只要水平位置大於 5 格，就會從牆壁右邊飛出去、照不到牆！",
+      "tts_text": "再畫「不會照射到牆壁上」，反設光衝到最上方這條線時，只要水平位置大於五格，就會從牆壁右邊飛出去、照不到牆！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "不會照射到牆壁上",
+      "notes": "畫亮不會照射。",
+      "planned_start_s": 52.92
+    },
+    {
+      "id": "Q05_06",
+      "speaker": "曉臻",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "那我要怎麼不用量角器就畫出反射光呢？入射光斜斜往左上走，反射之後是不是就變成「左右對稱」往右上走，而且每往上一格、往右走的格數跟原來一樣？",
+      "tts_text": "那我要怎麼不用量角器就畫出反設光呢？入射光斜斜往左上走，反設之後是不是就變成「左右對稱」往右上走，而且每往上一格、往右走的格數跟原來一樣？",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "點出方格對稱斜率法。",
+      "planned_start_s": 64.22
+    },
+    {
+      "id": "Q05_07",
+      "speaker": "彥君",
+      "step": "4_想方向",
+      "emotion": "[引導思考]",
+      "subtitle": "太棒了！這就是方格反射必殺技：入射線向左走幾格、向上走幾格，反射線就照樣向右走幾格、向上走幾格！光線越扁平、反射點越靠下，就越容易衝出牆壁右邊！",
+      "tts_text": "太棒了！這就是方格反設必殺技：入射線向左走幾格、向上走幾格，反設線就照樣向右走幾格、向上走幾格！光線越扁平、反設點越靠下，就越容易衝出牆壁右邊！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "歸納越扁平越易飛出。",
+      "planned_start_s": 79.33
+    },
+    {
+      "id": "Q05_08",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "看我們 1 比 1 精準重現的 6×5 方格光路圖！左側直立平面鏡，上方灰色牆壁只蓋住左邊 5 格，最右邊第 5 到第 6 格是開口！",
+      "tts_text": "看我們一比一精準重現的六乘五方格光路圖！左側直立平面鏡，上方灰色牆壁只蓋住左邊五格，最右邊第五到第六格是開口！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "圖解第1段：6x5方格與5格牆。",
+      "planned_start_s": 94.68
+    },
+    {
+      "id": "Q05_09",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "先畫 S→Q（左 3 上 3，斜率 1 比 1），反射往右上走 2 格就撞到牆的第 2 格；S→P 和 T→P 的反射點離牆只有 1 格，更早撞到牆（分別在 0.75 格和 1 格處）！",
+      "tts_text": "先畫 S 到 Q，左三上三，斜率一比一，反設往右上走兩格就撞到牆的第二格；S 到 P 和 T 到 P 的反設點離牆只有一格，更早撞到牆！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "圖解第2段：A、B、D都撞牆。",
+      "planned_start_s": 107.12
+    },
+    {
+      "id": "Q05_10",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "畫 C 選項 T→R！往左 4 格、往上 2 格，等於每上 1 格橫走 2 格！反射後從 R 爬 3 格到頂端，橫移整整 6 格，直接飛出牆壁右邊，完全沒照到牆！",
+      "tts_text": "畫 C 選項 T 到 R！往左四格、往上兩格，等於每上一格橫走兩格！反設後從 R 爬三格到頂端，橫移整整六格，直接飛出牆壁右邊，完全沒照到牆！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "圖解第3段：T→R 亮紅線飛出 x=6！",
+      "planned_start_s": 119.8
+    },
+    {
+      "id": "Q05_11",
+      "speaker": "曉臻",
+      "step": "6_選項",
+      "emotion": "[核對選項]",
+      "subtitle": "四條光路落點清清楚楚：A 落點在第 2 格、B 在 0.75 格、D 在第 1 格，三條全都乖乖照在 5 格寬的牆壁上，A、B、D 全刪！",
+      "tts_text": "四條光路落點清清楚楚：A 落點在第二格、B 在零點七五格、D 在第一格，三條全都乖乖照在五格寬的牆壁上，A、B、D 全刪！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "排除 A、B、D。",
+      "planned_start_s": 133.49
+    },
+    {
+      "id": "Q05_12",
+      "speaker": "彥君",
+      "step": "6_選項",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "只有 C「T→R」的反射光落點在第 6 格，超出牆壁範圍、不會照射到牆壁！第 5 題答案選 C！",
+      "tts_text": "只有 C「T 到 R」的反設光落點在第六格，超出牆壁範圍、不會照射到牆壁！第五題答案選 C！",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "C 亮翠綠框＋答案徽章。",
+      "planned_start_s": 145.45
+    },
+    {
+      "id": "Q05_13",
+      "speaker": "曉臻",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "如果改從「S 點」射向「R 點」，反射光會不會照到這面 5 格寬的牆壁上呢？快用數格子大法算算落點在第幾格，停四秒想想看！",
+      "tts_text": "如果改從「S 點」射向「R 點」，反設光會不會照到這面五格寬的牆壁上呢？快用數格子大法算算落點在第幾格，停四秒想想看！",
+      "pause_after_ms": 3800,
+      "highlight_phrase": "",
+      "notes": "變式：S→R 落點計算。",
+      "planned_start_s": 154.43
+    },
+    {
+      "id": "Q05_14",
+      "speaker": "彥君",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "答案是「會照到」！S 到 R 左 3 上 2（每上 1 格橫 1.5 格），反射上 3 格橫移 4.5 格，小於 5 格照在牆內！心法：方格反射數比例，左右對稱不偏離！",
+      "tts_text": "答案是「會照到」！S 到 R 左三上二，每上一格橫一點五格，反設上三格橫移四點五格，小於五格照在牆內！心法：方格反設數比例，左右對稱不偏離！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "揭曉 S→R 落點 4.5 格。",
+      "planned_start_s": 169.89
+    },
+    {
+      "id": "Q05_15",
+      "speaker": "彥君",
+      "step": "8_加強課",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想自己拖曳雷射筆體驗各種角度的平面鏡反射，推薦到物理男孩複習「平面鏡成像與反射定律」和「全度數平面鏡成像模擬器」！",
+      "tts_text": "想自己拖曳雷射筆體驗各種角度的平面鏡反設，推薦到物理男孩複習「平面鏡成像與反設定律」和「全度數平面鏡成像模擬器」！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "片尾 QR Code 6 秒。",
+      "planned_start_s": 183.81
+    }
+  ]
+}

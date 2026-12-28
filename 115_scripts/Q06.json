@@ -1,0 +1,217 @@
+{
+  "year": 115,
+  "batch": 1,
+  "question": 6,
+  "question_image": "115/115會考自然_第06題.png",
+  "group_image": null,
+  "layout_mode": "single_column",
+  "needs_true_diagram": true,
+  "subject": "生物",
+  "topic": "生命尺度與顯微鏡比例尺判讀（用 20 μm 比例尺直接比對，落在 10–30 μm＝細胞）",
+  "core_takeaway": "遇到顯微鏡照片題，千萬不要靠猜外型！第一時間先找角落的「比例尺」，拿它的長度去跟目標物比大小，再對回尺度軸（10–30 μm＝細胞）一秒拿分！",
+  "answer": "D",
+  "recommended_lessons": [
+    {
+      "file": "biology_scale.html",
+      "title": "生命的尺度",
+      "tag": "建立 nm、μm、mm 到 cm 的生命尺度感（蛋白→病毒→胞器→細胞）",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_scale.html"
+    },
+    {
+      "file": "biology_microscope.html",
+      "title": "顯微鏡與微小世界",
+      "tag": "學會看懂顯微鏡視野、比例尺與細胞構造觀察",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_microscope.html"
+    }
+  ],
+  "recommended_lesson": {
+    "file": "biology_scale.html",
+    "title": "生命的尺度",
+    "tag": "建立 nm、μm、mm 到 cm 的生命尺度感（蛋白→病毒→胞器→細胞）",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_scale.html"
+  },
+  "audio_dir": "115_audio/Q06/",
+  "endcard_seconds": 6,
+  "lines": [
+    {
+      "id": "Q06_01",
+      "speaker": "曉臻",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "第 6 題給了一把從 1 奈米到 1 公分的尺度表，右邊還有一張灰灰的顯微鏡照片！好多同學光看灰色斑塊長得圓圓的，就在猜它是病毒還是粒線體耶！",
+      "tts_text": "第六題給了一把從一奈米到一公分的尺度表，右邊還有一張灰灰的顯微鏡照片！好多同學光看灰色斑塊長得圓圓的，就在猜它是病毒還是粒線體耶！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "滿版原題。",
+      "planned_start_s": 0.0
+    },
+    {
+      "id": "Q06_02",
+      "speaker": "彥君",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "千萬別光看形狀用猜的！題目說圖(三)比較了斑馬魚幼魚與其構造和病毒的大小，圖(四)為透過顯微鏡觀察斑馬魚幼魚時的畫面，問根據圖中資訊，推測灰色斑塊最可能為下列何者？",
+      "tts_text": "千萬別光看形狀用猜的！題目說圖三比較了斑馬魚幼魚與其構造和病毒的大小，圖四為透過顯微鏡觀察斑馬魚幼魚時的畫面，問根據圖忠資訊，推測灰色斑塊最可能為下列何者？",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "完整陪讀。",
+      "planned_start_s": 14.82
+    },
+    {
+      "id": "Q06_03",
+      "speaker": "彥君",
+      "step": "2_教看題",
+      "emotion": "[引導思考]",
+      "subtitle": "這種「左邊給尺度表、右邊給顯微照片」的題型，解題鑰匙就藏在照片左下角那條白色線段——「比例尺」！拿比例尺當尺去量灰色斑塊有多寬就結案了！",
+      "tts_text": "這種「左邊給尺度表、右邊給顯微照片」的題型，解題鑰匙就藏在照片左下角那條白色線段——「比例尺」！拿比例尺當尺去量灰色斑塊有多寬就結案了！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "指出比例尺是解題鑰匙。",
+      "planned_start_s": 32.5
+    },
+    {
+      "id": "Q06_04",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "螢光筆先畫圖(四)左下角的「20 μm」，這條白線的長度代表實際大小就是 20 微米！",
+      "tts_text": "螢光筆先畫圖四左下角的「二十微米」，這條白線的長度代表實際大小就是二十微米！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "20 μm",
+      "notes": "畫亮比例尺。",
+      "planned_start_s": 46.66
+    },
+    {
+      "id": "Q06_05",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "再畫圖(三)上方的「10-30 μm 細胞」，把兩個數字連起來看，20 微米正正好好落在 10 到 30 微米正中間！",
+      "tts_text": "再畫圖三上方的「十到三十微米細胞」，把兩個數字連起來看，二十微米正正好好落在十到三十微米正中間！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "10-30 μm",
+      "notes": "畫亮10-30 μm。",
+      "planned_start_s": 55.06
+    },
+    {
+      "id": "Q06_06",
+      "speaker": "曉臻",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "哇！把左下角那條 20 μm 的比例尺平移到右邊的灰色斑塊上比一下，斑塊直徑竟然跟比例尺差不多長，大約就在 15 到 25 μm 左右！",
+      "tts_text": "哇！把左下角那條二十微米的比例尺平移到右邊的灰色斑塊上比一下，斑塊直徑竟然跟比例尺插不多長，大約就在十五到二十五微米左右！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "比對斑塊與比例尺長度。",
+      "planned_start_s": 65.65
+    },
+    {
+      "id": "Q06_07",
+      "speaker": "彥君",
+      "step": "4_想方向",
+      "emotion": "[引導思考]",
+      "subtitle": "而且你看單位差距有多誇張：1 微米等於 1000 奈米！病毒和血紅素蛋白都是奈米等級，比這顆灰色斑塊小了幾百到幾千倍，根本不可能長這麼大！",
+      "tts_text": "而且你看單位插距有多誇張：一微米等於一千奈米！病毒和寫紅素蛋白都是奈米等級，比這顆灰色斑塊小了幾百到幾千倍，根本不可能長這麼大！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "強調 μm 與 nm 差 1000 倍。",
+      "planned_start_s": 79.57
+    },
+    {
+      "id": "Q06_08",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "看我們的尺度對照真圖！對數尺上每一格都差 10 倍：最左邊 5 nm 是血紅素蛋白，20 到 300 nm 是病毒，0.5 到 1 μm 是粒線體，10 到 30 μm 才是細胞！",
+      "tts_text": "看我們的尺度對照真圖！對數尺上每一格都插十倍：最左邊五奈米是寫紅素蛋白，二十到三百奈米是病毒，零點五到一微米是粒線體，十到三十微米才是細胞！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "圖解第1段：對數尺度軸。",
+      "planned_start_s": 93.97
+    },
+    {
+      "id": "Q06_09",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "右側直接把圖(四)的 20 μm 比例尺複製貼到灰色斑塊上方量量看：一顆灰色斑塊的寬度約莫就是 1 倍比例尺，也就是約 20 μm！",
+      "tts_text": "右側直接把圖四的二十微米比例尺複製貼到灰色斑塊上方量量看：一顆灰色斑塊的寬度約莫就是一倍比例尺，也就是約二十微米！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "圖解第2段：平移比例尺量測。",
+      "planned_start_s": 109.5
+    },
+    {
+      "id": "Q06_10",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "把 20 μm 箭頭往回對到尺度軸上，精準命中「10–30 μm 細胞」區間！比粒線體大 20 倍、比病毒大上百倍！",
+      "tts_text": "把二十微米箭頭往回對到尺度軸上，精準命中「十到三十微米細胞」區間！比粒線體大二十倍、比病毒大上百倍！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "圖解第3段：命中細胞區間。",
+      "planned_start_s": 122.66
+    },
+    {
+      "id": "Q06_11",
+      "speaker": "曉臻",
+      "step": "6_選項",
+      "emotion": "[核對選項]",
+      "subtitle": "那四個選項一眼就能淘汰三個！A 血紅素蛋白只有 5 nm 太小；B 病毒 20 到 300 nm 也太小；C 粒線體只有 0.5 到 1 μm，還不到比例尺的二十分之一，A、B、C 全刪！",
+      "tts_text": "那四個選項一眼就能淘汰三個！A 寫紅素蛋白只有五奈米太小；B 病毒二十到三百奈米也太小；C 粒線體只有零點五到一微米，還不到比例尺的二十分之一，A、B、C 全刪！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "排除 A、B、C。",
+      "planned_start_s": 133.49
+    },
+    {
+      "id": "Q06_12",
+      "speaker": "彥君",
+      "step": "6_選項",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "只有 D「一個細胞」的大小 10 到 30 μm 跟灰色斑塊完美吻合！第 6 題答案選 D！",
+      "tts_text": "只有 D「一個細胞」的大小十到三十微米跟灰色斑塊完美吻合！第六題答案選 D！",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "D 亮翠綠框＋答案徽章。",
+      "planned_start_s": 150.22
+    },
+    {
+      "id": "Q06_13",
+      "speaker": "曉臻",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "換個尺度考考你！如果在電子顯微鏡照片裡看到一個圓形顆粒，旁邊比例尺寫著「100 nm」，顆粒直徑跟比例尺差不多長，那它最可能是圖(三)裡的哪一種構造？停四秒想想看！",
+      "tts_text": "換個尺度考考你！如果在電子顯微鏡照片裡看到一個圓形顆粒，旁邊比例尺寫著「一百奈米」，顆粒直徑跟比例尺插不多長，那它最可能是圖三裡的哪一種構造？停四秒想想看！",
+      "pause_after_ms": 3800,
+      "highlight_phrase": "",
+      "notes": "變式：100 nm 比例尺判讀。",
+      "planned_start_s": 158.24
+    },
+    {
+      "id": "Q06_14",
+      "speaker": "彥君",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "答案是「病毒」！因為 100 nm 正好落在病毒的 20 到 300 nm 範圍內，比血紅素蛋白大、比粒線體小！記住心法：顯微照片找比例尺，單位看清 nm 與 μm 就穩拿分！",
+      "tts_text": "答案是「病毒」！因為一百奈米正好落在病毒的二十到三百奈米範圍內，比寫紅素蛋白大、比粒線體小！記住心法：顯微照片找比例尺，單位看清奈米與微米就穩拿分！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "揭曉變式答案。",
+      "planned_start_s": 178.7
+    },
+    {
+      "id": "Q06_15",
+      "speaker": "彥君",
+      "step": "8_加強課",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想從原子、病毒一路縮放到細胞與斑馬魚，建立超強尺度感，推薦到物理男孩複習「生命的尺度」和「顯微鏡與微小世界」！",
+      "tts_text": "想從原子、病毒一路縮放到細胞與斑馬魚，建立超強尺度感，推薦到物理男孩複習「生命的尺度」和「顯微鏡與微小世界」！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "片尾 QR Code 6 秒。",
+      "planned_start_s": 194.53
+    }
+  ]
+}

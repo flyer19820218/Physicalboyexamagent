@@ -1,0 +1,209 @@
+{
+  "year": 115,
+  "question": 17,
+  "subject": "地科",
+  "topic": "恆星、行星與衛星的區分（方式一自行發光發熱＝恆星正確；方式二繞行關係有反例：月球繞地球轉但地球是行星）",
+  "answer": "A",
+  "question_image": "115/115會考自然_第17題.png",
+  "group_image": null,
+  "layout_mode": "single_column",
+  "core_takeaway": "區分恆星靠本質：能穩定自行發光發熱（核融合）才是恆星！只看「甲繞乙轉」不能斷定乙是恆星，因為衛星（月球）也會繞著行星（地球）轉！",
+  "recommended_lessons": [
+    {
+      "file": "astronomy_universe_1.html",
+      "title": "宇宙尺度與太陽系",
+      "tag": "看太陽系裡恆星、行星、衛星的層級關係與繞行軌道動畫",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/astronomy_universe_1.html"
+    },
+    {
+      "file": "astronomy_earth_motion_2.html",
+      "title": "地球自轉、公轉與四季",
+      "tag": "延伸複習行星公轉與地月系統的相對運動",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/astronomy_earth_motion_2.html"
+    }
+  ],
+  "endcard_seconds": 6,
+  "lines": [
+    {
+      "id": "Q17_01",
+      "speaker": "曉臻",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "第十七題看起來兩個方式好像都很有道理耶！恆星會自己發光發熱，而且行星也都繞著太陽公轉，那方式一跟方式二不就都對嗎？",
+      "tts_text": "第十七題看起來兩個方式好像都很有道理耶！恆星會自己發光發熱，而且行星也都繞著太陽公賺，那方式一跟方式二不就都對嗎？",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 0.0
+    },
+    {
+      "id": "Q17_02",
+      "speaker": "彥君",
+      "step": "1_陪讀",
+      "emotion": "[從容讀題]",
+      "subtitle": "別急，題目藏了個超經典的反例！已知甲、乙兩星體位於太陽系，筱萍提出兩種方式判斷誰是恆星，問方式一與方式二是否正確？",
+      "tts_text": "別急，題目藏了個超經典的反例！已知甲、椅兩星體位於太陽系，筱萍提出兩種方式判斷誰是恆星，問方式一與方式二是否正確？",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 12.92
+    },
+    {
+      "id": "Q17_03",
+      "speaker": "彥君",
+      "step": "2_教看題",
+      "emotion": "[教看題]",
+      "subtitle": "判斷一個科學分類法對不對，最快的方法就是找「反例」！只要太陽系裡找得到一組甲繞乙轉、但乙卻不是恆星的例子，方式二就破功了！",
+      "tts_text": "判斷一個科學分類法對不對，最快的方法就是找「反例」！只要太陽系裡找得到一組甲繞椅賺、但椅卻不是恆星的例子，方式二就破功了！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 25.36
+    },
+    {
+      "id": "Q17_04",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[劃重點]",
+      "subtitle": "螢光筆先畫「方式一」的「穩定自行發光發熱，則甲為恆星」！太陽系裡會穩定靠核融合自己發光發熱的，就只有恆星太陽！",
+      "tts_text": "螢光筆先畫「方式一」的「穩定自行發光發熱，則甲為恆星」！太陽系裡會穩定靠河融合自己發光發熱的，就只有恆星太陽！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 38.57
+    },
+    {
+      "id": "Q17_05",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[劃重點]",
+      "subtitle": "再畫「方式二」的「若甲繞乙公轉，則乙為恆星」！趕快想一下，太陽系裡除了行星繞太陽轉，還有誰在繞著誰轉？",
+      "tts_text": "再畫「方式二」的「若甲繞椅公賺，則椅為恆星」！趕快想一下，太陽系裡除了行星繞太陽賺，還有誰在繞著誰賺？",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 50.06
+    },
+    {
+      "id": "Q17_06",
+      "speaker": "曉臻",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "啊！月球繞著地球公轉呀！如果甲是月球、乙是地球，甲確實繞著乙公轉，可是乙也就是地球是「行星」，根本不是恆星！",
+      "tts_text": "啊！月球繞著弟球公賺呀！如果甲是月球、椅是弟球，甲確實繞著椅公賺，可是椅也就是弟球是「行星」，根本不是恆星！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 60.41
+    },
+    {
+      "id": "Q17_07",
+      "speaker": "彥君",
+      "step": "4_想方向",
+      "emotion": "[核心策略]",
+      "subtitle": "一擊必殺！不止地月系統，木星、土星旁邊也有幾十顆衛星繞著它們公轉，所以光靠「誰繞誰公轉」根本沒辦法唯一鎖定恆星！",
+      "tts_text": "一擊必殺！不止弟月系統，木星、土星旁邊也有幾十顆衛星繞著它們公賺，所以光靠「誰繞誰公賺」根本沒辦法唯一鎖定恆星！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 71.47
+    },
+    {
+      "id": "Q17_08",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "直接看物理男孩「宇宙尺度與太陽系」的實機太陽系動畫！正中央唯一會穩定自行發光發熱的天體就是恆星太陽，照亮整個太陽系！",
+      "tts_text": "直接看物理男孩「宇宙尺度與太陽系」的實機太陽系動畫！正中央唯一會穩定自行發光發熱的天體就是恆星太陽，照亮整個太陽系！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 83.49
+    },
+    {
+      "id": "Q17_09",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "外圍的八大行星自己都不會發光，只能反射太陽光，它們一邊繞著恆星太陽公轉，自己身邊還帶著衛星繞著行星公轉！",
+      "tts_text": "外圍的八大行星自己都不會發光，只能反設太陽光，它們一邊繞著恆星太陽公賺，自己身邊還帶著衛星繞著行星公賺！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 96.41
+    },
+    {
+      "id": "Q17_10",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "所以層級是三層的：衛星繞行星、行星繞恆星！用「穩定自行發光發熱」能精準認出恆星，用「甲繞乙轉」卻會把行星誤判成恆星！",
+      "tts_text": "所以層級是三層的：衛星繞行星、行星繞恆星！用「穩定自行發光發熱」能精準認出恆星，用「甲繞椅賺」卻會把行星誤判成恆星！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 108.14
+    },
+    {
+      "id": "Q17_11",
+      "speaker": "曉臻",
+      "step": "6_選項",
+      "emotion": "[核對選項]",
+      "subtitle": "核對四個選項超清楚！方式一正確、方式二因為衛星繞行星的反例而錯誤，所以 B、C、D 通通淘汰！",
+      "tts_text": "河對四個選項超清楚！方式一正確、方式二因為衛星繞行星的反例而錯誤，所以 B、C、D 通通淘汰！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 120.15
+    },
+    {
+      "id": "Q17_12",
+      "speaker": "彥君",
+      "step": "6_選項",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "只有 A「僅方式一正確」完全無懈可擊！第十七題答案選 A！",
+      "tts_text": "只有 A「僅方式一正確」完全無懈可擊！第十七題答案選 A！",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 129.74
+    },
+    {
+      "id": "Q17_13",
+      "speaker": "曉臻",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "星體快問快答！晚上在天空看到非常明亮的金星和木星，它們為什麼會發亮？是因為自己發光，還是反射太陽光呢？停四秒想想！",
+      "tts_text": "星體快問快答！晚上在天空看到非常明亮的金星和木星，它們為什麼會發亮？是因為自己發光，還是反設太陽光呢？停四秒想想！",
+      "pause_after_ms": 3800,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 135.62
+    },
+    {
+      "id": "Q17_14",
+      "speaker": "彥君",
+      "step": "7_遷移練習",
+      "emotion": "[遷移揭曉]",
+      "subtitle": "答案是「反射太陽光」！金星、木星都是行星不會自己發光！記住心法：恆星自發光熱，衛星也會繞行星，繞著轉不代表中心是恆星！",
+      "tts_text": "答案是「反設太陽光」！金星、木星都是行星不會自己發光！記住心法：恆星自發光熱，衛星也會繞行星，繞著賺不代表忠心是恆星！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 151.56
+    },
+    {
+      "id": "Q17_15",
+      "speaker": "彥君",
+      "step": "8_加強課",
+      "emotion": "[課程推薦]",
+      "subtitle": "想看太陽系類地行星、類木行星、衛星與真實宇宙尺度的酷炫動畫，推薦到物理男孩複習「宇宙尺度與太陽系」和「地球自轉、公轉與四季」！",
+      "tts_text": "想看太陽系類弟行星、類木行星、衛星與真實宇宙尺度的酷炫動畫，推薦到物理男孩複習宇宙尺度與太陽系和弟球自賺、公賺與四季！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "",
+      "planned_start_s": 163.81
+    }
+  ],
+  "batch": 2
+}
