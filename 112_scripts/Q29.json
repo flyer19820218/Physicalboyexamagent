@@ -1,0 +1,231 @@
+{
+  "year": 112,
+  "batch": 3,
+  "question": 29,
+  "question_image": "112/112會考自然_第29題.png",
+  "group_image": null,
+  "layout_mode": "dual_column_loupe",
+  "needs_true_diagram": true,
+  "subject": "地球科學",
+  "topic": "對流層高度變化：上武嶺海拔越高，氣壓與氣溫同步下降",
+  "core_takeaway": "在對流層中，海拔高度越高、空氣越稀薄且越遠離地面熱源，因此氣壓與氣溫都會跟著同步下降，形成先降後升的雙 V 字形。",
+  "answer": "B",
+  "recommended_lessons": [
+    {
+      "file": "weather_atmosphere_1.html",
+      "title": "大氣的組成與結構",
+      "tag": "對流層氣溫與氣壓隨高度變化",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/weather_atmosphere_1.html"
+    },
+    {
+      "file": "mechanics_5.html",
+      "title": "大氣壓力與浮力",
+      "tag": "理解海拔越高大氣壓力越低",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/mechanics_5.html"
+    }
+  ],
+  "diagram_notes": "2x 漸進向量真圖呈現「臺中→清境→武嶺→臺中」海拔地形剖面與雙軸數據對照圖。第 1 階段畫出山路剖面：10:00 臺中 10 m → 13:00 清境 1750 m → 17:00 武嶺 3275 m（最高峰）→ 21:00 臺中 10 m；第 2 階段同步繪出灰色方塊「□ 氣壓」：因上方空氣柱變短，呈現高→中→最低→高；第 3 階段同步繪出黑色圓點「● 氣溫」：因對流層隨高度降溫，同樣呈現高→中→最低→高（21:00 略低於 10:00），與原題選項 (B) 完全重疊比對。",
+  "lines": [
+    {
+      "id": "Q29_01",
+      "speaker": "曉臻",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "老師，暑假去武嶺玩超涼快，而且帶上去的餅乾包都會鼓得像氣球！這題就是在考這兩件事對吧？",
+      "tts_text": "老師，暑假去武嶺玩超涼快，而且帶上去的餅干包都會鼓得像氣球！這題就是在考這兩件事對吧？",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "用武嶺避暑與餅乾包膨脹的生活經驗破冰。",
+      "planned_start_s": 0.0
+    },
+    {
+      "id": "Q29_02",
+      "speaker": "彥君",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "賓果！讀第 29 題：小泉暑假去武嶺，十點從臺中 10 m 出發、一點到清境 1750 m、五點上武嶺 3275 m、九點返家，當天氣壓與氣溫關係圖何者最合理？",
+      "tts_text": "賓果！讀第二十九題。小泉暑假去武嶺，十點從臺中十公尺出發、一點到清境一千七百五十公尺、五點上武嶺三千兩百七十五公尺、九點返家，當天氣壓與氣溫關係圖何者最合理？",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "完整陪讀題幹與四個站點高度時間。",
+      "planned_start_s": 10.23
+    },
+    {
+      "id": "Q29_03",
+      "speaker": "彥君",
+      "step": "2_教看題",
+      "emotion": "[引導思考]",
+      "subtitle": "四張雙軸散點圖很眼花，先別盯選項！先把四個時間點的「海拔高度」畫成山路，再分別推氣壓跟氣溫怎麼變。",
+      "tts_text": "四張雙軸散點圖很眼花，先別盯選項！先把四個時間點的海拔高度畫成山路，再分別推氣壓跟氣溫怎麼變。",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "建立「先畫海拔變化→再推氣壓氣溫趨勢」的讀圖法。",
+      "planned_start_s": 28.75
+    },
+    {
+      "id": "Q29_04",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "第一道螢光筆畫在「從臺中住家開車出發」，起點十點跟終點九點都在海拔只有 10 公尺的平地。",
+      "tts_text": "第一道螢光筆畫在從臺中住家開車出發，起點十點跟終點九點都在海拔只有十公尺的平弟。",
+      "pause_after_ms": 350,
+      "highlight_phrase": "從臺中住家開車出發",
+      "notes": "畫重點 1：確認 10:00 與 21:00 在低海拔平地。",
+      "planned_start_s": 40.0
+    },
+    {
+      "id": "Q29_05",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "第二道畫在「再開車上武嶺」，下午五點到海拔 3275 公尺最高點，但仍在對流層內。",
+      "tts_text": "第二道畫在再開車上武嶺，下午五點到海拔三千兩百七十五公尺最高點，但仍在對流層內。",
+      "pause_after_ms": 350,
+      "highlight_phrase": "再開車上武嶺",
+      "notes": "畫重點 2：鎖定 17:00 為海拔最高點（仍在對流層）。",
+      "planned_start_s": 49.57
+    },
+    {
+      "id": "Q29_06",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "第三道畫在「氣壓與氣溫關係圖」，認清方塊是氣壓、黑點是氣溫，左右兩條縱軸都是越上面數值越高。",
+      "tts_text": "第三道畫在氣壓與氣溫關係圖，認清方塊是氣壓、黑點是氣溫，左右兩條縱軸都是越上面數值越高。",
+      "pause_after_ms": 400,
+      "highlight_phrase": "氣壓與氣溫關係圖",
+      "notes": "畫重點 3：提醒確認圖例與縱軸高低方向。",
+      "planned_start_s": 59.09
+    },
+    {
+      "id": "Q29_07",
+      "speaker": "曉臻",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "等等，上山不是離太陽更近嗎？為什麼課本卻說越往高山爬，氣溫反而越冷啊？",
+      "tts_text": "等等，上山不是離太陽更近嗎？為什麼課本卻說越往高山爬，氣溫反而越冷啊？",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "點出學生經典迷思：以為高山離太陽近所以較熱。",
+      "planned_start_s": 69.53
+    },
+    {
+      "id": "Q29_08",
+      "speaker": "彥君",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "問得好！三公里對日地距離微不足道，對流層熱量主要來自地面往上散，所以離地越遠越冷，上方空氣變少、氣壓也越低！",
+      "tts_text": "問得好！三公里對日弟距離微不足道，對流層熱量主要來自弟面往上散，所以離弟越遠越冷，上方空氣變少、氣壓也越低！",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "破除迷思：對流層裡海拔越高，氣溫與氣壓雙雙下降。",
+      "planned_start_s": 77.97
+    },
+    {
+      "id": "Q29_09",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "看山路剖面：海拔從十點 10 m、一點 1750 m、爬到五點武嶺 3275 m 最高峰，九點降回 10 m，是一座倒 V 山峰。",
+      "tts_text": "看山路剖面，海拔從十點十公尺、一點一千七百五十公尺、爬到五點武嶺三千兩百七十五公尺最高峰，九點降回十公尺，是一座倒 V 山峰。",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "圖解步驟 1：描繪海拔的倒 V 變化。",
+      "planned_start_s": 90.72
+    },
+    {
+      "id": "Q29_10",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "先畫方塊氣壓：高度越高氣壓越低，跟山峰相反！十點高、一點降、五點武嶺最低，九點回臺中再升回原本高度，呈 V 字形。",
+      "tts_text": "先畫方塊氣壓，高度越高氣壓越低，跟山峰相反！十點高、一點降、五點武嶺最低，九點回臺中再升回原本高度，呈 V 字形。",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "圖解步驟 2：描繪 □ 氣壓的 V 字形變化。",
+      "planned_start_s": 104.96
+    },
+    {
+      "id": "Q29_11",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "再畫黑點氣溫：對流層每升 1 公里降約 6.5℃，五點武嶺最冷降到最低點，回臺中變暖，同樣也是先降後升的 V 字形！",
+      "tts_text": "再畫黑點氣溫，對流層每升一公里降約六點五度西，五點武嶺最冷降到最低點，回臺中變暖，同樣也是先降後升的 V 字形！",
+      "pause_after_ms": 450,
+      "highlight_phrase": "",
+      "notes": "圖解步驟 3：描繪 ● 氣溫的 V 字形變化，雙 V 重疊對應 (B)。",
+      "planned_start_s": 117.84
+    },
+    {
+      "id": "Q29_12",
+      "speaker": "曉臻",
+      "step": "6_選項",
+      "emotion": "[核對選項]",
+      "subtitle": "找「雙 V 字形」超快！(A) 氣溫畫成武嶺最熱錯；(C) 氣壓氣溫全畫反；(D) 氣壓竟然山頂最高也錯！",
+      "tts_text": "找雙 V 字形超快！A 氣溫畫成武嶺最熱錯；C 氣壓氣溫全畫反；D 氣壓竟然山頂最高也錯！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "曉臻俐落排除 A、C、D。",
+      "planned_start_s": 130.57
+    },
+    {
+      "id": "Q29_13",
+      "speaker": "彥君",
+      "step": "6_選項",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "超讚！只有 (B) 氣壓與氣溫都在五點武嶺落到最低，回臺中再回升，連晚上微涼都畫出來了。第 29 題答案選 (B)！",
+      "tts_text": "超讚！只有 B 氣壓與氣溫都在五點武嶺落到最低，回臺中再回升，連晚上微涼都畫出來了。第二十九題答案選 B！",
+      "pause_after_ms": 450,
+      "highlight_phrase": "",
+      "notes": "鎖定並揭曉正確答案 B。",
+      "planned_start_s": 140.16
+    },
+    {
+      "id": "Q29_14",
+      "speaker": "曉臻",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "考個酷問題！若改搭探空氣球飛到海拔 30 公里的平流層，路上氣壓變高還變低？氣溫又怎麼變？停四秒想想看！",
+      "tts_text": "考個酷問題！若改搭探空氣球飛到海拔三十公里的平流層，路上氣壓變高還變低？氣溫又怎麼變？停四秒想想看！",
+      "pause_after_ms": 3800,
+      "highlight_phrase": "",
+      "notes": "變式遷移練習：延伸到平流層，檢驗氣壓永遠降、氣溫會反轉上升。",
+      "planned_start_s": 152.21
+    },
+    {
+      "id": "Q29_15",
+      "speaker": "彥君",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "氣壓「一路變低」，氣溫進平流層因臭氧吸熱會「反轉升高」！心法：對流層裡高度越高，氣壓氣溫一起降，反著山路看就對！",
+      "tts_text": "氣壓一路變低，氣溫進平流層因臭氧吸熱會反膞升高！心法，對流層裡高度越高，氣壓氣溫一起降，反著山路看就對！",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "揭曉答案並給帶走心法。",
+      "planned_start_s": 167.73
+    },
+    {
+      "id": "Q29_16",
+      "speaker": "彥君",
+      "step": "8_加強課",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想把大氣分層的溫度曲線和氣壓變化一次看懂，推薦回看物理男孩的「大氣的組成與結構」和「大氣壓力與浮力」喔！",
+      "tts_text": "想把大氣分層的溫度曲線和氣壓變化一次看懂，推薦回看物理男孩的大氣的組成與結構，和大氣壓力與浮力喔！",
+      "pause_after_ms": 500,
+      "highlight_phrase": "",
+      "notes": "推薦真實課程收尾。",
+      "planned_start_s": 180.02
+    }
+  ],
+  "audio_dir": "112_audio/Q29/",
+  "endcard_seconds": 6,
+  "recommended_lesson": {
+    "file": "weather_atmosphere_1.html",
+    "title": "大氣的組成與結構",
+    "tag": "對流層氣溫與氣壓隨高度變化",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/weather_atmosphere_1.html"
+  },
+  "target_seconds": 198
+}

@@ -1,0 +1,231 @@
+{
+  "year": 112,
+  "batch": 4,
+  "question": 31,
+  "question_image": "112/112會考自然_第31題.png",
+  "group_image": null,
+  "layout_mode": "single_column",
+  "needs_true_diagram": true,
+  "subject": "生物",
+  "topic": "複式顯微鏡成像與魚尾鰭血管判別（像與物移動方向相反，血流分枝為小動脈、匯集為小靜脈）",
+  "core_takeaway": "判別血管先看血流分合：分枝流向微血管是小動脈，匯集微血管血液是小靜脈。複式顯微鏡成像上下顛倒、左右相反，培養皿往左移，視野影像反而往右跑，最右邊最先消失。",
+  "answer": "C",
+  "recommended_lessons": [
+    {
+      "file": "biology_microscope.html",
+      "title": "顯微鏡與微小世界",
+      "tag": "複習複式顯微鏡倒立成像與玻片移動方向",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_microscope.html"
+    },
+    {
+      "file": "biology_human_transport.html",
+      "title": "人體的運輸",
+      "tag": "複習小動脈、微血管與小靜脈的血流方向",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_human_transport.html"
+    }
+  ],
+  "diagram_notes": "採 2x 漸進向量真圖，100% 依圖(十七)繪製：1) 先畫圓形視野與右上角上、下、左、右十字座標，左側粗血管標向下箭頭且分出三條橫向右流微血管，右側粗血管匯集後標向上箭頭，依序點亮並標註左＝小動脈、中＝微血管、右＝小靜脈。2) 下方並列實物培養皿與視野對照箭頭：培養皿實物往左移（左箭頭）→ 複式顯微鏡左右相反 → 視野內血管組整體往右平移（右箭頭）。3) 漸進動畫標示移出右邊界的順序：①小靜脈先出界、②微血管接著出界、③小動脈最後出界。",
+  "lines": [
+    {
+      "id": "Q31_01",
+      "speaker": "曉臻",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "老師，這題在顯微鏡下看小魚尾鰭血流，又要移動培養皿，方向感直接大亂耶！",
+      "tts_text": "老師，這題在顯微鏡下看小魚尾鰭寫流，又要移動培養敏，方向感直接大亂耶！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "生活破冰，帶出顯微鏡方向感困擾",
+      "planned_start_s": 0.0
+    },
+    {
+      "id": "Q31_02",
+      "speaker": "彥君",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "別慌，我們把題目穩穩唸完：阿芳用複式顯微鏡看小魚尾鰭血流，問培養皿往左慢移時，視野中依序消失的血管。",
+      "tts_text": "別慌，我們把題目穩穩唸完：阿芳用複式顯微鏡看小魚尾鰭寫流，問培養敏往左慢移時，視野忠依序消失的寫管。",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "溫暖陪讀題幹，先不看選項",
+      "planned_start_s": 8.27
+    },
+    {
+      "id": "Q31_03",
+      "speaker": "彥君",
+      "step": "2_教看題",
+      "emotion": "[引導思考]",
+      "subtitle": "看這題先拆成兩件獨立的事：第一，從箭頭辨認左中右各是哪種血管；第二，判斷影像會往哪個方向溜出視野。",
+      "tts_text": "看這題先拆成兩件獨立的事：第一，從箭頭辨認左中右各是哪種寫管；第二，判斷影像會往哪個方向溜出視野。",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "拆解雙重考點",
+      "planned_start_s": 19.8
+    },
+    {
+      "id": "Q31_04",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "先畫出「複式顯微鏡」，看到這五個字就要立刻聯想到它的影像上下顛倒、左右相反。",
+      "tts_text": "先畫出複式顯微鏡，看到這五個字就要立刻聯想到它的影像上下顛倒、左右相反。",
+      "pause_after_ms": 300,
+      "highlight_phrase": "複式顯微鏡",
+      "notes": "精準螢光筆定位第1行",
+      "planned_start_s": 31.1
+    },
+    {
+      "id": "Q31_05",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "第二筆畫「將培養皿往左緩慢地」，這是實物移動的方向，等一下要反過來推影像方向。",
+      "tts_text": "第二筆畫將培養敏往左緩慢弟，這是實物移動的方向，等一下要反過來推影像方向。",
+      "pause_after_ms": 300,
+      "highlight_phrase": "將培養皿往左緩慢地",
+      "notes": "精準螢光筆定位第3行",
+      "planned_start_s": 39.65
+    },
+    {
+      "id": "Q31_06",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "第三筆畫「依序消失的血管」，題目要的不是新出現的，而是哪一條先移出圓框、哪一條最後消失。",
+      "tts_text": "第三筆畫依序消失的寫管，題目要的不是新出現的，而是哪一條先移出圓框、哪一條最後消失。",
+      "pause_after_ms": 350,
+      "highlight_phrase": "依序消失的血管",
+      "notes": "精準螢光筆定位第4行",
+      "planned_start_s": 48.43
+    },
+    {
+      "id": "Q31_07",
+      "speaker": "曉臻",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "等等，顯微鏡既然左右相反，那畫面裡血流分枝或匯集的關係，會不會也跟著倒反過來啊？",
+      "tts_text": "等等，顯微鏡既然左右相反，那畫面裡寫流分枝或匯集的關係，會不會也跟著倒反過來啊？",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "點出學生極易混淆的倒立像迷思",
+      "planned_start_s": 58.36
+    },
+    {
+      "id": "Q31_08",
+      "speaker": "彥君",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "問得太好了！像雖然會反轉，但水流從大管分出去還是分出去，從細管匯回來還是匯回來，分合關係絕對不變！",
+      "tts_text": "問得太好了！像雖然會反膞，但水流從大管分出去還是分出去，從細管匯回來還是匯回來，分合關係絕對不變！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "破除迷思，建立拓撲不變觀念",
+      "planned_start_s": 67.78
+    },
+    {
+      "id": "Q31_09",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "先看圖十七的血流：左邊粗血管往下流並分出三條細管，由粗分細是小動脈；中間三條細管就是微血管。",
+      "tts_text": "先看圖十七的寫流：左邊粗寫管往下流並分出三條細管，由粗分細是小動脈；中間三條細管就是微寫管。",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "圖解點亮左側小動脈與中間微血管",
+      "planned_start_s": 79.38
+    },
+    {
+      "id": "Q31_10",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "右邊粗血管把三條微血管的血全部匯集起來往上流，由細匯粗就是小靜脈，所以畫面由左到右是動脈、微血管、靜脈。",
+      "tts_text": "右邊粗寫管把三條微寫管的寫全部匯集起來往上流，由細匯粗就是小靜脈，所以畫面由左到右是動脈、微寫管、靜脈。",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "圖解點亮右側小靜脈，確立左中右順序",
+      "planned_start_s": 90.05
+    },
+    {
+      "id": "Q31_11",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "接著把培養皿往左推，複式顯微鏡下整個影像反而往右滑！最靠右邊的小靜脈先掉出視野，再來微血管，最後才是小動脈。",
+      "tts_text": "接著把培養敏往左推，複式顯微鏡下整個影像反而往右滑！最靠右邊的小靜脈先掉出視野，再來微寫管，最後才是小動脈。",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "圖解播放右移出界順序",
+      "planned_start_s": 102.22
+    },
+    {
+      "id": "Q31_12",
+      "speaker": "曉臻",
+      "step": "6_選項",
+      "emotion": "[核對選項]",
+      "subtitle": "這樣(A)和(B)都說小動脈先消失，是把移動方向想反了；(D)把微血管排最後，跟中間位置不合，三個全刪！",
+      "tts_text": "這樣選項 A 和 B 都說小動脈先消失，是把移動方向想反了；選項 D 把微寫管排最後，跟中間位置不合，三個全刪！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "俐落排除 A、B、D",
+      "planned_start_s": 114.97
+    },
+    {
+      "id": "Q31_13",
+      "speaker": "彥君",
+      "step": "6_選項",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "完全命中！依序消失的就是小靜脈、微血管、小動脈，所以第 31 題答案選 C。",
+      "tts_text": "完全命中！依序消失的就是小靜脈、微寫管、小動脈，所以第三十一題答案選 C。",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "鎖定答案 C",
+      "planned_start_s": 126.63
+    },
+    {
+      "id": "Q31_14",
+      "speaker": "曉臻",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "換你考考自己！如果阿芳改用解剖顯微鏡看同一組血管，一樣把培養皿往左推，最先消失的是哪條血管？停四秒想想看！",
+      "tts_text": "換你考考自己！如果阿芳改用解剖顯微鏡看同一組寫管，一樣把培養敏往左推，最先消失的是哪條寫管？停四秒想想看！",
+      "pause_after_ms": 3800,
+      "highlight_phrase": "",
+      "notes": "變式題：換成正立像的解剖顯微鏡",
+      "planned_start_s": 135.25
+    },
+    {
+      "id": "Q31_15",
+      "speaker": "彥君",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "答案是左邊的小動脈！解剖顯微鏡成正立虛像，培養皿往左、影像就往左，最左邊先消失；記住先判鏡種再看方向就穩贏。",
+      "tts_text": "答案是左邊的小動脈！解剖顯微鏡成正立虛像，培養敏往左、影像就往左，最左邊先消失；記住先判鏡種再看方向就穩贏。",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "揭曉變式答案與帶走心法",
+      "planned_start_s": 151.34
+    },
+    {
+      "id": "Q31_16",
+      "speaker": "彥君",
+      "step": "8_加強課",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想把顯微鏡方向感練成直覺，推薦複習物理男孩的「顯微鏡與微小世界」和「人體的運輸」，把倒立成像與血管分合一次打通！",
+      "tts_text": "想把顯微鏡方向感練成直覺，推薦複習物理男孩的顯微鏡與微小世界和人體的運輸，把倒立成像與寫管分合一次打通！",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "推薦真實對應課名",
+      "planned_start_s": 164.04
+    }
+  ],
+  "audio_dir": "112_audio/Q31/",
+  "endcard_seconds": 6,
+  "recommended_lesson": {
+    "file": "biology_microscope.html",
+    "title": "顯微鏡與微小世界",
+    "tag": "複習複式顯微鏡倒立成像與玻片移動方向",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_microscope.html"
+  },
+  "target_seconds": 182
+}

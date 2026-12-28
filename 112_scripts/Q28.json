@@ -1,0 +1,231 @@
+{
+  "year": 112,
+  "batch": 3,
+  "question": 28,
+  "question_image": "112/112會考自然_第28題.png",
+  "group_image": null,
+  "layout_mode": "single_column",
+  "needs_true_diagram": true,
+  "subject": "地球科學",
+  "topic": "地面天氣圖與高氣壓系統：H 中心氣流下沉、水氣不易凝結放晴",
+  "core_takeaway": "高氣壓 H 中心氣壓比周圍高、空氣由上往下沉降，下沉氣流乾燥不易凝結成雲，因此籠罩區域多為晴朗天氣。",
+  "answer": "A",
+  "recommended_lessons": [
+    {
+      "file": "weather_wind_3.html",
+      "title": "氣壓與風",
+      "tag": "複習高低氣壓氣流升降與天氣",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/weather_wind_3.html"
+    },
+    {
+      "file": "weather_forecast_5.html",
+      "title": "氣象資訊",
+      "tag": "判讀地面天氣圖與等壓線",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/weather_forecast_5.html"
+    }
+  ],
+  "diagram_notes": "2x 漸進向量真圖分兩區：左側重繪圖(十四)東亞地面天氣簡圖重點（H 在黃海朝鮮半島向東→移動至甲地日本，L 與冷鋒向東→遠離）；右側呈現高氣壓 H 立體剖面結構圖（對照 weather_wind_3.html 高低氣壓立體氣流模型）。第 1 階段高亮 H 的東移箭頭，標示即將覆蓋甲地；第 2 階段亮起 H 中心向下的藍色下沉氣流箭頭與近地面順時針向外輻散；第 3 階段標示「下沉增溫乾燥 → 水氣不易凝結 → 晴朗」，並小圖對照 L 上升成雲致雨。",
+  "lines": [
+    {
+      "id": "Q28_01",
+      "speaker": "曉臻",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "老師，出國旅遊前看氣象圖，每次看到地圖上大大寫著 H 跟 L，只要 H 走過來就真的會出大太陽嗎？",
+      "tts_text": "老師，出國旅遊前看氣象圖，每次看到弟圖上大大寫著 H 跟 L，只要 H 走過來就真的會出大太陽嗎？",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "用出國查天氣圖的生活情境破冰。",
+      "planned_start_s": 0.0
+    },
+    {
+      "id": "Q28_02",
+      "speaker": "彥君",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "這題就在考這件事！讀第 28 題：圖(十四)是地面天氣簡圖，H 和 L 向箭頭移動，小佐認為接下來甲地應為晴朗。哪個關於 H 的敘述最能說明他的看法？",
+      "tts_text": "這題就在考這件事！讀第二十八題。圖十四是弟面天氣簡圖，H 和 L 向箭頭移動，小佐認為接下來甲弟應為晴朗。哪個關於 H 的敘述最能說明他的看法？",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "完整陪讀題幹，先不看選項。",
+      "planned_start_s": 10.34
+    },
+    {
+      "id": "Q28_03",
+      "speaker": "彥君",
+      "step": "2_教看題",
+      "emotion": "[引導思考]",
+      "subtitle": "看到地面天氣圖別急著背口訣！先確認「哪個系統正往甲地走過來」，再回想那個系統中心空氣是往上跑還是往下壓。",
+      "tts_text": "看到弟面天氣圖別急著背口訣！先確認哪個系統正往甲弟走過來，再回想那個系統中心空氣是往上跑還是往下壓。",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "引導先判系統移動方向，再連結垂直氣流。",
+      "planned_start_s": 26.32
+    },
+    {
+      "id": "Q28_04",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "第一道螢光筆畫在「黑色實線為等壓線」，等壓線圍起來標著 H 的中心就是高氣壓，標著 L 的就是低氣壓。",
+      "tts_text": "第一道螢光筆畫在黑色實線為等壓線，等壓線圍起來標著 H 的中心就是高氣壓，標著 L 的就是低氣壓。",
+      "pause_after_ms": 350,
+      "highlight_phrase": "黑色實線為等壓線",
+      "notes": "畫重點 1：辨識等壓線與 H／L 符號。",
+      "planned_start_s": 38.3
+    },
+    {
+      "id": "Q28_05",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "第二道畫在「向圖中箭頭所指」，兩個系統都往東移動，L 遠離甲地，西邊的 H 正朝甲地移動過來。",
+      "tts_text": "第二道畫在向圖忠箭頭所指，兩個系統都往東移動，L 遠離甲弟，西邊的 H 正朝甲弟移動過來。",
+      "pause_after_ms": 350,
+      "highlight_phrase": "向圖中箭頭所指",
+      "notes": "畫重點 2：確認 H 將移入甲地。",
+      "planned_start_s": 48.97
+    },
+    {
+      "id": "Q28_06",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "第三道畫在「接下來甲地應為晴朗」，所以我們要找的敘述，必須能正確解釋「為什麼高氣壓 H 會帶來晴天」。",
+      "tts_text": "第三道畫在接下來甲弟應為晴朗，所以我們要找的敘述，必須能正確解釋為什麼高氣壓 H 會帶來晴天。",
+      "pause_after_ms": 400,
+      "highlight_phrase": "接下來甲地應為晴朗",
+      "notes": "畫重點 3：鎖定因果邏輯（H→晴朗）。",
+      "planned_start_s": 58.9
+    },
+    {
+      "id": "Q28_07",
+      "speaker": "曉臻",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "老師，我常把高低氣壓的升降搞混！高氣壓名字裡有個「高」，氣流不是應該往上「高」飛才對嗎？",
+      "tts_text": "老師，我常把高低氣壓的升降搞溷！高氣壓名字裡有個高，氣流不是應該往上高飛才對嗎？",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "點出學生最高頻記憶混淆：把高氣壓誤以為上升氣流。",
+      "planned_start_s": 69.62
+    },
+    {
+      "id": "Q28_08",
+      "speaker": "彥君",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "用物理直覺一秒記住！地面氣壓會變「高」，正是因為上方空氣不斷「往下壓」堆在地面上！所以高氣壓一定是下沉氣流喔！",
+      "tts_text": "用物理直覺一秒記住！弟面氣壓會變高，正是因為上方空氣不斷往下壓堆在弟面上！所以高氣壓一定是下沉氣流喔！",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "用「空氣往下壓→氣壓高」建立永久直覺。",
+      "planned_start_s": 79.21
+    },
+    {
+      "id": "Q28_09",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "看圖(十四)移動路徑：低氣壓 L 帶冷鋒一路往東離開日本，左邊的高氣壓 H 順著箭頭東移，馬上就要籠罩甲地。",
+      "tts_text": "看圖十四移動路徑，低氣壓 L 帶冷鋒一路往東離開日本，左邊的高氣壓 H 順著箭頭東移，馬上就要籠罩甲弟。",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "圖解步驟 1：呈現系統東移後 H 覆蓋甲地。",
+      "planned_start_s": 91.49
+    },
+    {
+      "id": "Q28_10",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "把高氣壓 H 切開看側面：高空空氣往中心下沉，壓到近地面後氣壓比周圍高，再於北半球順時針向外散開。",
+      "tts_text": "把高氣壓 H 切開看側面，高空空氣往中心下沉，壓到近弟面後氣壓比周圍高，再於北半球順時針向外散開。",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "圖解步驟 2：呈現高氣壓立體下沉與向外輻散。",
+      "planned_start_s": 102.84
+    },
+    {
+      "id": "Q28_11",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "重點來了！空氣往下降會增溫變乾燥，水氣不容易凝結成雲，天空自然放晴！相反的，低氣壓上升冷卻才會成雲下雨。",
+      "tts_text": "重點來了！空氣往下降會增溫變干燥，水氣不容易凝結成雲，天空自然放晴！相反的，低氣壓上升冷卻才會成雲下雨。",
+      "pause_after_ms": 450,
+      "highlight_phrase": "",
+      "notes": "圖解步驟 3：串起「下沉→不易凝結→晴朗」完整因果。",
+      "planned_start_s": 113.97
+    },
+    {
+      "id": "Q28_12",
+      "speaker": "曉臻",
+      "step": "6_選項",
+      "emotion": "[核對選項]",
+      "subtitle": "刪錯超輕鬆！(B) 說中心氣流上升錯；(C) 說中心氣壓比外圍低，那是低氣壓；(D) 說水氣較高，跟晴朗乾燥相反！",
+      "tts_text": "刪錯超輕鬆！B 說中心氣流上升錯；C 說中心氣壓比外圍低，那是低氣壓；D 說水氣較高，跟晴朗干燥相反！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "曉臻俐落排除 B、C、D。",
+      "planned_start_s": 126.43
+    },
+    {
+      "id": "Q28_13",
+      "speaker": "彥君",
+      "step": "6_選項",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "滿分！只有 (A) 中心近地面的氣流下沉，水氣不易凝結，精準解釋高氣壓放晴原因。第 28 題答案選 (A)！",
+      "tts_text": "滿分！只有 A 中心近弟面的氣流下沉，水氣不易凝結，精準解釋高氣壓放晴原因。第二十八題答案選 A！",
+      "pause_after_ms": 450,
+      "highlight_phrase": "",
+      "notes": "鎖定並揭曉正確答案 A。",
+      "planned_start_s": 137.76
+    },
+    {
+      "id": "Q28_14",
+      "speaker": "曉臻",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "換個方向問！如果地圖上 L 正好移到甲地，甲地中心近地面的氣流是上升還是下沉？天氣會變怎樣？停四秒想想看！",
+      "tts_text": "換個方向問！如果弟圖上 L 正好移到甲弟，甲弟中心近弟面的氣流是上升還是下沉？天氣會變怎樣？停四秒想想看！",
+      "pause_after_ms": 3800,
+      "highlight_phrase": "",
+      "notes": "變式遷移練習：反問低氣壓 L 移入時的氣流與天氣。",
+      "planned_start_s": 148.9
+    },
+    {
+      "id": "Q28_15",
+      "speaker": "彥君",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "答案是「氣流上升、容易陰雨」！空氣上升遇冷，水氣就容易凝結成雲降雨。心法：高壓下沉晴朗乾，低壓上升雲雨來！",
+      "tts_text": "答案是氣流上升、容易陰雨！空氣上升遇冷，水氣就容易凝結成雲降雨。心法，高壓下沉晴朗干，低壓上升雲雨來！",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "揭曉變式答案並給八字口訣心法。",
+      "planned_start_s": 164.65
+    },
+    {
+      "id": "Q28_16",
+      "speaker": "彥君",
+      "step": "8_加強課",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想看高低氣壓立體氣流怎麼旋轉升降，推薦複習物理男孩的「氣壓與風」和「氣象資訊」，以後自己就能看圖預測晴雨囉！",
+      "tts_text": "想看高低氣壓立體氣流怎麼旋膞升降，推薦複習物理男孩的氣壓與風，和氣象資訊，以後自己就能看圖預測晴雨囉！",
+      "pause_after_ms": 500,
+      "highlight_phrase": "",
+      "notes": "推薦真實課程收尾。",
+      "planned_start_s": 176.78
+    }
+  ],
+  "audio_dir": "112_audio/Q28/",
+  "endcard_seconds": 6,
+  "recommended_lesson": {
+    "file": "weather_wind_3.html",
+    "title": "氣壓與風",
+    "tag": "複習高低氣壓氣流升降與天氣",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/weather_wind_3.html"
+  },
+  "target_seconds": 195
+}

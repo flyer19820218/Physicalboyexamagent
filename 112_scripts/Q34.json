@@ -1,0 +1,231 @@
+{
+  "year": 112,
+  "batch": 4,
+  "question": 34,
+  "question_image": "112/112會考自然_第34題.png",
+  "group_image": null,
+  "layout_mode": "single_column",
+  "needs_true_diagram": true,
+  "subject": "理化-物理",
+  "topic": "電器銘牌判讀與電能計算（功率單位 W ＝ J/s，計算電能必須把分鐘換成秒）",
+  "core_takeaway": "瓦特（W）就是「每秒消耗多少焦耳（J/s）」。看到題目問「每分鐘」消耗的電能，先把 1 分鐘換成 60 秒，再用 E = P × t 就能零失誤拿分。",
+  "answer": "D",
+  "recommended_lessons": [
+    {
+      "file": "electric_energy_power_1.html",
+      "title": "電能與電功率",
+      "tag": "複習電器銘牌判讀與 E = P × t 單位換算",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/electric_energy_power_1.html"
+    },
+    {
+      "file": "electric_power_transmission_2.html",
+      "title": "電力輸送與電費",
+      "tag": "複習焦耳與度數（kWh）之間的電能換算",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/electric_power_transmission_2.html"
+    }
+  ],
+  "diagram_notes": "可搭配物理男孩 `electric_energy_power_1.html` 電器銘牌解讀概念，以 2x 漸進向量真圖 100% 依圖(十九)繪製：1) 完整呈現電火鍋銘牌 `AC110V 60Hz 1200W 2.7ℓ`，依序標出四個參數意義（電壓、交流電頻率、最大電功率、容量），把干擾資訊變淡，金框高亮 `1200W`。2) 展開單位翻譯：`1200 W = 1200 J/s`（每 1 秒消耗 1200 焦耳）。3) 畫時間換算條：`1 分鐘 = 60 秒`，代入公式 `E = P × t = 1200 J/s × 60 s = 72000 J`，對比三大陷阱錯誤算式（除以 60 得 20、誤抄電壓 110、忘乘 60 得 1200）。",
+  "lines": [
+    {
+      "id": "Q34_01",
+      "speaker": "曉臻",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "冬天吃電火鍋最爽了！可是背後貼紙寫了 110V、60Hz、1200W 又寫 2.7 公升，算電能到底要用哪一個啊？",
+      "tts_text": "冬天吃電火鍋最爽了！可是背後貼紙寫了一百一十伏特、六十赫茲、一千兩百瓦又寫二點七公升，算電能到底要用哪一個啊？",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "生活情境破冰，點出銘牌資訊干擾",
+      "planned_start_s": 0.0
+    },
+    {
+      "id": "Q34_02",
+      "speaker": "彥君",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "別被一堆數字嚇到，先把題目唸一遍：秀春買了電火鍋，圖十九是電器標示，正常使用達到最大功率時，問每分鐘消耗多少電能。",
+      "tts_text": "別被一堆數字嚇到，先把題目唸一遍：秀春買了電火鍋，圖十九是電器標示，正常使用達到最大功率時，問每分鐘消耗多少電能。",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "完整陪讀題幹",
+      "planned_start_s": 12.93
+    },
+    {
+      "id": "Q34_03",
+      "speaker": "彥君",
+      "step": "2_教看題",
+      "emotion": "[引導思考]",
+      "subtitle": "電器標示題最喜歡放一堆製造年份跟容量當干擾，我們只要鎖定「功率」和「時間」這兩個主角，其他一律當背景就好。",
+      "tts_text": "電器標示題最喜歡放一堆製造年份跟容量當干擾，我們只要鎖定功率和時間這兩個主角，其他一律當背景就好。",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "教學生篩選銘牌有效資訊",
+      "planned_start_s": 26.02
+    },
+    {
+      "id": "Q34_04",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "第一筆畫「達到最大功率時」，告訴我們直接使用銘牌上的額定最大功率來算。",
+      "tts_text": "第一筆畫達到最大功率時，告訴我們直接使用銘牌上的額定最大功率來算。",
+      "pause_after_ms": 300,
+      "highlight_phrase": "達到最大功率時",
+      "notes": "精準螢光筆定位第3行",
+      "planned_start_s": 37.6
+    },
+    {
+      "id": "Q34_05",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "第二筆到圖十九畫出「1200W」，其中瓦特這個單位，代表的就是這台電火鍋的電功率。",
+      "tts_text": "第二筆到圖十九畫出一千兩百瓦，其忠瓦特這個單位，代表的就是這台電火鍋的電功率。",
+      "pause_after_ms": 300,
+      "highlight_phrase": "1200W",
+      "notes": "精準螢光筆定位圖(十九)銘牌",
+      "planned_start_s": 45.51
+    },
+    {
+      "id": "Q34_06",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "第三筆最重要，畫「每分鐘消耗」，時間給的是分鐘，但選項單位全是焦耳，等一下一定要換成秒！",
+      "tts_text": "第三筆最重要，畫每分鐘消耗，時間給的是分鐘，但選項單位全是焦耳，等一下一定要換成秒！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "每分鐘消耗",
+      "notes": "精準螢光筆定位第3行，抓出時間單位關鍵",
+      "planned_start_s": 54.75
+    },
+    {
+      "id": "Q34_07",
+      "speaker": "曉臻",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "咦，功率是 1200 瓦，時間是 1 分鐘，不就是 1200 乘以 1 等於 1200 焦耳嗎？感覺答案直接寫在銘牌上欸！",
+      "tts_text": "咦，功率是一千兩百瓦，時間是一分鐘，不就是一千兩百乘以一等於一千兩百焦耳嗎？感覺答案直接寫在銘牌上欸！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "點破學生忘記把分鐘換成秒的常見失誤",
+      "planned_start_s": 64.63
+    },
+    {
+      "id": "Q34_08",
+      "speaker": "彥君",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "哈哈，這就是出題老師設的甜蜜陷阱！瓦特的定義是「每秒」幾焦耳，所以 1200 焦耳只燒了 1 秒鐘，燒滿 1 分鐘得乘 60 倍！",
+      "tts_text": "哈哈，這就是出題老師設的甜蜜陷阱！瓦特的定義是每秒幾焦耳，所以一千兩百焦耳只燒了一秒鐘，燒滿一分鐘得乘六十倍！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "破除迷思，強化 W = J/s 定義",
+      "planned_start_s": 76.64
+    },
+    {
+      "id": "Q34_09",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "我們把圖十九銘牌翻譯一遍：110V 是電壓、60Hz 是交流電頻率、2.7 公升是鍋子容量，真正用來算電能的就是 1200W。",
+      "tts_text": "我們把圖十九銘牌翻譯一遍：一百一十伏特是電壓、六十赫茲是交流電頻率、二點七公升是鍋子容量，真正用來算電能的就是一千兩百瓦。",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "圖解拆解銘牌各欄位",
+      "planned_start_s": 89.62
+    },
+    {
+      "id": "Q34_10",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "把 1200W 拆成 1200 焦耳每秒，再把時間 1 分鐘換算成 60 秒，代入公式 E 等於 P 乘以 t。",
+      "tts_text": "把一千兩百瓦拆成一千兩百焦耳每秒，再把時間一分鐘換算成六十秒，代入公式電能等於功率乘以時間。",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "圖解展開單位與公式代入",
+      "planned_start_s": 103.68
+    },
+    {
+      "id": "Q34_11",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "1200 乘以 60，12 乘 6 得 72，後面補三個零，算出每分鐘一共消耗 72000 焦耳的電能！",
+      "tts_text": "一千兩百乘以六十，十二乘六得七十二，後面補三個零，算出每分鐘一共消耗七萬兩千焦耳的電能！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "圖解呈現計算過程與最終數值",
+      "planned_start_s": 114.58
+    },
+    {
+      "id": "Q34_12",
+      "speaker": "曉臻",
+      "step": "6_選項",
+      "emotion": "[核對選項]",
+      "subtitle": "原來三個錯選項全是計算地雷！(A)20 是誤除以 60，(B)110 是亂抄電壓，(C)1200 是只算 1 秒鐘，全部抓出來淘汰！",
+      "tts_text": "原來三個錯選項全是計算弟雷！選項 A 二十是誤除以六十，選項 B 一百一十是亂抄電壓，選項 C 一千兩百是只算一秒鐘，全部抓出來淘汰！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "俐落拆穿 A、B、C 三種陷阱",
+      "planned_start_s": 124.97
+    },
+    {
+      "id": "Q34_13",
+      "speaker": "彥君",
+      "step": "6_選項",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "看穿出題者的所有誘答就不會掉坑了！每分鐘消耗 72000 焦耳，所以第 34 題答案選 D。",
+      "tts_text": "看穿出題者的所有誘答就不會掉坑了！每分鐘消耗七萬兩千焦耳，所以第三十四題答案選 D。",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "鎖定答案 D",
+      "planned_start_s": 139.28
+    },
+    {
+      "id": "Q34_14",
+      "speaker": "曉臻",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "加碼一題生活算電費！這台 1200 瓦的電火鍋如果連開 5 小時吃圍爐，總共會用掉幾度電呢？停四秒想想看！",
+      "tts_text": "加碼一題生活算電費！這台一千兩百瓦的電火鍋如果連開五小時吃圍爐，總共會用掉幾度電呢？停四秒想想看！",
+      "pause_after_ms": 3800,
+      "highlight_phrase": "",
+      "notes": "變式題：換算千瓦小時（度電）",
+      "planned_start_s": 149.15
+    },
+    {
+      "id": "Q34_15",
+      "speaker": "彥君",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "答案是 6 度電！1200 瓦等於 1.2 千瓦，乘上 5 小時就是 6 千瓦小時；記住算焦耳配秒、算度電配千瓦與小時。",
+      "tts_text": "答案是六度電！一千兩百瓦等於一點二千瓦，乘上五小時就是六千瓦小時；記住算焦耳配秒、算度電配千瓦與小時。",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "揭曉變式答案與單位配對心法",
+      "planned_start_s": 164.37
+    },
+    {
+      "id": "Q34_16",
+      "speaker": "彥君",
+      "step": "8_加強課",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想把電器銘牌跟電費換算一次練到滾瓜爛熟，快去物理男孩看「電能與電功率」和「電力輸送與電費」喔！",
+      "tts_text": "想把電器銘牌跟電費換算一次練到滾瓜爛熟，快去物理男孩看電能與電功率和電力輸送與電費喔！",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "推薦真實對應課名",
+      "planned_start_s": 176.43
+    }
+  ],
+  "audio_dir": "112_audio/Q34/",
+  "endcard_seconds": 6,
+  "recommended_lesson": {
+    "file": "electric_energy_power_1.html",
+    "title": "電能與電功率",
+    "tag": "複習電器銘牌判讀與 E = P × t 單位換算",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/electric_energy_power_1.html"
+  },
+  "target_seconds": 193
+}

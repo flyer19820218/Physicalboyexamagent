@@ -1,0 +1,231 @@
+{
+  "year": 112,
+  "batch": 5,
+  "question": 44,
+  "question_image": "112/112會考自然_第44題.png",
+  "group_image": "112/112會考自然_題組_43-44題.png",
+  "layout_mode": "dual_column_loupe",
+  "needs_true_diagram": true,
+  "subject": "地球科學",
+  "topic": "碳排放與圖表反比判讀（固定總碳排下，單杯碳排越低則產量越多）",
+  "core_takeaway": "圖表給的是「每 200 mL 的碳排放」，問「相同碳排放下誰產量最多」時要反過來找碳排長條最短的飲品。",
+  "answer": "D",
+  "recommended_lessons": [
+    {
+      "file": "climate_change_8.html",
+      "title": "溫室效應與氣候變遷",
+      "tag": "複習碳排放、溫室氣體與環境衝擊",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/climate_change_8.html"
+    },
+    {
+      "file": "biology_environmental_conservation.html",
+      "title": "保育與永續生活",
+      "tag": "複習飲食選擇與環境資源永續概念",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_environmental_conservation.html"
+    }
+  ],
+  "diagram_notes": "dual_column_loupe 雙欄零捲動版面（注意：43-44題組圖檔僅含標題行，題組本文與圖(二十八)位於 第43題.png 上半部，剪輯 Q44 時須由 第43題.png 切出題組敘述與圖(二十八)拼接至左欄，並搭配放大鏡特寫圖(二十八)最左欄『碳排放(公斤)』與『(每200 mL)』字樣，右欄放 Q44 題幹與選項）。5_圖解製作「碳排預算換杯數」視覺動畫：設定固定碳排額度 0.6 公斤，牛奶 1 杯（約 0.6 kg）就用光預算，米漿可換約 2.4 杯，燕麥奶約 3.2 杯，杏仁奶每杯僅約 0.15 kg 可換出約 4 杯，直觀展現反比關係。",
+  "lines": [
+    {
+      "id": "Q44_01",
+      "speaker": "曉臻",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "老師，剛才比完營養，現在要來幫地球算帳啦！第 44 題要我們看圖(二十八)的碳排放，感覺長條圖超直覺的！",
+      "tts_text": "老師，剛才比完營養，現在要來幫弟球算帳啦！第四十四題要我們看圖二十八的碳排放，感覺常條圖超直覺的！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "承接題組進入環境指標",
+      "planned_start_s": 0.0
+    },
+    {
+      "id": "Q44_02",
+      "speaker": "彥君",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "先別太快衝喔，我們仔細讀第 44 題：根據本文，若只考量碳排放對於環境的影響，在相同的碳排放量下，推論下列何種飲品生產的量最多？",
+      "tts_text": "先別太快衝喔，我們仔細讀第四十四題：根據本文，若只考量碳排放對於環境的影響，在相同的碳排放量下，推論下列何種飲品生產的量最多？",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "完整陪讀題幹",
+      "planned_start_s": 11.55
+    },
+    {
+      "id": "Q44_03",
+      "speaker": "彥君",
+      "step": "2_教看題",
+      "emotion": "[引導思考]",
+      "subtitle": "這題最容易失分的地方在於「誰固定、誰在比」！先核對圖(二十八)固定的是什麼，再對照題目固定的是什麼。",
+      "tts_text": "這題最容易失分的弟方在於誰固定、誰在比！先河對圖二十八固定的是什麼，再對照題目固定的是什麼。",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "引導比對基準量是否反轉",
+      "planned_start_s": 26.02
+    },
+    {
+      "id": "Q44_04",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "先看題組本文畫「每生產出200 mL的牛奶和特定濃度植物奶」，代表圖(二十八)是把「產量固定在 200 mL」，來比誰排碳多。",
+      "tts_text": "先看題組本文畫每生產出兩百毫升的牛奶和特定濃度植物奶，代表圖二十八是把產量固定在兩百毫升，來比誰排碳多。",
+      "pause_after_ms": 300,
+      "highlight_phrase": "每生產出200 mL的牛奶和特定濃度植物奶",
+      "notes": "左欄放大鏡聚焦題組基準",
+      "planned_start_s": 36.94
+    },
+    {
+      "id": "Q44_05",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "再畫右邊題幹的「只考量碳排放對於環境的影響」，這告訴我們土地面積和用水量先遮起來不看，專心盯著碳排放那一欄！",
+      "tts_text": "再畫右邊題幹的只考量碳排放對於環境的影響，這告訴我們土弟面積和用水量先遮起來不看，專心盯著碳排放那一欄！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "只考量碳排放對於環境的影響",
+      "notes": "螢光筆過濾干擾欄位",
+      "planned_start_s": 49.16
+    },
+    {
+      "id": "Q44_06",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "最後重重畫下「在相同的碳排放量下」，跟圖表反過來了！現在換成碳排放量固定，比誰能做出最多杯飲品。",
+      "tts_text": "最後重重畫下在相同的碳排放量下，跟圖表反過來了！現在換成碳排放量固定，比誰能做出最多杯飲品。",
+      "pause_after_ms": 300,
+      "highlight_phrase": "在相同的碳排放量下",
+      "notes": "螢光筆點出反轉條件",
+      "planned_start_s": 61.38
+    },
+    {
+      "id": "Q44_07",
+      "speaker": "曉臻",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "啊！差點被騙！剛才我瞄到題目問「最多」，手差點就要去選長條最長的牛奶了耶！",
+      "tts_text": "啊！插點被騙！剛才我瞄到題目問最多，手插點就要去選常條最常的牛奶了耶！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "說出學生最常犯的直覺錯誤",
+      "planned_start_s": 72.3
+    },
+    {
+      "id": "Q44_08",
+      "speaker": "彥君",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "抓得好！你可以把碳排放當成「零用錢預算」：大家手上的錢一樣多，單價越便宜的商品，就能買到越多杯喔！",
+      "tts_text": "抓得好！你可以把碳排放當成零用錢預算：大家手上的錢一樣多，單價越便宜的商品，就能買到越多杯喔！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "用零用錢買飲料類比反比概念",
+      "planned_start_s": 80.86
+    },
+    {
+      "id": "Q44_09",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "假設大家都有 0.6 公斤的碳排額度！放大看圖(二十八)碳排放欄，牛奶每 200 mL 就要約 0.6 公斤，做完 1 杯額度就歸零了。",
+      "tts_text": "假設大家都有零點六公斤的碳排額度！放大看圖二十八碳排放欄，牛奶每兩百毫升就要約零點六公斤，做完一杯額度就歸零了。",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "數值具體化：牛奶 0.6 kg 只能換 1 杯",
+      "planned_start_s": 91.83
+    },
+    {
+      "id": "Q44_10",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "接著往下掃五根長條：米漿約 0.25、豆漿約 0.22、燕麥奶約 0.19，最底下的杏仁奶最短，每 200 mL 只要約 0.15 公斤！",
+      "tts_text": "接著往下掃五根常條：米漿約零點二五、豆漿約零點二二、燕麥奶約零點一九，最底下的杏仁奶最短，每兩百毫升只要約零點一五公斤！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "由上而下比較碳排長條，鎖定最短的杏仁奶",
+      "planned_start_s": 105.04
+    },
+    {
+      "id": "Q44_11",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "同樣花 0.6 公斤碳排，杏仁奶可以做出大約 4 杯，是所有飲品裡產量最多的一位！",
+      "tts_text": "同樣花零點六公斤碳排，杏仁奶可以做出大約四杯，是所有飲品裡產量最多的一位！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "視覺化 4 杯杏仁奶勝出",
+      "planned_start_s": 118.77
+    },
+    {
+      "id": "Q44_12",
+      "speaker": "曉臻",
+      "step": "6_選項",
+      "emotion": "[核對選項]",
+      "subtitle": "太清楚了！(A) 牛奶單杯排碳最高、產量反而最少；(B) 米漿和 (C) 燕麥奶的碳排長條都比杏仁奶長，所以產量都輸給杏仁奶！",
+      "tts_text": "太清楚了！A選項牛奶單杯排碳最高、產量反而最少；B選項米漿和 C選項燕麥奶的碳排常條都比杏仁奶常，所以產量都輸給杏仁奶！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "排除 A、B、C",
+      "planned_start_s": 127.55
+    },
+    {
+      "id": "Q44_13",
+      "speaker": "彥君",
+      "step": "6_選項",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "答對了！單杯碳排放最低的杏仁奶，在相同碳排下能生產最多，所以第 44 題答案選 D！",
+      "tts_text": "答對了！單杯碳排放最低的杏仁奶，在相同碳排下能生產最多，所以第四十四題答案選 D！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "揭曉並肯定答案 D",
+      "planned_start_s": 141.45
+    },
+    {
+      "id": "Q44_14",
+      "speaker": "曉臻",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "換個角度考大家！如果改問「只考量用水量」，在相同用水量下，圖(二十八)這五種飲品中誰能生產的量最多呢？停四秒想想看！",
+      "tts_text": "換個角度考大家！如果改問只考量用水量，在相同用水量下，圖二十八這五種飲品忠誰能生產的量最多呢？停四秒想想看！",
+      "pause_after_ms": 3800,
+      "highlight_phrase": "",
+      "notes": "遷移練習：換到用水量欄位",
+      "planned_start_s": 151.04
+    },
+    {
+      "id": "Q44_15",
+      "speaker": "彥君",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "答案是豆漿喔！用水欄裡豆漿最短，杏仁奶其實滿耗水的。記住心法：總量固定比產出，單價越低做越多，先看基準別看反！",
+      "tts_text": "答案是豆漿喔！用水欄裡豆漿最短，杏仁奶其實滿耗水的。記住心法：總量固定比產出，單價越低做越多，先看基準別看反！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "揭曉答案並點出杏仁奶耗水特色與心法",
+      "planned_start_s": 167.36
+    },
+    {
+      "id": "Q44_16",
+      "speaker": "彥君",
+      "step": "8_加強課",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想更了解碳足跡和永續生活的關係，推薦去物理男孩上「溫室效應與氣候變遷」和「保育與永續生活」這兩堂課喔！",
+      "tts_text": "想更了解碳足跡和永續生活的關係，推薦去物理男孩上溫室效應與氣候變遷和保育與永續生活這兩堂課喔！",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "推薦真實課程",
+      "planned_start_s": 180.18
+    }
+  ],
+  "audio_dir": "112_audio/Q44/",
+  "endcard_seconds": 6,
+  "recommended_lesson": {
+    "file": "climate_change_8.html",
+    "title": "溫室效應與氣候變遷",
+    "tag": "複習碳排放、溫室氣體與環境衝擊",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/climate_change_8.html"
+  },
+  "target_seconds": 197
+}

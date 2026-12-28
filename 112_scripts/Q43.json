@@ -1,0 +1,219 @@
+{
+  "year": 112,
+  "batch": 5,
+  "question": 43,
+  "question_image": "112/112會考自然_第43題.png",
+  "group_image": "112/112會考自然_題組_43-44題.png",
+  "layout_mode": "dual_column_loupe",
+  "needs_true_diagram": true,
+  "subject": "生物",
+  "topic": "養分與消化（蛋白質由胺基酸組成＋營養標示判讀）",
+  "core_takeaway": "胺基酸是組成蛋白質的基本單位，想多補胺基酸就要選蛋白質含量高的飲品；比較營養成分時要直接看數據，別被植物奶的刻板印象誤導。",
+  "answer": "A",
+  "recommended_lessons": [
+    {
+      "file": "biology_nutrients.html",
+      "title": "食物中的養分",
+      "tag": "複習三大養分組成與營養標示判讀",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_nutrients.html"
+    },
+    {
+      "file": "biology_digest_journey.html",
+      "title": "一口雞肉飯的旅程",
+      "tag": "複習蛋白質消化分解成胺基酸的過程",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_digest_journey.html"
+    }
+  ],
+  "diagram_notes": "dual_column_loupe 雙欄零捲動版面（題組本文與表(七)、圖(二十八)位於 第43題.png 上半部，左欄切出題組與表(七)並啟用放大鏡特寫表(七)蛋白質列與糖列，右欄放置 Q43 題幹與選項）。5_圖解製作雙指標對比動畫：先展示蛋白質長鏈拆解成一顆顆胺基酸珠子（連結 biology_digest_journey.html 概念），再並排顯示每 100 mL 牛奶與燕麥奶的蛋白質長條（3 g vs. 1.3 g）與糖長條（4.5 g vs. 8.1 g），讓壯壯與安安的頭像雙雙指向牛奶。",
+  "lines": [
+    {
+      "id": "Q43_01",
+      "speaker": "曉臻",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "老師，現在超商和咖啡店都好流行燕麥奶拿鐵喔！大家都說植物奶很健康，這題剛好幫我們把燕麥奶和牛奶大比拚一下！",
+      "tts_text": "老師，現在超商和咖啡店都好流行燕麥奶拿鐵喔！大家都說植物奶很健康，這題剛好幫我們把燕麥奶和牛奶大比拚一下！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "生活飲食話題破冰",
+      "planned_start_s": 0.0
+    },
+    {
+      "id": "Q43_02",
+      "speaker": "彥君",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "我們一起讀題組和第 43 題：表(七)列出每 100 mL 的 X 牌燕麥奶與 Y 牌牛奶營養成分；壯壯想多攝取胺基酸，安安想減少攝取糖，相同容量下兩人該怎麼選？",
+      "tts_text": "我們一起讀題組和第四十三題：表七列出每百毫升 X 牌燕麥奶與 Y 牌牛奶的營養成分；壯壯想多攝取胺基酸，安安想減少攝取糖，相同容量下兩人該怎麼選？",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "完整陪讀題組與題幹",
+      "planned_start_s": 12.52
+    },
+    {
+      "id": "Q43_03",
+      "speaker": "彥君",
+      "step": "2_教看題",
+      "emotion": "[引導思考]",
+      "subtitle": "這種圖表題只要鎖定兩件事：第一個，題目問的是營養成分，先看左邊表(七)就好；第二個，把兩人的需求直接翻譯成表格裡的欄位名稱！",
+      "tts_text": "這種圖表題只要鎖定兩件事：第一個，題目問的是營養成分，先看左邊表七就好；第二個，把兩人的需求直接翻譯成表格裡的欄位名稱！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "引導分流圖表並對應欄位",
+      "planned_start_s": 28.42
+    },
+    {
+      "id": "Q43_04",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "先畫出壯壯的需求：「我想要攝取較多的胺基酸」，表(七)裡沒有寫胺基酸三個字，這就要考你的生物小分子換算啦！",
+      "tts_text": "先畫出壯壯的需求：我想要攝取較多的胺基酸，表七裡沒有寫胺基酸三個字，這就要考你的生物小分子換算啦！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "我想要攝取較多的胺基酸",
+      "notes": "螢光筆畫壯壯需求",
+      "planned_start_s": 42.15
+    },
+    {
+      "id": "Q43_05",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "再畫出安安的需求：「我要減少攝取糖」，而且題目強調「在攝取相同容量飲品的情況下」，剛好表(七)已經幫我們對齊成每 100 mL 了！",
+      "tts_text": "再畫出安安的需求：我要減少攝取糖，而且題目強調在攝取相同容量飲品的情況下，剛好表七已經幫我們對齊成每百毫升了！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "我要減少攝取糖",
+      "notes": "螢光筆畫安安需求並放大對齊表(七)單位",
+      "planned_start_s": 53.45
+    },
+    {
+      "id": "Q43_06",
+      "speaker": "曉臻",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "老師，燕麥奶是植物做的聽起來很清爽，應該比牛奶少糖吧？所以是不是壯壯喝牛奶，安安喝燕麥奶呀？",
+      "tts_text": "老師，燕麥奶是植物做的聽起來很清爽，應該比牛奶少糖吧？所以是不是壯壯喝牛奶，安安喝燕麥奶呀？",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "提出常見刻板印象迷思：誤以為燕麥奶含糖較低",
+      "planned_start_s": 66.13
+    },
+    {
+      "id": "Q43_07",
+      "speaker": "彥君",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "哈哈，這就是大家最常被直覺騙的地方！燕麥本身屬於全穀雜糧、富含澱粉與醣類，一定要看表(七)的真實數字，不能用猜的喔！",
+      "tts_text": "哈哈，這就是大家最常被直覺騙的弟方！燕麥本身屬於全穀雜糧、富含澱粉與醣類，一定要看表七的真實數字，不能用猜的喔！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "破除植物奶低糖刻板印象",
+      "planned_start_s": 77.05
+    },
+    {
+      "id": "Q43_08",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "先幫壯壯把胺基酸連回大分子：蛋白質就像一串珍珠項鍊，吃進肚子消化後會拆成一顆顆的「胺基酸」，所以要看蛋白質那一列！",
+      "tts_text": "先幫壯壯把胺基酸連回大分子：蛋白質就像一串珍珠項鍊，吃進肚子消化後會拆成一顆顆的胺基酸，所以要看蛋白質那一列！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "圖解蛋白質與胺基酸的組成關係",
+      "planned_start_s": 90.21
+    },
+    {
+      "id": "Q43_09",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "放大鏡對準表(七)蛋白質：每 100 mL 燕麥奶只有 1.3 g，牛奶卻有 3 g，多出兩倍以上！所以壯壯當然選牛奶。",
+      "tts_text": "放大鏡對準表七蛋白質：每百毫升燕麥奶只有一點三公克，牛奶卻有三公克，多出兩倍以上！所以壯壯當然選牛奶。",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "放大鏡比對蛋白質數據",
+      "planned_start_s": 102.89
+    },
+    {
+      "id": "Q43_10",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "再看安安在意的糖：每 100 mL 燕麥奶有 8.1 g 的糖，牛奶只有 4.5 g！牛奶的糖明顯比燕麥奶少很多，所以安安也該選牛奶。",
+      "tts_text": "再看安安在意的糖：每百毫升燕麥奶有八點一公克的糖，牛奶只有四點五公克！牛奶的糖明顯比燕麥奶少很多，所以安安也該選牛奶。",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "放大鏡比對糖數據",
+      "planned_start_s": 114.72
+    },
+    {
+      "id": "Q43_11",
+      "speaker": "曉臻",
+      "step": "6_選項",
+      "emotion": "[核對選項]",
+      "subtitle": "結果兩個都選牛奶耶！所以 (B) 兩人都選燕麥奶、(C) 安安選燕麥奶、(D) 壯壯選燕麥奶，通通都不符合表(七)的數據，直接淘汰！",
+      "tts_text": "結果兩個都選牛奶耶！所以 B選項兩人都選燕麥奶、C選項安安選燕麥奶、D選項壯壯選燕麥奶，通通都不符合表七的數據，直接淘汰！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "排除 B、C、D",
+      "planned_start_s": 128.39
+    },
+    {
+      "id": "Q43_12",
+      "speaker": "彥君",
+      "step": "6_選項",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "沒錯！牛奶的蛋白質較高、糖反而較低，完全同時滿足壯壯和安安，第 43 題答案選 A！",
+      "tts_text": "沒錯！牛奶的蛋白質較高、糖反而較低，完全同時滿足壯壯和安安，第四十三題答案選 A！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "揭曉並肯定答案 A",
+      "planned_start_s": 142.47
+    },
+    {
+      "id": "Q43_13",
+      "speaker": "曉臻",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "換一位新同學小美登場！如果小美希望多攝取膳食纖維，順便多補一點鈣，看表(七)她應該選哪一種飲品呢？停四秒想想看！",
+      "tts_text": "換一位新同學小美登場！如果小美希望多攝取膳食纖維，順便多補一點鈣，看表七她應該選哪一種飲品呢？停四秒想想看！",
+      "pause_after_ms": 3800,
+      "highlight_phrase": "",
+      "notes": "遷移練習：換成膳食纖維與鈣",
+      "planned_start_s": 152.01
+    },
+    {
+      "id": "Q43_14",
+      "speaker": "彥君",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "答案是 X 牌燕麥奶！它有 2 g 膳食纖維和 120 mg 鈣，都高於牛奶。記住心法：胺基酸找蛋白質，比多比少看表格不憑印象！",
+      "tts_text": "答案是 X 牌燕麥奶！它有兩公克膳食纖維和一百二十毫克鈣，都高於牛奶。記住心法：胺基酸找蛋白質，比多比少看表格不憑印象！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "揭曉變式答案與帶走心法",
+      "planned_start_s": 168.33
+    },
+    {
+      "id": "Q43_15",
+      "speaker": "彥君",
+      "step": "8_加強課",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想把三大養分、胺基酸和消化分解一次串起來，推薦去物理男孩上「食物中的養分」和「一口雞肉飯的旅程」喔！",
+      "tts_text": "想把三大養分、胺基酸和消化分解一次串起來，推薦去物理男孩上食物忠的養分和一口雞肉飯的旅程喔！",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "推薦真實課程",
+      "planned_start_s": 181.89
+    }
+  ],
+  "audio_dir": "112_audio/Q43/",
+  "endcard_seconds": 6,
+  "recommended_lesson": {
+    "file": "biology_nutrients.html",
+    "title": "食物中的養分",
+    "tag": "複習三大養分組成與營養標示判讀",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_nutrients.html"
+  },
+  "target_seconds": 199
+}

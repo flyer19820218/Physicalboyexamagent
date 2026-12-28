@@ -1,0 +1,231 @@
+{
+  "year": 112,
+  "batch": 2,
+  "question": 15,
+  "question_image": "112/112會考自然_第15題.png",
+  "group_image": null,
+  "layout_mode": "single_column",
+  "needs_true_diagram": true,
+  "subject": "地球科學",
+  "topic": "臺灣夏季季風與周邊洋流｜夏天吹西南季風＋東岸黑潮向北順流",
+  "core_takeaway": "從臺灣向北航行到沖繩與日本，夏季盛行由西南吹向東北的「西南季風」，搭配臺灣東岸長年向北流動的「黑潮」，剛好順風又順流。",
+  "answer": "B",
+  "recommended_lessons": [
+    {
+      "file": "climate_ocean_7.html",
+      "title": "海洋與大氣",
+      "tag": "複習臺灣周邊黑潮與中國沿岸流流向",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/climate_ocean_7.html"
+    },
+    {
+      "file": "weather_airmass_front_4.html",
+      "title": "氣團與鋒面",
+      "tag": "複習臺灣冬夏季節季風風向與定義",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/weather_airmass_front_4.html"
+    }
+  ],
+  "diagram_notes": "2x 臺灣周邊海域夏季風向與洋流疊加圖（100%對齊圖七方位，對應 climate_ocean_7.html）：(1)地圖中央為臺灣，右上為沖繩與日本列島，標出題目航海路徑（臺灣→東北方沖繩日本）；(2)疊加黃色粗箭頭「夏季西南季風：從西南吹向東北（順風）」；(3)疊加橘紅色暖流箭頭「黑潮：沿臺灣東岸終年向北流往日本（順流）」，並在臺灣海峽旁以淡藍虛線標出冬季才南下的「中國沿岸流（由北向南）」作對照排除。",
+  "lines": [
+    {
+      "id": "Q15_01",
+      "speaker": "曉臻",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "老師，三萬年前根本沒有引擎跟馬達，史前人類居然能划獨木舟從臺灣去沖繩，這一路不會划到手斷掉嗎？",
+      "tts_text": "老師，三萬年前根本沒有引擎跟馬達，史前人類居然能划獨木舟從臺灣去沖繩，這一路不會划到手斷掉嗎？",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "以史前航海挑戰暖場",
+      "planned_start_s": 0.0
+    },
+    {
+      "id": "Q15_02",
+      "speaker": "彥君",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "所以一定要借大自然的順風車呀！來看第 15 題：研究團隊驗證從臺灣航海向北到沖繩與日本列島，阿正判斷他們會選在夏天實驗，問這時的季風風向與洋流各是什麼？",
+      "tts_text": "所以一定要借大自然的順風車呀！來看第十五題：研究團隊驗證從臺灣航海向北到沖繩與日本列島，阿正判斷他們會選在夏天實驗，問這時的季風風向與洋流各是什麼？",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "完整陪讀題幹",
+      "planned_start_s": 11.03
+    },
+    {
+      "id": "Q15_03",
+      "speaker": "彥君",
+      "step": "2_教看題",
+      "emotion": "[引導思考]",
+      "subtitle": "題目很長但別慌，其實只要抓住「哪個季節」和「船要往哪裡開」，把臺灣冬夏的風和海流畫出來對一下方向，答案立刻出爐！",
+      "tts_text": "題目很常但別慌，其實只要抓住哪個季節和船要往哪裡開，把臺灣冬夏的風和海流畫出來對一下方向，答案立刻出爐！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "點出季節與航行方向雙線索",
+      "planned_start_s": 28.2
+    },
+    {
+      "id": "Q15_04",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "第一筆畫「選在夏天進行實驗」，臺灣夏天跟冬天吹的季風方向完全相反，看到夏天就要先鎖定夏季季風。",
+      "tts_text": "第一筆畫選在夏天進行實驗，臺灣夏天跟冬天吹的季風方向完全相反，看到夏天就要先鎖定夏季季風。",
+      "pause_after_ms": 350,
+      "highlight_phrase": "選在夏天進行實驗",
+      "notes": "螢光筆畫季節線索",
+      "planned_start_s": 40.42
+    },
+    {
+      "id": "Q15_05",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "第二筆畫「洋流與季風風向」，這告訴我們兩股力量都要站在同一陣線，一起幫船往前推。",
+      "tts_text": "第二筆畫洋流與季風風向，這告訴我們兩股力量都要站在同一陣線，一起幫船往前推。",
+      "pause_after_ms": 350,
+      "highlight_phrase": "洋流與季風風向",
+      "notes": "螢光筆畫考點雙主角",
+      "planned_start_s": 51.09
+    },
+    {
+      "id": "Q15_06",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "第三筆畫「向北至沖繩列島」，配合圖(七)的黑色箭頭，船是從臺灣往東北方前進的！",
+      "tts_text": "第三筆畫向北至沖繩列島，配合圖七的黑色箭頭，船是從臺灣往東北方前進的！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "向北至沖繩列島",
+      "notes": "螢光筆畫移動方向",
+      "planned_start_s": 60.15
+    },
+    {
+      "id": "Q15_07",
+      "speaker": "曉臻",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "可是老師，船要往東北方開去沖繩，那順風不就是「東北季風」嗎？怎麼聽起來怪怪的？",
+      "tts_text": "可是老師，船要往東北方開去沖繩，那順風不就是東北季風嗎？怎麼聽起來怪怪的？",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "提出學生最常見的風向定義反轉迷思",
+      "planned_start_s": 68.52
+    },
+    {
+      "id": "Q15_08",
+      "speaker": "彥君",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "差點中計啦！氣象上的風向永遠指「風從哪裡吹來」！船要往東北走，風得從背後也就是西南方吹過來推你，那叫做西南季風喔！",
+      "tts_text": "插點中計啦！氣象上的風向永遠指風從哪裡吹來！船要往東北走，風得從背後也就是西南方吹過來推你，那叫做西南季風喔！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "點破風向定義：來向命名",
+      "planned_start_s": 77.37
+    },
+    {
+      "id": "Q15_09",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "我們在地圖上把風和海流畫出來！先看黃色箭頭：夏天海洋氣壓高、大陸氣壓低，臺灣吹起西南季風，從西南方吹向東北方，剛好在背後推著獨木舟去沖繩！",
+      "tts_text": "我們在弟圖上把風和海流畫出來！先看黃色箭頭：夏天海洋氣壓高、大陸氣壓低，臺灣吹起西南季風，從西南方吹向東北方，剛好在背後推著獨木舟去沖繩！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "圖解第一段：疊加夏季西南季風箭頭",
+      "planned_start_s": 90.47
+    },
+    {
+      "id": "Q15_10",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "再看臺灣東岸橘紅色的洋流：黑潮是一條溫暖強勁的大海流，長年沿著臺灣東部往東北方向流經沖繩再到日本，就像海上的高速公路！",
+      "tts_text": "再看臺灣東岸橘紅色的洋流：黑潮是一條溫暖強勁的大海流，常年沿著臺灣東部往東北方向流經沖繩再到日本，就像海上的高速公路！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "圖解第二段：疊加黑潮由南向北流向",
+      "planned_start_s": 106.39
+    },
+    {
+      "id": "Q15_11",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "順便看看臺灣海峽這邊淡藍色的中國沿岸流，它只在冬天隨著東北季風從北往南流，季節跟方向都完全相反。",
+      "tts_text": "順便看看臺灣海峽這邊淡藍色的中國沿岸流，它只在冬天隨著東北季風從北往南流，季節跟方向都完全相反。",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "圖解第三段：對照冬季中國沿岸流",
+      "planned_start_s": 120.04
+    },
+    {
+      "id": "Q15_12",
+      "speaker": "曉臻",
+      "step": "6_選項",
+      "emotion": "[核對選項]",
+      "subtitle": "這樣刪得好快！(A)和(C)的東北季風是冬天往西南吹的，會把船吹回頭；(D)的中國沿岸流也是冬天往南流，三個通通淘汰！",
+      "tts_text": "這樣刪得好快！選項 A 和選項 C 的東北季風是冬天往西南吹的，會把船吹回頭；選項 D 的中國沿岸流也是冬天往南流，三個通通淘汰！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "排除 A、C、D",
+      "planned_start_s": 131.39
+    },
+    {
+      "id": "Q15_13",
+      "speaker": "彥君",
+      "step": "6_選項",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "賓果！夏天往北航向沖繩，靠的就是由西南吹向東北的西南季風，加上東岸北上的黑潮，所以第 15 題答案選 (B)！",
+      "tts_text": "賓果！夏天往北航向沖繩，靠的就是由西南吹向東北的西南季風，加上東岸北上的黑潮，所以第十五題答案選 B！",
+      "pause_after_ms": 450,
+      "highlight_phrase": "",
+      "notes": "鎖定答案 B",
+      "planned_start_s": 145.24
+    },
+    {
+      "id": "Q15_14",
+      "speaker": "曉臻",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "換個方向考考你！如果古時候的帆船要在「冬天」從中國大陸北方沿岸順風順水南下到臺灣海峽，它應該借哪一種季風和洋流？停四秒想想看！",
+      "tts_text": "換個方向考考你！如果古時候的帆船要在冬天從中國大陸北方沿岸順風順水南下到臺灣海峽，它應該借哪一種季風和洋流？停四秒想想看！",
+      "pause_after_ms": 3800,
+      "highlight_phrase": "",
+      "notes": "變式小題：冬季南下換成東北季風與中國沿岸流",
+      "planned_start_s": 157.17
+    },
+    {
+      "id": "Q15_15",
+      "speaker": "彥君",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "答案是東北季風和中國沿岸流！帶走心法：風向看「來向」、洋流看「去向」，臺灣夏吹西南冬吹東北，黑潮終年東岸北上！",
+      "tts_text": "答案是東北季風和中國沿岸流！帶走心法：風向看來向、洋流看去向，臺灣夏吹西南冬吹東北，黑潮終年東岸北上！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "揭曉變式並給風向洋流口訣",
+      "planned_start_s": 175.15
+    },
+    {
+      "id": "Q15_16",
+      "speaker": "彥君",
+      "step": "8_加強課",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想把臺灣周邊海流和季風互動看個明白，推薦回物理男孩複習「海洋與大氣」，順便搭配「氣團與鋒面」鞏固冬夏氣壓與風向！",
+      "tts_text": "想把臺灣周邊海流和季風互動看個明白，推薦回物理男孩複習海洋與大氣，順便搭配氣團與鋒面鞏固冬夏氣壓與風向！",
+      "pause_after_ms": 500,
+      "highlight_phrase": "",
+      "notes": "推薦真實課程",
+      "planned_start_s": 186.98
+    }
+  ],
+  "audio_dir": "112_audio/Q15/",
+  "endcard_seconds": 6,
+  "recommended_lesson": {
+    "file": "climate_ocean_7.html",
+    "title": "海洋與大氣",
+    "tag": "複習臺灣周邊黑潮與中國沿岸流流向",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/climate_ocean_7.html"
+  },
+  "target_seconds": 205
+}

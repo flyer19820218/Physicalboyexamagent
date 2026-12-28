@@ -1,0 +1,231 @@
+{
+  "year": 112,
+  "batch": 3,
+  "question": 22,
+  "question_image": "112/112會考自然_第22題.png",
+  "group_image": null,
+  "layout_mode": "single_column",
+  "needs_true_diagram": true,
+  "subject": "生物",
+  "topic": "體溫恆定與潛伏期推算：先找發病第一天再往回推區間",
+  "core_takeaway": "發病是指體溫首次超出恆定範圍的那一天，從第 6 天往回扣掉 1～3 天潛伏期，就能鎖定感染日。",
+  "answer": "B",
+  "recommended_lessons": [
+    {
+      "file": "biology_temperature_homeostasis.html",
+      "title": "恆定與體溫：穩定不是不變",
+      "tag": "理解體溫恆定範圍",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_temperature_homeostasis.html"
+    },
+    {
+      "file": "biology_immune_defense.html",
+      "title": "人體的防禦作用",
+      "tag": "複習微生物感染與防禦",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_immune_defense.html"
+    }
+  ],
+  "diagram_notes": "2x 漸進向量真圖重繪圖(十一)體溫折線圖（橫軸時間 1～10 天、縱軸體溫 0 斷軸後 35、37、39℃，兩條水平虛線標示恆定範圍約 36.5～37.5℃）。第 1 階段綠色高亮第 1～5 天與第 8～10 天都在虛線恆定範圍內；第 2 階段紅色圈出第 6 天體溫衝破 38℃、第 7 天仍在上方，標記「第 6 天首次發病」；第 3 階段從第 6 天畫向左回推箭頭「減 1～3 天」，框出第 3～5 天區間並亮起第 3 天。",
+  "lines": [
+    {
+      "id": "Q22_01",
+      "speaker": "曉臻",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "老師，同學感冒發燒時大家常推算哪天被傳染的，原來看體溫折線圖也能直接抓出感染日期喔？",
+      "tts_text": "老師，同學感冒發燒時大家常推算哪天被傳染的，原來看體溫折線圖也能直接抓出感染日期喔？",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "生活經驗導入，連結感冒與潛伏期。",
+      "planned_start_s": 0.0
+    },
+    {
+      "id": "Q22_02",
+      "speaker": "彥君",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "沒錯！讀第 22 題：感染到發病前稱為潛伏期。圖(十一)是小杉十天體溫紀錄，他感染潛伏期 1～3 天的微生物 X，發病會超出恆定範圍，哪天最可能是初次感染？",
+      "tts_text": "沒錯！讀第二十二題。感染到發病前稱為潛伏期。圖十一是小杉十天體溫紀錄，他感染潛伏期一到三天的微生物 X，發病會超出恆定範圍，哪天最可能是初次感染？",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "溫暖完整陪讀題意，暫不看選項。",
+      "planned_start_s": 9.93
+    },
+    {
+      "id": "Q22_03",
+      "speaker": "彥君",
+      "step": "2_教看題",
+      "emotion": "[引導思考]",
+      "subtitle": "時間軸推算題最怕前後搞反！先別看選項，只要做兩件事：先在圖上找出「哪一天開始發病」，再把時間往回推。",
+      "tts_text": "時間軸推算題最怕前後搞反！先別看選項，只要做兩件事，先在圖上找出哪一天開始發病，再把時間往回推。",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "建立「先找發病日、再往回推」兩步驟策略。",
+      "planned_start_s": 27.01
+    },
+    {
+      "id": "Q22_04",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "第一道螢光筆畫在「感染微生物到發病前」，把定義記死：一定是先感染，過完潛伏期才發病。",
+      "tts_text": "第一道螢光筆畫在感染微生物到發病前，把定義記死，一定是先感染，過完潛伏期才發病。",
+      "pause_after_ms": 350,
+      "highlight_phrase": "感染微生物到發病前",
+      "notes": "畫重點 1：確認感染在前、發病在後。",
+      "planned_start_s": 38.44
+    },
+    {
+      "id": "Q22_05",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "第二道畫在「潛伏期為1～3天」，這就是我們等一下從發病日往回扣的天數區間。",
+      "tts_text": "第二道畫在潛伏期為一到三天，這就是我們等一下從發病日往回扣的天數區間。",
+      "pause_after_ms": 350,
+      "highlight_phrase": "潛伏期為1～3天",
+      "notes": "畫重點 2：鎖定回推天數 1～3 天。",
+      "planned_start_s": 47.91
+    },
+    {
+      "id": "Q22_06",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "第三道畫在「體溫無法維持在恆定範圍內」，這是幫我們從折線圖辨認發病日子的唯一線索。",
+      "tts_text": "第三道畫在體溫無法維持在恆定範圍內，這是幫我們從折線圖辨認發病日子的唯一線索。",
+      "pause_after_ms": 400,
+      "highlight_phrase": "體溫無法維持在恆定範圍內",
+      "notes": "畫重點 3：鎖定發病的圖表指標。",
+      "planned_start_s": 56.33
+    },
+    {
+      "id": "Q22_07",
+      "speaker": "曉臻",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "我看圖上第 6 天衝到最高點，超過 38℃ 了！那是不是代表第 6 天才剛被傳染，或要往後加 1～3 天呢？",
+      "tts_text": "我看圖上第六天衝到最高點，超過三十八度西了！那是不是代表第六天才剛被傳染，或要往後加一到三天呢？",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "點出學生最常犯的「把發病當感染」與「往後加」迷思。",
+      "planned_start_s": 65.72
+    },
+    {
+      "id": "Q22_08",
+      "speaker": "彥君",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "剛好相反喔！體溫飆高超標是「已經發病」了，微生物早就住進身體裡，所以一定要從第 6 天「往前減」1～3 天！",
+      "tts_text": "剛好相反喔！體溫飆高超標是已經發病了，微生物早就住進身體裡，所以一定要從第六天往前減一到三天！",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "導正方向：從發病日往回推算。",
+      "planned_start_s": 77.14
+    },
+    {
+      "id": "Q22_09",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "看圖(十一)兩條水平虛線，中間包起來的就是體溫「恆定範圍」。第 1 到第 5 天雖有微幅起伏，但全都在範圍內，還沒發病。",
+      "tts_text": "看圖十一兩條水平虛線，中間包起來的就是體溫恆定範圍。第一到第五天雖有微幅起伏，但全都在範圍內，還沒發病。",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "圖解步驟 1：釐清恆定是維持在一個區間而非一條死線。",
+      "planned_start_s": 88.39
+    },
+    {
+      "id": "Q22_10",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "直到第 6 天早上，折線一口氣衝出虛線上方，第 7 天還在發燒，第 8 天才退燒回正常。所以首次發病就是第 6 天！",
+      "tts_text": "直到第六天早上，折線一口氣衝出虛線上方，第七天還在發燒，第八天才退燒回正常。所以首次發病就是第六天！",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "圖解步驟 2：標定第 6 天為首次發病日。",
+      "planned_start_s": 100.73
+    },
+    {
+      "id": "Q22_11",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "現在從第 6 天向左倒推 1～3 天：減 1 天是第 5 天，減 3 天是第 3 天。初次感染最可能落在第 3 到第 5 天之間！",
+      "tts_text": "現在從第六天向左倒推一到三天，減一天是第五天，減三天是第三天。初次感染最可能落在第三到第五天之間！",
+      "pause_after_ms": 450,
+      "highlight_phrase": "",
+      "notes": "圖解步驟 3：畫出倒推區間第 3～5 天。",
+      "planned_start_s": 112.61
+    },
+    {
+      "id": "Q22_12",
+      "speaker": "曉臻",
+      "step": "6_選項",
+      "emotion": "[核對選項]",
+      "subtitle": "選項超好篩！(A) 第 1 天離發病差 5 天太早；(C) 第 6 天已經發燒；(D) 第 8 天都退燒了更不可能！",
+      "tts_text": "選項超好篩！A 第一天離發病插五天太早；C 第六天已經發燒；D 第八天都退燒了更不可能！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "曉臻排除 A、C、D。",
+      "planned_start_s": 124.36
+    },
+    {
+      "id": "Q22_13",
+      "speaker": "彥君",
+      "step": "6_選項",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "漂亮！只有 (B) 第 3 天剛好落在第 3 到第 5 天的區間裡，完全吻合潛伏期 1～3 天。第 22 題答案選 (B)！",
+      "tts_text": "漂亮！只有 B 第三天剛好落在第三到第五天的區間裡，完全吻合潛伏期一到三天。第二十二題答案選 B！",
+      "pause_after_ms": 450,
+      "highlight_phrase": "",
+      "notes": "鎖定並揭曉正確答案 B。",
+      "planned_start_s": 134.18
+    },
+    {
+      "id": "Q22_14",
+      "speaker": "曉臻",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "變式挑戰來了！同一張圖不變，若另一種病毒的潛伏期改成 4～5 天，那最可能是哪幾天初次感染？停四秒想想看！",
+      "tts_text": "變式挑戰來了！同一張圖不變，若另一種病毒的潛伏期改成四到五天，那最可能是哪幾天初次感染？停四秒想想看！",
+      "pause_after_ms": 3800,
+      "highlight_phrase": "",
+      "notes": "變式遷移練習：更改潛伏期為 4～5 天重新回推。",
+      "planned_start_s": 145.37
+    },
+    {
+      "id": "Q22_15",
+      "speaker": "彥君",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "答案是第 1 到第 2 天！從第 6 天往回減 4 到 5 天就對了。心法：恆定是區間不是定值，找感染日永遠從發病日往回推！",
+      "tts_text": "答案是第一到第二天！從第六天往回減四到五天就對了。心法，恆定是區間不是定值，找感染日永遠從發病日往回推！",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "揭曉變式題並給帶走心法。",
+      "planned_start_s": 161.0
+    },
+    {
+      "id": "Q22_16",
+      "speaker": "彥君",
+      "step": "8_加強課",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想搞懂體溫為什麼能微調又維持穩定，推薦複習物理男孩的「恆定與體溫：穩定不是不變」和「人體的防禦作用」喔！",
+      "tts_text": "想搞懂體溫為什麼能微調又維持穩定，推薦複習物理男孩的恆定與體溫穩定不是不變，和人體的防禦作用喔！",
+      "pause_after_ms": 500,
+      "highlight_phrase": "",
+      "notes": "推薦真實課程並鼓勵。",
+      "planned_start_s": 173.46
+    }
+  ],
+  "audio_dir": "112_audio/Q22/",
+  "endcard_seconds": 6,
+  "recommended_lesson": {
+    "file": "biology_temperature_homeostasis.html",
+    "title": "恆定與體溫：穩定不是不變",
+    "tag": "理解體溫恆定範圍",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_temperature_homeostasis.html"
+  },
+  "target_seconds": 191
+}

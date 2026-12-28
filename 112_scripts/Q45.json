@@ -1,0 +1,219 @@
+{
+  "year": 112,
+  "batch": 5,
+  "question": 45,
+  "question_image": "112/112會考自然_第45題.png",
+  "group_image": "112/112會考自然_題組_45-46題.png",
+  "layout_mode": "dual_column_loupe",
+  "needs_true_diagram": true,
+  "subject": "理化-物理",
+  "topic": "風力發電與功率係數（讀懂公式定義：功率比即相同時間的能量轉換比例）",
+  "core_takeaway": "功率是單位時間轉換的能量，因此功率係數 Cp 等於「獲得功率除以原始功率」，也就是發電機由風力獲得能量的效率比例。",
+  "answer": "C",
+  "recommended_lessons": [
+    {
+      "file": "work_5.html",
+      "title": "能源與發電",
+      "tag": "複習風力發電與能量轉換效率概念",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/work_5.html"
+    },
+    {
+      "file": "work_1.html",
+      "title": "功的定義與功率",
+      "tag": "複習功率 P = E/t 與能量轉換速率的關係",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/work_1.html"
+    }
+  ],
+  "diagram_notes": "dual_column_loupe 雙欄零捲動版面（題組本文、Cp 公式、圖(二十九)與圖(三十)皆位於 第45題.png 上半部，左欄呈現題組並以放大鏡特寫第一段文字與 Cp 分數公式，右欄呈現 Q45 題幹與選項）。5_圖解製作能量流 Sankey 動畫（可參考 work_5.html 能源轉換效率面板）：進入葉片的原始風能流寬度為 100%，上方分支轉入葉片的比例拉高時（如 30% → 50%），螢幕同步顯示分子變大、Cp 數值隨之放大，並標註相同時間內「功率比＝能量比」。",
+  "lines": [
+    {
+      "id": "Q45_01",
+      "speaker": "曉臻",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "老師，每次坐車經過台灣西部海岸，都會看到好多巨大白色風車在轉！可是這題一出現公式和函數圖，看起來好硬喔！",
+      "tts_text": "老師，每次坐車經過台灣西部海岸，都會看到好多巨大白色風車在膞！可是這題一出現公式和函數圖，看起來好硬喔！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "生活場景破冰並緩和陌生符號焦慮",
+      "planned_start_s": 0.0
+    },
+    {
+      "id": "Q45_02",
+      "speaker": "彥君",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "別被長得兇的符號嚇到喔！我們先讀第 45 題：本文第一段介紹風力發電的功率係數 Cp 與它的定義公式，題目問根據第一段資訊，哪個敘述最合理？",
+      "tts_text": "別被長得兇的符號嚇到喔！我們先讀第四十五題：本文第一段介紹風力發電的功率係數 C P 與它的定義公式，題目問根據第一段資訊，哪個敘述最合理？",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "陪讀題組第一段與題幹",
+      "planned_start_s": 12.24
+    },
+    {
+      "id": "Q45_03",
+      "speaker": "彥君",
+      "step": "2_教看題",
+      "emotion": "[引導思考]",
+      "subtitle": "考場上看到這種長題組，最省時的絕招就是「題目指定哪一段，就先只看那一段」！這題根本還用不到下面的曲線圖喔！",
+      "tts_text": "考場上看到這種常題組，最省時的絕招就是題目指定哪一段，就先只看那一段！這題根本還用不到下面的曲線圖喔！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "教學生精準定位段落，不被後續圖表分心",
+      "planned_start_s": 27.8
+    },
+    {
+      "id": "Q45_04",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "先在題幹畫「根據本文第一段的資訊」，把視線直接鎖定在左邊框框的最上面三行和那條分數式。",
+      "tts_text": "先在題幹畫根據本文第一段的資訊，把視線直接鎖定在左邊框框的最上面三行和那條分數式。",
+      "pause_after_ms": 300,
+      "highlight_phrase": "根據本文第一段的資訊",
+      "notes": "螢光筆鎖定資訊範圍",
+      "planned_start_s": 39.86
+    },
+    {
+      "id": "Q45_05",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "再畫第一段關鍵字：「發電機葉片由風力獲取能量的效率」，光這一句就已經把 Cp 的身世講得明明白白啦！",
+      "tts_text": "再畫第一段關鍵字：發電機葉片由風力獲取能量的效率，光這一句就已經把 C P 的身世講得明明白白啦！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "發電機葉片由風力獲取能量的效率",
+      "notes": "左欄放大鏡聚焦核心定義",
+      "planned_start_s": 49.61
+    },
+    {
+      "id": "Q45_06",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "接著看公式分子：「發電機葉片由風力中獲取的功率」，分母則是通過發電機前風力原始的功率。",
+      "tts_text": "接著看公式分子：發電機葉片由風力忠獲取的功率，分母則是通過發電機前風力原始的功率。",
+      "pause_after_ms": 300,
+      "highlight_phrase": "發電機葉片由風力中獲取的功率",
+      "notes": "左欄放大鏡聚焦分子與分母結構",
+      "planned_start_s": 60.28
+    },
+    {
+      "id": "Q45_07",
+      "speaker": "曉臻",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "可是老師，風吹得越強，葉片轉得越快不是就能發更多電嗎？那葉片轉越快，Cp 值難道不會跟著變大嗎？",
+      "tts_text": "可是老師，風吹得越強，葉片膞得越快不是就能發更多電嗎？那葉片膞越快，C P 值難道不會跟著變大嗎？",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "提出常見迷思：混淆轉速與轉換效率比例",
+      "planned_start_s": 69.8
+    },
+    {
+      "id": "Q45_08",
+      "speaker": "彥君",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "很好的問題！第一段根本沒提葉片轉速，而且「獲得能量的比例」是看拿走幾成，跟轉多快不是同一件事，別自己幫文章腦補喔！",
+      "tts_text": "很好的問題！第一段根本沒提葉片膞速，而且獲得能量的比例是看拿走幾成，跟膞多快不是同一件事，別自己幫文章腦補喔！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "強調依文本證據，不混同轉速與效率比例",
+      "planned_start_s": 80.95
+    },
+    {
+      "id": "Q45_09",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "我們把這條分數畫成能量流圖：功率就是每秒鐘的能量，所以「相同時間內」，分子除以分母就等於「葉片拿到多少比例的風能」。",
+      "tts_text": "我們把這條分數畫成能量流圖：功率就是每秒鐘的能量，所以在相同時間內，分子除以分母就等於葉片拿到多少比例的風能。",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "圖解功率比等於相同時間的能量比例",
+      "planned_start_s": 93.93
+    },
+    {
+      "id": "Q45_10",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "看這條分流箭頭：假設原本風帶來 100 份能量，葉片如果拿到 30 份，Cp 是 0.3；拿到 50 份，Cp 就升高到 0.5！",
+      "tts_text": "看這條分流箭頭：假設原本風帶來一百份能量，葉片如果拿到三十份，C P 是零點三；拿到五十份，C P 就升高到零點五！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "具體數值動畫展示比例越高 Cp 越大",
+      "planned_start_s": 106.61
+    },
+    {
+      "id": "Q45_11",
+      "speaker": "曉臻",
+      "step": "6_選項",
+      "emotion": "[核對選項]",
+      "subtitle": "原來這麼單純！(A) 跟 (B) 都在扯葉片轉動速率，第一段壓根沒提到，雙雙出局；(D) 說獲得能量比例越高 Cp 越小，整個方向寫反了！",
+      "tts_text": "原來這麼單純！A選項跟 B選項都在扯葉片膞動速率，第一段壓根沒提到，雙雙出局；D選項說獲得能量比例越高 C P 越小，整個方向寫反了！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "俐落排除 A、B、D",
+      "planned_start_s": 118.96
+    },
+    {
+      "id": "Q45_12",
+      "speaker": "彥君",
+      "step": "6_選項",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "完全正確！分子「獲得能量比例」越高，效率數值 Cp 當然越大，所以第 45 題答案選 C！",
+      "tts_text": "完全正確！分子獲得能量比例越高，效率數值 C P 當然越大，所以第四十五題答案選 C！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "鎖定並報出答案 C",
+      "planned_start_s": 133.73
+    },
+    {
+      "id": "Q45_13",
+      "speaker": "曉臻",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "出個小計算暖身一下！如果通過發電機前風力原始功率是 2000 瓦，葉片獲取了 800 瓦，這台發電機的 Cp 值是多少呢？停四秒想想看！",
+      "tts_text": "出個小計算暖身一下！如果通過發電機前風力原始功率是兩千瓦，葉片獲取了八百瓦，這台發電機的 C P 值是多少呢？停四秒想想看！",
+      "pause_after_ms": 3800,
+      "highlight_phrase": "",
+      "notes": "遷移練習：直接代入定義式計算",
+      "planned_start_s": 143.09
+    },
+    {
+      "id": "Q45_14",
+      "speaker": "彥君",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "800 除以 2000 等於 0.4！記住心法：遇到陌生係數別慌張，直接看它的分子分母，誰放分子誰就跟它同方向！",
+      "tts_text": "八百除以兩千等於零點四！記住心法：遇到陌生係數別慌張，直接看它的分子分母，誰放分子誰就跟它同方向！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "揭曉答案並給讀題心法",
+      "planned_start_s": 160.56
+    },
+    {
+      "id": "Q45_15",
+      "speaker": "彥君",
+      "step": "8_加強課",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想把風力發電和功率觀念一次搞懂，推薦去物理男孩看「能源與發電」和「功的定義與功率」，看動畫超有感喔！",
+      "tts_text": "想把風力發電和功率觀念一次搞懂，推薦去物理男孩看能源與發電和功的定義與功率，看動畫超有感喔！",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "推薦真實課程",
+      "planned_start_s": 171.98
+    }
+  ],
+  "audio_dir": "112_audio/Q45/",
+  "endcard_seconds": 6,
+  "recommended_lesson": {
+    "file": "work_5.html",
+    "title": "能源與發電",
+    "tag": "複習風力發電與能量轉換效率概念",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/work_5.html"
+  },
+  "target_seconds": 189
+}

@@ -1,0 +1,219 @@
+{
+  "year": 112,
+  "batch": 2,
+  "question": 17,
+  "question_image": "112/112會考自然_第17題.png",
+  "group_image": null,
+  "layout_mode": "single_column",
+  "needs_true_diagram": true,
+  "subject": "理化-化學",
+  "topic": "有機與無機化合物的元素組成｜有機必含碳(不一定要氧氫)、無機可以含碳",
+  "core_takeaway": "有機化合物一定含碳（C），但不一定含氫或氧（如 CH₄ 不含氧、CCl₄ 不含氫氧）；無機化合物雖大多不含碳，但 CO、CO₂、碳酸鹽等例外仍含碳，故無機物「可以含 C」。",
+  "answer": "B",
+  "recommended_lessons": [
+    {
+      "file": "organics_1.html",
+      "title": "有機物基礎與木材乾餾",
+      "tag": "複習有機與無機化合物的定義及含碳例外",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/organics_1.html"
+    },
+    {
+      "file": "organics_2.html",
+      "title": "常見有機物 (烴、醇、酸、酯)",
+      "tag": "認識只含碳氫的烴類等常見有機物元素組成",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/organics_2.html"
+    }
+  ],
+  "diagram_notes": "2x 反例打臉檢驗表（100%對照表三四位學生，對應 organics_1.html）：左側放表(三)四列（小玉、小如、小方、阿德），右側逐一亮出關鍵化學式反例：(1)小玉「無機必不含 C」→ 亮出反例 CO₂、CO、CaCO₃（碳酸鈣）、NaHCO₃（小蘇打），打叉；(2)小方「有機必含 C、O」與阿德「有機必含 C、H、O」→ 亮出反例 CH₄（甲烷，只含 C、H 不含 O）與 CCl₄（四氯化碳，不含 H、O），打叉；(3)小如「有機必含 C、無機可以含 C」→ 全數符合亮綠框！",
+  "lines": [
+    {
+      "id": "Q17_01",
+      "speaker": "曉臻",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "老師，我背過「含碳的就是有機化合物」，結果每次考到二氧化碳或小蘇打我都會踩雷，到底怎麼分呀？",
+      "tts_text": "老師，我背過含碳的就是有機化合物，結果每次考到二氧化碳或小蘇打我都會踩雷，到底怎麼分呀？",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "用含碳例外踩雷經驗破冰",
+      "planned_start_s": 0.0
+    },
+    {
+      "id": "Q17_02",
+      "speaker": "彥君",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "這題就是在考這幾個經典例外！來讀第 17 題：表(三)列出小玉、小如、小方、阿德四位學生，對有機化合物與無機化合物組成元素的說明，問哪一位最合理？",
+      "tts_text": "這題就是在考這幾個經典例外！來讀第十七題：表三列出小玉、小如、小方、阿德四位學生，對有機化合物與無機化合物組成元素的說明，問哪一位最合理？",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "完整陪讀題幹",
+      "planned_start_s": 10.34
+    },
+    {
+      "id": "Q17_03",
+      "speaker": "彥君",
+      "step": "2_教看題",
+      "emotion": "[引導思考]",
+      "subtitle": "看這種寫滿「必含」、「必不含」、「可以含」的表格題，最快的武器叫「舉反例」：只要舉出一個課本常見的物質打臉它，那位學生就能直接刪掉！",
+      "tts_text": "看這種寫滿必含、必不含、可以含的表格題，最快的武器叫舉反例：只要舉出一個課本常見的物質打臉它，那位學生就能直接刪掉！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "引導用舉反例法解絕對詞表格題",
+      "planned_start_s": 26.21
+    },
+    {
+      "id": "Q17_04",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "第一筆畫「有機化合物」，心裡立刻對照定義：有機物是一定要含碳的化合物。",
+      "tts_text": "第一筆畫有機化合物，心裡立刻對照定義：有機物是一定要含碳的化合物。",
+      "pause_after_ms": 350,
+      "highlight_phrase": "有機化合物",
+      "notes": "螢光筆畫核心分類概念",
+      "planned_start_s": 39.53
+    },
+    {
+      "id": "Q17_05",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "第二筆畫「組成元素」，提醒自己這題是在檢查到底哪些元素「一定得有」、哪些只是「可能有」。",
+      "tts_text": "第二筆畫組成元素，提醒自己這題是在檢查到底哪些元素一定得有、哪些只是可能有。",
+      "pause_after_ms": 350,
+      "highlight_phrase": "組成元素",
+      "notes": "螢光筆畫考題焦點",
+      "planned_start_s": 47.26
+    },
+    {
+      "id": "Q17_06",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "第三筆畫表(三)裡的「可以含C」，對比小玉寫的「必不含C」，這兩格的差別就是整題決勝點！",
+      "tts_text": "第三筆畫表三裡的可以含碳，對比小玉寫的必不含碳，這兩格的插別就是整題決勝點！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "可以含C",
+      "notes": "螢光筆鎖定表格關鍵字眼",
+      "planned_start_s": 56.32
+    },
+    {
+      "id": "Q17_07",
+      "speaker": "曉臻",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "老師，那阿德說有機物必含 C、H、O 聽起來很像葡萄糖跟酒精啊，為什麼不能選阿德？",
+      "tts_text": "老師，那阿德說有機物必含碳、氫、氧聽起來很像葡萄糖跟酒精啊，為什麼不能選阿德？",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "拋出以為有機物都要含氧的常見迷思",
+      "planned_start_s": 65.38
+    },
+    {
+      "id": "Q17_08",
+      "speaker": "彥君",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "因為瓦斯裡的甲烷 CH₄ 只含碳跟氫，完全沒有氧，它可是超標準的有機化合物！所以只要說有機物「必含氧」，立刻就會被甲烷打臉喔。",
+      "tts_text": "因為瓦斯裡的甲晚只含碳跟氫，完全沒有氧，它可是超標準的有機化合物！所以只要說有機物必含氧，立刻就會被甲晚打臉喔。",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "舉甲烷為反例破除必含氧迷思",
+      "planned_start_s": 74.52
+    },
+    {
+      "id": "Q17_09",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "我們看這張反例檢驗表！先看左欄「有機化合物」：所有有機物都必含碳，但像甲烷 CH₄ 沒有氧、四氯化碳 CCl₄ 連氫跟氧都沒有，所以不能多綁氧或氫。",
+      "tts_text": "我們看這張反例檢驗表！先看左欄有機化合物：所有有機物都必含碳，但像甲晚沒有氧、四氯化碳連氫跟氧都沒有，所以不能多綁氧或氫。",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "圖解第一段：反例檢驗有機化合物欄",
+      "planned_start_s": 87.73
+    },
+    {
+      "id": "Q17_10",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "再看右欄「無機化合物」：雖然大多不含碳，但有幾個必背的含碳無機物例外，就是一氧化碳、二氧化碳、碳酸鹽像碳酸鈣、碳酸氫鹽像小蘇打，還有氰化物！",
+      "tts_text": "再看右欄無機化合物：雖然大多不含碳，但有幾個必背的含碳無機物例外，就是一氧化碳、二氧化碳、碳酸鹽像碳酸鈣、碳酸氫鹽像小蘇打，還有氰化物！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "圖解第二段：列出必背含碳無機物例外",
+      "planned_start_s": 101.86
+    },
+    {
+      "id": "Q17_11",
+      "speaker": "曉臻",
+      "step": "6_選項",
+      "emotion": "[核對選項]",
+      "subtitle": "用反例一砍就全倒了！(A)小玉說無機物必不含 C，被 CO₂ 和碳酸鈣打臉；(C)小方和(D)阿德都說有機物必含 O，被甲烷 CH₄ 打臉！",
+      "tts_text": "用反例一砍就全倒了！選項 A 小玉說無機物必不含碳，被二氧化碳和碳酸鈣打臉；選項 C 小方和選項 D 阿德都說有機物必含氧，被甲晚打臉！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "俐落排除 A、C、D",
+      "planned_start_s": 117.38
+    },
+    {
+      "id": "Q17_12",
+      "speaker": "彥君",
+      "step": "6_選項",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "沒錯！只有小如說有機化合物必含 C、無機化合物可以含 C 完全精準無漏洞，所以第 17 題答案選 (B)！",
+      "tts_text": "沒錯！只有小如說有機化合物必含碳、無機化合物可以含碳完全精準無漏洞，所以第十七題答案選 B！",
+      "pause_after_ms": 450,
+      "highlight_phrase": "",
+      "notes": "鎖定答案 B",
+      "planned_start_s": 131.92
+    },
+    {
+      "id": "Q17_13",
+      "speaker": "曉臻",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "換你分辨！碳酸鈣 CaCO₃、二氧化碳 CO₂、和醋酸 CH₃COOH，這三個都有碳，請問哪一個屬於有機化合物？停四秒想想看！",
+      "tts_text": "換你分辨！碳酸鈣、二氧化碳、和醋酸，這三個都有碳，請問哪一個屬於有機化合物？停四秒想想看！",
+      "pause_after_ms": 3800,
+      "highlight_phrase": "",
+      "notes": "變式小題：含碳物質三選一辨識有機物",
+      "planned_start_s": 142.76
+    },
+    {
+      "id": "Q17_14",
+      "speaker": "彥君",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "答案是醋酸！碳酸鈣和二氧化碳都是含碳的無機物例外。帶走心法：有機一定有碳但未必有氧，無機雖少見碳卻有「一二碳氰」四大例外！",
+      "tts_text": "答案是醋酸！碳酸鈣和二氧化碳都是含碳的無機物例外。帶走心法：有機一定有碳但未必有氧，無機雖少見碳卻有一氧化碳、二氧化碳、碳酸鹽和氰化物例外！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "揭曉變式並給口訣",
+      "planned_start_s": 156.92
+    },
+    {
+      "id": "Q17_15",
+      "speaker": "彥君",
+      "step": "8_加強課",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想把有機物和無機物的界線練到百發百中，推薦回物理男孩複習「有機物基礎與木材乾餾」，再搭配「常見有機物 (烴、醇、酸、酯)」加深印象！",
+      "tts_text": "想把有機物和無機物的界線練到百發百中，推薦回物理男孩複習有機物基礎與木材干餾，再搭配常見有機物加深印象！",
+      "pause_after_ms": 500,
+      "highlight_phrase": "",
+      "notes": "推薦真實課程",
+      "planned_start_s": 173.19
+    }
+  ],
+  "audio_dir": "112_audio/Q17/",
+  "endcard_seconds": 6,
+  "recommended_lesson": {
+    "file": "organics_1.html",
+    "title": "有機物基礎與木材乾餾",
+    "tag": "複習有機與無機化合物的定義及含碳例外",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/organics_1.html"
+  },
+  "target_seconds": 192
+}

@@ -1,0 +1,231 @@
+{
+  "year": 112,
+  "batch": 3,
+  "question": 21,
+  "question_image": "112/112會考自然_第21題.png",
+  "group_image": null,
+  "layout_mode": "single_column",
+  "needs_true_diagram": true,
+  "subject": "地球科學",
+  "topic": "太陽系行星分類：從密度與日距雙軸秒辨類地與類木行星",
+  "core_takeaway": "類地行星離太陽近且岩石密度大；類木行星離太陽遠且氣體密度小，抓住兩群分布就能反推座標軸。",
+  "answer": "D",
+  "recommended_lessons": [
+    {
+      "file": "astronomy_universe_1.html",
+      "title": "宇宙尺度與太陽系",
+      "tag": "類地與類木行星比較",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/astronomy_universe_1.html"
+    },
+    {
+      "file": "density_3.html",
+      "title": "同樣大小，誰比較「密」？",
+      "tag": "複習密度大小比較",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/density_3.html"
+    }
+  ],
+  "diagram_notes": "2x 漸進向量真圖重繪圖(十)座標圖（精準對應原題 X 軸與 Y 軸的波浪斷軸與六顆行星相對位置：左上群為土星在最左上、木星在稍右下；右下群由上而下為火星、地球、金星、水星，且地球最靠右）。第 1 階段框出左上「類木行星」與右下「類地行星」兩大群；第 2 階段高亮 Y 軸由下而上依序為水星→金星→地球→火星→木星→土星，標註太陽距離 AU；第 3 階段高亮 X 軸由左而右為土星(0.7)→木星(1.3)→火星(3.9)→金星(5.2)→水星(5.4)→地球(5.5)，標註密度 g/cm³。亦可搭配 astronomy_universe_1.html 太陽系八大行星分群動畫對照。",
+  "lines": [
+    {
+      "id": "Q21_01",
+      "speaker": "曉臻",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "老師，這張圖的 X 軸跟 Y 軸都沒有寫名稱，只寫大跟小，這樣怎麼猜得出來啊？",
+      "tts_text": "老師，這張圖的 X 軸跟 Y 軸都沒有寫名稱，只寫大跟小，這樣怎麼猜得出來啊？",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "生活疑問破冰，帶出無標示座標軸的讀圖挑戰。",
+      "planned_start_s": 0.0
+    },
+    {
+      "id": "Q21_02",
+      "speaker": "彥君",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "別慌，一起讀第 21 題：圖(十)為太陽系中幾顆行星的比較，根據這些星球的特性判斷，圖中 X 軸與 Y 軸單位依序最可能為何？",
+      "tts_text": "別慌，一起讀第二十一題。圖十為太陽系忠幾顆行星的比較，根據這些星球的特性判斷，圖忠 X 軸與 Y 軸單位依序最可能為何？",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "溫暖完整陪讀題幹，不提前看選項。",
+      "planned_start_s": 8.27
+    },
+    {
+      "id": "Q21_03",
+      "speaker": "彥君",
+      "step": "2_教看題",
+      "emotion": "[引導思考]",
+      "subtitle": "遇到座標軸空白的圖，先別偷看選項！我們先把圖上這些行星分成兩大群，觀察誰排在最上面、誰排在最右邊。",
+      "tts_text": "遇到座標軸空白的圖，先別偷看選項！我們先把圖上這些行星分成兩大群，觀察誰排在最上面、誰排在最右邊。",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "建立先看點群順序、再反推座標意義的讀圖習慣。",
+      "planned_start_s": 21.53
+    },
+    {
+      "id": "Q21_04",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "第一道螢光筆畫在「太陽系中幾顆行星」，這代表我們腦袋要立刻調出八大行星的排列與分類。",
+      "tts_text": "第一道螢光筆畫在太陽系忠幾顆行星，這代表我們腦袋要立刻條出八大行星的排列與分類。",
+      "pause_after_ms": 350,
+      "highlight_phrase": "太陽系中幾顆行星",
+      "notes": "畫重點 1：鎖定太陽系行星分類知識點。",
+      "planned_start_s": 33.18
+    },
+    {
+      "id": "Q21_05",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "第二道畫在「星球的特性」，提醒我們回想類地行星和類木行星在體積、密度跟距離上的差別。",
+      "tts_text": "第二道畫在星球的特性，提醒我們回想類弟行星和類木行星在體積、密度跟距離上的插別。",
+      "pause_after_ms": 350,
+      "highlight_phrase": "星球的特性",
+      "notes": "畫重點 2：連結類地與類木特性差異。",
+      "planned_start_s": 42.75
+    },
+    {
+      "id": "Q21_06",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "第三道畫在「依序最可能」，考試最愛把 X 軸跟 Y 軸順序寫反，核對答案時一定要看清誰先誰後。",
+      "tts_text": "第三道畫在依序最可能，考試最愛把 X 軸跟 Y 軸順序寫反，河對答案時一定要看清誰先誰後。",
+      "pause_after_ms": 400,
+      "highlight_phrase": "依序最可能",
+      "notes": "畫重點 3：提醒順序陷阱。",
+      "planned_start_s": 52.27
+    },
+    {
+      "id": "Q21_07",
+      "speaker": "曉臻",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "咦？土星跟木星這兩顆巨無霸跑到左上角，水星、金星、地球、火星卻擠在右下角，難道 X 軸是體積嗎？",
+      "tts_text": "咦？土星跟木星這兩顆巨無霸跑到左上角，水星、金星、弟球、火星卻擠在右下角，難道 X 軸是體積嗎？",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "提出常見迷思：把氣體巨行星誤以為對應體積。",
+      "planned_start_s": 62.07
+    },
+    {
+      "id": "Q21_08",
+      "speaker": "彥君",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "小心喔！X 軸越往左邊數值越小。如果 X 軸是體積，超大顆的木星跟土星怎麼會排在最小那邊？這反而是密度才對！",
+      "tts_text": "小心喔！X 軸越往左邊數值越小。如果 X 軸是體積，超大顆的木星跟土星怎麼會排在最小那邊？這反而是密度才對！",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "點破座標方向迷思，指出反推關鍵。",
+      "planned_start_s": 72.89
+    },
+    {
+      "id": "Q21_09",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "看圖(十)拆解！兩軸中間都有斷軸波浪，明顯把六顆行星切成左上「類木行星」與右下「類地行星」兩大群。",
+      "tts_text": "看圖十拆解！兩軸中間都有斷軸波浪，明顯把六顆行星切成左上類木行星，與右下類弟行星兩大群。",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "圖解步驟 1：框出類木與類地兩群。",
+      "planned_start_s": 85.24
+    },
+    {
+      "id": "Q21_10",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "由下往上掃描 Y 軸：水星、金星、地球、火星，再跳到木星、土星，剛好就是由近到遠的「與太陽平均距離」，單位 AU！",
+      "tts_text": "由下往上掃描 Y 軸，水星、金星、弟球、火星，再跳到木星、土星，剛好就是由近到遠的與太陽平均距離，單位天文單位！",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "圖解步驟 2：鎖定 Y 軸為與太陽平均距離。",
+      "planned_start_s": 95.8
+    },
+    {
+      "id": "Q21_11",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "由左往右掃描 X 軸：氣體土星、木星數值小，岩石類地行星數值大、地球最靠右，這完全符合「密度」，單位 g/cm³！",
+      "tts_text": "由左往右掃描 X 軸，氣體土星、木星數值小，岩石類弟行星數值大、弟球最靠右，這完全符合密度，單位克每立方公分！",
+      "pause_after_ms": 450,
+      "highlight_phrase": "",
+      "notes": "圖解步驟 3：鎖定 X 軸為密度。",
+      "planned_start_s": 108.28
+    },
+    {
+      "id": "Q21_12",
+      "speaker": "曉臻",
+      "step": "6_選項",
+      "emotion": "[核對選項]",
+      "subtitle": "我來快速刪錯！(A) 把 X 軸寫成體積方向反了；(B) 和 (C) 把 X 軸寫成距離，土星應該比木星遠，全淘汰！",
+      "tts_text": "我來快速刪錯！A 把 X 軸寫成體積方向反了；B 和 C 把 X 軸寫成距離，土星應該比木星遠，全淘汰！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "曉臻俐落排除 A、B、C。",
+      "planned_start_s": 120.68
+    },
+    {
+      "id": "Q21_13",
+      "speaker": "彥君",
+      "step": "6_選項",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "完全正確！只有 (D) 是密度(g/cm³)配與太陽的平均距離(AU)，順序分毫不差。第 21 題答案選 (D)！",
+      "tts_text": "完全正確！只有 D 是密度克每立方公分，配與太陽的平均距離天文單位，順序分毫不插。第二十一題答案選 D！",
+      "pause_after_ms": 450,
+      "highlight_phrase": "",
+      "notes": "鎖定並揭曉正確答案 D。",
+      "planned_start_s": 131.14
+    },
+    {
+      "id": "Q21_14",
+      "speaker": "曉臻",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "換我考大家！如果把海王星補畫進這張圖裡，它會出現在土星的哪個方位？左上、右上還是右下？停四秒想想看！",
+      "tts_text": "換我考大家！如果把海王星補畫進這張圖裡，它會出現在土星的哪個方位？左上、右上還是右下？停四秒想想看！",
+      "pause_after_ms": 3800,
+      "highlight_phrase": "",
+      "notes": "變式遷移練習：補畫海王星在密度—日距圖中的位置。",
+      "planned_start_s": 142.96
+    },
+    {
+      "id": "Q21_15",
+      "speaker": "彥君",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "答案是土星的「右上方」！海王星更遠且密度約 1.6 大於土星的 0.7。心法：先找順序最熟悉的軸，就能秒破空白圖！",
+      "tts_text": "答案是土星的右上方！海王星更遠且密度約一點六大於土星的零點七。心法，先找順序最熟悉的軸，就能秒破空白圖！",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "揭曉變式題答案並給讀題心法。",
+      "planned_start_s": 158.43
+    },
+    {
+      "id": "Q21_16",
+      "speaker": "彥君",
+      "step": "8_加強課",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想把八大行星特性一次記牢，推薦回看物理男孩的「宇宙尺度與太陽系」，再配「同樣大小，誰比較『密』？」複習密度喔！",
+      "tts_text": "想把八大行星特性一次記牢，推薦回看物理男孩的宇宙尺度與太陽系，再配同樣大小誰比較密，複習密度喔！",
+      "pause_after_ms": 500,
+      "highlight_phrase": "",
+      "notes": "推薦真實對應課程並鼓勵收尾。",
+      "planned_start_s": 170.89
+    }
+  ],
+  "audio_dir": "112_audio/Q21/",
+  "endcard_seconds": 6,
+  "recommended_lesson": {
+    "file": "astronomy_universe_1.html",
+    "title": "宇宙尺度與太陽系",
+    "tag": "類地與類木行星比較",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/astronomy_universe_1.html"
+  },
+  "target_seconds": 188
+}

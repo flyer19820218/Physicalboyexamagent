@@ -1,0 +1,231 @@
+{
+  "year": 112,
+  "batch": 4,
+  "question": 32,
+  "question_image": "112/112會考自然_第32題.png",
+  "group_image": null,
+  "layout_mode": "dual_column_loupe",
+  "needs_true_diagram": true,
+  "subject": "理化-化學",
+  "topic": "pH 值與酸鹼性變化圖表判讀（中性 pH = 7、變酸 pH 下降、平衡酸性回升近 7）",
+  "core_takeaway": "解讀 pH 曲線要抓三個座標點：起點（中性 ≈ 7）、變化方向（變酸往下掉，不是往上衝）、以及回復目標（中和平衡後回到約 7）。看圖前一定要先看縱軸刻度！",
+  "answer": "C",
+  "recommended_lessons": [
+    {
+      "file": "electrolyte_3.html",
+      "title": "莫耳濃度與 pH 值",
+      "tag": "複習 pH 值數值大小與酸中鹼性的對應關係",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/electrolyte_3.html"
+    },
+    {
+      "file": "electrolyte_4.html",
+      "title": "酸鹼中和與鹽類",
+      "tag": "複習酸性環境被中和回近中性的 pH 變化",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/electrolyte_4.html"
+    }
+  ],
+  "diagram_notes": "採 2x 漸進向量真圖（雙欄放大鏡配合），100% 依原題四張選項圖與圖(十八)繪製：1) 先放上 pH 數線標尺（pH < 7 酸性、pH = 7 中性、pH > 7 鹼性），強調「越酸數字越小」。2) 對照圖(十八)「開始嚼食口香糖」時間軸，畫出三階段目標折線：①用餐結束起點停在 pH = 7 → ②餐後變酸往下掉到 pH 約 4.5（U 型谷底）→ ③開始嚼食口香糖、唾液量暴增後，曲線回升回 pH ≈ 7。3) 並排掃描(A)~(D)四圖的縱軸刻度範圍（A:6-10, B:4-8 起點5, C:4-8 起點7, D:6-10 起點9），用紅框圈出 A、B、D 刻度與方向錯誤，綠框亮出 (C)。",
+  "lines": [
+    {
+      "id": "Q32_01",
+      "speaker": "曉臻",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "哇，這題好多張折線圖！廣告說吃無糖口香糖可以平衡口中酸性，到底哪一張圖才畫對了啊？",
+      "tts_text": "哇，這題好多張折線圖！廣告說吃無糖口香糖可以平衡口忠酸性，到底哪一張圖才畫對了啊？",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "以生活廣告情境破冰",
+      "planned_start_s": 0.0
+    },
+    {
+      "id": "Q32_02",
+      "speaker": "彥君",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "我們一起把廣告說明唸清楚：口腔本來接近中性，用餐後一段時間會變酸；餐後嚼無糖口香糖刺激唾液，能平衡口中酸性。",
+      "tts_text": "我們一起把廣告說明唸清楚：口腔本來接近中性，用餐後一段時間會變酸；餐後嚼無糖口香糖刺激唾液，能平衡口忠酸性。",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "陪讀題幹核心敘述",
+      "planned_start_s": 9.77
+    },
+    {
+      "id": "Q32_03",
+      "speaker": "彥君",
+      "step": "2_教看題",
+      "emotion": "[引導思考]",
+      "subtitle": "這題先別急著比四個選項！我們自己把廣告裡的三段文字，直接翻譯成 pH 值隨時間的高低走勢，再去核對圖表就不會被騙。",
+      "tts_text": "這題先別急著比四個選項！我們自己把廣告裡的三段文字，直接翻譯成批誒區值隨時間的高低走勢，再去河對圖表就不會被騙。",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "教學生先畫心中草圖再對照選項",
+      "planned_start_s": 22.22
+    },
+    {
+      "id": "Q32_04",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "第一筆畫「接近中性」，代表一開始用餐結束時，口腔的 pH 值要落在 7 附近。",
+      "tts_text": "第一筆畫接近中性，代表一開始用餐結束時，口腔的批誒區值要落在七附近。",
+      "pause_after_ms": 300,
+      "highlight_phrase": "接近中性",
+      "notes": "精準螢光筆定位第2行",
+      "planned_start_s": 35.48
+    },
+    {
+      "id": "Q32_05",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "第二筆畫「會變酸」，這決定了曲線中間要往哪裡彎，變酸代表 pH 值會變小。",
+      "tts_text": "第二筆畫會變酸，這決定了曲線中間要往哪裡彎，變酸代表批誒區值會變小。",
+      "pause_after_ms": 300,
+      "highlight_phrase": "會變酸",
+      "notes": "精準螢光筆定位第3行",
+      "planned_start_s": 43.57
+    },
+    {
+      "id": "Q32_06",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "第三筆畫「有效「平衡」口中酸性」，配合圖十八看到嚼口香糖後唾液暴增，就是讓偏酸的口腔回到中性。",
+      "tts_text": "第三筆畫有效平衡口忠酸性，配合圖十八看到嚼口香糖後唾液暴增，就是讓偏酸的口腔回到中性。",
+      "pause_after_ms": 350,
+      "highlight_phrase": "有效「平衡」口中酸性",
+      "notes": "精準螢光筆定位第5行",
+      "planned_start_s": 51.66
+    },
+    {
+      "id": "Q32_07",
+      "speaker": "曉臻",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "欸，變酸不是酸度增加嗎？很多人會直覺選曲線「往上衝」成一座山峰的圖耶！",
+      "tts_text": "欸，變酸不是酸度增加嗎？很多人會直覺選曲線往上衝成一座山峰的圖耶！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "點破學生把『酸度上升』誤當成『pH上升』的迷思",
+      "planned_start_s": 61.87
+    },
+    {
+      "id": "Q32_08",
+      "speaker": "彥君",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "這個坑超多人踩！酸度變強時氫離子濃度上升，但 pH 值反而「越酸越小」；所以變酸在 pH 圖上一定是向下掉出一個凹谷！",
+      "tts_text": "這個坑超多人踩！酸度變強時氫離子濃度上升，但批誒區值反而越酸越小；所以變酸在批誒區圖上一定是向下掉出一個凹谷！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "明確建立『越酸 pH 越小』的反比直覺",
+      "planned_start_s": 69.85
+    },
+    {
+      "id": "Q32_09",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "我們把三階段畫在座標軸上：起點「用餐結束」先釘在 pH 等於 7 的中性線上，接下來餐後變酸，曲線要往下滑到小於 7。",
+      "tts_text": "我們把三階段畫在座標軸上：起點用餐結束先釘在批誒區等於七的中性線上，接下來餐後變酸，曲線要往下滑到小於七。",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "圖解第一二段：起點 7 → 下凹變酸",
+      "planned_start_s": 82.88
+    },
+    {
+      "id": "Q32_10",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "對齊圖十八「開始嚼食口香糖」的時間點，唾液量從不到 1 毫升衝到快 6 毫升，把酸稀釋中和，曲線就從谷底回升到 7 附近。",
+      "tts_text": "對齊圖十八開始嚼食口香糖的時間點，唾液量從不到一毫升衝到快六毫升，把酸稀釋中和，曲線就從谷底回升到七附近。",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "圖解第三段：對應圖(十八)嚼口香糖回升至 7",
+      "planned_start_s": 95.15
+    },
+    {
+      "id": "Q32_11",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "最後放大檢查各選項縱軸刻度！別只看形狀是凹下去就亂選，還得盯緊起點到底是不是寫著 7。",
+      "tts_text": "最後放大檢查各選項縱軸柯渡！別只看形狀是凹下去就亂選，還得盯緊起點到底是不是寫著七。",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "圖解重點提醒檢查縱軸刻度（防掉入 D 的陷阱）",
+      "planned_start_s": 107.6
+    },
+    {
+      "id": "Q32_12",
+      "speaker": "曉臻",
+      "step": "6_選項",
+      "emotion": "[核對選項]",
+      "subtitle": "抓到了！(A)和(B)中間往上衝變鹼先淘汰；(D)雖然凹下去，但縱軸起點居然在 pH 9 的強鹼，嚇死人，也直接刪掉！",
+      "tts_text": "抓到了！選項 A 和 B 中間往上衝變鹼先淘汰；選項 D 雖然凹下去，但縱軸起點居然在批誒區九的強鹼，嚇死人，也直接刪掉！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "俐落排除 A、B、D，特別點出 D 的縱軸陷阱",
+      "planned_start_s": 117.7
+    },
+    {
+      "id": "Q32_13",
+      "speaker": "彥君",
+      "step": "6_選項",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "只有(C)起點在 7、餐後降到 4.5 左右變酸，嚼口香糖後又平穩回到 7，所以第 32 題答案選 C。",
+      "tts_text": "只有選項 C 起點在七、餐後降到四點五左右變酸，嚼口香糖後又平穩回到七，所以第三十二題答案選 C。",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "鎖定答案 C",
+      "planned_start_s": 130.58
+    },
+    {
+      "id": "Q32_14",
+      "speaker": "曉臻",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "那如果有人胃酸過多、胃裡 pH 值降到 1，吃下弱鹼性胃藥後，胃液的 pH 曲線應該怎麼走？停四秒想想看！",
+      "tts_text": "那如果有人胃酸過多、胃裡批誒區值降到一，吃下弱鹼性胃藥後，胃液的批誒區曲線應該怎麼走？停四秒想想看！",
+      "pause_after_ms": 3800,
+      "highlight_phrase": "",
+      "notes": "變式題：吃胃藥中和胃酸的 pH 變化",
+      "planned_start_s": 141.43
+    },
+    {
+      "id": "Q32_15",
+      "speaker": "彥君",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "曲線會從 1 往上回升，但仍維持在酸性區間，不會衝破 7 變鹼！記住看圖先掃縱軸刻度，再把越酸越小刻在心裡。",
+      "tts_text": "曲線會從一往上回升，但仍維持在酸性區間，不會衝破七變鹼！記住看圖先掃縱軸柯渡，再把越酸越小刻在心裡。",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "揭曉變式答案與帶走心法",
+      "planned_start_s": 156.71
+    },
+    {
+      "id": "Q32_16",
+      "speaker": "彥君",
+      "step": "8_加強課",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想把酸鹼曲線看透，推薦去物理男孩複習「莫耳濃度與 pH 值」和「酸鹼中和與鹽類」，圖表題再怎麼變都難不倒你！",
+      "tts_text": "想把酸鹼曲線看透，推薦去物理男孩複習莫耳濃度與批誒區值和酸鹼中和與鹽類，圖表題再怎麼變都難不倒你！",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "推薦真實對應課名",
+      "planned_start_s": 168.54
+    }
+  ],
+  "audio_dir": "112_audio/Q32/",
+  "endcard_seconds": 6,
+  "recommended_lesson": {
+    "file": "electrolyte_3.html",
+    "title": "莫耳濃度與 pH 值",
+    "tag": "複習 pH 值數值大小與酸中鹼性的對應關係",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/electrolyte_3.html"
+  },
+  "target_seconds": 186
+}

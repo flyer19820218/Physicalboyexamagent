@@ -1,0 +1,219 @@
+{
+  "year": 112,
+  "batch": 1,
+  "question": 1,
+  "question_image": "112/112會考自然_第01題.png",
+  "group_image": null,
+  "layout_mode": "single_column",
+  "needs_true_diagram": true,
+  "subject": "生物",
+  "topic": "物種多樣性與生態系穩定度（物種越少、食物網越簡單，生態系越不穩定）",
+  "core_takeaway": "把多樣化的原始森林改成單一物種樹林，會讓生產者與消費者種類大幅減少、食物網變簡單，生態系自我調節能力下降而變得不穩定。",
+  "answer": "D",
+  "recommended_lessons": [
+    {
+      "file": "biology_environmental_diversity.html",
+      "title": "生命的多樣，怎麼看、怎麼比？",
+      "tag": "物種多樣性與生態穩定度",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_environmental_diversity.html"
+    },
+    {
+      "file": "biology_ecology_energy.html",
+      "title": "一片葉子如何養活整個網？",
+      "tag": "食物鏈與食物網結構",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_ecology_energy.html"
+    }
+  ],
+  "diagram_notes": "採 2x 左右對比向量真圖（亦可搭配 biology_ecology_energy.html 食物網動態概念）：左側畫「原始森林」多層次雜木林（喬木、灌木、草本多種生產者）連結複雜交錯的食物網（多種昆蟲、鳥類、松鼠、猛禽）；右側畫「單一物種樹林」整齊排排站的同種樹，食物鏈縮減為單一細線。第 2 層亮起「病蟲害入侵」標示：左側少了某種樹仍有其他替代食物來源（穩定），右側唯一樹種受創整片崩潰（不穩定）。",
+  "lines": [
+    {
+      "id": "Q01_01",
+      "speaker": "曉臻",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "老師，這題聊到種樹育林耶！把一整片山頭改種成整整齊齊同一種樹，看起來綠油油的，對大自然難道不好嗎？",
+      "tts_text": "老師，這題聊到種樹育林耶！把一整片山頭改種成整整齊齊同一種樹，看起來綠油油的，對大自然難道不好嗎？",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "生活迷思破冰：整齊綠樹看似環保，其實暗藏生態危機。",
+      "planned_start_s": 0.0
+    },
+    {
+      "id": "Q01_02",
+      "speaker": "彥君",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "好問題喔，我們先陪大家穩穩把第一題讀一遍。題目說：若將某區域的原始森林育林成種植單一物種的樹林時，則此區域最可能出現下列何種變化？",
+      "tts_text": "好問題喔，我們先陪大家穩穩把第一題讀一遍。題目說：若將某區域的原始森林育林成種植單一物種的樹林時，則此區域最可能出現下列何種變化？",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "完整陪讀題幹，不看選項。",
+      "planned_start_s": 11.55
+    },
+    {
+      "id": "Q01_03",
+      "speaker": "彥君",
+      "step": "2_教看題",
+      "emotion": "[引導思考]",
+      "subtitle": "讀生態題先別急著往下掃選項，先抓住題目裡的「前後對比」：原本是什麼環境？後來被改造成什麼樣子？把變化方向想透，答案就藏在裡面。",
+      "tts_text": "讀生態題先別急著往下掃選項，先抓住題目裡的前後對比：原本是什麼環境？後來被改造成什麼樣子？把變化方向想透，答案就藏在裡面。",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "建立前後對比讀題策略。",
+      "planned_start_s": 26.65
+    },
+    {
+      "id": "Q01_04",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "第一個關鍵詞畫在「原始森林」。原始森林是自然演替很久的環境，裡面有高樹、矮灌木、野草，植物跟動物的種類都非常豐富。",
+      "tts_text": "第一個關鍵詞畫在原始森林。原始森林是自然演替很久的環境，裡面有高樹、矮灌木、野草，植物跟動物的種類都非常豐富。",
+      "pause_after_ms": 300,
+      "highlight_phrase": "原始森林",
+      "notes": "畫出原本狀態。",
+      "planned_start_s": 40.85
+    },
+    {
+      "id": "Q01_05",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "第二個關鍵句畫「種植單一物種的樹林」。注意「單一物種」這四個字，意思是把原本幾百種植物清掉，只留下同一種樹。",
+      "tts_text": "第二個關鍵句畫種植單一物種的樹林。注意單一物種這四個字，意思是把原本幾百種植物清掉，只留下同一種樹。",
+      "pause_after_ms": 300,
+      "highlight_phrase": "種植單一物種的樹林",
+      "notes": "畫出改變後的狀態。",
+      "planned_start_s": 53.73
+    },
+    {
+      "id": "Q01_06",
+      "speaker": "曉臻",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "可是老師，只要樹的總棵數變很多，森林不就還是有很多生產者嗎？為什麼少掉其他種樹會讓整個生態系出問題？",
+      "tts_text": "可是老師，只要樹的總棵數變很多，森林不就還是有很多生產者嗎？為什麼少掉其他種樹會讓整個生態系出問題？",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "點出常見直覺誤區：把個體數量當成物種多樣性。",
+      "planned_start_s": 65.56
+    },
+    {
+      "id": "Q01_07",
+      "speaker": "彥君",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "曉臻點出大家最常搞混的地方！「個體數多」不等於「物種數多」。生態系穩不穩定，看的是物種多樣性夠不夠高，不是只看樹有幾棵。",
+      "tts_text": "曉臻點出大家最常搞溷的弟方！個體數多不等於物種數多。生態系穩不穩定，看的是物種多樣性夠不夠高，不是只看樹有幾棵。",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "區分個體數量與物種多樣性。",
+      "planned_start_s": 77.39
+    },
+    {
+      "id": "Q01_08",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "我們看圖解左右對比。左邊的原始森林有好多種植物當生產者，不同蟲子、鳥類和松鼠各有愛吃的食物，彼此交織成一張很密的食物網。",
+      "tts_text": "我們看圖解左右對比。左邊的原始森林有好多種植物當生產者，不同蟲子、鳥類和松鼠各有愛吃的食物，彼此交織成一張很密的食物網。",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "圖解第1層：亮起左側原始森林與複雜食物網。",
+      "planned_start_s": 90.72
+    },
+    {
+      "id": "Q01_09",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "再看右邊變成單一樹種之後，生產者只剩一種，靠其他植物吃飯或築巢的消費者活不下去紛紛離開，食物網就縮水成少少幾條線。",
+      "tts_text": "再看右邊變成單一樹種之後，生產者只剩一種，靠其他植物吃飯或築巢的消費者活不下去紛紛離開，食物網就縮水成少少幾條線。",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "圖解第2層：亮起右側單一樹林與簡化的食物鏈。",
+      "planned_start_s": 104.8
+    },
+    {
+      "id": "Q01_10",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "這時只要來一場專門啃這種樹的病蟲害，右邊整片樹林沒有替代物種緩衝，立刻全面崩潰，所以生態系會變得非常不穩定。",
+      "tts_text": "這時只要來一場專門啃這種樹的病蟲害，右邊整片樹林沒有替代物種緩衝，立刻全面崩潰，所以生態系會變得非常不穩定。",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "圖解第3層：亮起病蟲害衝擊對比，鎖定不穩定結論。",
+      "planned_start_s": 118.12
+    },
+    {
+      "id": "Q01_11",
+      "speaker": "曉臻",
+      "step": "6_選項",
+      "emotion": "[核對選項]",
+      "subtitle": "這樣選項一眼就分高下了！(A)生產者物種數是減少不是增加；(B)消費者物種數也會跟著減少；(C)食物網會變簡單而不是變複雜，通通刪掉。",
+      "tts_text": "這樣選項一眼就分高下了！A 生產者物種數是減少不是增加；B 消費者物種數也會跟著減少；C 食物網會變簡單而不是變複雜，通通刪掉。",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "快速排除 A、B、C 三個相反敘述。",
+      "planned_start_s": 130.8
+    },
+    {
+      "id": "Q01_12",
+      "speaker": "彥君",
+      "step": "6_選項",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "完全正確！(D)「生態系變得比較不穩定」正好符合單一樹林物種變少、抗干擾能力變弱的結果，所以第 1 題答案選 D。",
+      "tts_text": "完全正確！D 生態系變得比較不穩定，正好符合單一樹林物種變少、抗干擾能力變弱的結果，所以第一題答案選 D。",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "確認答案 D。",
+      "planned_start_s": 145.11
+    },
+    {
+      "id": "Q01_13",
+      "speaker": "曉臻",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "那換個方向考考大家喔！如果把一片單一果園停耕，讓原生雜草、灌木跟多種喬木自然長回來，這裡的食物網跟穩定度會怎麼變？停四秒想想看！",
+      "tts_text": "那換個方向考考大家喔！如果把一片單一果園停耕，讓原生雜草、灌木跟多種喬木自然長回來，這裡的食物網跟穩定度會怎麼變？停四秒想想看！",
+      "pause_after_ms": 3800,
+      "highlight_phrase": "",
+      "notes": "反向情境變式題，留白 3.8 秒思考。",
+      "planned_start_s": 157.22
+    },
+    {
+      "id": "Q01_14",
+      "speaker": "彥君",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "時間到！物種變多了，食物網就會變得更複雜，生態系也更穩定。記住心法：物種多樣性高、食物網越複雜，生態系才越有韌性。",
+      "tts_text": "時間到！物種變多了，食物網就會變得更複雜，生態系也更穩定。記住心法：物種多樣性高、食物網越複雜，生態系才越有韌性。",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "揭曉變式答案與一句心法。",
+      "planned_start_s": 175.79
+    },
+    {
+      "id": "Q01_15",
+      "speaker": "彥君",
+      "step": "8_加強課",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想把這組觀念打通，推薦回物理男孩複習「生命的多樣，怎麼看、怎麼比？」和「一片葉子如何養活整個網？」，多看幾張食物網圖就超有感覺！",
+      "tts_text": "想把這組觀念打通，推薦回物理男孩複習生命的多樣，怎麼看、怎麼比？和一片葉子如何養活整個網？，多看幾張食物網圖就超有感覺！",
+      "pause_after_ms": 450,
+      "highlight_phrase": "",
+      "notes": "推薦真實課程名稱，不念網址。",
+      "planned_start_s": 189.02
+    }
+  ],
+  "audio_dir": "112_audio/Q01/",
+  "endcard_seconds": 6,
+  "recommended_lesson": {
+    "file": "biology_environmental_diversity.html",
+    "title": "生命的多樣，怎麼看、怎麼比？",
+    "tag": "物種多樣性與生態穩定度",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_environmental_diversity.html"
+  },
+  "target_seconds": 209
+}

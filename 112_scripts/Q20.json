@@ -1,0 +1,231 @@
+{
+  "year": 112,
+  "batch": 2,
+  "question": 20,
+  "question_image": "112/112會考自然_第20題.png",
+  "group_image": null,
+  "layout_mode": "single_column",
+  "needs_true_diagram": true,
+  "subject": "生物",
+  "topic": "二名法學名與分類階層｜同屬必同科以上，不同屬無法單憑學名確定是否同目",
+  "core_takeaway": "學名第一字為屬名、第二字為種小名；Lil-2 與 Lil-3 屬名皆為 Lilium（同屬必同科）；Lil-2 與 Myr-6 屬名不同，即使種小名同為 formosanum，仍無法單從學名確定是否同目。",
+  "answer": "B",
+  "recommended_lessons": [
+    {
+      "file": "biology_naming_classification.html",
+      "title": "命名與分類：替生命找座標",
+      "tag": "複習二名法（屬名＋種小名）與界門綱目科屬種推論",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_naming_classification.html"
+    },
+    {
+      "file": "biology_plants_diversity.html",
+      "title": "植物：水、種子與果實的線索",
+      "tag": "延伸認識植物多樣性與分類特徵",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_plants_diversity.html"
+    }
+  ],
+  "diagram_notes": "2x 學名拆解＋分類階層階梯圖（100%採用表四學名，對應 biology_naming_classification.html）：(1)將表(四)四個學名拆成「青框屬名(第一個字)」＋「灰框種小名(第二個字)」：Lil-1(Dianella / ensifolia)、Lil-2(Lilium / formosanum)、Lil-3(Lilium / longiflorum)、Myr-6(Syzygium / formosanum)，特別標紅兩個 formosanum 警示「只是產地臺灣，不代表同屬或親緣近」；(2)右側畫「界→門→綱→目→科→屬→種」七層階梯：同屬(Lil-2、Lil-3)往上全部打勾必同科；不同屬(Lil-2、Myr-6)在屬這層打叉，往上的科與目亮出問號「無法確定」。",
+  "lines": [
+    {
+      "id": "Q20_01",
+      "speaker": "曉臻",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "老師，這張表格裡有一堆看不懂的英文拉丁學名，我光看就頭暈了，真的不用把每個單字背起來就能解題嗎？",
+      "tts_text": "老師，這張表格裡有一堆看不懂的英文拉丁學名，我光看就頭暈了，真的不用把每個單字背起來就能解題嗎？",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "同理學生看到拉丁學名的恐懼感",
+      "planned_start_s": 0.0
+    },
+    {
+      "id": "Q20_02",
+      "speaker": "彥君",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "完全不用背翻譯，你只要會比對第一個字長得一不一樣！來看第 20 題：表(四)給了四種植物的編號、俗名和學名，問分類階層的敘述中，哪一項「無法確定」？",
+      "tts_text": "完全不用背翻譯，你只要會比對第一個字長得一不一樣！來看第二十題：表四給了四種植物的編號、俗名和學名，問分類階層的敘述忠，哪一項無法確定？",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "安撫並完整陪讀題幹",
+      "planned_start_s": 11.25
+    },
+    {
+      "id": "Q20_03",
+      "speaker": "彥君",
+      "step": "2_教看題",
+      "emotion": "[引導思考]",
+      "subtitle": "這題有兩個一定要防範的坑：第一，題目底下畫了雙底線問「無法確定」；第二，看學名永遠先看「第一個字」的屬名，別被編號或第二個字騙了！",
+      "tts_text": "這題有兩個一定要防範的坑：第一，題目底下畫了雙底線問無法確定；第二，看學名永遠先看第一個字的屬名，別被編號或第二個字騙了！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "先提醒雙底線否定問法＋學名比對重點",
+      "planned_start_s": 26.94
+    },
+    {
+      "id": "Q20_04",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "第一筆重重畫下「無法確定」，代表等一下我們要找的是「從這張表推不出是真是假」的選項，不是找錯的喔。",
+      "tts_text": "第一筆重重畫下無法確定，代表等一下我們要找的是從這張表推不出是真是假的選項，不是找錯的喔。",
+      "pause_after_ms": 350,
+      "highlight_phrase": "無法確定",
+      "notes": "螢光筆畫題問雙底線",
+      "planned_start_s": 40.95
+    },
+    {
+      "id": "Q20_05",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "第二筆畫表頭的「學名」，國際通用的二名法學名才是判斷親緣和分類階層的真正證據，編號和俗名都不算數！",
+      "tts_text": "第二筆畫表頭的學名，國際通用的二名法學名才是判斷親緣和分類階層的真正證據，編號和俗名都不算數！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "學名",
+      "notes": "螢光筆畫唯一判準欄位",
+      "planned_start_s": 51.62
+    },
+    {
+      "id": "Q20_06",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "第三筆畫表(四)裡臺灣百合的「Lilium formosanum」，等一下把它的第一個字跟另外三種植物逐一配對。",
+      "tts_text": "第三筆畫表四裡臺灣百合的學名，等一下把它的第一個字跟另外三種植物逐一配對。",
+      "pause_after_ms": 350,
+      "highlight_phrase": "Lilium formosanum",
+      "notes": "螢光筆畫核心比對基準 Lil-2",
+      "planned_start_s": 62.74
+    },
+    {
+      "id": "Q20_07",
+      "speaker": "曉臻",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "咦？我看臺灣百合跟臺灣赤楠，學名的第二個字一模一樣，都是 formosanum，這不就代表牠們很親近、至少同目嗎？",
+      "tts_text": "咦？我看臺灣百合跟臺灣赤楠，學名的第二個字一模一樣，都是代表臺灣的拉丁字，這不就代表牠們很親近、至少同目嗎？",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "拋出看種小名相同誤判親緣的經典陷阱",
+      "planned_start_s": 71.62
+    },
+    {
+      "id": "Q20_08",
+      "speaker": "彥君",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "超大陷阱被你抓到了！學名第一個字才是代表家族的「屬名」，第二個字叫「種小名」，常常只是形容產地在臺灣或顏色，種小名一樣跟親緣遠近完全無關！",
+      "tts_text": "超大陷阱被你抓到了！學名第一個字才是代表家族的屬名，第二個字叫種小名，常常只是形容產弟在臺灣或顏色，種小名一樣跟親緣遠近完全無關！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "點破屬名 vs 種小名意義",
+      "planned_start_s": 84.27
+    },
+    {
+      "id": "Q20_09",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "我們把四個學名切成兩半，只盯青框的第一個字屬名：Lil-2 臺灣百合和 Lil-3 粗莖麝香百合都是 Lilium，屬於「同屬」。",
+      "tts_text": "我們把四個學名切成兩半，只盯青框的第一個字屬名：二號臺灣百合和三號粗莖麝香百合第一個字完全相同，代表牠們是同屬。",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "圖解第一段：拆解四個學名屬名",
+      "planned_start_s": 99.55
+    },
+    {
+      "id": "Q20_10",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "看右邊「界門綱目科屬種」的階梯！只要兩種生物「同屬」，往上走的科、目、綱、門、界一定全部相同，所以同屬的 Lil-2 和 Lil-3 必定同科！",
+      "tts_text": "看右邊界門綱目科屬種的階梯！只要兩種生物同屬，往上走的科、目、綱、門、界一定全部相同，所以同屬的二號和三號必定同科！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "圖解第二段：同屬往上必全部相同",
+      "planned_start_s": 112.51
+    },
+    {
+      "id": "Q20_11",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "反過來看 Lil-2 跟 Myr-6，屬名一個是 Lilium、一個是 Syzygium，確定是「不同屬」；但不同屬往上到科和目到底相不相同，光看學名會亮大問號，完全無法確定！",
+      "tts_text": "反過來看二號臺灣百合跟六號臺灣赤楠，屬名完全不同，確定是不同屬；但不同屬往上到科和目到底相不相同，光看學名會亮大問號，完全無法確定！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "圖解第三段：不同屬無法推論上層是否同目",
+      "planned_start_s": 126.03
+    },
+    {
+      "id": "Q20_12",
+      "speaker": "曉臻",
+      "step": "6_選項",
+      "emotion": "[核對選項]",
+      "subtitle": "原來如此！(A)Lil-2 和 Lil-3 同屬所以確定同科；(C)Lil-2 和 Lil-1 屬名不同，確定不同屬；(D)Lil-2 和 Myr-6 屬名也不同，同樣確定不同屬！",
+      "tts_text": "原來如此！選項 A 二號和三號同屬所以確定同科；選項 C 二號和一號屬名不同，確定不同屬；選項 D 二號和六號屬名也不同，同樣確定不同屬！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "排除可確定的 A、C、D",
+      "planned_start_s": 141.37
+    },
+    {
+      "id": "Q20_13",
+      "speaker": "彥君",
+      "step": "6_選項",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "太棒了！Lil-2 和 Myr-6 不同屬，單憑學名無法確定牠們是不是同目植物，所以第 20 題答案選 (B)！",
+      "tts_text": "太棒了！二號臺灣百合和六號臺灣赤楠不同屬，單憑學名無法確定牠們是不是同目植物，所以第二十題答案選 B！",
+      "pause_after_ms": 450,
+      "highlight_phrase": "",
+      "notes": "鎖定答案 B",
+      "planned_start_s": 156.09
+    },
+    {
+      "id": "Q20_14",
+      "speaker": "曉臻",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "最後一題小挑戰！如果兩種動物確定是「同科但不同屬」，那我們可以百分之百確定牠們「同目」嗎？停四秒想想看！",
+      "tts_text": "最後一題小挑戰！如果兩種動物確定是同科但不同屬，那我們可以百分之百確定牠們同目嗎？停四秒想想看！",
+      "pause_after_ms": 3800,
+      "highlight_phrase": "",
+      "notes": "變式小題：同科推論上層同目",
+      "planned_start_s": 168.07
+    },
+    {
+      "id": "Q20_15",
+      "speaker": "彥君",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "答案是可以喔！因為目比科更大，同科往上必同目。帶走心法：學名看第一字屬名，同層往上全相同，不同層往上無法定！",
+      "tts_text": "答案是可以喔！因為目比科更大，同科往上必同目。帶走心法：學名看第一字屬名，同層往上全相同，不同層往上無法定！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "揭曉變式並給分類階層推論口訣",
+      "planned_start_s": 183.06
+    },
+    {
+      "id": "Q20_16",
+      "speaker": "彥君",
+      "step": "8_加強課",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想把二名法和界門綱目科屬種的邏輯練熟，推薦回物理男孩複習「命名與分類：替生命找座標」，有興趣也能順便逛逛「植物：水、種子與果實的線索」！",
+      "tts_text": "想把二名法和界門綱目科屬種的邏輯練熟，推薦回物理男孩複習命名與分類：替生命找座標，有興趣也能順便逛逛植物：水、種子與果實的線索！",
+      "pause_after_ms": 500,
+      "highlight_phrase": "",
+      "notes": "推薦真實課程",
+      "planned_start_s": 195.65
+    }
+  ],
+  "audio_dir": "112_audio/Q20/",
+  "endcard_seconds": 6,
+  "recommended_lesson": {
+    "file": "biology_naming_classification.html",
+    "title": "命名與分類：替生命找座標",
+    "tag": "複習二名法（屬名＋種小名）與界門綱目科屬種推論",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_naming_classification.html"
+  },
+  "target_seconds": 216
+}

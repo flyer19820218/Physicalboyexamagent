@@ -1,0 +1,231 @@
+{
+  "year": 112,
+  "batch": 3,
+  "question": 24,
+  "question_image": "112/112會考自然_第24題.png",
+  "group_image": null,
+  "layout_mode": "single_column",
+  "needs_true_diagram": true,
+  "subject": "生物",
+  "topic": "半透膜擴散平衡與養分檢測：葡萄糖會兩邊都有、澱粉被擋在外面",
+  "core_takeaway": "擴散平衡是指能過膜的葡萄糖兩側濃度相等，不會全跑光；碘液測澱粉、本氏液測葡萄糖要配對清楚。",
+  "answer": "D",
+  "recommended_lessons": [
+    {
+      "file": "biology_matter_transport.html",
+      "title": "生命的材料與細胞膜",
+      "tag": "理解半透膜與擴散作用",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_matter_transport.html"
+    },
+    {
+      "file": "biology_nutrients.html",
+      "title": "食物中的養分",
+      "tag": "複習碘液與本氏液檢測",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_nutrients.html"
+    }
+  ],
+  "diagram_notes": "2x 漸進向量真圖重繪圖(十三)裝置（倒置試管內原裝葡萄糖液、管口包膜、浸於盛裝澱粉液的燒杯）。第 1 階段畫出初始粒子分布：綠色小圓點（葡萄糖）在試管內，紫色大鍊狀（澱粉）在燒杯內；第 2 階段模擬平衡後狀態：葡萄糖小點穿過膜均勻分布於試管與燒杯兩側，澱粉大分子被膜擋在燒杯內無法進入試管；第 3 階段並排顯示兩項檢測表：碘液（測澱粉）→ 僅燒杯變藍黑；本氏液（測葡萄糖）→ 試管與燒杯皆變色。",
+  "lines": [
+    {
+      "id": "Q24_01",
+      "speaker": "曉臻",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "老師，這張實驗圖好像在泡茶包喔！把試管口封一層膜再倒插進燒杯，到底誰會跑出去、誰會跑進來呢？",
+      "tts_text": "老師，這張實驗圖好像在泡茶包喔！把試管口封一層膜再倒插進燒杯，到底誰會跑出去、誰會跑進來呢？",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "用泡茶包的生活比喻破冰半透膜實驗。",
+      "planned_start_s": 0.0
+    },
+    {
+      "id": "Q24_02",
+      "speaker": "彥君",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "這比喻超貼切！讀第 24 題：試管裝葡萄糖液並用膜密封，倒置於澱粉液燒杯中。葡萄糖能過膜、澱粉不能，靜置平衡後以試劑檢測，哪個現象最合理？",
+      "tts_text": "這比喻超貼切！讀第二十四題。試管裝葡萄糖液並用膜密封，倒置於澱粉液燒杯忠。葡萄糖能過膜、澱粉不能，靜置平衡後以試劑檢測，哪個現象最合理？",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "完整陪讀題幹。",
+      "planned_start_s": 10.87
+    },
+    {
+      "id": "Q24_03",
+      "speaker": "彥君",
+      "step": "2_教看題",
+      "emotion": "[引導思考]",
+      "subtitle": "這題是兩道關卡合在一起考：先搞清楚「平衡後哪裡有誰」，再配對「哪種試劑測哪種養分」，一步一步來就不會亂！",
+      "tts_text": "這題是兩道關鉲合在一起考，先搞清楚平衡後哪裡有誰，再配對哪種試劑測哪種養分，一步一步來就不會亂！",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "拆解雙重考點：物質分布＋試劑配對。",
+      "planned_start_s": 26.98
+    },
+    {
+      "id": "Q24_04",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "第一道螢光筆畫在「澱粉液的燒杯中」，確認一開始的座位表：試管裝葡萄糖，燒杯裝澱粉。",
+      "tts_text": "第一道螢光筆畫在澱粉液的燒杯忠，確認一開始的座位表，試管裝葡萄糖，燒杯裝澱粉。",
+      "pause_after_ms": 350,
+      "highlight_phrase": "澱粉液的燒杯中",
+      "notes": "畫重點 1：鎖定初始位置。",
+      "planned_start_s": 38.33
+    },
+    {
+      "id": "Q24_05",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "第二道畫在「葡萄糖能通過此膜」，記得後面接「但澱粉不能」，小分子能過關、大分子被擋門外。",
+      "tts_text": "第二道畫在葡萄糖能通過此膜，記得後面接但澱粉不能，小分子能過關、大分子被擋門外。",
+      "pause_after_ms": 350,
+      "highlight_phrase": "葡萄糖能通過此膜",
+      "notes": "畫重點 2：鎖定膜的通透選擇性。",
+      "planned_start_s": 47.57
+    },
+    {
+      "id": "Q24_06",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "第三道畫在「靜置一段時間平衡後」，重點就在「平衡」這兩個字，等等我們要特別盯緊它！",
+      "tts_text": "第三道畫在靜置一段時間平衡後，重點就在平衡這兩個字，等等我們要特別盯緊它！",
+      "pause_after_ms": 400,
+      "highlight_phrase": "靜置一段時間平衡後",
+      "notes": "畫重點 3：鎖定擴散平衡狀態。",
+      "planned_start_s": 57.04
+    },
+    {
+      "id": "Q24_07",
+      "speaker": "曉臻",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "老師，既然葡萄糖能穿過膜，那等它全部流到燒杯裡面，試管裡不就完全沒有葡萄糖了嗎？",
+      "tts_text": "老師，既然葡萄糖能穿過膜，那等它全部流到燒杯裡面，試管裡不就完全沒有葡萄糖了嗎？",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "提出經典迷思：誤以為擴散會讓原本那一側全部清空。",
+      "planned_start_s": 65.92
+    },
+    {
+      "id": "Q24_08",
+      "speaker": "彥君",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "哈哈，擴散不是搬家清空喔！分子是從高濃度往低濃度均勻散開，直到兩邊濃度一樣達平衡，所以「兩邊都有葡萄糖」！",
+      "tts_text": "哈哈，擴散不是搬家清空喔！分子是從高濃度往低濃度均勻散開，直到兩邊濃度一樣達平衡，所以兩邊都有葡萄糖！",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "釐清擴散平衡的本質：兩側皆有且濃度趨於相等。",
+      "planned_start_s": 75.39
+    },
+    {
+      "id": "Q24_09",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "看微觀圖解最直覺！一開始綠色小點葡萄糖全在試管內，紫色大分子澱粉全在燒杯裡。",
+      "tts_text": "看微觀圖解最直覺！一開始綠色小點葡萄糖全在試管內，紫色大分子澱粉全在燒杯裡。",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "圖解步驟 1：呈現初始分子位置。",
+      "planned_start_s": 87.5
+    },
+    {
+      "id": "Q24_10",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "平衡後，葡萄糖穿過膜讓試管和燒杯兩邊都有葡萄糖；大分子澱粉過不了膜，依然留在燒杯，試管裡零澱粉。",
+      "tts_text": "平衡後，葡萄糖穿過膜讓試管和燒杯兩邊都有葡萄糖；大分子澱粉過不了膜，依然留在燒杯，試管裡零澱粉。",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "圖解步驟 2：呈現平衡後的分子分布。",
+      "planned_start_s": 96.73
+    },
+    {
+      "id": "Q24_11",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "拿出兩瓶試劑：碘液抓澱粉，所以只有燒杯會變藍黑色；本氏液隔水加熱抓葡萄糖，試管和燒杯兩邊都會變色！",
+      "tts_text": "拿出兩瓶試劑，碘液抓澱粉，所以只有燒杯會變藍黑色；本氏液隔水加熱抓葡萄糖，試管和燒杯兩邊都會變色！",
+      "pause_after_ms": 450,
+      "highlight_phrase": "",
+      "notes": "圖解步驟 3：對應碘液與本氏液的變色結果。",
+      "planned_start_s": 108.04
+    },
+    {
+      "id": "Q24_12",
+      "speaker": "曉臻",
+      "step": "6_選項",
+      "emotion": "[核對選項]",
+      "subtitle": "對照刪錯！(A) 碘液應是燒杯變色；(B) 澱粉進不去試管；(C) 忘了葡萄糖會擴散到燒杯，三個全錯！",
+      "tts_text": "對照刪錯！A 碘液應是燒杯變色；B 澱粉進不去試管；C 忘了葡萄糖會擴散到燒杯，三個全錯！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "曉臻排除 A、B、C。",
+      "planned_start_s": 119.62
+    },
+    {
+      "id": "Q24_13",
+      "speaker": "彥君",
+      "step": "6_選項",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "超精準！只有 (D) 以本氏液檢測，試管和燒杯中的溶液皆變色，符合擴散平衡。第 24 題答案選 (D)！",
+      "tts_text": "超精準！只有 D 以本氏液檢測，試管和燒杯忠的溶液皆變色，符合擴散平衡。第二十四題答案選 D！",
+      "pause_after_ms": 450,
+      "highlight_phrase": "",
+      "notes": "鎖定並揭曉正確答案 D。",
+      "planned_start_s": 129.62
+    },
+    {
+      "id": "Q24_14",
+      "speaker": "曉臻",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "腦筋急轉彎！若把試管改裝純水、燒杯裝澱粉液加足量唾液澱粉酶，平衡後用本氏液測試管，會變色嗎？停四秒想想看！",
+      "tts_text": "腦筋急膞彎！若把試管改裝純水、燒杯裝澱粉液加足量唾液澱粉酶，平衡後用本氏液測試管，會變色嗎？停四秒想想看！",
+      "pause_after_ms": 3800,
+      "highlight_phrase": "",
+      "notes": "變式遷移練習：連結澱粉分解成糖與擴散平衡。",
+      "planned_start_s": 140.3
+    },
+    {
+      "id": "Q24_15",
+      "speaker": "彥君",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "會變色！澱粉被酵素分解成小分子糖後就能穿膜擴散進試管。心法：能過膜就兩邊都有，不能過膜就留在原地！",
+      "tts_text": "會變色！澱粉被笑素分解成小分子糖後就能穿膜擴散進試管。心法，能過膜就兩邊都有，不能過膜就留在原弟！",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "揭曉答案並給出帶走心法。",
+      "planned_start_s": 156.34
+    },
+    {
+      "id": "Q24_16",
+      "speaker": "彥君",
+      "step": "8_加強課",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想親眼看大小分子怎麼穿過細胞膜，推薦回看物理男孩的「生命的材料與細胞膜」，順便複習「食物中的養分」喔！",
+      "tts_text": "想親眼看大小分子怎麼穿過細胞膜，推薦回看物理男孩的生命的材料與細胞膜，順便複習食物忠的養分喔！",
+      "pause_after_ms": 500,
+      "highlight_phrase": "",
+      "notes": "推薦真實對應課程並鼓勵。",
+      "planned_start_s": 168.11
+    }
+  ],
+  "audio_dir": "112_audio/Q24/",
+  "endcard_seconds": 6,
+  "recommended_lesson": {
+    "file": "biology_matter_transport.html",
+    "title": "生命的材料與細胞膜",
+    "tag": "理解半透膜與擴散作用",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_matter_transport.html"
+  },
+  "target_seconds": 185
+}

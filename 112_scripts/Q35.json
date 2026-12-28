@@ -1,0 +1,219 @@
+{
+  "year": 112,
+  "batch": 4,
+  "question": 35,
+  "question_image": "112/112會考自然_第35題.png",
+  "group_image": null,
+  "layout_mode": "single_column",
+  "needs_true_diagram": true,
+  "subject": "生物",
+  "topic": "開花植物花朵構造的發育對應（子房發育為果實，胚珠發育為種子）",
+  "core_takeaway": "解植物發育題不要被日常吃水果的印象誤導，直接抓「從哪個構造發育而來」：子房發育成「果實」、胚珠發育成「種子」，草莓表面的每一小粒就是真正的果實。",
+  "answer": "C",
+  "recommended_lessons": [
+    {
+      "file": "biology_reproduction_flowers.html",
+      "title": "開花植物生殖：從花到果實與種子",
+      "tag": "複習子房變果實、胚珠變種子的標準發育對照",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_reproduction_flowers.html"
+    },
+    {
+      "file": "biology_plants_diversity.html",
+      "title": "植物：水、種子與果實的線索",
+      "tag": "複習被子植物果實與種子的特徵判別",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_plants_diversity.html"
+    }
+  ],
+  "diagram_notes": "可搭配物理男孩 `biology_reproduction_flowers.html` 花到果實發育概念，採 2x 漸進向量真圖 100% 依圖(二十)與圖(二十一)繪製：1) 依圖(二十)呈現草莓花剖面（標註雌蕊、雄蕊、花瓣、花萼、花托）→ 箭頭指向膨大花托（保留花萼與表面凸起的小雌蕊子房）。2) 右側放圖(二十一)草莓外觀，拉出局部放大鏡特寫其中一粒「＊」構造：顯示外殼來自「子房」→ 標記「果實（瘦果）」，剖開小果實內部才看見由「胚珠」發育來的「種子」。3) 底部列出標準對應卡：「子房 → 果實」、「胚珠 → 種子」、「花托 → 紅紅多汁的假果肉」。",
+  "lines": [
+    {
+      "id": "Q35_01",
+      "speaker": "曉臻",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "哇，是草莓耶！草莓表面那一顆一顆像芝麻的小點點，平常我都叫它草莓籽，這題竟然要考它是什麼構造！",
+      "tts_text": "哇，是草莓耶！草莓表面那一顆一顆像芝麻的小點點，平常我都叫它草莓籽，這題竟然要考它是什麼構造！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "用草莓日常印象暖場",
+      "planned_start_s": 0.0
+    },
+    {
+      "id": "Q35_02",
+      "speaker": "彥君",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "我們一起把題目讀仔細：圖二十是草莓花朵構造與發育示意圖，已知草莓是由花托處膨大而來，若圖二十一中的星號構造是由草莓的子房發育而成，問它應稱為什麼？",
+      "tts_text": "我們一起把題目讀仔細：圖二十是草莓花朵構造與發育示意圖，已知草莓是由花托處膨大而來，若圖二十一中的星號構造是由草莓的子房發育而成，問它應稱為什麼？",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "溫暖陪讀題幹",
+      "planned_start_s": 11.1
+    },
+    {
+      "id": "Q35_03",
+      "speaker": "彥君",
+      "step": "2_教看題",
+      "emotion": "[引導思考]",
+      "subtitle": "這種生活植物題超會考「打破直覺」！題目其實已經把最關鍵的線索直接寫在句子裡，千萬別靠平常吃水果的習慣去猜。",
+      "tts_text": "這種生活植物題超會考打破直覺！題目其實已經把最關鍵的線索直接寫在句子裡，千萬別靠平常吃水果的習慣去猜。",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "提醒依據科學定義而非日常俗稱",
+      "planned_start_s": 27.92
+    },
+    {
+      "id": "Q35_04",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "先畫出「花托處膨大而來」，這說明我們大口咬下紅紅甜甜的那一塊，在植物學上其實是膨大的花托。",
+      "tts_text": "先畫出花托處膨大而來，這說明我們大口咬下紅紅甜甜的那一塊，在植物學上其實是膨大的花托。",
+      "pause_after_ms": 300,
+      "highlight_phrase": "花托處膨大而來",
+      "notes": "精準螢光筆定位第1行",
+      "planned_start_s": 40.08
+    },
+    {
+      "id": "Q35_05",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "再畫最決定勝負的這一句「草莓的子房發育而成」，只要看到子房發育，答案就已經鎖死了！",
+      "tts_text": "再畫最決定勝負的這一句草莓的子房發育而成，只要看到子房發育，答案就已經鎖死了！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "草莓的子房發育而成",
+      "notes": "精準螢光筆定位第2行",
+      "planned_start_s": 50.24
+    },
+    {
+      "id": "Q35_06",
+      "speaker": "曉臻",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "可是它長得那麼小一顆，咬起來又硬硬的，大家都說那是草莓的種子，怎麼可能不是種子啊？",
+      "tts_text": "可是它長得那麼小一顆，咬起來又硬硬的，大家都說那是草莓的種子，怎麼可能不是種子啊？",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "帶出學生極強的『芝麻小粒＝種子』迷思",
+      "planned_start_s": 59.53
+    },
+    {
+      "id": "Q35_07",
+      "speaker": "彥君",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "大反轉來了！植物學看的不是「大不大顆、甜不甜」，而是看「出身」：只要是子房發育來的就叫果實，胚珠發育來的才叫種子！",
+      "tts_text": "大反膞來了！植物學看的不是大不大顆、甜不甜，而是看出身：只要是子房發育來的就叫果實，胚珠發育來的才叫種子！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "破除迷思，強調『看發育來源（出身）』",
+      "planned_start_s": 69.18
+    },
+    {
+      "id": "Q35_08",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "看圖二十的發育過程：草莓一朵花上有好多個獨立的雌蕊，插在中間的花托上；受精後花瓣雄蕊掉光，花托開始吹氣球般膨大。",
+      "tts_text": "看圖二十的發育過程：草莓一朵花上有好多個獨立的雌蕊，插在中間的花托上；受精後花瓣雄蕊掉光，花托開始吹氣球般膨大。",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "圖解花托膨大與眾多雌蕊位置",
+      "planned_start_s": 81.47
+    },
+    {
+      "id": "Q35_09",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "把圖二十一表面的一粒星號放大剖開看：最外層硬殼是由「子房」發育而成的真正果實，裡面才包著一顆由「胚珠」變成的微小種子！",
+      "tts_text": "把圖二十一表面的一粒星號放大剖開看：最外層硬咳是由子房發育而成的真正果實，裡面才包著一顆由胚珠變成的微小種子！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "圖解局部放大瘦果構造：外果實包內種子",
+      "planned_start_s": 94.38
+    },
+    {
+      "id": "Q35_10",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "對照開花植物標準發育表：子房對果實、胚珠對種子，所以你吃一顆草莓，其實一次吃下上百個迷你真果實喔！",
+      "tts_text": "對照開花植物標準發育表：子房對果實、胚珠對種子，所以你吃一顆草莓，其實一次吃下上百個迷你真果實喔！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "圖解對照卡強化記憶點",
+      "planned_start_s": 107.16
+    },
+    {
+      "id": "Q35_11",
+      "speaker": "曉臻",
+      "step": "6_選項",
+      "emotion": "[核對選項]",
+      "subtitle": "哇長知識了！(A)胚珠是受精前的構造還沒發育，(B)種子要由胚珠發育來，(D)花粉則是雄蕊產生的，這三個都不合！",
+      "tts_text": "哇長知識了！選項 A 胚珠是受精前的構造還沒發育，選項 B 種子要由胚珠發育來，選項 D 花粉則是雄蕊產生的，這三個都不合！",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "俐落排除 A、B、D",
+      "planned_start_s": 118.46
+    },
+    {
+      "id": "Q35_12",
+      "speaker": "彥君",
+      "step": "6_選項",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "沒錯，題目明說星號是由子房發育而成，依照定義就是果實，所以第 35 題答案選 C。",
+      "tts_text": "沒錯，題目明說星號是由子房發育而成，依照定義就是果實，所以第三十五題答案選 C。",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "鎖定答案 C",
+      "planned_start_s": 131.62
+    },
+    {
+      "id": "Q35_13",
+      "speaker": "曉臻",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "那我考考大家！一顆西瓜切開來裡面有 50 顆黑色西瓜籽，請問這朵西瓜花當初至少有幾個子房、幾個胚珠？停四秒想想看！",
+      "tts_text": "那我考考大家！一顆西瓜切開來裡面有五十顆黑色西瓜籽，請問這朵西瓜花當初至少有幾個子房、幾個胚珠？停四秒想想看！",
+      "pause_after_ms": 3800,
+      "highlight_phrase": "",
+      "notes": "變式題：經典子房數 vs 胚珠數換算",
+      "planned_start_s": 140.86
+    },
+    {
+      "id": "Q35_14",
+      "speaker": "彥君",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "答案是 1 個子房、至少 50 個胚珠！一顆果實對應 1 個子房，50 顆種子對應至少 50 個胚珠；記住「子房變果、胚珠變種」百發百中。",
+      "tts_text": "答案是一個子房、至少五十個胚珠！一顆果實對應一個子房，五十顆種子對應至少五十個胚珠；記住子房變果、胚珠變種百發百中。",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "揭曉變式答案與帶走心法",
+      "planned_start_s": 157.41
+    },
+    {
+      "id": "Q35_15",
+      "speaker": "彥君",
+      "step": "8_加強課",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想看花朵變成水果的完整動畫，推薦去物理男孩複習「開花植物生殖：從花到果實與種子」和「植物：水、種子與果實的線索」喔！",
+      "tts_text": "想看花朵變成水果的完整動畫，推薦去物理男孩複習開花植物生殖：從花到果實與種子和植物：水、種子與果實的線索喔！",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "推薦真實對應課名",
+      "planned_start_s": 171.03
+    }
+  ],
+  "audio_dir": "112_audio/Q35/",
+  "endcard_seconds": 6,
+  "recommended_lesson": {
+    "file": "biology_reproduction_flowers.html",
+    "title": "開花植物生殖：從花到果實與種子",
+    "tag": "複習子房變果實、胚珠變種子的標準發育對照",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_reproduction_flowers.html"
+  },
+  "target_seconds": 189
+}

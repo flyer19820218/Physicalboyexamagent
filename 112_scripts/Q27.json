@@ -1,0 +1,219 @@
+{
+  "year": 112,
+  "batch": 3,
+  "question": 27,
+  "question_image": "112/112會考自然_第27題.png",
+  "group_image": null,
+  "layout_mode": "single_column",
+  "needs_true_diagram": true,
+  "subject": "理化-化學",
+  "topic": "原子不滅推有機物分子式：點算碳氫氧秒辨醇類與烴類",
+  "core_takeaway": "利用反應前後原子種類與數目不滅，反推出甲為 C₂H₆O（含氧可能為醇類）、乙為 C₂H₄（只含碳氫為烴類），甲分子量也大於乙。",
+  "answer": "A",
+  "recommended_lessons": [
+    {
+      "file": "chem_reaction_2.html",
+      "title": "化學反應式與平衡係數",
+      "tag": "用原子不滅反推未知分子式",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/chem_reaction_2.html"
+    },
+    {
+      "file": "organics_2.html",
+      "title": "常見有機物 (烴、醇、酸、酯)",
+      "tag": "分辨烴類與醇類的元素組成",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/organics_2.html"
+    }
+  ],
+  "diagram_notes": "2x 漸進向量真圖呈現「左右原子點名天平圖」。第 1 階段把兩條反應式上下對齊，高亮左邊都是 3 O₂（6 個 O），右邊甲多了 1 個 H₂O，直觀比較甲質量＝乙質量＋1 個 H₂O（多 18），秒判甲的分子量大於乙；第 2 階段點算甲的反應式：右邊 2C、6H、7O，扣掉 3 O₂ 的 6O → 甲＝C₂H₆O（可寫成乙醇 C₂H₅OH，屬醇類）；第 3 階段點算乙的反應式：右邊 2C、4H、6O，扣掉 6O → 乙＝C₂H₄（只含 C、H，屬烴類）。",
+  "lines": [
+    {
+      "id": "Q27_01",
+      "speaker": "曉臻",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "老師，這題連甲跟乙的化學式都沒給，也沒附原子量表，這樣真的算得出誰的分子量比較大、又是什麼有機物嗎？",
+      "tts_text": "老師，這題連甲跟椅的化學式都沒給，也沒附原子量表，這樣真的算得出誰的分子量比較大、又是什麼有機物嗎？",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "點出學生看到未知化合物與沒給原子量時的焦慮。",
+      "planned_start_s": 0.0
+    },
+    {
+      "id": "Q27_02",
+      "speaker": "彥君",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "完全可以！讀第 27 題：甲、乙在足量氧氣燃燒，甲＋3 O₂→2 CO₂＋3 H₂O，乙＋3 O₂→2 CO₂＋2 H₂O，兩者比較何者正確？",
+      "tts_text": "完全可以！讀第二十七題。甲、椅在足量氧氣燃燒，甲加三個氧氣變成兩個二氧化碳加三個水，椅加三個氧氣變成兩個二氧化碳加兩個水，兩者比較何者正確？",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "完整陪讀題幹與兩條反應式。",
+      "planned_start_s": 11.66
+    },
+    {
+      "id": "Q27_03",
+      "speaker": "彥君",
+      "step": "2_教看題",
+      "emotion": "[引導思考]",
+      "subtitle": "看到已經平衡好的反應式先別看選項！只要拿出「原子不滅」來左右點名，甲和乙的真實身分就會自動現形。",
+      "tts_text": "看到已經平衡好的反應式先別看選項！只要拿出原子不滅來左右點名，甲和椅的真實身分就會自動現形。",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "建立「平衡反應式→左右原子點名」的破題反射。",
+      "planned_start_s": 28.16
+    },
+    {
+      "id": "Q27_04",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "第一道螢光筆畫在「甲、乙兩種化合物」，注意題目給的兩條式子已配平係數，可以直接對照左右原子個數。",
+      "tts_text": "第一道螢光筆畫在甲、椅兩種化合物，注意題目給的兩條式子已配平係數，可以直接對照左右原子個數。",
+      "pause_after_ms": 350,
+      "highlight_phrase": "甲、乙兩種化合物",
+      "notes": "畫重點 1：鎖定兩個待求未知分子。",
+      "planned_start_s": 39.23
+    },
+    {
+      "id": "Q27_05",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "第二道畫在「足量的氧氣中燃燒」，代表生成物裡的碳和氫全來自甲或乙，而氧要扣掉氧氣的量才算得出來。",
+      "tts_text": "第二道畫在足量的氧氣忠燃燒，代表生成物裡的碳和氫全來自甲或椅，而氧要扣掉氧氣的量才算得出來。",
+      "pause_after_ms": 400,
+      "highlight_phrase": "足量的氧氣中燃燒",
+      "notes": "畫重點 2：點出碳氫全來自有機物、氧要扣掉 O₂ 計算。",
+      "planned_start_s": 50.08
+    },
+    {
+      "id": "Q27_06",
+      "speaker": "曉臻",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "咦？甲跟乙燒完都產生二氧化碳和水，那它們是不是都只含碳跟氫，所以兩個都是烴類呀？",
+      "tts_text": "咦？甲跟椅燒完都產生二氧化碳和水，那它們是不是都只含碳跟氫，所以兩個都是烴類呀？",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "提出經典迷思：誤以為燒出 CO₂ 和 H₂O 就一定是烴類。",
+      "planned_start_s": 61.03
+    },
+    {
+      "id": "Q27_07",
+      "speaker": "彥君",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "千萬別跳太快！酒精、醋酸這些含氧有機物燒完一樣是二氧化碳和水。有沒有含氧，把左右氧原子數完就知道！",
+      "tts_text": "千萬別跳太快！酒精、醋酸這些含氧有機物燒完一樣是二氧化碳和水。有沒有含氧，把左右氧原子數完就知道！",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "點破迷思：必須算氧原子數差額來判斷是否含氧。",
+      "planned_start_s": 70.62
+    },
+    {
+      "id": "Q27_08",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "先秒比分子量！兩式左邊都是 3 個 O₂，右邊甲卻比乙多燒出 1 個 H₂O。由質量守恆，甲比乙多一個水分子，分子量甲＞乙！",
+      "tts_text": "先秒比分子量！兩式左邊都是三個氧氣，右邊甲卻比椅多燒出一個水分子。由質量守恆，甲比椅多一個水分子，分子量甲大於椅！",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "圖解步驟 1：不背原子量也能秒比分子量大小。",
+      "planned_start_s": 82.39
+    },
+    {
+      "id": "Q27_09",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "幫甲點名：右邊 2 CO₂＋3 H₂O 有 2 碳、6 氫、7 氧，扣掉 3 O₂ 的 6 氧剩 1 氧，故甲是 C₂H₆O，可能是乙醇屬醇類！",
+      "tts_text": "幫甲點名，右邊兩個二氧化碳加三個水有兩個碳、六個氫、七個氧，扣掉三個氧氣的六個氧剩一個氧，故甲是碳二氫六氧，可能是乙醇屬醇類！",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "圖解步驟 2：點算甲為 C₂H₆O（醇類）。",
+      "planned_start_s": 95.95
+    },
+    {
+      "id": "Q27_10",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "幫乙點名：右邊 2 CO₂＋2 H₂O 有 2 碳、4 氫、6 氧，剛好等於 3 O₂ 的 6 氧，所以乙不含氧、是 C₂H₄，只含碳氫屬烴類！",
+      "tts_text": "幫椅點名，右邊兩個二氧化碳加兩個水有兩個碳、四個氫、六個氧，剛好等於三個氧氣的六個氧，所以椅不含氧、是碳二氫四，只含碳氫屬烴類！",
+      "pause_after_ms": 450,
+      "highlight_phrase": "",
+      "notes": "圖解步驟 3：點算乙為 C₂H₄（烴類）。",
+      "planned_start_s": 110.6
+    },
+    {
+      "id": "Q27_11",
+      "speaker": "曉臻",
+      "step": "6_選項",
+      "emotion": "[核對選項]",
+      "subtitle": "超清楚！(C) 跟 (D) 說乙分子量大於甲，直接刪掉；(B) 說甲可能是烴類，但甲含有氧原子不可能是烴類，也刪掉！",
+      "tts_text": "超清楚！C 跟 D 說椅分子量大於甲，直接刪掉；B 說甲可能是烴類，但甲含有氧原子不可能是烴類，也刪掉！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "曉臻俐落排除 B、C、D。",
+      "planned_start_s": 125.48
+    },
+    {
+      "id": "Q27_12",
+      "speaker": "彥君",
+      "step": "6_選項",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "完全正確！(A) 甲的分子量大於乙，且甲可能為醇類，兩個推論無懈可擊。第 27 題答案選 (A)！",
+      "tts_text": "完全正確！A 甲的分子量大於椅，且甲可能為醇類，兩個推論無懈可擊。第二十七題答案選 A！",
+      "pause_after_ms": 450,
+      "highlight_phrase": "",
+      "notes": "鎖定並揭曉正確答案 A。",
+      "planned_start_s": 136.81
+    },
+    {
+      "id": "Q27_13",
+      "speaker": "曉臻",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "出題同款練習！若化合物丙燃燒式為「丙＋2 O₂→2 CO₂＋2 H₂O」，那丙含幾個氧原子？可能是哪類有機物？停四秒想想看！",
+      "tts_text": "出題同款練習！若化合物丙燃燒式為丙加兩個氧氣變成兩個二氧化碳加兩個水，那丙含幾個氧原子？可能是哪類有機物？停四秒想想看！",
+      "pause_after_ms": 3800,
+      "highlight_phrase": "",
+      "notes": "變式遷移練習：反推 C₂H₄O₂（乙酸／有機酸類）。",
+      "planned_start_s": 147.03
+    },
+    {
+      "id": "Q27_14",
+      "speaker": "彥君",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "答案是含 2 個氧原子，C₂H₄O₂ 可能是乙酸屬有機酸！右邊 6 氧減左邊 4 氧剩 2 氧。心法：未知燃燒式先點氧原子，含不含氧秒定勝負！",
+      "tts_text": "答案是含兩個氧原子，碳二氫四氧二可能是乙酸屬有機酸！右邊六氧減左邊四氧剩兩氧。心法，未知燃燒式先點氧原子，含不含氧秒定勝負！",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "揭曉答案並給帶走心法。",
+      "planned_start_s": 164.85
+    },
+    {
+      "id": "Q27_15",
+      "speaker": "彥君",
+      "step": "8_加強課",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想把係數平衡跟烴醇酸酯分類練熟，推薦看物理男孩的「化學反應式與平衡係數」和「常見有機物 (烴、醇、酸、酯)」喔！",
+      "tts_text": "想把係數平衡跟烴醇酸酯分類練熟，推薦看物理男孩的化學反應式與平衡係數，和常見有機物烴醇酸酯喔！",
+      "pause_after_ms": 500,
+      "highlight_phrase": "",
+      "notes": "推薦真實課程收尾。",
+      "planned_start_s": 179.56
+    }
+  ],
+  "audio_dir": "112_audio/Q27/",
+  "endcard_seconds": 6,
+  "recommended_lesson": {
+    "file": "chem_reaction_2.html",
+    "title": "化學反應式與平衡係數",
+    "tag": "用原子不滅反推未知分子式",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/chem_reaction_2.html"
+  },
+  "target_seconds": 197
+}

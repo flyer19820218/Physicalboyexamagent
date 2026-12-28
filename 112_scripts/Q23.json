@@ -1,0 +1,231 @@
+{
+  "year": 112,
+  "batch": 3,
+  "question": 23,
+  "question_image": "112/112會考自然_第23題.png",
+  "group_image": null,
+  "layout_mode": "single_column",
+  "needs_true_diagram": true,
+  "subject": "理化-物理",
+  "topic": "V-T 圖與牛頓第二定律：斜線長度看施力時間、斜率看外力大小",
+  "core_takeaway": "無摩擦桌面下，速度正在改變的斜線段才是有受外力；質量相同時，斜線越陡代表加速度與外力越大。",
+  "answer": "C",
+  "recommended_lessons": [
+    {
+      "file": "kinematics_2.html",
+      "title": "平均速率、速度與 V-T 圖",
+      "tag": "判讀 V-T 圖斜率與等速段",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/kinematics_2.html"
+    },
+    {
+      "file": "newton_2.html",
+      "title": "牛頓第二運動定律",
+      "tag": "連結加速度與外力大小",
+      "url": "https://physical-boys-web.flyer19820218.workers.dev/newton_2.html"
+    }
+  ],
+  "diagram_notes": "2x 漸進向量真圖重繪圖(十二) V-T 圖（精準對齊原題網格：t＝0～60 s 每格 10 s，v＝0～40 m/s 每格 10 m/s；甲黑線 (0,0)→(20,30)→(60,30)；乙灰線 (0,0)→(10,0)→(40,20)→(60,20)）。第 1 階段把兩條水平線標灰「等速／靜止＝無外力」；第 2 階段高亮兩條斜線段投影到時間軸：甲 0～20 s（20 秒）vs 乙 10～40 s（30 秒）；第 3 階段標出兩條斜線斜率：甲 a＝30÷20＝1.5 m/s²、乙 a＝20÷30≈0.67 m/s²，套入 F＝ma 得出 F甲＞F乙。",
+  "lines": [
+    {
+      "id": "Q23_01",
+      "speaker": "曉臻",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "老師，這題畫的是速度時間關係圖，可是卻反過來問施力時間跟外力大小，這兩個要怎麼連在一起啊？",
+      "tts_text": "老師，這題畫的是速度時間關係圖，可是卻反過來問施力時間跟外力大小，這兩個要怎麼連在一起啊？",
+      "pause_after_ms": 300,
+      "highlight_phrase": "",
+      "notes": "切入學生面對運動學與力學綜合題的困惑。",
+      "planned_start_s": 0.0
+    },
+    {
+      "id": "Q23_02",
+      "speaker": "彥君",
+      "step": "1_陪讀",
+      "emotion": "[暖場陪讀]",
+      "subtitle": "讀第 23 題：甲、乙質量相同，靜置於無摩擦水平桌面，受外力 F甲、F乙作直線運動，施力不同時間後移除。圖(十二)為 0～60 s 的 V-T 圖，何者正確？",
+      "tts_text": "讀第二十三題。甲、椅質量相同，靜置於無摩擦水平桌面，受外力甲、外力椅作直線運動，施力不同時間後移除。圖十二為零到六十秒的速度時間關係圖，何者正確？",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "完整陪讀題幹，不看選項。",
+      "planned_start_s": 10.57
+    },
+    {
+      "id": "Q23_03",
+      "speaker": "彥君",
+      "step": "2_教看題",
+      "emotion": "[引導思考]",
+      "subtitle": "先別看選項猜大小！連接 V-T 圖跟外力的橋樑就是「加速度」：有受力就會加速，沒受力就維持靜止或等速。",
+      "tts_text": "先別看選項猜大小！連接速度時間關係圖跟外力的橋樑就是加速度，有受力就會加速，沒受力就維持靜止或等速。",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "點出 V-T 圖轉換成力的核心橋樑：加速度。",
+      "planned_start_s": 27.66
+    },
+    {
+      "id": "Q23_04",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "第一道螢光筆畫在「質量相同的物體」，因為 F＝ma，只要質量相同，比外力大小就直接變成比加速度！",
+      "tts_text": "第一道螢光筆畫在質量相同的物體，因為外力等於質量乘以加速度，只要質量相同，比外力大小就直接變成比加速度！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "質量相同的物體",
+      "notes": "畫重點 1：m 相同使 F 正比於 a。",
+      "planned_start_s": 39.59
+    },
+    {
+      "id": "Q23_05",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "第二道畫在「無摩擦力的水平桌面」，代表移除外力之後完全沒阻力，物體會一路作等速度直線運動。",
+      "tts_text": "第二道畫在無摩擦力的水平桌面，代表移除外力之後完全沒阻力，物體會一路作等速度直線運動。",
+      "pause_after_ms": 350,
+      "highlight_phrase": "無摩擦力的水平桌面",
+      "notes": "畫重點 2：確認無阻力，外力即合力。",
+      "planned_start_s": 51.81
+    },
+    {
+      "id": "Q23_06",
+      "speaker": "彥君",
+      "step": "3_螢光筆",
+      "emotion": "[畫重點]",
+      "subtitle": "第三道畫在「施力不同長短的時間後移除」，提示我們找「斜線變水平」的轉折點，就能讀出施力幾秒！",
+      "tts_text": "第三道畫在施力不同常短的時間後移除，提示我們找斜線變水平的膞折點，就能讀出施力幾秒！",
+      "pause_after_ms": 400,
+      "highlight_phrase": "施力不同長短的時間後移除",
+      "notes": "畫重點 3：提示尋找加速段的起點與終點。",
+      "planned_start_s": 62.02
+    },
+    {
+      "id": "Q23_07",
+      "speaker": "曉臻",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "等一下！甲在 20 秒後還一直以 30 m/s 往前跑，那是不是代表 20 到 60 秒間甲也一直有受到推力呀？",
+      "tts_text": "等一下！甲在二十秒後還一直以每秒三十公尺往前跑，那是不是代表二十到六十秒間甲也一直有受到推力呀？",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "點出亞里斯多德式經典迷思：以為等速運動需要持續施力。",
+      "planned_start_s": 72.05
+    },
+    {
+      "id": "Q23_08",
+      "speaker": "彥君",
+      "step": "4_想方向",
+      "emotion": "[轉折破題]",
+      "subtitle": "好險妳提出來！無摩擦桌面等速是靠「慣性滑行」、合力為零。只有速度「往上爬」的那段斜線，才是外力正在推！",
+      "tts_text": "好險妳提出來！無摩擦桌面等速是靠慣性滑行、合力為零。只有速度往上爬的那段斜線，才是外力正在推！",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "破除迷思：斜線段＝有外力，水平線＝無外力。",
+      "planned_start_s": 83.52
+    },
+    {
+      "id": "Q23_09",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "看圖(十二)分段！甲 0 到 20 秒斜線加速，之後水平等速；乙前 10 秒靜止貼 0，10 到 40 秒才斜線加速，40 秒後變水平。",
+      "tts_text": "看圖十二分段！甲零到二十秒斜線加速，之後水平等速；椅前十秒靜止貼零，十到四十秒才斜線加速，四十秒後變水平。",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "圖解步驟 1：區分兩條線的靜止、加速與等速段。",
+      "planned_start_s": 94.84
+    },
+    {
+      "id": "Q23_10",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "先比施力時間：甲從 0 到 20 秒，施力 20 秒；乙從 10 到 40 秒，施力 30 秒。所以 F乙 施力時間較長！",
+      "tts_text": "先比施力時間，甲從零到二十秒，施力二十秒；椅從十到四十秒，施力三十秒。所以外力椅施力時間較常！",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "圖解步驟 2：計算施力時間 20 s vs 30 s。",
+      "planned_start_s": 107.36
+    },
+    {
+      "id": "Q23_11",
+      "speaker": "彥君",
+      "step": "5_圖解",
+      "emotion": "[圖解拆解]",
+      "subtitle": "再比外力看斜率！甲 20 秒加到 30，a 是 1.5 m/s²；乙 30 秒才加到 20，a 僅三分之二。質量相同，故 F甲＞F乙！",
+      "tts_text": "再比外力看斜率！甲二十秒加到三十，加速度是一點五公尺每秒平方；椅三十秒才加到二十，加速度僅三分之二。質量相同，故外力甲大於外力椅！",
+      "pause_after_ms": 450,
+      "highlight_phrase": "",
+      "notes": "圖解步驟 3：計算斜率加速度，確認 F甲＞F乙。",
+      "planned_start_s": 118.51
+    },
+    {
+      "id": "Q23_12",
+      "speaker": "曉臻",
+      "step": "6_選項",
+      "emotion": "[核對選項]",
+      "subtitle": "選項超清楚！(A) 跟 (B) 都說 F甲 施力時間較長直接劃掉；(D) 把外力寫反成 F甲＜F乙，也淘汰！",
+      "tts_text": "選項超清楚！A 跟 B 都說外力甲施力時間較常直接劃掉；D 把外力寫反成外力甲小於外力椅，也淘汰！",
+      "pause_after_ms": 350,
+      "highlight_phrase": "",
+      "notes": "曉臻俐落排除 A、B、D。",
+      "planned_start_s": 133.91
+    },
+    {
+      "id": "Q23_13",
+      "speaker": "彥君",
+      "step": "6_選項",
+      "emotion": "[揭曉肯定]",
+      "subtitle": "沒錯！(C) 寫著 F乙 施力時間較長，但外力大小 F甲＞F乙，兩項條件完全命中。第 23 題答案選 (C)！",
+      "tts_text": "沒錯！C 寫著外力椅施力時間較常，但外力大小外力甲大於外力椅，兩項條件完全命中。第二十三題答案選 C！",
+      "pause_after_ms": 450,
+      "highlight_phrase": "",
+      "notes": "鎖定並揭曉正確答案 C。",
+      "planned_start_s": 144.65
+    },
+    {
+      "id": "Q23_14",
+      "speaker": "曉臻",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "如果這題的甲跟乙其實外力大小一樣，但圖形完全不變，那誰的質量比較大呢？甲還是乙？停四秒想想看！",
+      "tts_text": "如果這題的甲跟椅其實外力大小一樣，但圖形完全不變，那誰的質量比較大呢？甲還是椅？停四秒想想看！",
+      "pause_after_ms": 3800,
+      "highlight_phrase": "",
+      "notes": "變式遷移練習：改為 F 相同，由 a 反推質量 m。",
+      "planned_start_s": 156.47
+    },
+    {
+      "id": "Q23_15",
+      "speaker": "彥君",
+      "step": "7_遷移練習",
+      "emotion": "[遷移挑戰]",
+      "subtitle": "答案是「乙」的質量大！外力一樣時越重越難加速，乙斜率平緩所以更重。心法：V-T 圖斜線才受力，橫看時間、陡看加速！",
+      "tts_text": "答案是椅的質量大！外力一樣時越重越難加速，椅斜率平緩所以更重。心法，速度時間關係圖斜線才受力，橫看時間、陡看加速！",
+      "pause_after_ms": 400,
+      "highlight_phrase": "",
+      "notes": "揭曉變式答案並給帶走心法。",
+      "planned_start_s": 171.19
+    },
+    {
+      "id": "Q23_16",
+      "speaker": "彥君",
+      "step": "8_加強課",
+      "emotion": "[收尾鼓勵]",
+      "subtitle": "想把圖形斜率跟受力練成反射動作，推薦去物理男孩的「平均速率、速度與 V-T 圖」和「牛頓第二運動定律」動手練看看！",
+      "tts_text": "想把圖形斜率跟受力練成反射動作，推薦去物理男孩的平均速率速度與速度時間關係圖，和牛頓第二運動定律動手練看看！",
+      "pause_after_ms": 500,
+      "highlight_phrase": "",
+      "notes": "推薦真實課程收尾。",
+      "planned_start_s": 184.7
+    }
+  ],
+  "audio_dir": "112_audio/Q23/",
+  "endcard_seconds": 6,
+  "recommended_lesson": {
+    "file": "kinematics_2.html",
+    "title": "平均速率、速度與 V-T 圖",
+    "tag": "判讀 V-T 圖斜率與等速段",
+    "url": "https://physical-boys-web.flyer19820218.workers.dev/kinematics_2.html"
+  },
+  "target_seconds": 204
+}
