@@ -232,7 +232,7 @@ def bio_genotype_tts(t: str) -> str:
     """生物遺傳專屬讀音（僅用於配音稿，字幕保留原基因型）：
     顯性大寫字母唸「大X」、隱性小寫字母唸「小x」（例：AA→大A大A、Aa→大A小a、aa→小a小a、Tt→大T小t）。
     """
-    for cap, low in (("A", "a"), ("B", "b"), ("T", "t"), ("R", "r"), ("Y", "y"), ("G", "g"), ("D", "d")):
+    for cap, low in (("A", "a"), ("B", "b"), ("T", "t"), ("R", "r"), ("Y", "y"), ("G", "g"), ("D", "d"), ("F", "f")):
         t = re.sub(rf"(?<![A-Za-z]){cap}{cap}(?![A-Za-z])", f"大{cap}大{cap}", t)
         t = re.sub(rf"(?<![A-Za-z]){cap}{low}(?![A-Za-z])", f"大{cap}小{low}", t)
         t = re.sub(rf"(?<![A-Za-z]){low}{cap}(?![A-Za-z])", f"小{low}大{cap}", t)
