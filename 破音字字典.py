@@ -1,17 +1,26 @@
-# 物理男孩｜破音字與 TTS 代唸字典（執行版）
+# 物理男孩｜破音字與 TTS 代唸字典（執行版 V2｜男女聲分離＋輸出前自動稽核）
 # 依據：破音字與TTS代唸字典_定版.md（彥君老師親耳糾正、實際配音驗證定版）
+# 2026-12-29 Muse 112/115 配音校對重大更新：
+#   1. 嚴禁分號／冒號等標點直接連接英文字母（如「；D」會被念成「表情符號，開心地眨眼睛」），一律改寫為「。選項 A/B/C/D」。
+#   2. 全面停用罕用字「膞」替代「轉」；僅保留已驗證之「自轉→志轉」「公轉→工轉」，其餘「轉」（旋轉、反轉、轉動、轉換、轉移…）依語境保留原字「轉」。
+#   3. 明確保留老師已確認通過的台灣發音：「蒸散→蒸訕」「刻度→柯渡」（禁止修改）。
+#   4. 男女聲（彥君 Helio ／ 曉臻）分別維護代音字表，不可直接共用；任何新代字皆須先試錄驗證。
+#   5. 內建輸出前自動稽核：python3 破音字字典.py --check 112_scripts 115_scripts
 # 只套用於配音稿 tts_text；字幕（subtitle）、標題、選項、圖示文字一律保留正確國字。
+import json
 import re
+import sys
+from pathlib import Path
 
-# 注意順序：長詞／複合詞放前面，單字放後面，避免相互蓋寫。
-PRON = [
-    # ── 一、老師親耳糾正的最高優先強制代唸 ──
-    # 自轉→志轉、公轉→工轉（禁用：字轉、自賺、公囀、公賺）；其餘「轉」統一寫成三聲「膞」由 tts_text() 處理
+# ── 一、男女聲共用（已實際驗證通過；長詞／複合詞放前面，避免相互蓋寫） ──
+COMMON_PRON = [
+    # 老師親耳糾正＋驗證通過（禁止修改）
     ("自轉", "志轉"),
     ("公轉", "工轉"),
-    # 蒸散→蒸訕（禁用舊版「蒸，散」）
+    # 蒸散→蒸訕、刻度→柯渡：2026-12-29 老師已確認通過，禁止修改！
     ("蒸，散", "蒸訕"),
     ("蒸散", "蒸訕"),
+    ("刻度", "柯渡"),
     # 口訣→口，訣（逗號為代唸一部分）
     ("口訣", "口，訣"),
     # 甲處／乙處→甲觸／乙觸（禁用：甲黜、乙黜、假觸）
@@ -52,9 +61,7 @@ PRON = [
     ("參宿四", "身秀四"),
     # 生物與生活高頻破音詞
     ("生長", "生漲"),
-    ("刻度", "柯渡"),
     ("校準", "叫準"),
-    ("LED", "誒柔伊低"),
     ("上皿天平", "上敏天平"),
     ("唾液", "拓液"),
     ("唾腺", "拓腺"),
@@ -150,8 +157,7 @@ PRON = [
     ("當中", "當忠"),
     ("其中", "其忠"),
     ("腦中", "腦忠"),
-
-    # ── 二、三、化學元素與常見化合物強制代唸 ──
+    # 化學元素與常見化合物強制代唸
     ("甲烷", "甲晚"),
     ("乙烷", "乙晚"),
     ("丙烷", "丙晚"),
@@ -227,6 +233,43 @@ PRON = [
     ("唾", "拓"),
 ]
 
+# ── 二、男女聲獨立代音字表（不可混用；新增任何條目皆須先實際試錄驗證） ──
+# 彥君老師（Helio 聲線）專屬覆寫表
+YANJUN_PRON = [
+    # 嚴禁將「轉」代為罕用字「膞」（2026-12-29 實測 33 段異常，已全面停用）
+    # 如未來某詞經實錄確認僅 Helio 需調整，請加於此處並附試錄日期。
+]
+
+# 曉臻老師（女聲聲線）專屬覆寫表
+XIAOZHEN_PRON = [
+    ("LED", "誒柔伊低"),  # 曉臻英文發音較弱時使用；字幕保留 LED
+    ("地軸", "弟軸"),      # 曉臻容易將「地」唸成「的」
+    ("乾", "甘"),          # 曉臻曾把「乾」唸成「錢」
+]
+
+SPEAKER_PRON = {
+    "彥君": YANJUN_PRON,
+    "彥君（Helio）": YANJUN_PRON,
+    "Helio": YANJUN_PRON,
+    "曉臻": XIAOZHEN_PRON,
+}
+
+# 向後相容別名（舊腳本若直接 import PRON / PRON_YANJUN / PRON_XIAOZHEN）
+PRON = COMMON_PRON
+PRON_YANJUN = YANJUN_PRON
+PRON_XIAOZHEN = XIAOZHEN_PRON
+
+
+def normalize_speaker(speaker: str) -> str:
+    if not speaker:
+        return "彥君"
+    s = speaker.strip()
+    if "曉臻" in s:
+        return "曉臻"
+    if "彥君" in s or "Helio" in s or "helio" in s:
+        return "彥君"
+    return s
+
 
 def bio_genotype_tts(t: str) -> str:
     """生物遺傳專屬讀音（僅用於配音稿，字幕保留原基因型）：
@@ -242,18 +285,163 @@ def bio_genotype_tts(t: str) -> str:
     return t
 
 
-def tts_text(t: str) -> str:
-    """套用定版破音字與 TTS 代唸字典（僅用於配音稿，不可用於字幕）。"""
+def sanitize_emoticons(t: str) -> str:
+    """消除可能被 TTS 誤判為表情符號的標點＋英文字母組合（如 ；D → 表情符號，開心地眨眼睛）。
+    - ；A選項 / ；B選項 / ；C選項 / ；D選項 → 。選項 A / B / C / D
+    - ；A / ；B / ；C / ；D（選項代號）→ 。選項 A / B / C / D
+    - ：A / ：B / ：C / ：D（選項代號）→ 。選項 A / B / C / D
+    - 其餘分號／冒號直接接英文字母（非選項）→ 改以句號／逗號搭配中文隔開。
+    """
+    # 先處理 ；A選項 等格式
+    t = re.sub(r"[;；]\s*([ABCD])選項\s*", r"。選項 \1 ", t)
+    # 處理 ；A / ；B / ；C / ；D（排除英文單字開頭，僅比對單字母選項或接中文／標點／空格）
+    t = re.sub(r"[;；]\s*([ABCD])(?![A-Za-z])", r"。選項 \1", t)
+    # 處理 ：A / ：B / ：C / ：D（選項列舉前冒號）
+    t = re.sub(r"[:：]\s*([ABCD])(?![A-Za-z])", r"。選項 \1", t)
+    # 若「選項 X」後面直接緊接中文字且非「、」「跟」「和」「與」「是」「選項」，補單一空格提高清晰度
+    t = re.sub(r"(選項 [ABCD])([\u4e00-\u9fff])", r"\1 \2", t)
+    t = re.sub(r"(選項 [ABCD])  +", r"\1 ", t)
+    # 清除尾端多餘空格（例如「。選項 D 。」）
+    t = re.sub(r" ([。，！？、；：])", r"\1", t)
+    return t
+
+
+def tts_text(t: str, speaker: str = "彥君") -> str:
+    """套用定版破音字與 TTS 代唸字典（僅用於配音稿，不可用於字幕）。
+    支援依 speaker（彥君／曉臻）分別套用獨立字典，並自動清除表情符號組合。
+    注意：不再全面將「轉」替換為罕用字「膞」，僅保留已驗證的「自轉→志轉」「公轉→工轉」。
+    """
+    spk = normalize_speaker(speaker)
+    t = sanitize_emoticons(t)
     t = re.sub(r"[NＮ](?=\s*極)", "恩", t)
     t = re.sub(r"[SＳ](?=\s*極)", "誒死", t)
     t = bio_genotype_tts(t)
-    # 先套用全部詞表（含 自轉→志轉、公轉→工轉、乙處→乙觸、乙烷→乙晚、乙烯→乙西、乙炔→乙缺 等）
-    for src, dst in PRON:
+    # 1. 先套用該聲線專屬字典（優先權高於共用表）
+    for src, dst in SPEAKER_PRON.get(spk, []):
         t = t.replace(src, dst)
-    # 保護 志轉／工轉 的「轉」；其餘「轉」（轉動、旋轉、轉換、轉折…）一律改三聲「膞」
-    t = re.sub(r"(?<![志工])轉", "膞", t)
-    # 獨立代號「乙」強化為三聲「椅」（排除 乙觸／乙晚／乙西／乙缺／乙醇／乙酸 等固定詞）
+    # 2. 再套用男女聲共用驗證表
+    for src, dst in COMMON_PRON:
+        t = t.replace(src, dst)
+    # 3. 獨立代號「乙」強化為三聲「椅」（排除 乙觸／乙晚／乙西／乙缺／乙醇／乙酸 等固定詞）
     t = re.sub(r"乙(?![觸晚西缺醇酸烷烯炔酯醚醛酮])", "椅", t)
-    # 清理重複逗號（例如「口，訣」不會變雙逗號）
+    # 4. 清理重複逗號（例如「口，訣」不會變雙逗號）
     t = t.replace("，，", "，")
     return t
+
+
+# ── 三、劇本輸出前自動檢查（Pre-Export Automated Validator） ──
+# 1) 表情符號／標點直接接英數字或符號組合（防止 ；D、:D、;P、:) 等被 TTS 念成表情符號）
+EMOTICON_PAT = re.compile(r"[;；:：=]\s*[A-Za-z0-9()\[\]<>|\\/_]")
+ASCII_EMOTICON_PAT = re.compile(r"(?<![A-Za-z])(?:XD|xd|T_T|O_O|\^_\^|>_<|-_-|o_o)(?![A-Za-z])")
+
+# 2) 禁用罕用代字與舊版錯誤代字
+FORBIDDEN_TTS_TOKENS = [
+    ("膞", "禁用罕用代字「膞」（造成 Helio 配音念成別字），請依語境改回「轉」或已驗證詞（自轉→志轉、公轉→工轉）"),
+    ("黜", "禁用「黜」（甲黜／乙黜），請用「甲觸／乙觸」"),
+    ("囀", "禁用「囀」（公囀），請用「工轉」"),
+    ("自賺", "禁用「自賺」，請用「志轉」"),
+    ("公賺", "禁用「公賺」，請用「工轉」"),
+    ("字轉", "禁用「字轉」，請用「志轉」"),
+    ("甲完", "禁用舊版「甲完」，請用「甲晚」"),
+    ("乙完", "禁用舊版「乙完」，請用「乙晚」"),
+    ("丙完", "禁用舊版「丙完」，請用「丙晚」"),
+    ("丁完", "禁用舊版「丁完」，請用「丁晚」"),
+    ("蒸，散", "禁用舊版「蒸，散」，請保留已確認的「蒸訕」"),
+    ("貼粉", "禁用「貼粉」，鐵應代唸「帖」（帖粉）"),
+    ("磁貼", "禁用「磁貼」，磁鐵應代唸「磁帖」"),
+    ("養化貼", "禁用「養化貼」，氧化鐵應代唸「養化帖」"),
+    ("……", "配音稿禁用刪節號「……」，請改用逗號或句號"),
+    ("...", "配音稿禁用刪節號「...」，請改用逗號或句號"),
+]
+
+# 3) 字幕禁止出現代唸字（確保正式字幕與配音文字完全分離）
+FORBIDDEN_SUBTITLE_TOKENS = [
+    "膞", "帖粉", "磁帖", "養氣", "輕氣", "二養化探", "雙養水", "輕養化那",
+    "甲晚", "乙晚", "丙晚", "丁晚", "志轉", "工轉", "直量", "重亮",
+    "蒸訕", "柯渡", "叫準", "逃太", "報倒", "批誒區", "甲觸", "乙觸", "口，訣",
+]
+
+VALID_SPEAKERS = {"彥君", "彥君（Helio）", "Helio", "曉臻"}
+
+
+def validate_line(item: dict, context: str = "") -> list[str]:
+    """檢查單句劇本是否符合所有配音與分離規則，回傳錯誤訊息清單（空清單＝通過）。"""
+    errs = []
+    lid = item.get("id", "<missing-id>")
+    prefix = f"[{context}:{lid}]" if context else f"[{lid}]"
+
+    spk = item.get("speaker", "")
+    sub = item.get("subtitle", "")
+    tts = item.get("tts_text", "")
+
+    if not lid or lid == "<missing-id>":
+        errs.append(f"{prefix} 缺少原始段落編號 id")
+    if spk not in VALID_SPEAKERS:
+        errs.append(f"{prefix} 角色 speaker 異常：{spk!r}（應為 彥君 或 曉臻）")
+    if not sub.strip():
+        errs.append(f"{prefix} 正式字幕 subtitle 為空")
+    if not tts.strip():
+        errs.append(f"{prefix} 配音文字 tts_text 為空")
+
+    # 1. 表情符號／標點接字母檢查
+    emo_hits = EMOTICON_PAT.findall(tts)
+    if emo_hits:
+        errs.append(f"{prefix} [{spk}] 偵測到表情符號／標點接字母組合 {emo_hits}（請改寫為「。選項 A/B/C/D」或以中文隔開）")
+    ascii_emo = ASCII_EMOTICON_PAT.findall(tts)
+    if ascii_emo:
+        errs.append(f"{prefix} [{spk}] 偵測到 ASCII 表情符號 {ascii_emo}")
+
+    # 2. 禁用罕用字與舊版代字檢查
+    for tok, msg in FORBIDDEN_TTS_TOKENS:
+        if tok in tts:
+            errs.append(f"{prefix} [{spk}] {msg}")
+
+    # 3. 確認未誤改已核定發音（蒸散→蒸訕、刻度→柯渡）
+    if "蒸散" in tts:
+        errs.append(f"{prefix} [{spk}] 漏換已核定代字：tts_text 出現「蒸散」（應保留「蒸訕」）")
+    if "刻度" in tts:
+        errs.append(f"{prefix} [{spk}] 漏換已核定代字：tts_text 出現「刻度」（應保留「柯渡」）")
+    if "自轉" in tts:
+        errs.append(f"{prefix} [{spk}] 漏換已核定代字：tts_text 出現「自轉」（應為「志轉」）")
+    if "公轉" in tts:
+        errs.append(f"{prefix} [{spk}] 漏換已核定代字：tts_text 出現「公轉」（應為「工轉」）")
+
+    # 4. 正式字幕不得混入代唸字
+    for tok in FORBIDDEN_SUBTITLE_TOKENS:
+        if tok in sub:
+            errs.append(f"{prefix} 正式字幕 subtitle 混入代唸字「{tok}」")
+
+    return errs
+
+
+def validate_script_dir(script_dir: Path) -> tuple[int, list[str]]:
+    """稽核整個年度劇本資料夾（Q01.json..Q50.json + Outros.json），回傳 (總句數, 錯誤清單)。"""
+    total = 0
+    errors = []
+    files = sorted(script_dir.glob("Q*.json"))
+    outros = script_dir / "Outros.json"
+    if outros.exists():
+        files.append(outros)
+    for f in files:
+        data = json.loads(f.read_text(encoding="utf-8"))
+        lines = data if isinstance(data, list) else data.get("lines", [])
+        for item in lines:
+            total += 1
+            errors.extend(validate_line(item, context=f"{script_dir.name}/{f.name}"))
+    return total, errors
+
+
+if __name__ == "__main__":
+    if len(sys.argv) >= 3 and sys.argv[1] == "--check":
+        exit_code = 0
+        for arg in sys.argv[2:]:
+            d = Path(arg)
+            total, errs = validate_script_dir(d)
+            print(f"[CHECK] {d}: {total} lines scanned | {len(errs)} errors")
+            for e in errs:
+                print(f"  ✗ {e}")
+            if errs:
+                exit_code = 1
+        sys.exit(exit_code)
+    else:
+        print("用法：python3 破音字字典.py --check 112_scripts 115_scripts")
