@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1684" height="671" viewBox="0 0 1684 671">
+<title>圖七降雨量 50 mm 參考線｜透明圖層與原題全圖對齊</title>
+<path d="M943 472H1602" stroke="#fff" stroke-width="8" opacity=".8"/>
+<path d="M943 472H1602" stroke="#cf1839" stroke-width="5" stroke-dasharray="14 8"/>
+<circle cx="943" cy="472" r="6" fill="#cf1839"/>
+<text x="931" y="481" text-anchor="end" font-family="sans-serif" font-weight="bold" font-size="25" fill="#cf1839">50</text>
+</svg>

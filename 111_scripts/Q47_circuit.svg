@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+<title>選項 A｜乙測總電流，甲測丙支路電流</title>
+<rect width="960" height="540" rx="24" fill="#f5f9fd"/>
+<g font-family="PingFang TC, Noto Sans TC, Microsoft JhengHei, sans-serif" text-anchor="middle" font-weight="700" fill="#123354" font-size="30">
+<text x="480" y="49" font-size="34">選項 A｜乙測總電流，甲測丙支路電流</text>
+<path d="M100 256V142H860V256" fill="none" stroke="#058581" stroke-width="8" stroke-linejoin="round"/>
+<path d="M100 256H860" fill="none" stroke="#ca8300" stroke-width="8" stroke-linejoin="round"/>
+<path d="M860 256V404H386" fill="none" stroke="#cf4348" stroke-width="8" stroke-linejoin="round"/>
+<path d="M350 404H100V256" fill="none" stroke="#cf4348" stroke-width="8" stroke-linejoin="round"/><path d="M350 382v44 M386 366v76" stroke="#173759" stroke-width="9"/>
+<text x="316" y="385">−</text><text x="420" y="385">＋</text>
+<circle cx="100" cy="256" r="10"/><circle cx="860" cy="256" r="10"/><circle cx="322" cy="142" r="41" fill="white" stroke="#123354" stroke-width="5"/><text x="322" y="153">甲</text><text x="264" y="125">−</text><text x="380" y="125">＋</text><text font-size="24" x="407" y="179">500 mA</text><circle cx="617" cy="404" r="41" fill="white" stroke="#123354" stroke-width="5"/><text x="617" y="415">乙</text><text x="559" y="387">＋</text><text x="675" y="387">−</text><text font-size="24" x="532" y="441">5000 mA</text><rect x="545" y="115" width="140" height="54" fill="white" stroke="#173759" stroke-width="5"/><text x="615" y="152">丙</text><rect x="410" y="229" width="140" height="54" fill="white" stroke="#173759" stroke-width="5"/><text x="480" y="266">丁</text><text x="480" y="508">電池正極 → 乙 → 分流至丙與丁</text>
+</g></svg>
