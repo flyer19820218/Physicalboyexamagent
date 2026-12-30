@@ -127,8 +127,8 @@
       "speaker": "彥君",
       "step": "5_圖解",
       "emotion": "[圖解拆解]",
-      "subtitle": "第二個，我們是用「排水集氣法」收集到幾百克體積的沼氣，能用排水集氣法收集的氣體一定是「難溶於水或微溶於水」，絕對不會「都屬於易溶於水的氣體」！第三個，整個實驗只秤總排開水量、沒分析各種氣體占比，根本不可能憑空算出「甲烷占 20% 左右」！",
-      "tts_text": "第二個，我們是用排水集氣法收集到幾百克體積的沼氣，能用排水集氣法收集的氣體一定是難溶於水或微溶於水，絕對不會都屬於易溶於水的氣體！第三個，整個實驗只秤總排開水量、沒分析各種氣體占比，根本不可能憑空算出甲晚占百分之二十左右！",
+      "subtitle": "第二個，我們是用「排水集氣法」排開幾百公克的水來收集沼氣，能用排水集氣法收集的氣體一定是「難溶於水或微溶於水」，絕對不會「都屬於易溶於水的氣體」！第三個，整個實驗只秤總排開水量、沒分析各種氣體占比，根本不可能憑空算出「甲烷占 20% 左右」！",
+      "tts_text": "第二個，我們是用排水集氣法排開幾百公克的水來收集沼氣，能用排水集氣法收集的氣體一定是難溶於水或微溶於水，絕對不會都屬於易溶於水的氣體！第三個，整個實驗只秤總排開水量、沒分析各種氣體占比，根本不可能憑空算出甲晚占百分之二十左右！",
       "pause_after_ms": 300,
       "highlight_phrase": "",
       "notes": "圖解第2層：排除 B（易溶於水）與 C（無中生有甲烷 20%）。",
@@ -144,7 +144,7 @@
       "pause_after_ms": 350,
       "highlight_phrase": "",
       "notes": "圖解第3層：固定 24 小時 → 排開水量越大＝當天發酵速率越快（D 綠勾）。",
-      "planned_start_s": 186.8
+      "planned_start_s": 187.27
     },
     {
       "id": "Q44_11",
@@ -156,7 +156,7 @@
       "pause_after_ms": 300,
       "highlight_phrase": "",
       "notes": "逐一排除 A、B、C。",
-      "planned_start_s": 206.97
+      "planned_start_s": 207.44
     },
     {
       "id": "Q44_12",
@@ -168,7 +168,7 @@
       "pause_after_ms": 350,
       "highlight_phrase": "",
       "notes": "鎖定答案 D。",
-      "planned_start_s": 227.47
+      "planned_start_s": 227.94
     },
     {
       "id": "Q44_13",
@@ -180,7 +180,7 @@
       "pause_after_ms": 3800,
       "highlight_phrase": "",
       "notes": "自編延伸練習：28℃ 第 3 天最快（278 g）；90℃ 微生物與酵素高溫變性死亡，速率驟降。",
-      "planned_start_s": 243.37
+      "planned_start_s": 243.84
     },
     {
       "id": "Q44_14",
@@ -192,7 +192,7 @@
       "pause_after_ms": 350,
       "highlight_phrase": "",
       "notes": "公布變式答案與反應速率／數據推論心法。",
-      "planned_start_s": 265.29
+      "planned_start_s": 265.76
     },
     {
       "id": "Q44_15",
@@ -204,7 +204,7 @@
       "pause_after_ms": 400,
       "highlight_phrase": "",
       "notes": "推薦真實課程名稱。",
-      "planned_start_s": 285.36
+      "planned_start_s": 285.83
     }
   ],
   "audio_dir": "111_audio/Q44/",
@@ -215,7 +215,7 @@
     "tag": "看懂如何用「固定時間內的產氣量」衡量反應速率快慢",
     "url": "https://physical-boys-web.flyer19820218.workers.dev/chem_reaction_balance_1.html"
   },
-  "target_seconds": 304,
+  "target_seconds": 305,
   "source_slices": [
     {
       "path": "111/111會考自然_第44題.png",

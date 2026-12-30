@@ -130,5 +130,6 @@
 - 第 4 批（Q31–Q40，150 句）：[`111_scripts/Batch4_Q31-Q40.md`](./111_scripts/Batch4_Q31-Q40.md)
 - 第 5 批（Q41–Q50，150 句，含四大題組）：[`111_scripts/Batch5_Q41-Q50.md`](./111_scripts/Batch5_Q41-Q50.md)
 - 10 句輪替加油片尾：[`111_scripts/Outros.md`](./111_scripts/Outros.md) / [`111_scripts/Outros.json`](./111_scripts/Outros.json)
+- **修稿 4 句最小補錄清單（僅 Q19_14、Q20_10、Q31_12、Q44_09，全為彥君 Helio）**：[`111_scripts/Patch_v1_修稿4句補錄清單.md`](./111_scripts/Patch_v1_修稿4句補錄清單.md) / [`111_scripts/Patch_v1_修稿4句補錄清單.json`](./111_scripts/Patch_v1_修稿4句補錄清單.json)（打包為 `111_audio_Patch_v1_4lines.zip`）
 
 > **四段分工提醒**：Muse 完成配音上傳 `111配音_Muse/` 後，先交 **GPT** 執行全卷讀音校對與必要最小補錄複審，通過後再由 **Gemini** 收檔接軌物理男孩實機動畫與 113 Q31–Q37 黃金視覺範本輸出 1080p 單題影片！

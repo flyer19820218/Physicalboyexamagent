@@ -139,8 +139,8 @@
       "speaker": "彥君",
       "step": "5_圖解",
       "emotion": "[圖解拆解]",
-      "subtitle": "最後框出 5 到 10 月：恆春的「灰色長條」在 11 月到隔年 4 月都非常矮小，雨量幾乎全部集中在 5 到 10 月的夏秋兩季，特別是 7、8 月飆破三、五百毫米；相較之下臺北冬夏都有雨，這也完全吻合數據！",
-      "tts_text": "最後框出五到十月：恆春的灰色長條在十一月到隔年四月都非常矮小，雨量幾乎全部集中在五到十月的夏秋兩季，特別是七、八月飆破三、五百毫米；相較之下臺北冬夏都有雨，這也完全吻合數據！",
+      "subtitle": "最後框出 5 到 10 月：恆春的「灰色長條」在 11 月到隔年 4 月都非常矮小，雨量幾乎全部集中在 5 到 10 月的夏秋兩季，特別是 7 月接近 400 毫米、8 月更超過 500 毫米；相較之下臺北冬夏都有雨，這也完全吻合數據！",
+      "tts_text": "最後框出五到十月：恆春的灰色長條在十一月到隔年四月都非常矮小，雨量幾乎全部集中在五到十月的夏秋兩季，特別是七月接近四百毫米、八月更超過五百毫米；相較之下臺北冬夏都有雨，這也完全吻合數據！",
       "pause_after_ms": 350,
       "highlight_phrase": "",
       "notes": "圖解第3層：框亮 5~10 月恆春灰柱雨季集中特徵。",
@@ -156,7 +156,7 @@
       "pause_after_ms": 300,
       "highlight_phrase": "",
       "notes": "確認 B、C、D 皆符合圖表數據。",
-      "planned_start_s": 178.96
+      "planned_start_s": 180.37
     },
     {
       "id": "Q20_12",
@@ -168,7 +168,7 @@
       "pause_after_ms": 350,
       "highlight_phrase": "",
       "notes": "鎖定答案 A。",
-      "planned_start_s": 200.48
+      "planned_start_s": 201.89
     },
     {
       "id": "Q20_13",
@@ -180,7 +180,7 @@
       "pause_after_ms": 3800,
       "highlight_phrase": "",
       "notes": "自編延伸練習：連結東北季風造成北部冬雨、南部乾季。",
-      "planned_start_s": 213.82
+      "planned_start_s": 215.23
     },
     {
       "id": "Q20_14",
@@ -192,7 +192,7 @@
       "pause_after_ms": 350,
       "highlight_phrase": "",
       "notes": "公布變式答案與雙軸氣候圖判讀心法。",
-      "planned_start_s": 234.14
+      "planned_start_s": 235.55
     },
     {
       "id": "Q20_15",
@@ -204,7 +204,7 @@
       "pause_after_ms": 400,
       "highlight_phrase": "",
       "notes": "推薦真實課程名稱。",
-      "planned_start_s": 254.08
+      "planned_start_s": 255.49
     }
   ],
   "audio_dir": "111_audio/Q20/",
@@ -215,5 +215,5 @@
     "tag": "練習判讀雙縱軸氣候圖的氣溫折線與雨量長條",
     "url": "https://physical-boys-web.flyer19820218.workers.dev/weather_forecast_5.html"
   },
-  "target_seconds": 270
+  "target_seconds": 272
 }
