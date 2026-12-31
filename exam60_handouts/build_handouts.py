@@ -487,6 +487,9 @@ def build_css(p: dict, mode: str) -> str:
     .slide-page .teach-fig-wide {{
       max-height: 188px !important;
     }}
+    .slide-page .teach-fig-strip {{
+      max-height: 154px !important;
+    }}
     .slide-page .teach-fig-atlas {{
       max-height: 300px !important;
     }}

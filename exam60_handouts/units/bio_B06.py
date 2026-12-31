@@ -123,6 +123,8 @@ def build_teaching_slides(mode: str, h: dict) -> list:
     p = h["get_palette"](mode, "bio")
     b = lambda ans, w=3.6: h["blk"](ans, mode, w)
     tb = lambda lbl, q, a: h["think_box"](lbl, q, a, mode)
+    resp_file = "B06_resp_student.png" if mode == "student" else "B06_resp_teacher.png"
+    resp_uri = (h["assets_dir"] / resp_file).resolve().as_uri()
 
     s01 = f'''
     <div class="slide">
@@ -145,14 +147,24 @@ def build_teaching_slides(mode: str, h: dict) -> list:
     <div class="slide">
       <div class="slide-hdr">
         <div class="slide-hdr-left"><span class="slide-num">02</span><span class="slide-title">呼吸作用（化學）vs 呼吸運動（物理）</span></div>
-        <span class="badge-tag">必考吸呼比較</span>
+        <span class="badge-tag">物理男孩動畫圖解</span>
       </div>
       <div class="slide-content">
-        <div class="lead-line" style="font-size:8.4pt;">
-          ▸ <b>呼吸作用（粒線體）：</b>養分（葡萄糖）＋ {b("氧氣", 2.4)} → {b("二氧化碳", 3.6)} ＋ 水 ＋ <b>能量</b>（動植物日夜皆進行！）。
+        <div class="lead-line" style="font-size:8.2pt;">
+          ▸ <b>呼吸作用（粒線體）：</b>葡萄糖＋{b("氧氣", 2.2)} → {b("二氧化碳", 3.4)}＋水＋<b>能量</b>（日夜皆進行；呼氣：CO<sub>2</sub> 石灰水濁、水氯化亞鈷粉紅）。
         </div>
-        {_svg_breathing_compare(p, mode)}
-        <div class="note-strip"><b>生物呼吸器官速記：</b>魚類（鰓）、昆蟲（氣管系）、蚯蚓／青蛙（濕潤皮膚＋肺）、鳥類與哺乳類（肺）；植物靠氣孔、皮孔、根部表皮。</div>
+        <div class="cap-fig-box" style="padding:2px 5px;">
+          <img class="cap-fig teach-fig-strip" src="{resp_uri}" style="max-height:112px;">
+        </div>
+        <table class="tbl">
+          <thead>
+            <tr><th style="width:11%">動作</th><th style="width:13%">肋骨</th><th style="width:13%">橫膈</th><th style="width:15%">胸腔體積</th><th style="width:15%">肺內壓力</th><th style="width:33%">氣流與口訣</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><b>吸氣</b></td><td>{b("上舉", 2.2)}</td><td>{b("下降", 2.2)}</td><td>{b("變大", 2.2)}</td><td>{b("變小", 2.2)}</td><td class="left">外界→肺泡（肋上膈下・胸大壓小）</td></tr>
+            <tr><td><b>呼氣</b></td><td>{b("下降", 2.2)}</td><td>{b("上升", 2.2)}</td><td>{b("變小", 2.2)}</td><td>{b("變大", 2.2)}</td><td class="left">肺泡→外界（肋下膈上・胸小壓大）</td></tr>
+          </tbody>
+        </table>
         {tb("115 會考原題", "某人「盡力吸氣」與「盡力呼氣」時，肺內氣體量分別為 5.8 L 與 1.2 L，請問「盡力呼氣」時橫膈與肋骨怎麼動？", "呼氣時胸腔縮小：橫膈「上升」且肋骨「下降」（吸氣才是橫膈下降且肋骨上舉）！",)}
       </div>
     </div>'''
