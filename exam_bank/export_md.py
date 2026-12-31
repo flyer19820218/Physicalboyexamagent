@@ -51,7 +51,10 @@ def export_unit_md(json_path: Path) -> dict:
             for row in tbl["rows"]:
                 lines.append("| " + " | ".join(row) + " |")
             lines.append("")
-        for opt in q["options"]:
+        if q.get("figure"):
+            lines.append(f"![{q['id']} 官方附圖](./figures/{q['figure']})")
+            lines.append("")
+        for opt in q.get("options") or []:
             lines.append(f"- {opt}")
         lines.append("")
         lines.append(f"- **正確答案**：`({q['answer']})`")

@@ -8,6 +8,7 @@
 
 import json
 import math
+import re
 import shutil
 import subprocess
 from pathlib import Path
@@ -15,10 +16,42 @@ from pathlib import Path
 BASE_DIR = Path(__file__).resolve().parent
 REPO_DIR = BASE_DIR.parent
 BANK_DIR = REPO_DIR / "exam_bank"
+FIG_DIR = BANK_DIR / "figures"
 OUT_DIR = BASE_DIR / "output"
 HTML_DIR = BASE_DIR / "html"
 WORKSPACE_MIRROR_OUT = REPO_DIR.parent / "exam60_handouts" / "output"
 CHROME_BIN = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+
+_SUB_MAP = str.maketrans("₀₁₂₃₄₅₆₇₈₉", "0123456789")
+_SUP_MAP = str.maketrans("⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻", "0123456789+-")
+
+
+def fmt_sci(text: str) -> str:
+    """Convert Unicode sub/superscripts and Chinese physics subscripts into crisp HTML <sub>/<sup>."""
+    if not text:
+        return text
+    # Convert runs of Unicode subscripts -> <sub>...</sub>
+    text = re.sub(r"[₀₁₂₃₄₅₆₇₈₉]+", lambda m: f"<sub>{m.group(0).translate(_SUB_MAP)}</sub>", text)
+    # Convert runs of Unicode superscripts -> <sup>...</sup>
+    text = re.sub(r"[⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻]+", lambda m: f"<sup>{m.group(0).translate(_SUP_MAP)}</sup>", text)
+    # Convert Chinese physics subscripts like F甲, F乙, F丙, a甲, a乙, m甲, m乙
+    text = re.sub(r"([Famv])([甲乙丙丁])", r"\1<sub>\2</sub>", text)
+    return text
+
+
+def fmt_svg(text: str) -> str:
+    """Convert Unicode sub/superscripts inside SVG <text> into real <tspan> sub/superscripts."""
+    text = re.sub(
+        r"[₀₁₂₃₄₅₆₇₈₉]+",
+        lambda m: f'<tspan dy="2.2" font-size="72%">{m.group(0).translate(_SUB_MAP)}</tspan><tspan dy="-2.2">&#8203;</tspan>',
+        text,
+    )
+    text = re.sub(
+        r"[⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻]+",
+        lambda m: f'<tspan dy="-2.6" font-size="72%">{m.group(0).translate(_SUP_MAP)}</tspan><tspan dy="2.6">&#8203;</tspan>',
+        text,
+    )
+    return text
 
 
 def get_palette(mode: str, theme: str) -> dict:
@@ -144,9 +177,32 @@ def build_css(p: dict, mode: str) -> str:
       line-height: 0;
       position: relative;
       vertical-align: baseline;
+      font-weight: inherit;
     }}
-    sup {{ top: -0.4em; }}
-    sub {{ bottom: -0.2em; }}
+    sup {{ top: -0.42em; }}
+    sub {{ bottom: -0.26em; }}
+
+    .cap-fig {{
+      display: block;
+      max-width: 100%;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      margin: 0 auto;
+      border-radius: 3px;
+    }}
+    .cap-fig-box {{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #fff;
+      border: 0.6pt solid #CBD5E1;
+      border-radius: 4px;
+      padding: 3px 5px;
+    }}
+    .cap-fig.bw {{
+      filter: grayscale(100%) contrast(1.06);
+    }}
 
     .a4-page {{
       width: 210mm;
@@ -472,11 +528,11 @@ def svg_concept_map(title: str, rows: list, p: dict, mode: str, theme: str) -> s
           <line x1="146" y1="24" x2="146" y2="156" stroke="{c_mut}" stroke-width="1.4"/>
           <line x1="146" y1="{y}" x2="168" y2="{y}" stroke="{c_mut}" stroke-width="1.4"/>
           <rect x="168" y="{y-15}" width="104" height="30" rx="5" fill="{fills[idx]}" stroke="{strokes[idx]}" stroke-width="1.2"/>
-          <text x="220" y="{y+4}" text-anchor="middle" font-size="11" font-weight="700" fill="{c_ink}">{tag}</text>
+          <text x="220" y="{y+4}" text-anchor="middle" font-size="11" font-weight="700" fill="{c_ink}">{fmt_svg(tag)}</text>
           <line x1="272" y1="{y}" x2="338" y2="{y}" stroke="{strokes[idx]}" stroke-width="1.2" marker-end="url(#arrCM)"/>
-          <text x="304" y="{y-4}" text-anchor="middle" font-size="8.8" font-weight="600" fill="{c_mut}">{mid}</text>
-          <text x="348" y="{y-2}" font-size="11.2" font-weight="700" fill="{c_ink}">{heading}</text>
-          <text x="348" y="{y+12}" font-size="9.2" fill="{c_mut}">{sub}</text>
+          <text x="304" y="{y-4}" text-anchor="middle" font-size="8.8" font-weight="600" fill="{c_mut}">{fmt_svg(mid)}</text>
+          <text x="348" y="{y-2}" font-size="11.2" font-weight="700" fill="{c_ink}">{fmt_svg(heading)}</text>
+          <text x="348" y="{y+12}" font-size="9.2" fill="{c_mut}">{fmt_svg(sub)}</text>
           <line x1="348" y1="{y+18}" x2="684" y2="{y+18}" stroke="#E2E8F0" stroke-width="0.7"/>
         ''')
     return f'''
@@ -513,7 +569,7 @@ def svg_chem_classify_flow(p: dict, mode: str) -> str:
         <line x1="114" y1="27" x2="142" y2="27" stroke="{mut}" stroke-width="1.3" marker-end="url(#arr2)"/>
         <rect x="145" y="4" width="166" height="46" rx="5" fill="#fff" stroke="{mut}" stroke-width="1.1" stroke-dasharray="4,2"/>
         <text x="228" y="20" text-anchor="middle" font-size="9.8" font-weight="700" fill="{ink}">是「純碳元素」或「例外」嗎？</text>
-        <text x="228" y="34" text-anchor="middle" font-size="8.4" fill="{mut}">石墨 C、CO／CO₂、碳酸鹽、</text>
+        <text x="228" y="34" text-anchor="middle" font-size="8.4" fill="{mut}">{fmt_svg("石墨 C、CO／CO₂、碳酸鹽、")}</text>
         <text x="228" y="45" text-anchor="middle" font-size="8.4" fill="{mut}">碳酸氫鹽、氰化物</text>
         <line x1="311" y1="16" x2="364" y2="16" stroke="{b2_bd}" stroke-width="1.3" marker-end="url(#arr2)"/>
         <text x="337" y="12" text-anchor="middle" font-size="8.8" font-weight="700" fill="{b2_bd}">是</text>
@@ -522,7 +578,7 @@ def svg_chem_classify_flow(p: dict, mode: str) -> str:
         <line x1="311" y1="39" x2="364" y2="39" stroke="{b1_bd}" stroke-width="1.3" marker-end="url(#arr2)"/>
         <text x="337" y="35" text-anchor="middle" font-size="8.8" font-weight="700" fill="{b1_bd}">否</text>
         <rect x="367" y="29" width="318" height="22" rx="4" fill="{b1_bg}" stroke="{b1_bd}" stroke-width="1.1"/>
-        <text x="526" y="44" text-anchor="middle" font-size="9.8" font-weight="700" fill="{ink}">有機化合物（如甲烷 CH₄、乙醇、乙酸、糖類）</text>
+        <text x="526" y="44" text-anchor="middle" font-size="9.8" font-weight="700" fill="{ink}">{fmt_svg("有機化合物（如甲烷 CH₄、乙醇、乙酸、糖類）")}</text>
       </svg>
     </div>'''
 
@@ -776,7 +832,7 @@ def svg_motion_three_graphs(p: dict, mode: str) -> str:
         '''
 
     t_area = "面積＝位移" if mode == "teacher" else "面積＝＿＿"
-    t_g = "g＝9.8 m/s²" if mode == "teacher" else "g＝＿＿ m/s²"
+    t_g = fmt_svg("g＝9.8 m/s²") if mode == "teacher" else fmt_svg("g＝＿＿ m/s²")
     return f'''
     <div class="svg-wrap">
       <svg viewBox="0 0 690 158" width="100%" height="152">
@@ -810,7 +866,7 @@ def svg_motion_three_graphs(p: dict, mode: str) -> str:
         <rect x="4" y="81" width="110" height="74" rx="5" fill="{p['accent_soft']}" stroke="{c2}" stroke-width="0.9"/>
         <text x="59" y="104" text-anchor="middle" font-size="10" font-weight="800" fill="{ink}">等加速度運動</text>
         <text x="59" y="118" text-anchor="middle" font-size="8.8" font-weight="700" fill="{c2}">（例：自由落體）</text>
-        <text x="59" y="133" text-anchor="middle" font-size="8.2" fill="{mut}">受定力・v₀＝0 落下</text>
+        <text x="59" y="133" text-anchor="middle" font-size="8.2" fill="{mut}">{fmt_svg("受定力・v₀＝0 落下")}</text>
 
         {axes(148, 142, 128, 48, "v")}
         <polygon points="148,142 256,142 256,99" fill="{fill_pos}"/>
@@ -927,268 +983,87 @@ def svg_same_shape_graph(kind: str, p: dict, mode: str) -> str:
 
 
 # ==============================================================================
-# CAP PAST EXAM VISUAL SVGs (100% Faithful to Official Exam Figures)
+# CAP PAST EXAM SLIDE RENDERER (100% Original Official CAP Figures!)
 # ==============================================================================
-
-def render_cap_visual(key: str, p: dict, mode: str) -> str:
-    ink, mut, grid = p["ink"], p["muted"], p["grid"]
-    c1, c2 = p["primary"], p["accent"]
-    c3 = "#C81E1E" if mode == "teacher" else "#111827"
-
-    if key == "cap114_q21":
-        # Faithful dual-chart reproduction of CAP 114 Q21 圖(十一): 50°C (0-3.5%) vs 70°C (0-7.0%)
-        return f'''
-        <svg viewBox="0 0 280 112" width="100%" height="106">
-          <rect x="1" y="1" width="278" height="110" rx="4" fill="#fff" stroke="#CBD5E1" stroke-width="0.8"/>
-          <!-- Left: 50°C -->
-          <text x="72" y="13" text-anchor="middle" font-size="8.6" font-weight="800" fill="{ink}">50°C（縱軸 0～3.5%）</text>
-          <line x1="28" y1="88" x2="122" y2="88" stroke="{ink}" stroke-width="1"/>
-          <line x1="28" y1="88" x2="28" y2="20" stroke="{ink}" stroke-width="1"/>
-          <text x="25" y="24" text-anchor="end" font-size="7" fill="{mut}">3.5</text>
-          <text x="25" y="56" text-anchor="end" font-size="7" fill="{mut}">1.5</text>
-          <text x="25" y="90" text-anchor="end" font-size="7" fill="{mut}">0</text>
-          <text x="74" y="102" text-anchor="middle" font-size="7.2" fill="{mut}">浸入時間 0～150 hr</text>
-          <path d="M28,88 Q52,62 114,50" fill="none" stroke="{c3}" stroke-width="1.5"/>
-          <path d="M28,88 Q65,70 114,57" fill="none" stroke="{c2}" stroke-width="1.5" stroke-dasharray="3,2"/>
-          <path d="M28,88 Q70,82 114,76" fill="none" stroke="{c1}" stroke-width="1.8"/>
-          <text x="116" y="51" font-size="7" font-weight="700" fill="{c3}">PET</text>
-          <text x="116" y="60" font-size="7" font-weight="700" fill="{c2}">POM</text>
-          <text x="116" y="79" font-size="7" font-weight="700" fill="{c1}">PP</text>
-
-          <!-- Right: 70°C -->
-          <text x="210" y="13" text-anchor="middle" font-size="8.6" font-weight="800" fill="{ink}">70°C（縱軸 0～7.0%）</text>
-          <line x1="164" y1="88" x2="256" y2="88" stroke="{ink}" stroke-width="1"/>
-          <line x1="164" y1="88" x2="164" y2="20" stroke="{ink}" stroke-width="1"/>
-          <text x="161" y="24" text-anchor="end" font-size="7" fill="{mut}">7.0</text>
-          <text x="161" y="56" text-anchor="end" font-size="7" fill="{mut}">3.0</text>
-          <text x="161" y="90" text-anchor="end" font-size="7" fill="{mut}">0</text>
-          <text x="210" y="102" text-anchor="middle" font-size="7.2" fill="{mut}">浸入時間 0～150 hr</text>
-          <path d="M164,88 Q186,38 250,27" fill="none" stroke="{c3}" stroke-width="1.5"/>
-          <path d="M164,88 Q184,62 250,60" fill="none" stroke="{c2}" stroke-width="1.5" stroke-dasharray="3,2"/>
-          <path d="M164,88 Q196,74 250,74" fill="none" stroke="{c1}" stroke-width="1.8"/>
-          <text x="252" y="29" font-size="7" font-weight="700" fill="{c3}">PET</text>
-          <text x="252" y="62" font-size="7" font-weight="700" fill="{c2}">POM</text>
-          <text x="252" y="77" font-size="7" font-weight="700" fill="{c1}">PP</text>
-        </svg>'''
-
-    if key == "cap113_q1":
-        return f'''
-        <svg viewBox="0 0 210 92" width="100%" height="88">
-          <rect x="2" y="2" width="206" height="88" rx="4" fill="#fff" stroke="#CBD5E1" stroke-width="0.9"/>
-          <polyline points="28,68 58,20 98,66 138,20 180,22" fill="none" stroke="{c2}" stroke-width="1.7" stroke-dasharray="4,3"/>
-          <line x1="28" y1="68" x2="180" y2="22" stroke="{c1}" stroke-width="2.1"/>
-          <circle cx="28" cy="68" r="3.6" fill="{ink}"/>
-          <text x="19" y="72" text-anchor="end" font-size="10.5" font-weight="800" fill="{ink}">X</text>
-          <circle cx="180" cy="22" r="3.6" fill="{ink}"/>
-          <text x="188" y="26" font-size="10.5" font-weight="800" fill="{ink}">Y</text>
-          <text x="122" y="64" font-size="10" font-weight="800" fill="{c1}">甲（實線）</text>
-          <text x="68" y="16" font-size="10" font-weight="800" fill="{c2}">乙（虛線）</text>
-          <text x="105" y="84" text-anchor="middle" font-size="8.2" fill="{mut}">圖（一）</text>
-        </svg>'''
-
-    if key == "cap105_q12":
-        return f'''
-        <svg viewBox="0 0 220 74" width="100%" height="72">
-          <rect x="2" y="2" width="216" height="70" rx="4" fill="#fff" stroke="#CBD5E1" stroke-width="0.9"/>
-          <text x="18" y="17" font-size="8.2" font-weight="700" fill="{mut}">← 西</text>
-          <text x="202" y="17" text-anchor="end" font-size="8.2" font-weight="700" fill="{mut}">東 →</text>
-          <line x1="22" y1="42" x2="198" y2="42" stroke="{ink}" stroke-width="1.6"/>
-          <circle cx="46" cy="42" r="3.8" fill="{c2}"/>
-          <circle cx="96" cy="42" r="3.8" fill="{c1}"/>
-          <circle cx="184" cy="42" r="3.8" fill="{c1}"/>
-          <text x="46" y="33" text-anchor="middle" font-size="10" font-weight="800" fill="{c2}">S</text>
-          <text x="96" y="33" text-anchor="middle" font-size="10" font-weight="800" fill="{c1}">P(起點)</text>
-          <text x="184" y="33" text-anchor="middle" font-size="10" font-weight="800" fill="{c1}">Q</text>
-          <text x="71" y="58" text-anchor="middle" font-size="8.8" font-weight="700" fill="{mut}">5 m</text>
-          <text x="140" y="58" text-anchor="middle" font-size="8.8" font-weight="700" fill="{mut}">10 m</text>
-        </svg>'''
-
-    if key == "cap106_q51":
-        posts = "".join(f'<line x1="{18+i*18}" y1="36" x2="{18+i*18}" y2="54" stroke="{mut}" stroke-width="1.5"/>' for i in range(11))
-        return f'''
-        <svg viewBox="0 0 220 74" width="100%" height="72">
-          <rect x="2" y="2" width="216" height="70" rx="4" fill="#fff" stroke="#CBD5E1" stroke-width="0.9"/>
-          <line x1="12" y1="45" x2="208" y2="45" stroke="{mut}" stroke-width="1"/>
-          {posts}
-          <!-- Photo positions at 0, 2, 5, 10 -->
-          <circle cx="18" cy="26" r="4" fill="{c1}"/><text x="18" y="17" text-anchor="middle" font-size="8" font-weight="700" fill="{ink}">照1</text>
-          <circle cx="54" cy="26" r="4" fill="{c1}"/><text x="54" y="17" text-anchor="middle" font-size="8" font-weight="700" fill="{ink}">照2</text>
-          <circle cx="108" cy="26" r="4" fill="{c1}"/><text x="108" y="17" text-anchor="middle" font-size="8" font-weight="700" fill="{ink}">照3</text>
-          <circle cx="198" cy="26" r="4" fill="{c1}"/><text x="198" y="17" text-anchor="middle" font-size="8" font-weight="700" fill="{ink}">照4</text>
-          <text x="36" y="66" text-anchor="middle" font-size="8.2" font-weight="700" fill="{c1}">2格(t₁)</text>
-          <text x="81" y="66" text-anchor="middle" font-size="8.2" font-weight="700" fill="{c1}">3格(t₂)</text>
-          <text x="153" y="66" text-anchor="middle" font-size="8.2" font-weight="700" fill="{c1}">5格(t₃)</text>
-        </svg>'''
-
-    if key == "cap109_q29":
-        return f'''
-        <svg viewBox="0 0 260 98" width="100%" height="94">
-          <rect x="1" y="1" width="258" height="96" rx="4" fill="#fff" stroke="#CBD5E1" stroke-width="0.9"/>
-          <!-- Top street map -->
-          <line x1="16" y1="28" x2="244" y2="28" stroke="{ink}" stroke-width="1.5"/>
-          <circle cx="18" cy="28" r="3" fill="{ink}"/><text x="18" y="18" text-anchor="middle" font-size="7.6" font-weight="700" fill="{ink}">醫院</text>
-          <circle cx="54" cy="28" r="3" fill="{ink}"/><text x="54" y="18" text-anchor="middle" font-size="7.6" font-weight="700" fill="{ink}">超商</text>
-          <circle cx="106" cy="28" r="3" fill="{ink}"/><text x="106" y="18" text-anchor="middle" font-size="7.6" font-weight="700" fill="{ink}">銀行</text>
-          <circle cx="142" cy="28" r="3" fill="{ink}"/><text x="142" y="18" text-anchor="middle" font-size="7.6" font-weight="700" fill="{ink}">書局</text>
-          <circle cx="240" cy="28" r="3.5" fill="{c1}"/><text x="240" y="18" text-anchor="middle" font-size="7.8" font-weight="800" fill="{c1}">車站</text>
-          <text x="36" y="40" text-anchor="middle" font-size="7.4" fill="{mut}">100m</text>
-          <text x="80" y="40" text-anchor="middle" font-size="7.4" fill="{mut}">150m</text>
-          <text x="124" y="40" text-anchor="middle" font-size="7.4" fill="{mut}">100m</text>
-          <text x="191" y="40" text-anchor="middle" font-size="7.4" fill="{mut}">300m</text>
-          <!-- Bottom v-t trapezoid (area = 350 m) -->
-          <line x1="36" y1="84" x2="232" y2="84" stroke="{ink}" stroke-width="1.1"/>
-          <line x1="36" y1="84" x2="36" y2="50" stroke="{ink}" stroke-width="1.1"/>
-          <polygon points="36,84 82,58 182,58 220,84" fill="{p['fill_pos']}" stroke="{c1}" stroke-width="1.5"/>
-          <text x="130" y="75" text-anchor="middle" font-size="8.2" font-weight="800" fill="{c1}">面積＝位移＝350 m</text>
-          <text x="30" y="56" text-anchor="end" font-size="7.5" fill="{ink}">v</text>
-          <text x="235" y="87" font-size="7.5" fill="{ink}">t(s)</text>
-          <text x="220" y="93" text-anchor="middle" font-size="7.2" fill="{mut}">500</text>
-        </svg>'''
-
-    if key == "cap111_q25":
-        ox, oy, dx, dy = 28, 46, 24, 13
-        vlines = "".join(f'<line x1="{ox+i*dx}" y1="{oy-2*dy-4}" x2="{ox+i*dx}" y2="{oy+3*dy+3}" stroke="{grid}" stroke-width="0.7"/>' for i in range(1, 5))
-        hlines = "".join(f'<line x1="{ox}" y1="{oy+j*dy}" x2="{ox+4*dx+6}" y2="{oy+j*dy}" stroke="{grid}" stroke-width="0.7"/>' for j in (-2, -1, 1, 2, 3))
-        return f'''
-        <svg viewBox="0 0 170 106" width="100%" height="102">
-          <defs>
-            <marker id="arrQ25b" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto">
-              <path d="M0,1 L8,5 L0,9 z" fill="{ink}"/>
-            </marker>
-          </defs>
-          <rect x="1" y="1" width="168" height="104" rx="4" fill="#fff" stroke="#CBD5E1" stroke-width="0.8"/>
-          {vlines}{hlines}
-          <line x1="{ox}" y1="{oy+3*dy+5}" x2="{ox}" y2="{oy-2*dy-7}" stroke="{ink}" stroke-width="1.2" marker-end="url(#arrQ25b)"/>
-          <line x1="{ox}" y1="{oy}" x2="{ox+4*dx+14}" y2="{oy}" stroke="{ink}" stroke-width="1.2" marker-end="url(#arrQ25b)"/>
-          <text x="{ox+4}" y="{oy-2*dy-8}" font-size="8.2" font-weight="700" fill="{ink}">v(m/s)</text>
-          <text x="{ox+4*dx+16}" y="{oy+3}" font-size="8.2" font-weight="700" fill="{ink}">t(s)</text>
-          <text x="{ox-5}" y="{oy+3}" text-anchor="end" font-size="8.2" font-weight="700" fill="{ink}">0</text>
-          <line x1="{ox}" y1="{oy-2*dy}" x2="{ox+4*dx+6}" y2="{oy-2*dy}" stroke="{c1}" stroke-width="1.9"/>
-          <text x="{ox+3*dx+4}" y="{oy-2*dy-2}" font-size="9" font-weight="800" fill="{c1}">甲</text>
-          <line x1="{ox}" y1="{oy}" x2="{ox+4*dx+6}" y2="{oy}" stroke="{ink}" stroke-width="2"/>
-          <text x="{ox+3*dx+4}" y="{oy-3}" font-size="9" font-weight="800" fill="{ink}">乙</text>
-          <line x1="{ox}" y1="{oy}" x2="{ox+4*dx+6}" y2="{oy+2*dy+3}" stroke="{c2}" stroke-width="1.9"/>
-          <text x="{ox+3*dx+4}" y="{oy+1.3*dy}" font-size="9" font-weight="800" fill="{c2}">丙</text>
-          <line x1="{ox}" y1="{oy+1*dy}" x2="{ox+4*dx+6}" y2="{oy+3*dy+3}" stroke="{c3}" stroke-width="1.9"/>
-          <text x="{ox+2*dx-4}" y="{oy+2.85*dy}" font-size="9" font-weight="800" fill="{c3}">丁</text>
-          <text x="85" y="100" text-anchor="middle" font-size="7.8" fill="{mut}">圖（十四）</text>
-        </svg>'''
-
-    if key == "cap107_q38":
-        return f'''
-        <svg viewBox="0 0 180 96" width="100%" height="92">
-          <rect x="1" y="1" width="178" height="94" rx="4" fill="#fff" stroke="#CBD5E1" stroke-width="0.8"/>
-          <line x1="32" y1="78" x2="164" y2="78" stroke="{ink}" stroke-width="1.2"/>
-          <line x1="32" y1="78" x2="32" y2="12" stroke="{ink}" stroke-width="1.2"/>
-          <text x="28" y="16" text-anchor="end" font-size="8" font-weight="700" fill="{ink}">v</text>
-          <text x="166" y="81" font-size="8" font-weight="700" fill="{ink}">t</text>
-          <!-- Dashed guides at t=15 (x=88), t=25 (x=144) -->
-          <line x1="88" y1="54" x2="88" y2="78" stroke="{grid}" stroke-dasharray="2,2"/>
-          <line x1="144" y1="22" x2="144" y2="78" stroke="{grid}" stroke-dasharray="2,2"/>
-          <line x1="32" y1="54" x2="88" y2="54" stroke="{grid}" stroke-dasharray="2,2"/>
-          <line x1="32" y1="46" x2="144" y2="46" stroke="{grid}" stroke-dasharray="2,2"/>
-          <line x1="32" y1="22" x2="144" y2="22" stroke="{grid}" stroke-dasharray="2,2"/>
-          <!-- 甲: (15,3)->(25,7) ; 乙: (15,3)->(25,4) -->
-          <polyline points="32,78 88,54 144,22" fill="none" stroke="{c1}" stroke-width="2"/>
-          <polyline points="32,78 88,54 144,46" fill="none" stroke="{c2}" stroke-width="2"/>
-          <text x="148" y="24" font-size="9" font-weight="800" fill="{c1}">甲</text>
-          <text x="148" y="49" font-size="9" font-weight="800" fill="{c2}">乙</text>
-          <text x="28" y="25" text-anchor="end" font-size="7.5" fill="{mut}">7</text>
-          <text x="28" y="49" text-anchor="end" font-size="7.5" fill="{mut}">4</text>
-          <text x="28" y="57" text-anchor="end" font-size="7.5" fill="{mut}">3</text>
-          <text x="88" y="88" text-anchor="middle" font-size="7.5" fill="{mut}">15</text>
-          <text x="144" y="88" text-anchor="middle" font-size="7.5" fill="{mut}">25</text>
-        </svg>'''
-
-    if key == "cap109_q24":
-        return f'''
-        <svg viewBox="0 0 180 92" width="100%" height="88">
-          <rect x="1" y="1" width="178" height="90" rx="4" fill="#fff" stroke="#CBD5E1" stroke-width="0.8"/>
-          <text x="90" y="13" text-anchor="middle" font-size="8" font-weight="700" fill="{mut}">正確趨勢示意（選項 B）</text>
-          <line x1="28" y1="74" x2="162" y2="74" stroke="{ink}" stroke-width="1.2"/>
-          <line x1="28" y1="74" x2="28" y2="18" stroke="{ink}" stroke-width="1.2"/>
-          <line x1="92" y1="36" x2="92" y2="74" stroke="{grid}" stroke-dasharray="3,2"/>
-          <polyline points="28,68 92,36 154,24" fill="none" stroke="{c1}" stroke-width="2.1"/>
-          <text x="34" y="41" font-size="8" font-weight="700" fill="{c1}">陡(a₁大)</text>
-          <text x="116" y="21" font-size="8" font-weight="700" fill="{c2}">緩(a₂小)</text>
-          <text x="92" y="84" text-anchor="middle" font-size="7.6" fill="{mut}">t=15 s</text>
-          <text x="23" y="24" text-anchor="end" font-size="8" font-weight="700" fill="{ink}">v</text>
-          <text x="166" y="77" font-size="8" font-weight="700" fill="{ink}">t</text>
-        </svg>'''
-
-    if key == "cap114_q39":
-        # 100% faithful CAP 114 Q39 圖(二十二): (0,0)->(4,16)->(6,16)->(10,0)
-        ox, oy, dx, dy = 28, 78, 22, 13
-        vlines = "".join(f'<line x1="{ox+i*dx}" y1="{oy-4*dy-4}" x2="{ox+i*dx}" y2="{oy}" stroke="{grid}" stroke-width="0.7"/>' for i in range(1, 6))
-        hlines = "".join(f'<line x1="{ox}" y1="{oy-j*dy}" x2="{ox+5*dx+8}" y2="{oy-j*dy}" stroke="{grid}" stroke-width="0.7"/>' for j in range(1, 5))
-        return f'''
-        <svg viewBox="0 0 172 100" width="100%" height="96">
-          <defs>
-            <marker id="arrQ39" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto">
-              <path d="M0,1 L8,5 L0,9 z" fill="{ink}"/>
-            </marker>
-          </defs>
-          <rect x="1" y="1" width="170" height="98" rx="4" fill="#fff" stroke="#CBD5E1" stroke-width="0.8"/>
-          {vlines}{hlines}
-          <line x1="{ox}" y1="{oy}" x2="{ox}" y2="{oy-4*dy-10}" stroke="{ink}" stroke-width="1.2" marker-end="url(#arrQ39)"/>
-          <line x1="{ox}" y1="{oy}" x2="{ox+5*dx+14}" y2="{oy}" stroke="{ink}" stroke-width="1.2" marker-end="url(#arrQ39)"/>
-          <text x="{ox+4}" y="{oy-4*dy-11}" font-size="8" font-weight="700" fill="{ink}">v(m/s)</text>
-          <text x="{ox+5*dx+16}" y="{oy+3}" font-size="8" font-weight="700" fill="{ink}">t(s)</text>
-          <polyline points="{ox},{oy} {ox+2*dx},{oy-4*dy} {ox+3*dx},{oy-4*dy} {ox+5*dx},{oy}" fill="none" stroke="{c1}" stroke-width="2.1"/>
-          <text x="{ox-4}" y="{oy-4*dy+3}" text-anchor="end" font-size="7.4" fill="{ink}">16</text>
-          <text x="{ox-4}" y="{oy-2*dy+3}" text-anchor="end" font-size="7.4" fill="{ink}">8</text>
-          <text x="{ox-4}" y="{oy+3}" text-anchor="end" font-size="7.4" fill="{ink}">0</text>
-          <text x="{ox+1*dx}" y="{oy+9}" text-anchor="middle" font-size="7.4" fill="{ink}">2</text>
-          <text x="{ox+2*dx}" y="{oy+9}" text-anchor="middle" font-size="7.4" fill="{ink}">4</text>
-          <text x="{ox+3*dx}" y="{oy+9}" text-anchor="middle" font-size="7.4" fill="{ink}">6</text>
-          <text x="{ox+4*dx}" y="{oy+9}" text-anchor="middle" font-size="7.4" fill="{ink}">8</text>
-          <text x="{ox+5*dx}" y="{oy+9}" text-anchor="middle" font-size="7.4" fill="{ink}">10</text>
-          <text x="86" y="95" text-anchor="middle" font-size="7.8" fill="{mut}">圖（二十二）</text>
-        </svg>'''
-
-    return ""
-
 
 def render_cap_slide(slide_num: int, q: dict, p: dict, mode: str) -> str:
     b = lambda ans, w=2.2: blk(ans, mode, w)
-    vis_key = q.get("visual")
-    # Note: for CAP 109 Q24, don't show the answer diagram in student edition!
-    show_vis = vis_key and not (vis_key == "cap109_q24" and mode == "student")
+    fig_name = q.get("figure")
+    fig_layout = q.get("figure_layout", "side")
+    img_cls = "cap-fig bw" if mode == "student" else "cap-fig"
+
+    stem_html = fmt_sci(q["stem"])
+    key_q_html = fmt_sci(q["key_question"])
+    key_a_html = fmt_sci(q["key_answer"])
 
     table_html = ""
     if q.get("table"):
         tbl = q["table"]
-        ths = "".join(f"<th>{h}</th>" for h in tbl["headers"])
+        ths = "".join(f"<th>{fmt_sci(h)}</th>" for h in tbl["headers"])
         rows_html = []
         hl = tbl.get("highlight_row")
         for r_idx, r in enumerate(tbl["rows"]):
             cls = ' class="highlight-row"' if (mode == "teacher" and hl == r_idx) else ""
-            tds = "".join(f"<td>{c}</td>" for c in r)
+            tds = "".join(f"<td>{fmt_sci(c)}</td>" for c in r)
             rows_html.append(f"<tr{cls}>{tds}</tr>")
         table_html = f'<table class="tbl" style="width:94%;margin:1px auto;"><thead><tr>{ths}</tr></thead><tbody>{"".join(rows_html)}</tbody></table>'
 
-    max_opt_len = max(len(o) for o in q["options"])
-    if max_opt_len <= 9:
-        opt_cls = "cap-opts four-col"
-    elif max_opt_len <= 20 and not show_vis:
-        opt_cls = "cap-opts"
-    else:
-        opt_cls = "cap-opts one-col"
-    opts_html = f'<div class="{opt_cls}">' + "".join(f"<div>{o}</div>" for o in q["options"]) + "</div>"
+    opts = q.get("options") or []
+    opts_html = ""
+    if opts:
+        max_opt_len = max(len(o) for o in opts)
+        if max_opt_len <= 9 and fig_layout not in ("side_wide",):
+            opt_cls = "cap-opts four-col"
+        elif max_opt_len <= 18 and fig_layout in (None, "below"):
+            opt_cls = "cap-opts"
+        else:
+            opt_cls = "cap-opts one-col"
+        opts_html = f'<div class="{opt_cls}">' + "".join(f"<div>{fmt_sci(o)}</div>" for o in opts) + "</div>"
 
-    if show_vis:
-        vis_svg = render_cap_visual(vis_key, p, mode)
-        body_main = f'''
-        <div style="display:grid;grid-template-columns:1.38fr 0.96fr;gap:8px;align-items:center;">
-          <div>
-            <div class="cap-stem">{q['stem']}</div>
-            {opts_html}
-          </div>
-          <div>{vis_svg}</div>
-        </div>'''
+    if fig_name:
+        fig_uri = (FIG_DIR / fig_name).resolve().as_uri()
+        if fig_layout == "below_options":
+            # Official graphic options (A)(B)(C)(D) right below stem (e.g. CAP 109 Q24)
+            body_main = f'''
+            <div class="cap-stem">{stem_html}</div>
+            <div class="cap-fig-box" style="padding:3px 6px;">
+              <img class="{img_cls}" src="{fig_uri}" style="max-height:112px;">
+            </div>'''
+        elif fig_layout == "below":
+            # Wide figure below stem + options below figure (e.g. CAP 109 Q29)
+            body_main = f'''
+            <div class="cap-stem">{stem_html}</div>
+            <div class="cap-fig-box" style="padding:2px 6px;">
+              <img class="{img_cls}" src="{fig_uri}" style="max-height:92px;">
+            </div>
+            {opts_html}'''
+        elif fig_layout == "side_wide":
+            # Wide figure on right (e.g. CAP 114 Q21, CAP 106 Q51)
+            body_main = f'''
+            <div style="display:grid;grid-template-columns:1.12fr 1.08fr;gap:7px;align-items:center;">
+              <div>
+                <div class="cap-stem">{stem_html}</div>
+                {opts_html}
+              </div>
+              <div class="cap-fig-box">
+                <img class="{img_cls}" src="{fig_uri}" style="max-height:132px;">
+              </div>
+            </div>'''
+        else:
+            # Standard side-by-side figure on right
+            body_main = f'''
+            <div style="display:grid;grid-template-columns:1.32fr 0.92fr;gap:8px;align-items:center;">
+              <div>
+                <div class="cap-stem">{stem_html}</div>
+                {opts_html}
+              </div>
+              <div class="cap-fig-box">
+                <img class="{img_cls}" src="{fig_uri}" style="max-height:134px;">
+              </div>
+            </div>'''
     else:
         body_main = f'''
-        <div class="cap-stem">{q['stem']}</div>
+        <div class="cap-stem">{stem_html}</div>
         {table_html}
         {opts_html}'''
 
@@ -1197,7 +1072,7 @@ def render_cap_slide(slide_num: int, q: dict, p: dict, mode: str) -> str:
       <div class="slide-hdr">
         <div class="slide-hdr-left">
           <span class="slide-num">{slide_num:02d}</span>
-          <span class="slide-title">{q['year']} 年國中教育會考自然科｜{q['topic']}</span>
+          <span class="slide-title">{q['year']} 年國中教育會考自然科｜{fmt_sci(q['topic'])}</span>
         </div>
         <div class="slide-hdr-right">
           <span class="badge-tag">第 {q['number']} 題</span>
@@ -1206,7 +1081,7 @@ def render_cap_slide(slide_num: int, q: dict, p: dict, mode: str) -> str:
       </div>
       <div class="slide-content">
         {body_main}
-        {think_box("解題關鍵", q['key_question'], q['key_answer'], mode)}
+        {think_box("解題關鍵", key_q_html, key_a_html, mode)}
       </div>
     </div>'''
 
