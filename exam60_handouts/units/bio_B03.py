@@ -148,6 +148,10 @@ def build_teaching_slides(mode: str, h: dict) -> list:
     p = h["get_palette"](mode, "bio")
     b = lambda ans, w=3.6: h["blk"](ans, mode, w)
     tb = lambda lbl, q, a: h["think_box"](lbl, q, a, mode)
+    img_cls = "cap-fig teach-fig bw" if mode == "student" else "cap-fig teach-fig"
+    wide_cls = "cap-fig teach-fig-wide bw" if mode == "student" else "cap-fig teach-fig-wide"
+    starch_uri = (h["assets_dir"] / "B03_starch_test.png").resolve().as_uri()
+    lock_uri = (h["assets_dir"] / "B03_enzyme_lock.png").resolve().as_uri()
 
     s01 = f'''
     <div class="slide">
@@ -207,13 +211,18 @@ def build_teaching_slides(mode: str, h: dict) -> list:
     s03 = f'''
     <div class="slide">
       <div class="slide-hdr">
-        <div class="slide-hdr-left"><span class="slide-num">03</span><span class="slide-title">酵素（酶）的四大特性與環境影響曲線</span></div>
+        <div class="slide-hdr-left"><span class="slide-num">03</span><span class="slide-title">酵素（酶）的專一性與溫度／pH 曲線</span></div>
         <span class="badge-tag">會考最高頻</span>
       </div>
       <div class="slide-content">
-        {_svg_enzyme_curves(p, mode)}
+        <div style="display:grid;grid-template-columns:0.72fr 1.58fr;gap:7px;align-items:center;">
+          <div class="cap-fig-box" style="padding:3px 4px;">
+            <img class="{img_cls}" src="{lock_uri}" style="max-height:112px;">
+          </div>
+          {_svg_enzyme_curves(p, mode)}
+        </div>
         <div class="lead-line" style="font-size:8.4pt;">
-          ▸ <b>酵素四特性：</b>① 主成分為{b("蛋白質", 3.2)} ② 具{b("專一性", 3.2)}（只辨識特定受質）③ 反應前後不消耗，可{b("重複使用", 3.8)} ④ 改變反應速率。
+          ▸ <b>酵素四特性：</b>① 主成分為{b("蛋白質", 3.2)} ② 具{b("專一性", 3.2)}（活性位與受質形狀互補）③ 反應前後不消耗，可{b("重複使用", 3.8)} ④ 改變反應速率。
         </div>
         {tb("108 & 110 會考雙殺", "若某酵素最適 pH＝8、但在 pH＜5 會完全破壞，吃進肚子依序經過口腔→胃→小腸，到達小腸時還有活性嗎？", "沒有！經過強酸的胃（pH≈2）時已被永久破壞變性，就算後來進到弱鹼性的小腸也無法恢復活性！",)}
       </div>
@@ -222,15 +231,20 @@ def build_teaching_slides(mode: str, h: dict) -> list:
     s04 = f'''
     <div class="slide">
       <div class="slide-hdr">
-        <div class="slide-hdr-left"><span class="slide-num">04</span><span class="slide-title">光合作用與葉片澱粉檢測實驗</span></div>
-        <span class="badge-tag">植物造養</span>
+        <div class="slide-hdr-left"><span class="slide-num">04</span><span class="slide-title">光合作用與葉片澱粉檢測實驗（素養必考圖）</span></div>
+        <span class="badge-tag">實驗排序必考</span>
       </div>
       <div class="slide-content">
-        {_svg_photosynthesis_flow(p, mode)}
-        <div class="note-strip">
-          <b>實驗關鍵追問：</b>① 酒精為何要「<b>{b("隔水加熱", 3.8)}</b>」？因酒精易燃忌明火！② 脫色目的是避免「<b>綠色葉綠素</b>」干擾碘液呈色觀察。③ 產物葡萄糖可轉為「<b>澱粉</b>」暫存或轉成蔗糖運輸。
+        <div class="lead-line" style="font-size:8.4pt;">
+          ▸ <b>光合作用（葉綠體）：</b>水（根）＋ {b("CO<sub>2</sub>", 2.4)}（氣孔） ──［陽光＋葉綠素］──▶ {b("葡萄糖", 3.2)} ＋ {b("O<sub>2</sub>", 2.2)}（氣孔）＋ 水
         </div>
-        {tb("實驗設計", "若想用實驗數據比較植物在不同光照下的「光合作用速率」，測量哪一項氣體變化最直接合理？", "測量「單位時間內產生氧氣（O<sub>2</sub>）的量」或「消耗二氧化碳（CO<sub>2</sub>）的量」（108 會考原題）。",)}
+        <div class="cap-fig-box" style="padding:4px 8px;">
+          <img class="{wide_cls}" src="{starch_uri}" style="max-height:112px;">
+        </div>
+        <div class="note-strip">
+          <b>看圖排正確順序：</b>丁（包鋁箔照光）→ {b("丙", 1.8)}（沸水軟化去角質）→ {b("甲", 1.8)}（酒精<b>{b("隔水加熱", 3.6)}</b>去葉綠素）→ {b("乙", 1.8)}（熱水漂洗）→ {b("戊", 1.8)}（滴碘液；照光處藍黑）。
+        </div>
+        {tb("實驗追問", "① 步驟甲為何必須「酒精隔水加熱」？② 為何要先除去葉綠素再滴碘液？", "① 酒精易燃，忌明火直接加熱以防起火；② 避免原本的「綠色葉綠素」干擾後續碘液變藍黑色的呈色觀察！",)}
       </div>
     </div>'''
 

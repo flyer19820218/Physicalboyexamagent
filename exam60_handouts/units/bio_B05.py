@@ -109,6 +109,8 @@ def build_teaching_slides(mode: str, h: dict) -> list:
     p = h["get_palette"](mode, "bio")
     b = lambda ans, w=3.6: h["blk"](ans, mode, w)
     tb = lambda lbl, q, a: h["think_box"](lbl, q, a, mode)
+    img_cls = "cap-fig teach-fig bw" if mode == "student" else "cap-fig teach-fig"
+    cns_uri = (h["assets_dir"] / "B05_cns_anatomy.png").resolve().as_uri()
 
     s01 = f'''
     <div class="slide">
@@ -131,21 +133,28 @@ def build_teaching_slides(mode: str, h: dict) -> list:
     <div class="slide">
       <div class="slide-hdr">
         <div class="slide-hdr-left"><span class="slide-num">02</span><span class="slide-title">中樞神經四構造與周圍神經分工</span></div>
-        <span class="badge-tag">必考功能表</span>
+        <span class="badge-tag">解剖圖對照</span>
       </div>
       <div class="slide-content">
-        <table class="tbl">
-          <thead>
-            <tr><th style="width:16%">中樞部位</th><th style="width:36%">核心功能（考題關鍵字）</th><th style="width:48%">經典例子與會考陷阱</th></tr>
-          </thead>
-          <tbody>
-            <tr><td><b>{b("大腦", 2.8)}</b></td><td class="left">所有「感覺」、思考記憶、語言、意識運動</td><td class="left">覺得榴槤香臭、聽槍聲起跑、練習縮短反應時間（左管右、右管左）</td></tr>
-            <tr><td><b>{b("小腦", 2.8)}</b></td><td class="left">協調肌肉活動、維持身體 <b>{b("平衡", 2.6)}</b></td><td class="left">閉眼單腳站立、騎腳踏車、走鋼索（鳥類特別發達）</td></tr>
-            <tr class="highlight-row"><td><b>{b("腦幹", 2.8)}</b></td><td class="left"><b>生命中樞</b>（呼吸、心跳、體溫）＋頸以上反射</td><td class="left">瞳孔縮放、眨眼、打噴嚏、吞嚥、唾液分泌（受損易成植物人或死亡）</td></tr>
-            <tr><td><b>{b("脊髓", 2.8)}</b></td><td class="left">腦與軀幹四肢的訊息傳導＋頸以下反射</td><td class="left">手觸電立刻縮手、腳踩釘子縮腳、膝跳反射</td></tr>
-          </tbody>
-        </table>
-        <div class="note-strip"><b>周圍神經：</b>腦神經 12 對（分布頭頸部）、脊神經 31 對（分布軀幹與四肢）；神經元為神經系統的基本單位。</div>
+        <div style="display:grid;grid-template-columns:1.52fr 0.62fr;gap:8px;align-items:center;">
+          <div style="display:flex;flex-direction:column;gap:4px;">
+            <table class="tbl">
+              <thead>
+                <tr><th style="width:18%">中樞部位</th><th style="width:38%">核心功能（考題關鍵字）</th><th style="width:44%">經典例子與會考陷阱</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><b>{b("大腦", 2.6)}</b></td><td class="left">所有「感覺」、思考記憶、意識運動</td><td class="left">榴槤香臭、聽槍聲起跑、練習縮時</td></tr>
+                <tr><td><b>{b("小腦", 2.6)}</b></td><td class="left">協調肌肉活動、維持身體<b>{b("平衡", 2.4)}</b></td><td class="left">閉眼單腳站立、騎車、走鋼索</td></tr>
+                <tr class="highlight-row"><td><b>{b("腦幹", 2.6)}</b></td><td class="left"><b>生命中樞</b>（呼吸心跳）＋頸以上反射</td><td class="left">瞳孔縮放、眨眼、吞嚥、打噴嚏</td></tr>
+                <tr><td><b>{b("脊髓", 2.6)}</b></td><td class="left">訊息傳導＋頸以下四肢反射</td><td class="left">觸電縮手、踩釘縮腳、膝跳反射</td></tr>
+              </tbody>
+            </table>
+            <div class="note-strip"><b>周圍神經：</b>腦神經 12 對（頭頸）、脊神經 31 對（軀幹四肢）；腦受腦殼、脊髓受脊椎骨保護。</div>
+          </div>
+          <div class="cap-fig-box" style="padding:3px 4px;">
+            <img class="{img_cls}" src="{cns_uri}" style="max-height:158px;">
+          </div>
+        </div>
         {tb("115 會考原題", "阿強賽跑時「一聽到槍聲便邁開步伐起跑」，請問產生槍聲聽覺的是大腦、小腦、腦幹還是脊髓？", "是「大腦」！耳朵僅是受器，所有的感覺（聽覺、視覺、嗅覺、痛覺）與意識決策全由大腦產生。",)}
       </div>
     </div>'''

@@ -484,6 +484,9 @@ def build_css(p: dict, mode: str) -> str:
     .slide-page .teach-fig {{
       max-height: 282px !important;
     }}
+    .slide-page .teach-fig-wide {{
+      max-height: 188px !important;
+    }}
     .slide-page .cap-fig-below {{
       max-height: 155px !important;
     }}

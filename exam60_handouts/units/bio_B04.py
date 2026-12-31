@@ -135,6 +135,8 @@ def build_teaching_slides(mode: str, h: dict) -> list:
     p = h["get_palette"](mode, "bio")
     b = lambda ans, w=3.6: h["blk"](ans, mode, w)
     tb = lambda lbl, q, a: h["think_box"](lbl, q, a, mode)
+    img_cls = "cap-fig teach-fig bw" if mode == "student" else "cap-fig teach-fig"
+    trans_uri = (h["assets_dir"] / "B04_transpiration.png").resolve().as_uri()
 
     s01 = f'''
     <div class="slide">
@@ -171,32 +173,32 @@ def build_teaching_slides(mode: str, h: dict) -> list:
     s03 = f'''
     <div class="slide">
       <div class="slide-hdr">
-        <div class="slide-hdr-left"><span class="slide-num">03</span><span class="slide-title">蒸散作用與氣孔開合機制</span></div>
+        <div class="slide-hdr-left"><span class="slide-num">03</span><span class="slide-title">蒸散作用實驗與氣孔開合機制</span></div>
         <span class="badge-tag">水分上升動力</span>
       </div>
       <div class="slide-content">
-        <div class="two-col">
-          <div class="card-soft">
-            <div class="card-title">▸ 植物水分上升的主要動力</div>
-            <ul class="bullet-list">
-              <li>根部表皮向外突出形成 <b>{b("根毛", 2.6)}</b>，增大吸水表面積。</li>
-              <li>水分由葉片氣孔散失稱為 <b>{b("蒸散作用", 3.8)}</b>，是拉動木質部水柱向上運送的「<b>最主要動力</b>」。</li>
-              <li>實驗比較：葉片愈多、光照愈強、微風乾燥 → 蒸散愈快，量筒水位下降愈多。</li>
-            </ul>
+        <div style="display:grid;grid-template-columns:1.52fr 0.58fr;gap:8px;align-items:center;">
+          <div style="display:flex;flex-direction:column;gap:5px;">
+            <div class="card-soft">
+              <div class="card-title">▸ 植物水分上升動力與經典實驗（見右圖）</div>
+              <ul class="bullet-list">
+                <li>水分由氣孔散失稱為 <b>{b("蒸散作用", 3.8)}</b>，是拉動木質部水柱向上運送的「<b>最主要動力</b>」（根部由 <b>{b("根毛", 2.4)}</b> 擴大吸水面積）。</li>
+                <li><b>右圖實驗判讀</b>：葉片愈多（如 2、4 號及甲組）→ 蒸散愈旺盛 → 水位下降愈多、紅墨水染色愈快！</li>
+              </ul>
+            </div>
+            <div class="card">
+              <div class="card-title">▸ 保衛細胞控制氣孔開合＆運輸方向</div>
+              <ul class="bullet-list">
+                <li><b>白天有光</b>：保衛細胞 {b("吸水膨脹", 3.6)} → 氣孔 <b>{b("張開", 2.4)}</b>；夜晚缺水 → 關閉。</li>
+                <li><b>運輸方向</b>：木質部＝<b>{b("由下往上單向", 5.0)}</b>；韌皮部＝<b>{b("上下雙向", 3.6)}</b>。</li>
+              </ul>
+            </div>
           </div>
-          <div class="card">
-            <div class="card-title">▸ 保衛細胞控制氣孔開合</div>
-            <ul class="bullet-list">
-              <li><b>白天光照充足</b>：保衛細胞 {b("吸水膨脹", 3.8)} 彎曲 → 氣孔 <b>{b("張開", 2.6)}</b>（行蒸散與吸 CO<sub>2</sub>）。</li>
-              <li><b>夜晚或缺水</b>：保衛細胞失水萎縮 → 氣孔 <b>{b("關閉", 2.6)}</b>（減少水分散失）。</li>
-              <li>陸生植物氣孔多分布於「<b>下表皮</b>」（睡蓮等浮葉植物多在上表皮）。</li>
-            </ul>
+          <div class="cap-fig-box" style="padding:3px 5px;">
+            <img class="{img_cls}" src="{trans_uri}" style="max-height:158px;">
           </div>
         </div>
-        <div class="lead-line" style="font-size:8.4pt;">
-          ▸ <b>植物運輸方向總對照：</b>木質部（水與礦物質）＝<b>{b("由下往上單向", 5.2)}</b>；韌皮部（醣類養分）＝<b>{b("上下雙向", 3.8)}</b>（如竹子→竹筍）。
-        </div>
-        {tb("觀念驗證", "將植物葉片的下表皮塗滿不透氣的凡士林後，對植物「蒸散速率」與「木質部水分上升速率」有何影響？", "氣孔被封閉導致蒸散作用大幅減慢，拉動水分的動力減弱，木質部水分上升速率也跟著大幅下降！",)}
+        {tb("觀念驗證", "將植物葉片的下表皮塗滿不透氣的凡士林，或如右圖乙組把葉片全剪除，對水分上升速率有何影響？", "氣孔被封閉或失去葉片會使蒸散作用大幅減慢，拉動水分上升的動力減弱，量筒水位幾乎不降、染色極慢！",)}
       </div>
     </div>'''
 
