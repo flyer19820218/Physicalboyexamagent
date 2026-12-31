@@ -1,0 +1,16 @@
+# 物理男孩｜歷屆國中教育會考自然科分類題庫（103～115 年）
+
+> 本資料夾為「考前 60 天總複習講義」的永久共用題庫。所有題目皆經逐題核對並標註 **108 課綱適用性**，採 `JSON`（供講義腳本自動讀取）與 `Markdown`（供老師與 AI 快速查閱、不重複搜尋耗費 Token）雙格式同步保存。
+
+## 已建檔單元一覽
+
+| 單元 | 題庫檔案（Markdown / JSON） | 收錄年度 | 總題數 | 講義精選題數 |
+|---|---|---|---|---|
+| **有機化學** | [`chem_organic.md`](./chem_organic.md) / [`chem_organic.json`](./chem_organic.json) | 104–115 年國中教育會考自然科 | 14 題 | 12 題 |
+| **直線運動** | [`phys_linear_motion.md`](./phys_linear_motion.md) / [`phys_linear_motion.json`](./phys_linear_motion.json) | 103–115 年國中教育會考自然科 | 14 題 | 12 題 |
+
+## 維護與擴充方式
+
+1. 新增單元或補充年度試題時，編輯對應的 `exam_bank/<unit>.json`。
+2. 執行 `python3 exam_bank/export_md.py` 自動更新對應 `.md` 與本總索引。
+3. 執行 `python3 exam60_handouts/build_handouts.py` 即可自動重產「教師全彩版」與「學生灰階版」講義 PDF。
