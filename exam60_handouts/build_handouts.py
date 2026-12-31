@@ -101,6 +101,52 @@ def get_palette(mode: str, theme: str) -> dict:
             "warn_bg": "#FFFBEB",
             "box_bg": "#F8FAFC",
         }
+    if theme == "bio":
+        return {
+            "primary": "#15803D",
+            "primary_dark": "#14532D",
+            "primary_soft": "#F0FDF4",
+            "primary_mid": "#BBF7D0",
+            "primary_border": "#4ADE80",
+            "accent": "#0F766E",
+            "accent_soft": "#F0FDFA",
+            "accent_border": "#2DD4BF",
+            "ans": "#C81E1E",
+            "ans_bg": "#FEF2F2",
+            "ink": "#0F172A",
+            "muted": "#475569",
+            "line": "#15803D",
+            "line2": "#0F766E",
+            "grid": "#CBD5E1",
+            "fill_pos": "#DCFCE7",
+            "fill_neg": "#FEF3C7",
+            "warn": "#B45309",
+            "warn_bg": "#FFFBEB",
+            "box_bg": "#F8FAFC",
+        }
+    if theme == "earth":
+        return {
+            "primary": "#B45309",
+            "primary_dark": "#78350F",
+            "primary_soft": "#FFFBEB",
+            "primary_mid": "#FDE68A",
+            "primary_border": "#F59E0B",
+            "accent": "#1D4ED8",
+            "accent_soft": "#EFF6FF",
+            "accent_border": "#60A5FA",
+            "ans": "#C81E1E",
+            "ans_bg": "#FEF2F2",
+            "ink": "#0F172A",
+            "muted": "#475569",
+            "line": "#B45309",
+            "line2": "#1D4ED8",
+            "grid": "#CBD5E1",
+            "fill_pos": "#FEF3C7",
+            "fill_neg": "#DBEAFE",
+            "warn": "#B45309",
+            "warn_bg": "#FFFBEB",
+            "box_bg": "#F8FAFC",
+        }
     return {
         "primary": "#1D4ED8",
         "primary_dark": "#1E3A8A",
@@ -144,9 +190,303 @@ def think_box(label: str, question: str, answer_html: str, mode: str) -> str:
 
 
 def build_css(p: dict, mode: str) -> str:
-    student_extra = ""
-    if mode == "student":
-        student_extra = """
+    if mode == "teacher":
+        # 16:9 Widescreen GoodNotes Slide Deck (254mm x 142.875mm, 1 slide per page!)
+        return f"""
+    @page {{
+      size: 254mm 142.875mm;
+      margin: 0;
+    }}
+    * {{
+      box-sizing: border-box;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }}
+    html, body {{
+      margin: 0;
+      padding: 0;
+      background: #fff;
+      color: {p['ink']};
+      font-family: "PingFang TC", "Noto Sans TC", "Heiti TC", "Microsoft JhengHei", sans-serif;
+      font-size: 11.4pt;
+      line-height: 1.48;
+    }}
+    sub, sup {{
+      font-size: 72%;
+      line-height: 0;
+      position: relative;
+      vertical-align: baseline;
+      font-weight: inherit;
+    }}
+    sup {{ top: -0.42em; }}
+    sub {{ bottom: -0.26em; }}
+
+    .slide-page {{
+      width: 254mm;
+      height: 142.875mm;
+      padding: 7.5mm 12mm 6mm 12mm;
+      display: flex;
+      flex-direction: column;
+      background: #fff;
+      page-break-after: always;
+      overflow: hidden;
+    }}
+    .slide-page:last-child {{ page-break-after: auto; }}
+
+    .page-header {{
+      height: 7.5mm;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1.5pt solid {p['primary']};
+      padding-bottom: 1.4mm;
+      margin-bottom: 2.8mm;
+      font-size: 9.5pt;
+    }}
+    .hdr-left {{ display: flex; align-items: center; gap: 7px; font-weight: 600; }}
+    .hdr-brand {{ font-weight: 800; color: {p['primary_dark']}; letter-spacing: 0.4px; }}
+    .hdr-sep {{ color: #94A3B8; font-weight: 400; }}
+    .unit-pill {{
+      background: {p['primary_soft']};
+      color: {p['primary_dark']};
+      border: 0.8pt solid {p['primary_border']};
+      border-radius: 4px;
+      padding: 1px 8px;
+      font-size: 9pt;
+      font-weight: 700;
+    }}
+    .hdr-right {{ display: flex; align-items: center; gap: 6px; font-size: 9.2pt; }}
+    .hdr-teacher-tag {{ color: {p['ans']}; font-weight: 800; }}
+
+    .slide {{
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }}
+    .slide-hdr {{
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 3mm;
+      padding-bottom: 1.8mm;
+      border-bottom: 1pt solid #E2E8F0;
+    }}
+    .slide-hdr-left {{ display: flex; align-items: center; gap: 9px; }}
+    .slide-hdr-right {{ display: flex; align-items: center; gap: 10px; }}
+    .slide-num {{
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 30px;
+      height: 24px;
+      border-radius: 5px;
+      background: {p['primary']};
+      color: #fff;
+      font-size: 11.5pt;
+      font-weight: 800;
+      flex-shrink: 0;
+    }}
+    .slide-title {{
+      font-size: 15.5pt;
+      font-weight: 800;
+      color: {p['ink']};
+      letter-spacing: 0.2px;
+    }}
+    .badge-tag {{
+      font-size: 9.2pt;
+      font-weight: 700;
+      color: {p['primary_dark']};
+      background: {p['primary_soft']};
+      border: 0.7pt solid {p['primary_mid']};
+      border-radius: 99px;
+      padding: 1.5px 10px;
+      white-space: nowrap;
+    }}
+    .hdr-ans {{
+      font-size: 11pt;
+      font-weight: 800;
+      white-space: nowrap;
+    }}
+
+    .slide-content {{
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 2.6mm;
+    }}
+
+    .blank {{
+      display: inline-block;
+      padding: 0 5px;
+      margin: 0 2px;
+      text-align: center;
+      line-height: 1.25;
+      vertical-align: baseline;
+    }}
+    .blank.ans {{
+      color: {p['ans']};
+      font-weight: 800;
+      background: {p['ans_bg']};
+      border-bottom: 1.5pt solid {p['ans']};
+      border-radius: 2px 2px 0 0;
+    }}
+
+    .tbl {{
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 10.6pt;
+    }}
+    .tbl th {{
+      background: {p['primary_soft']};
+      color: {p['primary_dark']};
+      font-weight: 700;
+      padding: 5.5px 8px;
+      border-top: 1.4pt solid {p['primary']};
+      border-bottom: 1pt solid {p['primary_border']};
+      text-align: center;
+    }}
+    .tbl td {{
+      padding: 5.5px 8px;
+      border-bottom: 0.6pt solid #CBD5E1;
+      vertical-align: middle;
+      text-align: center;
+    }}
+    .tbl td.left, .tbl th.left {{ text-align: left; }}
+    .tbl tr:last-child td {{ border-bottom: 1.1pt solid #94A3B8; }}
+    .highlight-row td {{ background: {p['ans_bg']}; font-weight: 700; }}
+
+    .lead-line {{
+      font-size: 11pt;
+      font-weight: 600;
+      color: {p['ink']};
+      background: {p['box_bg']};
+      border: 0.8pt solid #CBD5E1;
+      border-radius: 6px;
+      padding: 5px 11px;
+    }}
+    .two-col {{ display: grid; grid-template-columns: 1fr 1fr; gap: 10px; align-items: stretch; }}
+    .two-col-64 {{ display: grid; grid-template-columns: 1.38fr 1fr; gap: 10px; align-items: center; }}
+    .card {{ border: 0.8pt solid #CBD5E1; border-radius: 6px; padding: 7px 10px; background: #fff; }}
+    .card-soft {{ border: 0.8pt solid {p['primary_mid']}; border-radius: 6px; padding: 7px 10px; background: {p['primary_soft']}; }}
+    .card-title {{ font-size: 10.8pt; font-weight: 800; color: {p['primary_dark']}; margin-bottom: 3px; }}
+    .bullet-list {{ margin: 0; padding-left: 16px; font-size: 10.4pt; line-height: 1.48; }}
+    .bullet-list li {{ margin-bottom: 2.5px; }}
+    .note-strip {{
+      font-size: 10pt;
+      color: {p['muted']};
+      background: {p['warn_bg']};
+      border-left: 3pt solid {p['warn']};
+      padding: 4.5px 10px;
+      border-radius: 0 4px 4px 0;
+    }}
+    .note-strip b {{ color: {p['ink']}; }}
+
+    .think-box {{
+      margin-top: auto;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      background: {p['box_bg']};
+      border-left: 4pt solid {p['primary']};
+      border-top: 0.6pt solid #E2E8F0;
+      border-right: 0.6pt solid #E2E8F0;
+      border-bottom: 0.6pt solid #E2E8F0;
+      border-radius: 0 6px 6px 0;
+      padding: 6.5px 12px;
+    }}
+    .think-label {{
+      font-size: 10.2pt;
+      font-weight: 800;
+      color: {p['primary_dark']};
+      white-space: nowrap;
+      padding-top: 1px;
+      min-width: 56px;
+    }}
+    .think-body {{ flex: 1; font-size: 10.4pt; line-height: 1.45; }}
+    .think-q {{ font-weight: 700; color: {p['ink']}; }}
+    .think-a {{ color: {p['ans']}; font-weight: 600; margin-top: 2px; }}
+
+    .cap-stem {{ font-size: 11.2pt; line-height: 1.5; color: {p['ink']}; }}
+    .cap-opts {{
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4px 14px;
+      font-size: 10.8pt;
+      margin-top: 6px;
+    }}
+    .cap-opts.one-col {{ grid-template-columns: 1fr; gap: 3.5px; }}
+    .cap-opts.four-col {{ grid-template-columns: repeat(4, 1fr); gap: 8px; }}
+
+    .cap-fig {{
+      display: block;
+      max-width: 100%;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      margin: 0 auto;
+      border-radius: 4px;
+    }}
+    .cap-fig-box {{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #fff;
+      border: 0.8pt solid #CBD5E1;
+      border-radius: 6px;
+      padding: 6px 8px;
+    }}
+
+    .page-footer {{
+      height: 6.5mm;
+      border-top: 0.9pt solid #CBD5E1;
+      margin-top: 2.2mm;
+      padding-top: 1.4mm;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 8.8pt;
+      color: {p['muted']};
+    }}
+    .slide-pg-badge {{
+      display: inline-block;
+      background: {p['primary_soft']};
+      color: {p['primary_dark']};
+      border: 0.7pt solid {p['primary_mid']};
+      border-radius: 4px;
+      padding: 0.5px 9px;
+      font-weight: 800;
+      font-size: 9.2pt;
+      letter-spacing: 0.4px;
+    }}
+    .svg-wrap {{
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }}
+    svg {{
+      display: block;
+      font-family: "PingFang TC", "Noto Sans TC", "Heiti TC", sans-serif;
+    }}
+    .slide-page .svg-wrap svg {{
+      max-height: 255px;
+      height: auto !important;
+      width: 100%;
+    }}
+    .slide-page .cap-fig {{
+      max-height: 215px !important;
+    }}
+    .slide-page .cap-fig-below {{
+      max-height: 155px !important;
+    }}
+    .slide-page .cap-fig-opts {{
+      max-height: 185px !important;
+    }}
+    """
+
+    # Student Mode: A4 Portrait, 3 slides per page, 100% pure grayscale
+    student_extra = """
         .slide-num { background: #fff !important; color: #111827 !important; border: 1.3pt solid #111827 !important; }
         .badge-tag { background: #F3F4F6 !important; color: #1F2937 !important; border: 0.7pt solid #9CA3AF !important; }
         .tbl th { background: #E5E7EB !important; color: #111827 !important; }
@@ -1027,14 +1367,14 @@ def render_cap_slide(slide_num: int, q: dict, p: dict, mode: str) -> str:
             body_main = f'''
             <div class="cap-stem">{stem_html}</div>
             <div class="cap-fig-box" style="padding:3px 6px;">
-              <img class="{img_cls}" src="{fig_uri}" style="max-height:112px;">
+              <img class="{img_cls} cap-fig-opts" src="{fig_uri}" style="max-height:112px;">
             </div>'''
         elif fig_layout == "below":
             # Wide figure below stem + options below figure (e.g. CAP 109 Q29)
             body_main = f'''
             <div class="cap-stem">{stem_html}</div>
             <div class="cap-fig-box" style="padding:2px 6px;">
-              <img class="{img_cls}" src="{fig_uri}" style="max-height:92px;">
+              <img class="{img_cls} cap-fig-below" src="{fig_uri}" style="max-height:92px;">
             </div>
             {opts_html}'''
         elif fig_layout == "side_wide":
@@ -1376,10 +1716,12 @@ def build_phys_teaching_slides(mode: str) -> list:
 
 
 # ==============================================================================
-# UNIT ASSEMBLY (6 Pages A4 = 18 Slides: 6 Teaching + 12 Past CAP Questions)
+# UNIT ASSEMBLY
+# - Teacher mode: 16:9 Widescreen GoodNotes Slides (18 pages = 1 slide / page, numbered 01 / 18 .. 18 / 18)
+# - Student mode: A4 Portrait 3-up Print Handout (6 pages = 3 slides / page, numbered 第 1 / 6 頁 .. 第 6 / 6 頁)
 # ==============================================================================
 
-def build_unit_pages(unit_id: str, unit_name: str, theme: str, teach_fn, mode: str) -> list:
+def build_unit_slides(unit_id: str, theme: str, teach_fn, mode: str) -> list:
     p = get_palette(mode, theme)
     teach_slides = teach_fn(mode)
 
@@ -1391,62 +1733,81 @@ def build_unit_pages(unit_id: str, unit_name: str, theme: str, teach_fn, mode: s
         render_cap_slide(idx, q, p, mode)
         for idx, q in enumerate(selected_qs, start=len(teach_slides) + 1)
     ]
-
-    all_slides = teach_slides + cap_slides  # 18 slides = 6 A4 pages (3 slides per page)
-    footers = [
-        f"{unit_name} ／ 核心觀念（上）",
-        f"{unit_name} ／ 核心觀念（下）",
-        f"{unit_name} ／ 歷屆會考演練（一）",
-        f"{unit_name} ／ 歷屆會考演練（二）",
-        f"{unit_name} ／ 歷屆會考演練（三）",
-        f"{unit_name} ／ 歷屆會考演練（四）",
-    ]
-
-    pages = []
-    for i in range(0, len(all_slides), 3):
-        pages.append((footers[i // 3], all_slides[i : i + 3]))
-    return pages
+    return teach_slides + cap_slides  # 18 slides total
 
 
-def render_html(unit_name: str, theme: str, mode: str, pages: list) -> str:
+def render_html(lesson_code: str, unit_name: str, theme: str, mode: str, all_slides: list) -> str:
     p = get_palette(mode, theme)
     css = build_css(p, mode)
-    total = len(pages)
 
     if mode == "teacher":
-        hdr_right = '<span class="hdr-teacher-tag">教師講解版</span><span class="hdr-sep">／</span><span>紅字為填答與解答</span>'
+        total = len(all_slides)
+        page_blocks = []
+        for idx, slide_html in enumerate(all_slides, start=1):
+            section_label = "核心觀念講解" if idx <= 6 else "歷屆會考真題演練（104–115）"
+            page_blocks.append(f'''
+            <section class="slide-page">
+              <header class="page-header">
+                <div class="hdr-left">
+                  <span class="hdr-brand">物理男孩</span>
+                  <span class="hdr-sep">｜</span>
+                  <span>會考前 60 天・自然科總複習</span>
+                  <span class="unit-pill">{lesson_code} {unit_name}</span>
+                </div>
+                <div class="hdr-right">
+                  <span class="hdr-teacher-tag">教師投影片版（GoodNotes）</span>
+                  <span class="hdr-sep">／</span>
+                  <span>紅字為學生講義填答內容</span>
+                </div>
+              </header>
+              {slide_html}
+              <footer class="page-footer">
+                <span>{lesson_code} {unit_name} ｜ {section_label}</span>
+                <span class="slide-pg-badge">頁碼 {idx:02d} / {total:02d}</span>
+              </footer>
+            </section>''')
+        title = f"{lesson_code}_{unit_name}_教師投影片版"
     else:
+        footers = [
+            f"{lesson_code} {unit_name} ／ 核心觀念（上）",
+            f"{lesson_code} {unit_name} ／ 核心觀念（下）",
+            f"{lesson_code} {unit_name} ／ 歷屆會考演練（一）",
+            f"{lesson_code} {unit_name} ／ 歷屆會考演練（二）",
+            f"{lesson_code} {unit_name} ／ 歷屆會考演練（三）",
+            f"{lesson_code} {unit_name} ／ 歷屆會考演練（四）",
+        ]
+        pages = [(footers[i // 3], all_slides[i : i + 3]) for i in range(0, len(all_slides), 3)]
+        total = len(pages)
         hdr_right = '<span class="hdr-student-fields">學生講義　班級<span class="u"></span>座號<span class="u"></span>姓名<span class="u u-name"></span></span>'
+        page_blocks = []
+        for idx, (footer_topic, slides_3) in enumerate(pages, start=1):
+            body_inner = '\n<hr class="slide-divider">\n'.join(slides_3)
+            page_blocks.append(f'''
+            <section class="a4-page">
+              <header class="page-header">
+                <div class="hdr-left">
+                  <span class="hdr-brand">物理男孩</span>
+                  <span class="hdr-sep">｜</span>
+                  <span>會考前 60 天・自然科總複習</span>
+                  <span class="unit-pill">{lesson_code} {unit_name}</span>
+                </div>
+                <div class="hdr-right">{hdr_right}</div>
+              </header>
+              <main class="page-body">
+                {body_inner}
+              </main>
+              <footer class="page-footer">
+                <span>{footer_topic}</span>
+                <span>108 課綱精簡・104–115 會考精選　第 {idx} / {total} 頁</span>
+              </footer>
+            </section>''')
+        title = f"{lesson_code}_{unit_name}_學生講義版"
 
-    page_blocks = []
-    for idx, (footer_topic, slides_3) in enumerate(pages, start=1):
-        body_inner = '\n<hr class="slide-divider">\n'.join(slides_3)
-        page_blocks.append(f'''
-        <section class="a4-page">
-          <header class="page-header">
-            <div class="hdr-left">
-              <span class="hdr-brand">物理男孩</span>
-              <span class="hdr-sep">｜</span>
-              <span>會考前 60 天・自然科總複習</span>
-              <span class="unit-pill">{unit_name}</span>
-            </div>
-            <div class="hdr-right">{hdr_right}</div>
-          </header>
-          <main class="page-body">
-            {body_inner}
-          </main>
-          <footer class="page-footer">
-            <span>{footer_topic}</span>
-            <span>108 課綱精簡・104–115 會考精選　{idx} / {total}</span>
-          </footer>
-        </section>''')
-
-    mode_label = "教師講解版" if mode == "teacher" else "學生講義版"
     return f"""<!doctype html>
 <html lang="zh-Hant">
 <head>
   <meta charset="utf-8">
-  <title>{unit_name}_{mode_label}</title>
+  <title>{title}</title>
   <style>{css}</style>
 </head>
 <body>
@@ -1461,7 +1822,7 @@ def html_to_pdf(html_path: Path, pdf_path: Path):
         "--headless=new",
         "--disable-gpu",
         "--no-sandbox",
-        "--user-data-dir=/tmp/chrome-handout-v2",
+        "--user-data-dir=/tmp/chrome-handout-v3",
         "--no-pdf-header-footer",
         f"--print-to-pdf={pdf_path}",
         html_path.as_uri(),
@@ -1476,22 +1837,28 @@ def main():
     HTML_DIR.mkdir(parents=True, exist_ok=True)
     WORKSPACE_MIRROR_OUT.mkdir(parents=True, exist_ok=True)
 
+    # Remove legacy 01_/02_ filenames so output folder only contains official 36-lesson codes
+    for old_dir in (OUT_DIR, WORKSPACE_MIRROR_OUT):
+        for old_pdf in old_dir.glob("0[12]_*.pdf"):
+            old_pdf.unlink()
+
     jobs = [
-        ("01_有機化學", "chem_organic", "有機化學", "chem", build_chem_teaching_slides),
-        ("02_直線運動", "phys_linear_motion", "直線運動", "phys", build_phys_teaching_slides),
+        ("C07", "chem_organic", "有機化學", "chem", build_chem_teaching_slides),
+        ("P07", "phys_linear_motion", "直線運動", "phys", build_phys_teaching_slides),
     ]
 
-    for prefix, unit_id, unit_name, theme, teach_fn in jobs:
-        for mode, suffix in [("teacher", "教師講解版"), ("student", "學生講義版")]:
-            pages = build_unit_pages(unit_id, unit_name, theme, teach_fn, mode)
-            html_str = render_html(unit_name, theme, mode, pages)
-            html_path = HTML_DIR / f"{prefix}_{suffix}.html"
-            pdf_path = OUT_DIR / f"{prefix}_{suffix}.pdf"
+    for code, unit_id, unit_name, theme, teach_fn in jobs:
+        for mode, suffix in [("teacher", "教師投影片版"), ("student", "學生講義版")]:
+            all_slides = build_unit_slides(unit_id, theme, teach_fn, mode)
+            html_str = render_html(code, unit_name, theme, mode, all_slides)
+            html_path = HTML_DIR / f"{code}_{unit_name}_{suffix}.html"
+            pdf_path = OUT_DIR / f"{code}_{unit_name}_{suffix}.pdf"
             html_path.write_text(html_str, encoding="utf-8")
             html_to_pdf(html_path, pdf_path)
             shutil.copy2(pdf_path, WORKSPACE_MIRROR_OUT / pdf_path.name)
+            pg_count = len(all_slides) if mode == "teacher" else (len(all_slides) + 2) // 3
             size_kb = pdf_path.stat().st_size / 1024
-            print(f"[OK] {pdf_path.name} ({len(pages)} pages, {size_kb:.1f} KB)")
+            print(f"[OK] {pdf_path.name} ({pg_count} pages, {size_kb:.1f} KB)")
 
 
 if __name__ == "__main__":

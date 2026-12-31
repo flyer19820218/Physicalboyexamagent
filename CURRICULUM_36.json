@@ -1,0 +1,63 @@
+{
+  "project": "物理男孩｜會考前60天自然科總複習講義（36課）",
+  "updated_at": "2026-12-31",
+  "formats": {
+    "teacher": {
+      "type": "16:9 widescreen slide deck PDF (GoodNotes)",
+      "size_mm": [254, 142.875],
+      "color": "full-color (subject themed) + crimson answers",
+      "slides_per_page": 1,
+      "pages_per_unit": 18,
+      "page_numbers": true
+    },
+    "student": {
+      "type": "A4 portrait print handout PDF",
+      "size_mm": [210, 297],
+      "color": "100% pure grayscale (photocopier-friendly)",
+      "slides_per_page": 3,
+      "pages_per_unit": 6,
+      "page_numbers": true
+    }
+  },
+  "lessons": [
+    {"code": "B01", "subject": "生物", "theme": "bio", "title": "生命科學緒論與顯微鏡", "status": "pending"},
+    {"code": "B02", "subject": "生物", "theme": "bio", "title": "細胞與組成生物的層次", "status": "pending"},
+    {"code": "B03", "subject": "生物", "theme": "bio", "title": "養分、酵素與消化作用", "status": "pending"},
+    {"code": "B04", "subject": "生物", "theme": "bio", "title": "生物的運輸與免疫防禦", "status": "pending"},
+    {"code": "B05", "subject": "生物", "theme": "bio", "title": "神經、內分泌與感應行為", "status": "pending"},
+    {"code": "B06", "subject": "生物", "theme": "bio", "title": "呼吸、排泄與恆定性", "status": "pending"},
+    {"code": "B07", "subject": "生物", "theme": "bio", "title": "細胞分裂與生物生殖", "status": "pending"},
+    {"code": "B08", "subject": "生物", "theme": "bio", "title": "遺傳法則與生物技術", "status": "pending"},
+    {"code": "B09", "subject": "生物", "theme": "bio", "title": "化石與生物演化", "status": "pending"},
+    {"code": "B10", "subject": "生物", "theme": "bio", "title": "生物的分類與多樣性", "status": "pending"},
+    {"code": "B11", "subject": "生物", "theme": "bio", "title": "生態系與能量流動", "status": "pending"},
+    {"code": "B12", "subject": "生物", "theme": "bio", "title": "人類與環境永續", "status": "pending"},
+
+    {"code": "P01", "subject": "物理", "theme": "phys", "title": "基本測量、質量與密度", "status": "pending"},
+    {"code": "P02", "subject": "物理", "theme": "phys", "title": "波動與聲音", "status": "pending"},
+    {"code": "P03", "subject": "物理", "theme": "phys", "title": "光的傳播、面鏡與透鏡", "status": "pending"},
+    {"code": "P04", "subject": "物理", "theme": "phys", "title": "溫度、比熱與熱傳播", "status": "pending"},
+    {"code": "P05", "subject": "物理", "theme": "phys", "title": "力的測量、合成與摩擦力", "status": "pending"},
+    {"code": "P06", "subject": "物理", "theme": "phys", "title": "壓力、大氣壓力與浮力", "status": "pending"},
+    {"code": "P07", "subject": "物理", "theme": "phys", "title": "直線運動學", "status": "done", "bank": "exam_bank/phys_linear_motion.json"},
+    {"code": "P08", "subject": "物理", "theme": "phys", "title": "牛頓運動定律與圓周運動", "status": "pending"},
+    {"code": "P09", "subject": "物理", "theme": "phys", "title": "功、功率與力學能守恆", "status": "pending"},
+    {"code": "P10", "subject": "物理", "theme": "phys", "title": "靜電、電路與歐姆定律", "status": "pending"},
+    {"code": "P11", "subject": "物理", "theme": "phys", "title": "磁場、電流磁效應與電磁感應", "status": "pending"},
+
+    {"code": "C01", "subject": "化學", "theme": "chem", "title": "物質分類、空氣與水溶液濃度", "status": "pending"},
+    {"code": "C02", "subject": "化學", "theme": "chem", "title": "原子結構與元素週期表", "status": "pending"},
+    {"code": "C03", "subject": "化學", "theme": "chem", "title": "化學反應、質量守恆與莫耳計量", "status": "pending"},
+    {"code": "C04", "subject": "化學", "theme": "chem", "title": "氧化還原與活性序列", "status": "pending"},
+    {"code": "C05", "subject": "化學", "theme": "chem", "title": "電解質、酸鹼 pH 與酸鹼中和", "status": "pending"},
+    {"code": "C06", "subject": "化學", "theme": "chem", "title": "反應速率與化學平衡", "status": "pending"},
+    {"code": "C07", "subject": "化學", "theme": "chem", "title": "有機化學與生活分子", "status": "done", "bank": "exam_bank/chem_organic.json"},
+    {"code": "C08", "subject": "化學", "theme": "chem", "title": "電能、電功率與居家用電安全", "status": "pending"},
+    {"code": "C09", "subject": "化學", "theme": "chem", "title": "化學電池與電解電鍍", "status": "pending"},
+
+    {"code": "E01", "subject": "地科", "theme": "earth", "title": "水循環、地下水與地貌海岸", "status": "pending"},
+    {"code": "E02", "subject": "地科", "theme": "earth", "title": "地球構造、板塊運動與台灣地震地史", "status": "pending"},
+    {"code": "E03", "subject": "地科", "theme": "earth", "title": "宇宙尺度、日月地運動與潮汐月相", "status": "pending"},
+    {"code": "E04", "subject": "地科", "theme": "earth", "title": "大氣層、天氣系統與全球氣候變遷", "status": "pending"}
+  ]
+}
