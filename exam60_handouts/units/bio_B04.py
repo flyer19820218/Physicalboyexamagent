@@ -194,12 +194,41 @@ def _svg_double_circulation(p: dict, mode: str) -> str:
     </div>'''
 
 
+def _svg_heart_anatomy_labeled(img_uri: str, p: dict, mode: str) -> str:
+    ink, ans = p["ink"], p["ans"]
+    filt = ' style="filter:grayscale(100%) contrast(1.06);"' if mode == "student" else ""
+    c_oxy = "#B91C1C" if mode == "teacher" else ink
+    c_deo = "#1D4ED8" if mode == "teacher" else ink
+    # Aspect ratio of B04_heart_circulation.png is 2741 / 2485 = 1.103 -> viewBox 310 x 282
+    lbl_ao = "主動脈的充氧血送至全身" if mode == "teacher" else "＿＿＿的充氧血送至全身"
+    lbl_pa = "肺動脈的缺氧血送至肺" if mode == "teacher" else "＿＿＿的缺氧血送至肺"
+    return f'''
+    <div class="cap-fig-box" style="padding:2px 4px;">
+      <svg viewBox="0 0 310 282" width="100%" style="max-height:178px;height:auto;" class="teach-fig-atlas">
+        <image href="{img_uri}" x="0" y="0" width="310" height="282" preserveAspectRatio="xMidYMid meet"{filt}/>
+        <!-- Corrected top captions cleanly aligned above the two original brown pointer lines -->
+        <text x="86" y="16" text-anchor="middle" font-size="11.2" font-weight="800" fill="{c_oxy}">{lbl_ao}</text>
+        <text x="230" y="16" text-anchor="middle" font-size="11.2" font-weight="800" fill="{c_deo}">{lbl_pa}</text>
+        <!-- Crisp 4-chamber mini tags placed clear of the cute heart faces -->
+        <rect x="92" y="140" width="38" height="14" rx="3" fill="rgba(255,255,255,0.88)" stroke="{c_deo}" stroke-width="0.7"/>
+        <text x="111" y="150.5" text-anchor="middle" font-size="9.2" font-weight="800" fill="{c_deo}">右心房</text>
+        <rect x="110" y="198" width="38" height="14" rx="3" fill="rgba(255,255,255,0.88)" stroke="{c_deo}" stroke-width="0.7"/>
+        <text x="129" y="208.5" text-anchor="middle" font-size="9.2" font-weight="800" fill="{c_deo}">右心室</text>
+        <rect x="172" y="138" width="38" height="14" rx="3" fill="rgba(255,255,255,0.88)" stroke="{c_oxy}" stroke-width="0.7"/>
+        <text x="191" y="148.5" text-anchor="middle" font-size="9.2" font-weight="800" fill="{c_oxy}">左心房</text>
+        <rect x="196" y="196" width="38" height="14" rx="3" fill="rgba(255,255,255,0.88)" stroke="{c_oxy}" stroke-width="0.7"/>
+        <text x="215" y="206.5" text-anchor="middle" font-size="9.2" font-weight="800" fill="{c_oxy}">左心室</text>
+      </svg>
+    </div>'''
+
+
 def build_teaching_slides(mode: str, h: dict) -> list:
     p = h["get_palette"](mode, "bio")
     b = lambda ans, w=3.6: h["blk"](ans, mode, w)
     tb = lambda lbl, q, a: h["think_box"](lbl, q, a, mode)
     img_cls = "cap-fig teach-fig bw" if mode == "student" else "cap-fig teach-fig"
     trans_uri = (h["assets_dir"] / "B04_transpiration.png").resolve().as_uri()
+    heart_uri = (h["assets_dir"] / "B04_heart_circulation.png").resolve().as_uri()
 
     s01 = f'''
     <div class="slide">
@@ -268,13 +297,28 @@ def build_teaching_slides(mode: str, h: dict) -> list:
     s04 = f'''
     <div class="slide">
       <div class="slide-hdr">
-        <div class="slide-hdr-left"><span class="slide-num">04</span><span class="slide-title">心臟四腔室與人體雙循環（課本標準簡圖）</span></div>
+        <div class="slide-hdr-left"><span class="slide-num">04</span><span class="slide-title">心臟四腔室與人體雙循環（構造與血流）</span></div>
         <span class="badge-tag">循環核心</span>
       </div>
       <div class="slide-content">
-        {_svg_double_circulation(p, mode)}
-        <div class="note-strip">
-          <b>絕對鐵則（必防陷阱）：</b>① 血管命名看方向：離開心臟＝<b>動脈</b>、流回心臟＝<b>靜脈</b>！<b>動脈≠充氧血</b>（{b("肺動脈", 3.2)}為缺氧血）；<b>靜脈≠缺氧血</b>（{b("肺靜脈", 3.2)}為充氧血）。② 心房與心室間、心室與動脈間及靜脈內皆有<b>瓣膜</b>防止血液逆流。
+        <div style="display:grid;grid-template-columns:1.18fr 0.94fr;gap:8px;align-items:center;">
+          <div style="display:flex;flex-direction:column;gap:5px;">
+            <div class="card-soft">
+              <div class="card-title">▸ 兩大血液循環路徑（上房收血・下室打血）</div>
+              <ul class="bullet-list">
+                <li><b>體循環（大循環）</b>：{b("左心室", 3.0)}（最厚）→ 主動脈 → 全身微血管 → 上下腔靜脈 → <b>{b("右心房", 3.0)}</b>。</li>
+                <li><b>肺循環（小循環）</b>：{b("右心室", 3.0)} → 肺動脈 → 肺泡微血管（換氣）→ 肺靜脈 → <b>{b("左心房", 3.0)}</b>。</li>
+              </ul>
+            </div>
+            <div class="card">
+              <div class="card-title">▸ 會考必防兩大陷阱</div>
+              <ul class="bullet-list">
+                <li><b>動脈≠充氧血</b>：{b("肺動脈", 3.0)}為缺氧血；<b>靜脈≠缺氧血</b>：{b("肺靜脈", 3.0)}為充氧血！（血管依「進出心臟」命名）</li>
+                <li><b>{b("瓣膜", 2.4)}</b>：位於心房與心室間、心室與動脈間及靜脈內，防止血液逆流。</li>
+              </ul>
+            </div>
+          </div>
+          {_svg_heart_anatomy_labeled(heart_uri, p, mode)}
         </div>
         {tb("115 會考最新題", "請問「肺臟流出的血液」與「肝臟流出的血液」，各自最先進入心臟的哪一個腔室？", "回心血一律先進「心房」！肺臟流出經肺靜脈先入「左心房」；肝臟流出經下腔靜脈先入「右心房」。",)}
       </div>
