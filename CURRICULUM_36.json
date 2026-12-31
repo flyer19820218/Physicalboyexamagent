@@ -20,12 +20,12 @@
     }
   },
   "lessons": [
-    {"code": "B01", "subject": "生物", "theme": "bio", "title": "生命科學緒論與顯微鏡", "status": "pending"},
-    {"code": "B02", "subject": "生物", "theme": "bio", "title": "細胞與組成生物的層次", "status": "pending"},
-    {"code": "B03", "subject": "生物", "theme": "bio", "title": "養分、酵素與消化作用", "status": "pending"},
-    {"code": "B04", "subject": "生物", "theme": "bio", "title": "生物的運輸與免疫防禦", "status": "pending"},
-    {"code": "B05", "subject": "生物", "theme": "bio", "title": "神經、內分泌與感應行為", "status": "pending"},
-    {"code": "B06", "subject": "生物", "theme": "bio", "title": "呼吸、排泄與恆定性", "status": "pending"},
+    {"code": "B01", "subject": "生物", "theme": "bio", "title": "生命科學緒論與顯微鏡", "status": "done", "bank": "exam_bank/bio_B01.json"},
+    {"code": "B02", "subject": "生物", "theme": "bio", "title": "細胞與組成生物的層次", "status": "done", "bank": "exam_bank/bio_B02.json"},
+    {"code": "B03", "subject": "生物", "theme": "bio", "title": "養分、酵素與消化作用", "status": "done", "bank": "exam_bank/bio_B03.json"},
+    {"code": "B04", "subject": "生物", "theme": "bio", "title": "生物的運輸與免疫防禦", "status": "done", "bank": "exam_bank/bio_B04.json"},
+    {"code": "B05", "subject": "生物", "theme": "bio", "title": "神經、內分泌與感應行為", "status": "done", "bank": "exam_bank/bio_B05.json"},
+    {"code": "B06", "subject": "生物", "theme": "bio", "title": "呼吸、排泄與恆定性", "status": "done", "bank": "exam_bank/bio_B06.json"},
     {"code": "B07", "subject": "生物", "theme": "bio", "title": "細胞分裂與生物生殖", "status": "pending"},
     {"code": "B08", "subject": "生物", "theme": "bio", "title": "遺傳法則與生物技術", "status": "pending"},
     {"code": "B09", "subject": "生物", "theme": "bio", "title": "化石與生物演化", "status": "pending"},

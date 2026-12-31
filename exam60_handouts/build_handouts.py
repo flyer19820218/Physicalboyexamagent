@@ -11,7 +11,10 @@ import math
 import re
 import shutil
 import subprocess
+import sys
 from pathlib import Path
+
+from units import bio_B01, bio_B02, bio_B03, bio_B04, bio_B05, bio_B06
 
 BASE_DIR = Path(__file__).resolve().parent
 REPO_DIR = BASE_DIR.parent
@@ -854,6 +857,10 @@ def svg_concept_map(title: str, rows: list, p: dict, mode: str, theme: str) -> s
         fills = ["#ECFDF5", "#FFFBEB", "#EFF6FF", "#F5F3FF"]
         strokes = ["#0F6B5E", "#D97706", "#2563EB", "#7C3AED"]
         root_fill = "#0F2942"
+    elif theme == "bio":
+        fills = ["#F0FDF4", "#ECFDF5", "#FFFBEB", "#EFF6FF"]
+        strokes = ["#15803D", "#0F766E", "#D97706", "#2563EB"]
+        root_fill = "#14532D"
     else:
         fills = ["#EFF6FF", "#F0FDFA", "#FFFBEB", "#F5F3FF"]
         strokes = ["#1D4ED8", "#0F766E", "#D97706", "#7C3AED"]
@@ -1332,7 +1339,7 @@ def render_cap_slide(slide_num: int, q: dict, p: dict, mode: str) -> str:
     fig_layout = q.get("figure_layout", "side")
     img_cls = "cap-fig bw" if mode == "student" else "cap-fig"
 
-    stem_html = fmt_sci(q["stem"])
+    stem_html = fmt_sci(q["stem"]).replace("\n", "<br>")
     key_q_html = fmt_sci(q["key_question"])
     key_a_html = fmt_sci(q["key_answer"])
 
@@ -1842,10 +1849,29 @@ def main():
         for old_pdf in old_dir.glob("0[12]_*.pdf"):
             old_pdf.unlink()
 
+    helpers = {
+        "get_palette": get_palette,
+        "blk": blk,
+        "think_box": think_box,
+        "svg_concept_map": svg_concept_map,
+        "fmt_sci": fmt_sci,
+        "fmt_svg": fmt_svg,
+    }
+
     jobs = [
+        ("B01", "bio_B01", "生命科學緒論與顯微鏡", "bio", lambda m: bio_B01.build_teaching_slides(m, helpers)),
+        ("B02", "bio_B02", "細胞與組成生物的層次", "bio", lambda m: bio_B02.build_teaching_slides(m, helpers)),
+        ("B03", "bio_B03", "養分、酵素與消化作用", "bio", lambda m: bio_B03.build_teaching_slides(m, helpers)),
+        ("B04", "bio_B04", "生物的運輸與免疫防禦", "bio", lambda m: bio_B04.build_teaching_slides(m, helpers)),
+        ("B05", "bio_B05", "神經、內分泌與感應行為", "bio", lambda m: bio_B05.build_teaching_slides(m, helpers)),
+        ("B06", "bio_B06", "呼吸、排泄與恆定性", "bio", lambda m: bio_B06.build_teaching_slides(m, helpers)),
         ("C07", "chem_organic", "有機化學", "chem", build_chem_teaching_slides),
         ("P07", "phys_linear_motion", "直線運動", "phys", build_phys_teaching_slides),
     ]
+
+    targets = set(sys.argv[1:])
+    if targets:
+        jobs = [j for j in jobs if j[0] in targets or j[1] in targets]
 
     for code, unit_id, unit_name, theme, teach_fn in jobs:
         for mode, suffix in [("teacher", "教師投影片版"), ("student", "學生講義版")]:

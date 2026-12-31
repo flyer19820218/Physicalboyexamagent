@@ -6,6 +6,12 @@
 
 | 單元 | 題庫檔案（Markdown / JSON） | 收錄年度 | 總題數 | 講義精選題數 |
 |---|---|---|---|---|
+| **生命科學緒論與顯微鏡** | [`bio_B01.md`](./bio_B01.md) / [`bio_B01.json`](./bio_B01.json) | 104–115 年國中教育會考自然科 | 12 題 | 12 題 |
+| **細胞與組成生物的層次** | [`bio_B02.md`](./bio_B02.md) / [`bio_B02.json`](./bio_B02.json) | 104–115 年國中教育會考自然科 | 12 題 | 12 題 |
+| **養分、酵素與消化作用** | [`bio_B03.md`](./bio_B03.md) / [`bio_B03.json`](./bio_B03.json) | 104–115 年國中教育會考自然科 | 12 題 | 12 題 |
+| **生物的運輸與免疫防禦** | [`bio_B04.md`](./bio_B04.md) / [`bio_B04.json`](./bio_B04.json) | 104–115 年國中教育會考自然科 | 12 題 | 12 題 |
+| **神經、內分泌與感應行為** | [`bio_B05.md`](./bio_B05.md) / [`bio_B05.json`](./bio_B05.json) | 104–115 年國中教育會考自然科 | 12 題 | 12 題 |
+| **呼吸、排泄與恆定性** | [`bio_B06.md`](./bio_B06.md) / [`bio_B06.json`](./bio_B06.json) | 104–115 年國中教育會考自然科 | 12 題 | 12 題 |
 | **有機化學** | [`chem_organic.md`](./chem_organic.md) / [`chem_organic.json`](./chem_organic.json) | 104–115 年國中教育會考自然科 | 14 題 | 12 題 |
 | **直線運動** | [`phys_linear_motion.md`](./phys_linear_motion.md) / [`phys_linear_motion.json`](./phys_linear_motion.json) | 103–115 年國中教育會考自然科 | 14 題 | 12 題 |
 
