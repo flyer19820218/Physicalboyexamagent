@@ -2,58 +2,121 @@
 
 
 def _svg_plant_stem_compare(p: dict, mode: str) -> str:
+    import math
     c1, c1bg = p["primary"], p["primary_soft"]
     c2, c2bg = p["accent"], p["accent_soft"]
     ink, mut, ans = p["ink"], p["muted"], p["ans"]
     cf = ans if mode == "teacher" else ink
-    xyl_fill = "#DCFCE7" if mode == "teacher" else "#D1D5DB"
-    phl_fill = "#FEF3C7" if mode == "teacher" else "#F3F4F6"
-    t_in = "內側：木質部（運水向上）" if mode == "teacher" else "內側：＿＿部（運＿向上）"
-    t_out = "外側：韌皮部（運養分雙向）" if mode == "teacher" else "外側：＿＿部（運＿＿雙向）"
-    # Draw 8 bundles arranged in a ring for dicot
-    import math
-    ring_bundles = []
-    cx, cy, r = 98, 52, 26
-    for i in range(8):
-        ang = i * (2 * math.pi / 8)
-        bx, by = cx + r * math.cos(ang), cy + r * math.sin(ang)
-        ox, oy = cx + (r + 5) * math.cos(ang), cy + (r + 5) * math.sin(ang)
-        ix, iy = cx + (r - 4) * math.cos(ang), cy + (r - 4) * math.sin(ang)
-        ring_bundles.append(f'<circle cx="{ox:.1f}" cy="{oy:.1f}" r="4.2" fill="{phl_fill}" stroke="{c2}" stroke-width="0.9"/>')
-        ring_bundles.append(f'<circle cx="{ix:.1f}" cy="{iy:.1f}" r="4.2" fill="{xyl_fill}" stroke="{c1}" stroke-width="0.9"/>')
-    # Monocot scattered dots
-    scat = [(414, 34), (434, 46), (402, 54), (426, 68), (446, 56), (416, 72), (438, 34), (420, 48)]
-    mono_bundles = "".join(f'<circle cx="{x}" cy="{y}" r="3.6" fill="{xyl_fill}" stroke="{ink}" stroke-width="0.9"/>' for x, y in scat)
+    phl_c = "#2563EB"  # Outer phloem (blue, textbook standard)
+    xyl_c = "#D97706"  # Inner xylem (orange-brown, textbook standard)
+    stem_bg = "#FEFCE8" if mode == "teacher" else "#FFFFFF"
+
+    t_out = "外側（藍）：韌皮部（運養分雙向）" if mode == "teacher" else "外側：＿＿部（運＿＿雙向）"
+    t_cam = "中間環：形成層（細胞分裂加粗）" if mode == "teacher" else "中間環：＿＿層（細胞分裂）"
+    t_in = "內側（橘）：木質部（運水向上）" if mode == "teacher" else "內側：＿＿部（運＿向上）"
+
+    def oval_bundle(cx: float, cy: float, ang_rad: float, rx: float, ry: float, with_cambium: bool) -> str:
+        # Local coords: y < 0 is OUTWARD (phloem, blue), y > 0 is INWARD (xylem, orange)
+        deg = math.degrees(ang_rad) + 90.0
+        if with_cambium:
+            # Outer cap (y: -ry .. -1.2), white cambium band (-1.2 .. +1.2), inner cap (+1.2 .. +ry)
+            return (
+                f'<g transform="translate({cx:.1f},{cy:.1f}) rotate({deg:.1f})">'
+                f'<path d="M {-rx:.1f},-1.1 A {rx:.1f},{ry:.1f} 0 0,1 {rx:.1f},-1.1 Z" fill="{phl_c}" stroke="{ink}" stroke-width="0.8"/>'
+                f'<path d="M {-rx:.1f},1.1 A {rx:.1f},{ry:.1f} 0 0,0 {rx:.1f},1.1 Z" fill="{xyl_c}" stroke="{ink}" stroke-width="0.8"/>'
+                f'<rect x="{-rx:.1f}" y="-1.1" width="{2*rx:.1f}" height="2.2" fill="#FFFFFF" stroke="{ink}" stroke-width="0.5"/>'
+                f'</g>'
+            )
+        return (
+            f'<g transform="translate({cx:.1f},{cy:.1f}) rotate({deg:.1f})">'
+            f'<path d="M {-rx:.1f},0 A {rx:.1f},{ry:.1f} 0 0,1 {rx:.1f},0 Z" fill="{phl_c}" stroke="{ink}" stroke-width="0.7"/>'
+            f'<path d="M {-rx:.1f},0 A {rx:.1f},{ry:.1f} 0 0,0 {rx:.1f},0 Z" fill="{xyl_c}" stroke="{ink}" stroke-width="0.7"/>'
+            f'</g>'
+        )
+
+    # Left stem: Dicot (center 74, 65, outer r=36, inner epid r=33.2, bundle ring r=23.5)
+    dcx, dcy, dr = 74.0, 66.0, 35.0
+    if mode == "teacher":
+        dicot_inner = [
+            f'<circle cx="{dcx}" cy="{dcy}" r="24.6" fill="none" stroke="{ink}" stroke-width="0.8"/>',
+            f'<circle cx="{dcx}" cy="{dcy}" r="22.4" fill="none" stroke="{ink}" stroke-width="0.8"/>',
+        ]
+        for i in range(8):
+            ang = i * (2 * math.pi / 8)
+            bx = dcx + 23.5 * math.cos(ang)
+            by = dcy + 23.5 * math.sin(ang)
+            dicot_inner.append(oval_bundle(bx, by, ang, 4.3, 6.8, True))
+        # Pointer lines hitting the right-side bundles cleanly (0 deg = right, -45 deg = top-right, +45 deg = bot-right)
+        ang_top = -math.pi / 4
+        pt_out_x, pt_out_y = dcx + 27.5 * math.cos(ang_top), dcy + 27.5 * math.sin(ang_top)
+        pt_cam_x, pt_cam_y = dcx + 23.5, dcy
+        ang_bot = math.pi / 4
+        pt_in_x, pt_in_y = dcx + 19.5 * math.cos(ang_bot), dcy + 19.5 * math.sin(ang_bot)
+        dicot_ptrs = (
+            f'<polyline points="{pt_out_x:.1f},{pt_out_y:.1f} 122,42 134,42" fill="none" stroke="{phl_c}" stroke-width="1.2"/>'
+            f'<circle cx="{pt_out_x:.1f}" cy="{pt_out_y:.1f}" r="1.8" fill="{phl_c}"/>'
+            f'<line x1="{pt_cam_x:.1f}" y1="{pt_cam_y:.1f}" x2="134" y2="66" stroke="{ink}" stroke-width="1.1"/>'
+            f'<circle cx="{pt_cam_x:.1f}" cy="{pt_cam_y:.1f}" r="1.8" fill="{ink}"/>'
+            f'<polyline points="{pt_in_x:.1f},{pt_in_y:.1f} 122,90 134,90" fill="none" stroke="{xyl_c}" stroke-width="1.2"/>'
+            f'<circle cx="{pt_in_x:.1f}" cy="{pt_in_y:.1f}" r="1.8" fill="{xyl_c}"/>'
+        )
+    else:
+        # Student mode: 100% CLEAN empty circle interior so students can draw freely with pencil!
+        dicot_inner = []
+        dicot_ptrs = (
+            f'<line x1="111" y1="42" x2="134" y2="42" stroke="{mut}" stroke-width="1" stroke-dasharray="2,2"/>'
+            f'<line x1="111" y1="66" x2="134" y2="66" stroke="{mut}" stroke-width="1" stroke-dasharray="2,2"/>'
+            f'<line x1="111" y1="90" x2="134" y2="90" stroke="{mut}" stroke-width="1" stroke-dasharray="2,2"/>'
+        )
+
+    # Right stem: Monocot (center 418, 63, outer r=32)
+    mcx, mcy, mr = 418.0, 62.0, 31.5
+    if mode == "teacher":
+        scat_pts = [
+            (0.0, -21.5), (16.0, -15.5), (-15.5, -14.0), (21.5, 2.0), (-20.5, 3.0),
+            (13.5, 17.5), (-14.0, 17.0), (0.5, 21.5), (-6.0, -5.0), (7.5, -4.0),
+            (-4.5, 8.5), (8.0, 7.5),
+        ]
+        mono_inner = []
+        for dx, dy in scat_pts:
+            ang = math.atan2(dy, dx)
+            mono_inner.append(oval_bundle(mcx + dx, mcy + dy, ang, 2.6, 4.0, False))
+    else:
+        # Student mode: 100% CLEAN empty circle interior for students to draw scattered bundles!
+        mono_inner = []
+
+    dicot_sub = "" if mode == "teacher" else f'<text x="{dcx}" y="109" text-anchor="middle" font-size="7.5" font-weight="700" fill="{mut}">（請親手畫出維管束）</text>'
+    mono_sub = "散生（玉米、竹子）" if mode == "teacher" else "請畫出散生維管束"
 
     return f'''
     <div class="svg-wrap">
-      <svg viewBox="0 0 690 98" width="100%" height="96">
-        <!-- Left: Dicot ring stem -->
-        <rect x="4" y="3" width="356" height="92" rx="5" fill="#fff" stroke="{c1}" stroke-width="1"/>
-        <text x="16" y="16" font-size="9" font-weight="800" fill="{c1}">① 雙子葉植物莖（環狀排列・具形成層可加粗）</text>
-        <circle cx="{cx}" cy="{cy}" r="38" fill="#F8FAFC" stroke="{ink}" stroke-width="1.3"/>
-        <circle cx="{cx}" cy="{cy}" r="26" fill="none" stroke="{cf}" stroke-width="1" stroke-dasharray="3,2"/>
-        {''.join(ring_bundles)}
-        <line x1="132" y1="36" x2="162" y2="36" stroke="{c2}" stroke-width="1.1"/>
-        <text x="166" y="39" font-size="8.7" font-weight="800" fill="{cf}">{t_out}</text>
-        <line x1="124" y1="53" x2="162" y2="53" stroke="{cf}" stroke-width="1.1"/>
-        <text x="166" y="56" font-size="8.4" font-weight="700" fill="{ink}">中間虛線：形成層（細胞分裂）</text>
-        <line x1="118" y1="68" x2="162" y2="71" stroke="{c1}" stroke-width="1.1"/>
-        <text x="166" y="74" font-size="8.7" font-weight="800" fill="{cf}">{t_in}</text>
-        <text x="166" y="88" font-size="7.9" fill="{mut}">口訣：「內木外韌」｜例：榕樹、向日葵</text>
+      <svg viewBox="0 0 690 116" width="100%" height="114">
+        <!-- Left card: Dicot -->
+        <rect x="4" y="3" width="356" height="110" rx="5" fill="#fff" stroke="{c1}" stroke-width="1"/>
+        <text x="16" y="18" font-size="9.2" font-weight="800" fill="{c1}">① 雙子葉植物莖（環狀排列・具形成層可加粗）</text>
+        <circle cx="{dcx}" cy="{dcy}" r="{dr}" fill="{stem_bg}" stroke="{ink}" stroke-width="1.3"/>
+        <circle cx="{dcx}" cy="{dcy}" r="{dr-2.6}" fill="none" stroke="{ink}" stroke-width="0.6"/>
+        {''.join(dicot_inner)}
+        {dicot_sub}
+        {dicot_ptrs}
+        <text x="138" y="45" font-size="8.8" font-weight="800" fill="{phl_c if mode=='teacher' else cf}">{t_out}</text>
+        <text x="138" y="69" font-size="8.6" font-weight="800" fill="{ink if mode=='teacher' else cf}">{t_cam}</text>
+        <text x="138" y="93" font-size="8.8" font-weight="800" fill="{xyl_c if mode=='teacher' else cf}">{t_in}</text>
+        <text x="138" y="108" font-size="7.9" fill="{mut}">口訣：「內木外韌」｜例：榕樹、向日葵</text>
 
-        <!-- Right: Monocot scattered stem + wood/bark -->
-        <rect x="370" y="3" width="316" height="92" rx="5" fill="#fff" stroke="{c2}" stroke-width="1"/>
-        <text x="382" y="16" font-size="9" font-weight="800" fill="{c2}">② 單子葉植物莖（散生）＆ 木本年輪</text>
-        <circle cx="424" cy="54" r="32" fill="#F8FAFC" stroke="{ink}" stroke-width="1.3"/>
-        {mono_bundles}
-        <text x="424" y="92" text-anchor="middle" font-size="7.7" fill="{mut}">散生（玉米、竹子）</text>
-        <line x1="468" y1="24" x2="468" y2="88" stroke="#CBD5E1" stroke-width="0.9"/>
-        <text x="478" y="35" font-size="8.5" font-weight="800" fill="{ink}">木本樹幹由外而內：</text>
-        <text x="478" y="50" font-size="8.3" fill="{ink}">• <tspan font-weight="800">樹皮</tspan>＝形成層（不含）以外（含韌皮部）</text>
-        <text x="478" y="64" font-size="8.3" fill="{ink}">• <tspan font-weight="800">木材</tspan>＝老化無功能之木質部</text>
-        <text x="478" y="78" font-size="8.3" fill="{ink}">• <tspan font-weight="800">年輪</tspan>＝木質部季節生長差異</text>
-        <text x="478" y="90" font-size="7.8" fill="{mut}">（春夏細胞大且色淺；秋冬小且色深）</text>
+        <!-- Right card: Monocot + Woody trunk -->
+        <rect x="370" y="3" width="316" height="110" rx="5" fill="#fff" stroke="{c2}" stroke-width="1"/>
+        <text x="382" y="18" font-size="9.2" font-weight="800" fill="{c2}">② 單子葉植物莖（散生）＆ 木本年輪</text>
+        <circle cx="{mcx}" cy="{mcy}" r="{mr}" fill="{stem_bg}" stroke="{ink}" stroke-width="1.3"/>
+        <circle cx="{mcx}" cy="{mcy}" r="{mr-2.4}" fill="none" stroke="{ink}" stroke-width="0.6"/>
+        {''.join(mono_inner)}
+        <text x="{mcx}" y="108" text-anchor="middle" font-size="7.8" font-weight="{700 if mode=='student' else 400}" fill="{mut}">{mono_sub}</text>
+        <line x1="464" y1="26" x2="464" y2="106" stroke="#CBD5E1" stroke-width="0.9"/>
+        <text x="474" y="39" font-size="8.7" font-weight="800" fill="{ink}">木本樹幹由外而內：</text>
+        <text x="474" y="56" font-size="8.4" fill="{ink}">• <tspan font-weight="800">樹皮</tspan>＝形成層（不含）以外（含韌皮部）</text>
+        <text x="474" y="72" font-size="8.4" fill="{ink}">• <tspan font-weight="800">木材</tspan>＝老化無功能之木質部</text>
+        <text x="474" y="88" font-size="8.4" fill="{ink}">• <tspan font-weight="800">年輪</tspan>＝木質部季節生長差異</text>
+        <text x="474" y="102" font-size="7.9" fill="{mut}">（春夏細胞大且色淺；秋冬小且色深）</text>
       </svg>
     </div>'''
 
