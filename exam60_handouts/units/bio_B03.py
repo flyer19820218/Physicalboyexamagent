@@ -144,6 +144,54 @@ def _svg_digest_tract(p: dict, mode: str) -> str:
     </div>'''
 
 
+def _svg_digest_atlas_labeled(img_uri: str, p: dict, mode: str) -> str:
+    c1 = p["primary"]
+    c2 = p["accent"]
+    ink, mut, ans = p["ink"], p["muted"], p["ans"]
+    filt = ' style="filter:grayscale(100%) contrast(1.06);"' if mode == "student" else ""
+    c_tract = c1
+    c_gland = ans if mode == "teacher" else ink
+    # Image placed at x=88, y=4, width=102, height=252 (exact aspect 442/1100 = 0.402)
+    left_labels = [
+        # (target_x, target_y, label_y, title, is_gland)
+        (117, 46, 42, "口腔", False),
+        (120, 124, 114, "肝臟*", True),
+        (117, 141, 144, "膽囊*", True),
+        (112, 184, 186, "大腸", False),
+        (139, 247, 242, "肛門", False),
+    ]
+    right_labels = [
+        (139, 44, 34, "唾腺*", True),
+        (140, 76, 72, "咽・食道", False),
+        (158, 130, 122, "胃", False),
+        (152, 152, 154, "胰臟*", True),
+        (144, 188, 192, "小腸", False),
+    ]
+    lines = []
+    for tx, ty, ly, lbl, is_g in left_labels:
+        col = c_gland if is_g else c_tract
+        lines.append(
+            f'<polyline points="72,{ly} 82,{ly} {tx},{ty}" fill="none" stroke="{col}" stroke-width="1.15"/>'
+            f'<circle cx="{tx}" cy="{ty}" r="2.2" fill="{col}"/>'
+            f'<text x="69" y="{ly+3.5}" text-anchor="end" font-size="10.2" font-weight="800" fill="{col}">{lbl}</text>'
+        )
+    for tx, ty, ly, lbl, is_g in right_labels:
+        col = c_gland if is_g else c_tract
+        lines.append(
+            f'<polyline points="204,{ly} 194,{ly} {tx},{ty}" fill="none" stroke="{col}" stroke-width="1.15"/>'
+            f'<circle cx="{tx}" cy="{ty}" r="2.2" fill="{col}"/>'
+            f'<text x="207" y="{ly+3.5}" text-anchor="start" font-size="10.2" font-weight="800" fill="{col}">{lbl}</text>'
+        )
+    return f'''
+    <div class="cap-fig-box" style="padding:2px 4px;flex-direction:column;">
+      <svg viewBox="0 0 276 268" width="100%" style="max-height:178px;height:auto;" class="teach-fig-atlas">
+        <image href="{img_uri}" x="88" y="4" width="102" height="252" preserveAspectRatio="xMidYMid meet"{filt}/>
+        {''.join(lines)}
+        <text x="138" y="265" text-anchor="middle" font-size="8.2" fill="{mut}">* 消化腺／儲液（食物不通過）</text>
+      </svg>
+    </div>'''
+
+
 def build_teaching_slides(mode: str, h: dict) -> list:
     p = h["get_palette"](mode, "bio")
     b = lambda ans, w=3.6: h["blk"](ans, mode, w)
@@ -152,6 +200,7 @@ def build_teaching_slides(mode: str, h: dict) -> list:
     wide_cls = "cap-fig teach-fig-wide bw" if mode == "student" else "cap-fig teach-fig-wide"
     starch_uri = (h["assets_dir"] / "B03_starch_test.png").resolve().as_uri()
     lock_uri = (h["assets_dir"] / "B03_enzyme_lock.png").resolve().as_uri()
+    atlas_uri = (h["assets_dir"] / "B03_digestive_atlas.png").resolve().as_uri()
 
     s01 = f'''
     <div class="slide">
@@ -251,23 +300,30 @@ def build_teaching_slides(mode: str, h: dict) -> list:
     s05 = f'''
     <div class="slide">
       <div class="slide-hdr">
-        <div class="slide-hdr-left"><span class="slide-num">05</span><span class="slide-title">人體消化系統：消化道與五大消化腺</span></div>
-        <span class="badge-tag">消化全圖譜</span>
+        <div class="slide-hdr-left"><span class="slide-num">05</span><span class="slide-title">人體消化系統：完整消化道構造與五大消化腺</span></div>
+        <span class="badge-tag">必考解剖圖</span>
       </div>
       <div class="slide-content">
-        {_svg_digest_tract(p, mode)}
-        <table class="tbl">
-          <thead>
-            <tr><th style="width:14%">消化腺</th><th style="width:14%">消化液</th><th style="width:14%">作用部位</th><th style="width:12%">酸鹼性</th><th style="width:46%">主要消化功能（必考陷阱標註）</th></tr>
-          </thead>
-          <tbody>
-            <tr><td>唾腺</td><td>唾液</td><td>口腔</td><td>中性</td><td class="left">含澱粉酶 → 分解{b("澱粉", 2.6)}</td></tr>
-            <tr><td>胃腺</td><td>胃液</td><td>胃</td><td>強酸性</td><td class="left">含鹽酸（殺菌＋促酵素）與蛋白酶 → 分解{b("蛋白質", 3.2)}</td></tr>
-            <tr class="highlight-row"><td><b>肝臟</b></td><td><b>膽汁</b></td><td>小腸</td><td>弱鹼性</td><td class="left">儲於膽囊；<b>{b("不含任何酵素", 5.2)}</b>，僅物理{b("乳化脂質", 3.8)}</td></tr>
-            <tr><td>胰臟</td><td>胰液</td><td>小腸</td><td>弱鹼性</td><td class="left">含多種酵素 → 分解醣類、蛋白質、{b("脂質", 2.6)}</td></tr>
-            <tr><td>腸腺</td><td>腸液</td><td>小腸</td><td>弱鹼性</td><td class="left">完成醣類（→葡萄糖）與蛋白質（→胺基酸）最終分解</td></tr>
-          </tbody>
-        </table>
+        <div style="display:grid;grid-template-columns:1.46fr 0.74fr;gap:8px;align-items:center;">
+          <div style="display:flex;flex-direction:column;gap:4px;">
+            <div class="lead-line" style="font-size:8.2pt;">
+              ▸ <b>消化道順序：</b>口腔 → 咽 → 食道 → {b("胃", 1.8)} → {b("小腸", 2.4)} → 大腸 → 肛門（排遺）
+            </div>
+            <table class="tbl">
+              <thead>
+                <tr><th style="width:14%">消化腺</th><th style="width:14%">消化液</th><th style="width:13%">作用處</th><th style="width:59%">酸鹼性與核心消化功能</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>唾腺</td><td>唾液</td><td>口腔</td><td class="left">中性；澱粉酶分解{b("澱粉", 2.4)}</td></tr>
+                <tr><td>胃腺</td><td>胃液</td><td>胃</td><td class="left">強酸；鹽酸殺菌＋蛋白酶分解{b("蛋白質", 3.0)}</td></tr>
+                <tr class="highlight-row"><td><b>肝臟</b></td><td><b>膽汁</b></td><td>小腸</td><td class="left">弱鹼（儲膽囊）；<b>{b("不含酵素", 3.6)}</b>，物理{b("乳化脂質", 3.6)}</td></tr>
+                <tr><td>胰臟</td><td>胰液</td><td>小腸</td><td class="left">弱鹼；多種酵素分解醣類、蛋白質、{b("脂質", 2.4)}</td></tr>
+                <tr><td>腸腺</td><td>腸液</td><td>小腸</td><td class="left">弱鹼；完成醣類（→葡萄糖）與蛋白質（→胺基酸）分解</td></tr>
+              </tbody>
+            </table>
+          </div>
+          {_svg_digest_atlas_labeled(atlas_uri, p, mode)}
+        </div>
         {tb("106 會考原題", "若人體連接膽囊與小腸的「膽管」發生阻塞，哪一種養分的消化功能會最明顯下降？", "「脂質」！膽汁無法送進小腸把大油滴乳化成小脂肪球，會大幅降低胰液酵素分解脂質的效率。",)}
       </div>
     </div>'''
