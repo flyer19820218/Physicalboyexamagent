@@ -275,7 +275,7 @@ def build_teaching_slides(mode: str, h: dict) -> list:
               <div class="card-title">▸ 植物水分上升動力與經典實驗（見右圖）</div>
               <ul class="bullet-list">
                 <li>水分由氣孔散失稱為 <b>{b("蒸散作用", 3.8)}</b>，是拉動木質部水柱向上運送的「<b>最主要動力</b>」（根部由 <b>{b("根毛", 2.4)}</b> 擴大吸水面積）。</li>
-                <li><b>右圖實驗判讀</b>：葉片愈多（如 2、4 號及甲組）→ 蒸散愈旺盛 → 水位下降愈多、紅墨水染色愈快！</li>
+                <li><b>右圖實驗判讀</b>：葉片愈多（如 2 號及甲組）→ 蒸散愈旺盛 → 水位下降愈多、木質部紅紋上升愈高！</li>
               </ul>
             </div>
             <div class="card">
@@ -301,7 +301,7 @@ def build_teaching_slides(mode: str, h: dict) -> list:
         <span class="badge-tag">循環核心</span>
       </div>
       <div class="slide-content">
-        <div style="display:grid;grid-template-columns:1.18fr 0.94fr;gap:8px;align-items:center;">
+        <div style="display:grid;grid-template-columns:1.05fr 1.08fr;gap:8px;align-items:center;">
           <div style="display:flex;flex-direction:column;gap:5px;">
             <div class="card-soft">
               <div class="card-title">▸ 兩大血液循環路徑（上房收血・下室打血）</div>
@@ -318,7 +318,9 @@ def build_teaching_slides(mode: str, h: dict) -> list:
               </ul>
             </div>
           </div>
-          {_svg_heart_anatomy_labeled(heart_uri, p, mode)}
+          <div class="cap-fig-box" style="padding:3px 5px;">
+            <img class="{img_cls}" src="{heart_uri}" style="max-height:178px;">
+          </div>
         </div>
         {tb("115 會考最新題", "請問「肺臟流出的血液」與「肝臟流出的血液」，各自最先進入心臟的哪一個腔室？", "回心血一律先進「心房」！肺臟流出經肺靜脈先入「左心房」；肝臟流出經下腔靜脈先入「右心房」。",)}
       </div>
