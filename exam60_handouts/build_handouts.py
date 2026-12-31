@@ -21,6 +21,7 @@ REPO_DIR = BASE_DIR.parent
 BANK_DIR = REPO_DIR / "exam_bank"
 FIG_DIR = BANK_DIR / "figures"
 OUT_DIR = BASE_DIR / "output"
+ASSETS_DIR = BASE_DIR / "assets"
 HTML_DIR = BASE_DIR / "html"
 WORKSPACE_MIRROR_OUT = REPO_DIR.parent / "exam60_handouts" / "output"
 CHROME_BIN = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
@@ -479,6 +480,9 @@ def build_css(p: dict, mode: str) -> str:
     }}
     .slide-page .cap-fig {{
       max-height: 215px !important;
+    }}
+    .slide-page .teach-fig {{
+      max-height: 282px !important;
     }}
     .slide-page .cap-fig-below {{
       max-height: 155px !important;
@@ -1856,6 +1860,7 @@ def main():
         "svg_concept_map": svg_concept_map,
         "fmt_sci": fmt_sci,
         "fmt_svg": fmt_svg,
+        "assets_dir": ASSETS_DIR,
     }
 
     jobs = [

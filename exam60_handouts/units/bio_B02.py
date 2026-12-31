@@ -137,6 +137,9 @@ def build_teaching_slides(mode: str, h: dict) -> list:
     p = h["get_palette"](mode, "bio")
     b = lambda ans, w=3.6: h["blk"](ans, mode, w)
     tb = lambda lbl, q, a: h["think_box"](lbl, q, a, mode)
+    img_cls = "cap-fig teach-fig bw" if mode == "student" else "cap-fig teach-fig"
+    mem_uri = (h["assets_dir"] / "B02_membrane.png").resolve().as_uri()
+    osm_uri = (h["assets_dir"] / "B02_osmosis.png").resolve().as_uri()
 
     s01 = f'''
     <div class="slide">
@@ -186,21 +189,26 @@ def build_teaching_slides(mode: str, h: dict) -> list:
         <span class="badge-tag">細胞膜門戶</span>
       </div>
       <div class="slide-content">
-        {_svg_membrane_transport(p, mode)}
-        <div class="two-col">
-          <div class="card">
-            <div class="card-title">▸ 擴散作用 vs 滲透作用</div>
-            <ul class="bullet-list">
-              <li><b>擴散作用</b>：溶質由 {b("高濃度", 3.2)} → 低濃度均勻分布（如花香散開）。</li>
-              <li><b>滲透作用</b>：特指「<b>{b("水分子", 3.2)}</b>」通過細胞膜（半透膜）的擴散。</li>
-            </ul>
+        <div style="display:grid;grid-template-columns:1.08fr 1.02fr;gap:8px;align-items:center;">
+          <div style="display:flex;flex-direction:column;gap:5px;">
+            <div class="card">
+              <div class="card-title">▸ 細胞膜具「選擇通透性」</div>
+              <ul class="bullet-list">
+                <li><b>① 直接{b("擴散", 2.6)}通過</b>：氣體（O<sub>2</sub>、CO<sub>2</sub>）、水（滲透）。</li>
+                <li><b>② 藉{b("蛋白質通道", 4.6)}</b>：水、礦物質、{b("葡萄糖", 3.2)}、胺基酸。</li>
+                <li><b>③ 無法直接通過</b>：{b("澱粉", 2.6)}、蛋白質、脂質（大分子）。</li>
+              </ul>
+            </div>
+            <div class="card-soft">
+              <div class="card-title">▸ 擴散 vs 滲透＆112 會考半透膜實驗</div>
+              <ul class="bullet-list">
+                <li><b>擴散</b>：由高濃度→低濃度；<b>滲透</b>：特指「<b>水</b>」過膜擴散。</li>
+                <li><b>半透膜實驗</b>：葡萄糖可擴散至兩側；澱粉被擋住留原側！</li>
+              </ul>
+            </div>
           </div>
-          <div class="card">
-            <div class="card-title">▸ 112 會考半透膜經典實驗</div>
-            <ul class="bullet-list">
-              <li>小分子（{b("葡萄糖", 3.2)}）可自由穿過膜達到兩側平衡。</li>
-              <li>大分子（{b("澱粉", 2.8)}）被膜擋住，只能留在原側！</li>
-            </ul>
+          <div class="cap-fig-box" style="padding:4px 5px;">
+            <img class="{img_cls}" src="{mem_uri}" style="max-height:148px;">
           </div>
         </div>
         {tb("實驗判讀", "試管裝葡萄糖液並用半透膜封口，倒置於澱粉液燒杯中靜置平衡後，用「碘液」與「本氏液」檢測結果為何？", "碘液僅燒杯變藍黑（澱粉過不去）；本氏液加熱後「試管與燒杯皆變色」（葡萄糖已擴散到兩邊）！",)}
@@ -214,9 +222,23 @@ def build_teaching_slides(mode: str, h: dict) -> list:
         <span class="badge-tag">必考滲透圖</span>
       </div>
       <div class="slide-content">
-        {_svg_osmosis_three_states(p, mode)}
-        <div class="lead-line" style="font-size:8.4pt;">
-          ▸ <b>記憶口訣：</b>水永遠往「<b>比較濃（水較少）</b>」的那一邊跑！醃高麗菜灑鹽 → 外界太濃 → 細胞失水變軟（<b>{b("膜壁分離", 4.2)}</b>）。
+        <div style="display:grid;grid-template-columns:1.06fr 1.04fr;gap:8px;align-items:center;">
+          <div style="display:flex;flex-direction:column;gap:5px;">
+            <table class="tbl">
+              <thead>
+                <tr><th style="width:28%">外界溶液</th><th style="width:32%">動物細胞（紅血球）</th><th style="width:40%">植物細胞（具細胞壁）</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><b>蒸餾水</b><br>（水多・低張）</td><td>吸水 <b>{b("脹破", 2.6)}</b></td><td>吸水 <b>{b("膨脹不破", 3.8)}</b></td></tr>
+                <tr><td><b>生理食鹽水</b><br>（等張平衡）</td><td>{b("維持原狀", 3.8)}</td><td>維持原狀（進出相等）</td></tr>
+                <tr><td><b>濃食鹽水</b><br>（水少・高張）</td><td>失水 <b>{b("萎縮", 2.6)}</b></td><td>失水 <b>{b("膜壁分離", 3.8)}</b></td></tr>
+              </tbody>
+            </table>
+            <div class="note-strip"><b>記憶口訣：</b>水永遠往「<b>比較濃（水較少）</b>」的那一邊跑！醃高麗菜灑鹽 → 細胞失水變軟（113 會考）。</div>
+          </div>
+          <div class="cap-fig-box" style="padding:3px 5px;">
+            <img class="{img_cls}" src="{osm_uri}" style="max-height:178px;">
+          </div>
         </div>
         {tb("生活應用", "為什麼醫院打點滴要用「生理食鹽水」，而不能直接將純水（蒸餾水）注射到人體靜脈裡？", "生理食鹽水與血液等張，紅血球能維持正常雙凹圓盤狀；若注入純水，紅血球因無細胞壁會大量吸水脹破！",)}
       </div>
