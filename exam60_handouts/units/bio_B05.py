@@ -110,7 +110,9 @@ def build_teaching_slides(mode: str, h: dict) -> list:
     b = lambda ans, w=3.6: h["blk"](ans, mode, w)
     tb = lambda lbl, q, a: h["think_box"](lbl, q, a, mode)
     img_cls = "cap-fig teach-fig bw" if mode == "student" else "cap-fig teach-fig"
+    wide_cls = "cap-fig teach-fig-wide bw" if mode == "student" else "cap-fig teach-fig-wide"
     cns_uri = (h["assets_dir"] / "B05_cns_anatomy.png").resolve().as_uri()
+    trop_uri = (h["assets_dir"] / "B05_plant_tropism.png").resolve().as_uri()
 
     s01 = f'''
     <div class="slide">
@@ -257,16 +259,27 @@ def build_teaching_slides(mode: str, h: dict) -> list:
         <span class="badge-tag">必考植物感應</span>
       </div>
       <div class="slide-content">
-        {_svg_plant_response(p, mode)}
-        <table class="tbl">
-          <thead>
-            <tr><th style="width:16%">感應類型</th><th style="width:24%">造成機制</th><th style="width:18%">反應快慢</th><th style="width:42%">常見代表例子</th></tr>
-          </thead>
-          <tbody>
-            <tr><td><b>{b("向性", 2.6)}</b></td><td>{b("生長素", 3.2)}分布不均</td><td>{b("慢", 1.8)}（生長差異）</td><td class="left">莖向光性・背地性、根向地性・向濕性、葡萄捲鬚向觸性</td></tr>
-            <tr><td><b>{b("膨壓運動", 3.8)}</b></td><td>細胞{b("水分進出", 3.6)}</td><td>{b("快", 1.8)}（可逆復原）</td><td class="left">含羞草觸發、捕蠅草捕蟲、酢漿草睡眠、氣孔開合</td></tr>
-          </tbody>
-        </table>
+        <div style="display:grid;grid-template-columns:1.22fr 0.92fr;gap:8px;align-items:center;">
+          <div class="cap-fig-box" style="padding:3px 5px;">
+            <img class="{img_cls}" src="{trop_uri}" style="max-height:158px;">
+          </div>
+          <div style="display:flex;flex-direction:column;gap:5px;">
+            <div class="card-soft">
+              <div class="card-title">▸ {b("向性", 2.4)}（{b("生長素", 3.0)}分布不均・慢）</div>
+              <ul class="bullet-list">
+                <li>兩側細胞生長速率不同而彎曲（不可逆）。</li>
+                <li>例：莖向光・背地、根向地・向濕、捲鬚向觸。</li>
+              </ul>
+            </div>
+            <div class="card">
+              <div class="card-title">▸ {b("膨壓運動", 3.6)}（{b("水分進出", 3.4)}・快）</div>
+              <ul class="bullet-list">
+                <li>細胞膨壓變化造成，反應快且可逆（<b>非向性</b>）。</li>
+                <li>例：含羞草觸發、捕蠅草捕蟲、酢漿草睡眠、氣孔開合。</li>
+              </ul>
+            </div>
+          </div>
+        </div>
         {tb("111 會考原題", "朱槿向光彎曲、捕蠅草閉合、酢漿草夜晚葉片下垂、含羞草觸碰閉合，哪一個從刺激到反應所需時間「最長」？", "「朱槿向光彎曲」！因向光性需靠生長素讓兩側細胞生長速率不同而慢慢彎曲，其餘三者皆為快速的膨壓運動。",)}
       </div>
     </div>'''
