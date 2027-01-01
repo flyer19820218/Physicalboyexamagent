@@ -69,11 +69,13 @@ None,['觀察紀錄|分類|判斷依據','蠟的密度比水小|物理性質|可
 None,['氣體|常溫下的性質|生活應用或辨認線索','氮氣 N₂|化學活性較小|充入包裝，減少食物和氧接觸','氧氣 O₂|能[助燃]，本身不當燃料|可使帶火星的木條復燃','氬氣 Ar|第 18 族，化學性質安定|焊接時保護高溫金屬','二氧化碳 CO₂|通常不助燃，部分可溶於水|通入適量能使澄清石灰水[混濁]'],
 '排水集氣適用於難溶於水且不與水反應的氣體。比較同溫、同壓、等體積的氣體時，要留意有多少氣體溶入水中。',
 '兩支倒立試管裝入不同氣體，條件相同。接觸水後，哪支較適合用排水法收集？','在沒有漏氣或反應的條件下，選水面上升較少的一支，因為溶進水裡的氣體較少。'),
-('粗鹽裡混進沙粒，哪一步才拿得到鹽？','混合物分離',
-'先利用食鹽和沙在水中的[溶解度]不同，把鹽溶進水裡。再以濾紙攔住沒有溶解的沙粒。',
-'filter',['步驟|追蹤食鹽的位置','加水、攪拌|鹽溶入水中','用濾紙過濾|食鹽進入[濾液]','蒸發部分水分|溶液濃度升高至飽和','繼續蒸發或適當降溫|食鹽析出[結晶]'],
-'若想收集水，可把水蒸氣冷凝後收集，這是蒸餾。若要分開不同色素，可利用色素在濾紙上移動速率不同的特性。',
-'如果過濾後直接把濾液倒掉，留下濾紙曬乾，主要拿到什麼？','主要是沙粒。已溶解的鹽隨水穿過濾紙，要留下濾液才能回收大部分食鹽。'),
+('粗鹽精製｜怎麼把食鹽和細砂分開？','物理變化',
+'','salt',['粗鹽加水攪拌。<br>兩者[溶解度]不同，<br>食鹽溶解，細砂不溶。',
+'杯嘴貼玻璃棒，棒端靠三層濾紙。<br>細砂顆粒較大，留在濾紙上。<br>收集含有食鹽的[濾液]。',
+'小火加熱蒸發皿中的濾液。<br>水的沸點較低，先汽化。<br>倒置漏斗可防止鹽粒飛濺。',
+'接近乾涸時停火，<br>用餘熱蒸去剩餘水分。<br>冷卻後收集鹽[晶體]。'],
+'實驗時戴護目鏡。若要回收水，可用蒸餾法將水蒸氣冷凝。分離墨水中的色素，可利用濾紙色層分析法。',
+'如果倒掉濾液，只留下濾紙曬乾，會得到什麼？','主要是細砂。已溶解的食鹽隨水穿過濾紙，應保留濾液。'),
 ('溶解度是 20，飽和濃度就是 20% 嗎？','曲線與分母',
 '重量百分濃度＝已溶溶質質量 ÷ [溶液]質量 × 100%。圖中的溶解度以每 100 g 水能溶解的最大質量表示。',
 'solubility',['20℃，取 200 g 水|計算結果','每 100 g 水能溶|20 g 甲','最多能溶|20 × 2＝[40] g','飽和溶液總質量|200＋40＝240 g','飽和重量百分濃度|40 ÷ 240 ≈ [16.7]%'],
@@ -136,6 +138,11 @@ None,['聲源及介質|頻率 f（Hz）|波速 v（m/s）|波長 λ（m）','低
 'lens',['凸透鏡物距|像的位置|像的性質','u ＞ 2f|另一側 f 與 2f 間|倒立縮小','u ＝ 2f|另一側 2f|倒立[等大]','f ＜ u ＜ 2f|另一側 2f 外|倒立放大','u ＝ f|出射光平行|有限遠無像','u ＜ f|物體同側|正立放大虛像'],
 '凹透鏡對實物形成正立縮小虛像。近視眼看遠物時，光在視網膜前會聚，用凹透鏡矯正。遠視用凸透鏡矯正。',
 '蠟燭從 3f 移到 1.5f，仍要在紙屏上看到清楚的像，怎麼調整？','紙屏要遠離透鏡。像從 f 與 2f 之間移到 2f 外，由縮小變成放大，仍是倒立實像。'),
+('透過凹透鏡看得見像，為什麼紙屏接不到？','凹透鏡成像',
+'平行於主軸的光通過凹透鏡後會[發散]。眼睛沿折射光反向追蹤，會在物體同側看到[虛像]。',
+'concave',['從物體頂端出發|畫出折射後的光路','平行主軸的光|反向延長線通過物體側焦點','瞄準另一側焦點的光|折射後與主軸[平行]','兩條折射光往回延長|虛線的交點就是像的頂端','像的位置|物體同側的焦點與透鏡之間','像的性質|[正立]、縮小、虛像'],
+'實線表示光走的路徑，虛線表示反向延長線。右側細點線只標出瞄準焦點的方向。光線沒有在像的位置真正會聚。',
+'把物體從遠處慢慢移近凹透鏡，像會怎麼變？能移動紙屏接到它嗎？','像也向透鏡靠近，逐漸變大，但仍小於物體。它一直是正立的虛像，紙屏接不到清晰的像。'),
 ('紅色球衣照上藍光，還是紅色嗎？','光源與反射',
 '白光經三稜鏡可分散成各種色光。看見不發光的物體，靠的是物體[反射]進入眼睛的光。下表採理想色卡。',
 None,['照射光源|白卡|紅卡|藍卡|黑卡','白光|白色|紅色|藍色|黑色','紅光|[紅色]|紅色|黑色|黑色','藍光|藍色|[黑色]|藍色|黑色','紅光＋藍光|洋紅色|紅色|[藍色]|黑色'],
@@ -198,15 +205,40 @@ None,['觀察項目|常見金屬|常見非金屬與例外','常溫下的狀態|�
 None,['粒子|質子數|中子數|電子數|淨電荷（單位電荷）','鎂原子 Mg，質量數 24|12|12|[12]|0','鎂離子 Mg²⁺，質量數 24|12|12|[10]|＋2','氯離子 Cl⁻，質量數 35|17|[18]|18|－1','鈣離子 Ca²⁺，質量數 40|20|20|[18]|＋2'],
 '先用原子序定出質子數，再由質量數求中子數，最後用電荷調整電子數。離子右上角的 2＋ 代表少了兩個電子。',
 'Fe²⁺ 和 Fe³⁺ 哪個電子多？差多少？','它們有相同的質子數。Fe²⁺ 少了兩個電子，Fe³⁺ 少了三個電子，所以 Fe²⁺ 多一個電子。'),
-('只拿到週期表的一小塊，怎麼找出指定元素？','族與週期',
-'週期表依[原子序]排列，橫列叫週期，直行叫[族]。先沿橫列定位，再用同族的化學性質檢查。',
-'periodic',['族別|常見線索','第 1 族的鋰、鈉、鉀|活性大的金屬，常形成＋1 離子','第 2 族的鎂、鈣|金屬，常形成[＋2] 離子','第 17 族的氟、氯|非金屬，常形成－1 離子','第 18 族的氦、氖、氬|鈍氣，化學性質安定'],
-'氫位在第 1 族，卻是非金屬。圖中略去部分直行，不可把第 2 族右邊直接當作第 17 族來推算原子序。',
-'某元素與氯同族，與鉀同週期。它是誰？原子序是多少？','先沿氯所在的第 17 族向下，再找鉀所在的第 4 週期。交會處是溴 Br，原子序 35。')])
+('元素週期表','118 種元素',
+'元素依[原子序]排列，橫列是週期，直行是[族]。同族元素的化學性質通常相似。',
+'periodic',[],None,
+'某元素與氯同族、與鉀同週期，是哪個元素？','沿第 17 族往下找到第 4 週期，交會處是溴（Br），原子序 35。')])
 }
 
 def style(mode, code):
     return """
+    .salt-flow {display:block;width:100%;height:auto}
+    .slide.salt-page .slide-hdr {margin-bottom:5px;padding-bottom:4px}
+    .slide.salt-page .slide-content {gap:4px}
+    .salt-captions {display:grid;grid-template-columns:20.5% 33% 26% 20.5%;color:inherit;font-weight:550}
+    .salt-captions > div {padding:4px 9px 0;border-top:1px solid #8da6ae;font-size:14.6px;line-height:1.38}
+    .salt-captions > div+div {border-left:1px solid #c9d7da}
+    .salt-page .note-strip {padding-block:3px}
+    .salt-page .think-body {display:flex;gap:12px;align-items:center}
+    .salt-page .think-a {margin:0}
+    .salt-page .think-write-line {flex:1;margin:0;height:16px}
+    .salt-page .think-box {padding-block:4px;align-items:center}
+    .a4-page .salt-captions > div {font-size:11.8px;padding:3px 6px 0}
+    .a4-page .slide.salt-page .slide-content {gap:3px}
+    .a4-page .salt-page .think-box {padding-block:2px}
+    .a4-page .salt-page .note-strip {padding-block:2px}
+    .periodic-chart {display:block;width:100%;height:auto}
+    .slide.periodic-page .slide-hdr {padding-bottom:3px;margin-bottom:4px;gap:8px}
+    .periodic-page .slide-hdr-left {flex-shrink:0}
+    .periodic-page .periodic-rule {font-size:15px;font-weight:600}
+    .a4-page .periodic-page .periodic-rule {font-size:12px}
+    .slide.periodic-page .slide-content {gap:3px}
+    .periodic-page .think-body {display:flex;align-items:center;gap:13px}
+    .periodic-page .think-box {align-items:center;padding:4px 8px}
+    .a4-page .periodic-page .think-box {padding:2px 6px}
+    .periodic-page .think-write-line {flex:1;margin:0;height:16px}
+    .periodic-page .think-a {margin:0}
     .bio-table td {font-variant-numeric:tabular-nums}
     .slide-page .bio-table td {padding:5px 6px}
     .a4-page .bio-table td {padding:3px 4px}

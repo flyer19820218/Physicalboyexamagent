@@ -3,7 +3,7 @@
 物理男孩｜會考前 60 天總複習講義 PDF 產生器（V2：A4 每頁 3 張投影片＋12 題歷屆會考）
 - 直接讀取 ../exam_bank/*.json 歷屆會考題庫（103–115 年），不再重複找題
 - 單一資料源產出：教師講解版（全彩＋紅字填答）＆ 學生講義版（100% 純灰階影印友善＋挖空格）
-- 每單元剛好 6 頁 A4（雙面列印 3 張）：第 1–2 頁＝6 張教學投影片；第 3–6 頁＝12 題歷屆會考真題
+- 一般單元為 6 頁 A4。P03 另增一張凹透鏡投影片和兩格學生作圖練習，共 7 頁 A4。
 """
 
 import json
@@ -16,6 +16,7 @@ from pathlib import Path
 
 from units import bio_B01, bio_B02, bio_B03, bio_B04, bio_B05, bio_B06
 
+from assets.book3_figures import lens_practice, periodic_sheet
 from units import book3, bio_lower, bio_B07, bio_B08, bio_B09, bio_B10, bio_B11, bio_B12
 
 BASE_DIR = Path(__file__).resolve().parent
@@ -1739,8 +1740,8 @@ def build_phys_teaching_slides(mode: str) -> list:
 
 # ==============================================================================
 # UNIT ASSEMBLY
-# - Teacher mode: 16:9 Widescreen GoodNotes Slides (18 pages = 1 slide / page, numbered 01 / 18 .. 18 / 18)
-# - Student mode: A4 Portrait 3-up Print Handout (6 pages = 3 slides / page, numbered 第 1 / 6 頁 .. 第 6 / 6 頁)
+# - Teacher mode: 16:9 GoodNotes, one slide per page.
+# - Student mode: A4 portrait, three blocks per page.
 # ==============================================================================
 
 def build_unit_slides(unit_id: str, theme: str, teach_fn, mode: str) -> list:
@@ -1755,7 +1756,7 @@ def build_unit_slides(unit_id: str, theme: str, teach_fn, mode: str) -> list:
         render_cap_slide(idx, q, p, mode)
         for idx, q in enumerate(selected_qs, start=len(teach_slides) + 1)
     ]
-    return teach_slides + cap_slides  # 18 slides total
+    return teach_slides + cap_slides
 
 
 def render_html(lesson_code: str, unit_name: str, theme: str, mode: str, all_slides: list) -> str:
@@ -1771,7 +1772,7 @@ def render_html(lesson_code: str, unit_name: str, theme: str, mode: str, all_sli
         total = len(all_slides)
         page_blocks = []
         for idx, slide_html in enumerate(all_slides, start=1):
-            section_label = "核心觀念講解" if idx <= 6 else "歷屆會考真題演練（104–115）"
+            section_label = "核心觀念講解" if idx <= total - 12 else "歷屆會考真題演練（104–115）"
             page_blocks.append(f'''
             <section class="slide-page">
               <header class="page-header">
@@ -1803,7 +1804,14 @@ def render_html(lesson_code: str, unit_name: str, theme: str, mode: str, all_sli
             f"{lesson_code} {unit_name} ／ 歷屆會考演練（三）",
             f"{lesson_code} {unit_name} ／ 歷屆會考演練（四）",
         ]
-        pages = [(footers[i // 3], all_slides[i : i + 3]) for i in range(0, len(all_slides), 3)]
+        student_blocks = all_slides
+        if lesson_code == "P03":
+            # 色光頁後留兩格同尺度的作圖題，四頁會考題維持三題一頁。
+            assert len(all_slides)==19
+            student_blocks = all_slides[:7] + [lens_practice(False), lens_practice(True)] + all_slides[7:]
+            footers[:2] = [f"{lesson_code} {unit_name} ／ {section}" for section in
+                           ("光的直進與反射", "折射與透鏡成像", "色光與透鏡作圖")]
+        pages = [(footers[i // 3], student_blocks[i : i + 3]) for i in range(0, len(student_blocks), 3)]
         total = len(pages)
         hdr_right = '<span class="hdr-student-fields">學生講義　班級<span class="u"></span>座號<span class="u"></span>姓名<span class="u u-name"></span></span>'
         page_blocks = []
@@ -1911,6 +1919,12 @@ def main():
         jobs = [j for j in jobs if j[0] in targets or j[1] in targets]
 
     for code, unit_id, unit_name, theme, teach_fn in jobs:
+        if code == "C02":
+            reference = BASE_DIR / "reference"
+            reference.mkdir(exist_ok=True)
+            poster_html = HTML_DIR / "C02_中文元素週期表_A4橫式.html"
+            poster_html.write_text(periodic_sheet(), encoding="utf-8")
+            html_to_pdf(poster_html, reference / (poster_html.stem + ".pdf"))
         for mode, suffix in [("teacher", "教師投影片版"), ("student", "學生講義版")]:
             all_slides = build_unit_slides(unit_id, theme, teach_fn, mode)
             html_str = render_html(code, unit_name, theme, mode, all_slides)

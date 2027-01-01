@@ -26,6 +26,20 @@ def slides(mode, h, title, root, overview, opening, lessons, theme='bio'):
     pages = [frame(1, title+'｜全單元架構總覽', '單元概念圖',tree,*opening)]
     for i,(heading,tag,lead,fig,rows,note,q,a) in enumerate(lessons,2):
         body = f'<div class="lead-line">{fill(lead)}</div>'
+        if fig == 'salt':
+            chart = book3_figures.render(fig, mode, theme)
+            captions = ''.join(f'<div>{fill(t)}</div>' for t in rows)
+            content = f'{chart}<div class="salt-captions">{captions}</div><div class="note-strip">{fill(note)}</div>'
+            page = frame(i, heading, tag, content, q, a)
+            pages.append(page.replace('class="slide bio-lesson"', 'class="slide bio-lesson salt-page"'))
+            continue
+        if fig == 'periodic':
+            chart = book3_figures.periodic_table(mode)
+            page = frame(i, heading, tag, chart, q, a)
+            page = page.replace('class="slide bio-lesson"', 'class="slide bio-lesson periodic-page"')
+            page = page.replace('<span class="badge-tag">', f'<div class="periodic-rule">{fill(lead)}</div><span class="badge-tag">')
+            pages.append(page)
+            continue
         if fig == 'periods':
             # 左欄古生代，右欄中生代及新生代。合併同一個代，保留各紀的時間範圍。
             body += '<div class="era-pair">'
@@ -57,7 +71,7 @@ def slides(mode, h, title, root, overview, opening, lessons, theme='bio'):
         if note:
             body += '<div class="note-strip">'+fill(note)+'</div>'
         pages.append(frame(i,heading,tag,body,q,a))
-    assert len(pages) == 6
+    assert len(pages) == (7 if any(lesson[3]=='concave' for lesson in lessons) else 6)
     return pages
 
 def finish(html, mode):
