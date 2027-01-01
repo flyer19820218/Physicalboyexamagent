@@ -26,6 +26,12 @@ def slides(mode, h, title, root, overview, opening, lessons, theme='bio'):
     pages = [frame(1, title+'｜全單元架構總覽', '單元概念圖',tree,*opening)]
     for i,(heading,tag,lead,fig,rows,note,q,a) in enumerate(lessons,2):
         body = f'<div class="lead-line">{fill(lead)}</div>'
+        if fig in ('salt_original', 'oxygen', 'oxygen_collect'):
+            from assets import c01_lab
+            content = c01_lab.section(fig, fill, lead, rows, note, mode)
+            page = frame(i, heading, tag, content, q, a)
+            pages.append(page.replace('class="slide bio-lesson"', f'class="slide bio-lesson lab-page lab-{fig}"'))
+            continue
         if fig == 'salt':
             chart = book3_figures.render(fig, mode, theme)
             captions = ''.join(f'<div>{fill(t)}</div>' for t in rows)
@@ -71,7 +77,8 @@ def slides(mode, h, title, root, overview, opening, lessons, theme='bio'):
         if note:
             body += '<div class="note-strip">'+fill(note)+'</div>'
         pages.append(frame(i,heading,tag,body,q,a))
-    assert len(pages) == (7 if any(lesson[3]=='concave' for lesson in lessons) else 6)
+    figs = {lesson[3] for lesson in lessons}
+    assert len(pages) == (9 if 'oxygen' in figs else 7 if 'concave' in figs else 6)
     return pages
 
 def finish(html, mode):

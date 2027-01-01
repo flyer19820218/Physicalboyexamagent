@@ -3,7 +3,7 @@
 物理男孩｜會考前 60 天總複習講義 PDF 產生器（V2：A4 每頁 3 張投影片＋12 題歷屆會考）
 - 直接讀取 ../exam_bank/*.json 歷屆會考題庫（103–115 年），不再重複找題
 - 單一資料源產出：教師講解版（全彩＋紅字填答）＆ 學生講義版（100% 純灰階影印友善＋挖空格）
-- 一般單元為 6 頁 A4。P03 另增一張凹透鏡投影片和兩格學生作圖練習，共 7 頁 A4。
+- 一般單元為 6 頁 A4。C01 含粗鹽精製與製氧實驗，共 7 頁 A4。P03 另增一張凹透鏡投影片和兩格學生作圖練習，共 7 頁 A4。
 """
 
 import json
@@ -1805,6 +1805,10 @@ def render_html(lesson_code: str, unit_name: str, theme: str, mode: str, all_sli
             f"{lesson_code} {unit_name} ／ 歷屆會考演練（四）",
         ]
         student_blocks = all_slides
+        if lesson_code == "C01":
+            assert len(all_slides) == 21
+            footers[:2] = [f"{lesson_code} {unit_name} ／ {section}" for section in
+                           ("物質分類與變化", "空氣與粗鹽精製", "製氧實驗與溶液濃度")]
         if lesson_code == "P03":
             # 色光頁後留兩格同尺度的作圖題，四頁會考題維持三題一頁。
             assert len(all_slides)==19

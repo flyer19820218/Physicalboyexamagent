@@ -103,31 +103,17 @@ def render(kind,mode,theme):
         def grains(x,y,scale=1):
             for dx,dy in [(-13,0),(-7,0),(-1,0),(5,0),(11,0),(-9,-5),(-3,-5),(3,-5),(8,-5),(-2,-10),(4,-10)]:
                 oval(x+dx*scale,y+dy*scale,2.6*scale,2.2*scale,sand,'#694428',.75)
-        # 濾紙準備。只撕去外層一角，展開後一側一層、另一側三層。
+        # 摺濾紙已有原講義圖，這裡對照過濾操作的六個接觸點與高度。
         rect(1,1,998,54,soft,'#b6ced5',6)
-        label(54,34,'摺濾紙',green,18,750)
-        line(103,10,103,45,'#abc3cc',1.25)
-        oval(142,28,19,19,'#ffffff',rim)
-        dash(123,28,161,28,blue)
-        label(191,34,'對摺',ink,16)
-        path('M258 15H302 A22 22 0 0 1 258 15Z',rim,1.8,'#ffffff')
-        dash(280,15,280,37,blue)
-        label(342,34,'再對摺',ink,16)
-        path('M424 12H455 A31 31 0 0 1 424 43Z',rim,1.6,'#ffffff')
-        path('M424 12H449L448 17L452 21A31 31 0 0 1 424 43Z',rim,1.3,'#f6fcff')
-        path('M458 13L465 12L463 20Z',gold,1.2,'#f9ddad')
-        label(519,34,'撕單層一角',ink,16)
-        path('M619 16L641 46L663 16Z',rim,1.8,'#ffffff')
-        oval(641,16,22,7,'#ffffff',rim)
-        path('M621 18L639 41L628 21Z',rim,1.3,water)
-        label(729,24,'撐成圓錐',ink,16)
-        label(729,43,'一層與三層',green,15)
-        path('M829 11H883L859 35V47H853V35Z',rim,1.6,glass)
-        path('M836 15L856 34L876 15Z',green,1.4,'#ffffff')
-        label(936,24,'放入漏斗',ink,16)
-        label(936,43,'潤濕貼合',green,15)
-        for a in [220,383,573,789]:
-            arrow(a,28,a+24,28,green)
+        for x in (237,522):
+            line(x,9,x,47,'#abc3cc',1.25)
+        for x,t in [(34,'一貼'),(271,'二低'),(556,'三靠')]:
+            label(x,34,t,green,19,750)
+        label(142,34,'濾紙緊貼漏斗內壁',ink,17)
+        label(407,23,'濾紙邊緣低於漏斗口',ink,16)
+        label(407,44,'液面低於濾紙邊緣',ink,16)
+        label(786,23,'杯嘴靠玻璃棒，棒端輕靠三層濾紙',ink,16)
+        label(786,44,'漏斗頸的斜口長端靠接收燒杯內壁',ink,16)
         for x in (205,534,796):
             line(x,103,x,249,'#bdcfd5',1.2)
             arrow(x-13,77,x+13,77,green,2.1)
@@ -179,7 +165,8 @@ def render(kind,mode,theme):
         leader(295,161,345,153)
         label(293,206,'漏斗頸貼內壁',ink,15)
         leader(342,202,374,210)
-        label(301,236,'液面低於紙緣',ink,15)
+        label(297,236,'沿杯壁流下',blue,15)
+        leader(339,231,375,216)
 
         # 倒置漏斗上端開口，蒸發皿置於網上，熱源位於正下方。
         for x,offset in [(594,-15),(688,15),(641,0)]:
