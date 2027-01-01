@@ -16,7 +16,7 @@ from pathlib import Path
 
 from units import bio_B01, bio_B02, bio_B03, bio_B04, bio_B05, bio_B06
 
-from units import bio_lower, bio_B07, bio_B08, bio_B09, bio_B10, bio_B11, bio_B12
+from units import book3, bio_lower, bio_B07, bio_B08, bio_B09, bio_B10, bio_B11, bio_B12
 
 BASE_DIR = Path(__file__).resolve().parent
 REPO_DIR = BASE_DIR.parent
@@ -1761,10 +1761,12 @@ def build_unit_slides(unit_id: str, theme: str, teach_fn, mode: str) -> list:
 def render_html(lesson_code: str, unit_name: str, theme: str, mode: str, all_slides: list) -> str:
     p = get_palette(mode, theme)
     css = build_css(p, mode)
-    lower = lesson_code in ("B07", "B08", "B09", "B10", "B11", "B12")
+    lower = lesson_code in book3.UNITS or lesson_code in ("B07", "B08", "B09", "B10", "B11", "B12")
     if lower:
         css += bio_lower.style(mode)
 
+    if lesson_code in book3.UNITS:
+        css += book3.style(mode, lesson_code)
     if mode == "teacher":
         total = len(all_slides)
         page_blocks = []
@@ -1842,6 +1844,9 @@ def render_html(lesson_code: str, unit_name: str, theme: str, mode: str, all_sli
     if lower:
         doc = doc.replace("歷屆會考真題演練（104–115）", "國中教育會考自然科｜心測中心")
         doc = doc.replace("108 課綱精簡・104–115 會考精選", "國中教育會考自然科・心測中心")
+        if lesson_code in book3.UNITS:
+            doc = re.sub(r"([MS])([甲乙丙])", r"\1<sub>\2</sub>", doc)
+            doc = re.sub(r"N([XYZ])", r"N<sub>\1</sub>", doc)
         return bio_lower.finish(doc, mode)
     return doc
 
@@ -1895,6 +1900,8 @@ def main():
         ("B10", "bio_B10", "生物的分類與多樣性", "bio", lambda m: bio_B10.build_teaching_slides(m, helpers)),
         ("B11", "bio_B11", "生態系與能量流動", "bio", lambda m: bio_B11.build_teaching_slides(m, helpers)),
         ("B12", "bio_B12", "人類與環境永續", "bio", lambda m: bio_B12.build_teaching_slides(m, helpers)),
+        *[(code, f"{theme}_{code}", name, theme, lambda m, c=code: book3.build(c, m, helpers))
+          for code,name in book3.UNITS.items() for theme in ["phys" if code[0]=="P" else "chem"]],
         ("C07", "chem_organic", "有機化學", "chem", build_chem_teaching_slides),
         ("P07", "phys_linear_motion", "直線運動", "phys", build_phys_teaching_slides),
     ]

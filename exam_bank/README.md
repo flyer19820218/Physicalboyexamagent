@@ -18,7 +18,13 @@
 | **生物的分類與多樣性** | [`bio_B10.md`](./bio_B10.md) / [`bio_B10.json`](./bio_B10.json) | 104–115 年國中教育會考自然科 | 12 題 | 12 題 |
 | **生態系與能量流動** | [`bio_B11.md`](./bio_B11.md) / [`bio_B11.json`](./bio_B11.json) | 105–115 年國中教育會考自然科 | 12 題 | 12 題 |
 | **人類與環境永續** | [`bio_B12.md`](./bio_B12.md) / [`bio_B12.json`](./bio_B12.json) | 104–114 年國中教育會考自然科 | 12 題 | 12 題 |
+| **物質分類、空氣與水溶液濃度** | [`chem_C01.md`](./chem_C01.md) / [`chem_C01.json`](./chem_C01.json) | 104–115 年國中教育會考自然科 | 12 題 | 12 題 |
+| **原子結構與元素週期表** | [`chem_C02.md`](./chem_C02.md) / [`chem_C02.json`](./chem_C02.json) | 104–115 年國中教育會考自然科 | 12 題 | 12 題 |
 | **有機化學** | [`chem_organic.md`](./chem_organic.md) / [`chem_organic.json`](./chem_organic.json) | 104–115 年國中教育會考自然科 | 14 題 | 12 題 |
+| **基本測量、質量與密度** | [`phys_P01.md`](./phys_P01.md) / [`phys_P01.json`](./phys_P01.json) | 104–115 年國中教育會考自然科 | 12 題 | 12 題 |
+| **波動與聲音** | [`phys_P02.md`](./phys_P02.md) / [`phys_P02.json`](./phys_P02.json) | 104–115 年國中教育會考自然科 | 12 題 | 12 題 |
+| **光的傳播、面鏡與透鏡** | [`phys_P03.md`](./phys_P03.md) / [`phys_P03.json`](./phys_P03.json) | 104–115 年國中教育會考自然科 | 12 題 | 12 題 |
+| **溫度、比熱與熱傳播** | [`phys_P04.md`](./phys_P04.md) / [`phys_P04.json`](./phys_P04.json) | 105–115 年國中教育會考自然科 | 12 題 | 12 題 |
 | **直線運動** | [`phys_linear_motion.md`](./phys_linear_motion.md) / [`phys_linear_motion.json`](./phys_linear_motion.json) | 103–115 年國中教育會考自然科 | 14 題 | 12 題 |
 
 ## 維護與擴充方式

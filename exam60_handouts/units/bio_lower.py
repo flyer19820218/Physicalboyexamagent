@@ -1,9 +1,9 @@
 """國一下共用排版。方括號是兩版對應的填答欄，圖解採原創向量圖。"""
 import re
-from assets import bio_figures
+from assets import bio_figures, book3_figures
 
-def slides(mode, h, title, root, overview, opening, lessons):
-    p = h['get_palette'](mode, 'bio')
+def slides(mode, h, title, root, overview, opening, lessons, theme='bio'):
+    p = h['get_palette'](mode, theme)
     def fill(text):
         def blank(match):
             answer = match[1]
@@ -22,7 +22,7 @@ def slides(mode, h, title, root, overview, opening, lessons):
         <div class="slide-hdr-left"><span class="slide-num">{i:02d}</span>
         <span class="slide-title">{heading}</span></div><span class="badge-tag">{tag}</span></div>
         <div class="slide-content">{content}{prompt}</div></div>"""
-    tree = h['svg_concept_map'](root,[row.split('|') for row in overview],p,mode,'bio')
+    tree = h['svg_concept_map'](root,[row.split('|') for row in overview],p,mode,theme)
     pages = [frame(1, title+'｜全單元架構總覽', '單元概念圖',tree,*opening)]
     for i,(heading,tag,lead,fig,rows,note,q,a) in enumerate(lessons,2):
         body = f'<div class="lead-line">{fill(lead)}</div>'
@@ -50,7 +50,7 @@ def slides(mode, h, title, root, overview, opening, lessons):
             links = ''.join(f'<span>{src} → {fill(dst)}（{example}）</span>' for src,dst,example in pairs)
             body += f'<div class="flower-links">{links}</div>'
         elif fig:
-            pic = bio_figures.render(fig,mode)
+            pic = bio_figures.render(fig,mode) if theme == "bio" else book3_figures.render(fig,mode,theme)
             body += f'<div class="bio-pair"><div class="bio-visual">{pic}</div><div>{table(rows)}</div></div>'
         else:
             body += table(rows)
