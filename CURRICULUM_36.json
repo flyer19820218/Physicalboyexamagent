@@ -1,6 +1,6 @@
 {
   "project": "物理男孩｜會考前60天自然科總複習講義（36課）",
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-01",
   "formats": {
     "teacher": {
       "type": "16:9 widescreen slide deck PDF (GoodNotes)",
@@ -26,12 +26,12 @@
     {"code": "B04", "subject": "生物", "theme": "bio", "title": "生物的運輸與免疫防禦", "status": "done", "bank": "exam_bank/bio_B04.json"},
     {"code": "B05", "subject": "生物", "theme": "bio", "title": "神經、內分泌與感應行為", "status": "done", "bank": "exam_bank/bio_B05.json"},
     {"code": "B06", "subject": "生物", "theme": "bio", "title": "呼吸、排泄與恆定性", "status": "done", "bank": "exam_bank/bio_B06.json"},
-    {"code": "B07", "subject": "生物", "theme": "bio", "title": "細胞分裂與生物生殖", "status": "pending"},
-    {"code": "B08", "subject": "生物", "theme": "bio", "title": "遺傳法則與生物技術", "status": "pending"},
-    {"code": "B09", "subject": "生物", "theme": "bio", "title": "化石與生物演化", "status": "pending"},
-    {"code": "B10", "subject": "生物", "theme": "bio", "title": "生物的分類與多樣性", "status": "pending"},
-    {"code": "B11", "subject": "生物", "theme": "bio", "title": "生態系與能量流動", "status": "pending"},
-    {"code": "B12", "subject": "生物", "theme": "bio", "title": "人類與環境永續", "status": "pending"},
+    {"code": "B07", "subject": "生物", "theme": "bio", "title": "細胞分裂與生物生殖", "status": "done", "bank": "exam_bank/bio_B07.json"},
+    {"code": "B08", "subject": "生物", "theme": "bio", "title": "遺傳法則與生物技術", "status": "done", "bank": "exam_bank/bio_B08.json"},
+    {"code": "B09", "subject": "生物", "theme": "bio", "title": "化石與生物演化", "status": "done", "bank": "exam_bank/bio_B09.json"},
+    {"code": "B10", "subject": "生物", "theme": "bio", "title": "生物的分類與多樣性", "status": "done", "bank": "exam_bank/bio_B10.json"},
+    {"code": "B11", "subject": "生物", "theme": "bio", "title": "生態系與能量流動", "status": "done", "bank": "exam_bank/bio_B11.json"},
+    {"code": "B12", "subject": "生物", "theme": "bio", "title": "人類與環境永續", "status": "done", "bank": "exam_bank/bio_B12.json"},
 
     {"code": "P01", "subject": "物理", "theme": "phys", "title": "基本測量、質量與密度", "status": "pending"},
     {"code": "P02", "subject": "物理", "theme": "phys", "title": "波動與聲音", "status": "pending"},
