@@ -26,7 +26,30 @@ def slides(mode, h, title, root, overview, opening, lessons):
     pages = [frame(1, title+'｜全單元架構總覽', '單元概念圖',tree,*opening)]
     for i,(heading,tag,lead,fig,rows,note,q,a) in enumerate(lessons,2):
         body = f'<div class="lead-line">{fill(lead)}</div>'
-        if fig:
+        if fig == 'periods':
+            # 左欄古生代，右欄中生代及新生代。合併同一個代，保留各紀的時間範圍。
+            body += '<div class="era-pair">'
+            for part in (rows[1:7],rows[7:]):
+                head = ''.join(f'<th>{v}</th>' for v in rows[0].split('|'))
+                body += f'<table class="era-table"><thead><tr>{head}</tr></thead><tbody>'
+                previous = ''
+                for line in part:
+                    era,period,span,clue = line.split('|')
+                    body += '<tr>'
+                    if previous != era:
+                        count = sum(r.startswith(era+'|') for r in part)
+                        era_text = '<br>'.join(era)
+                        body += f'<th class="era-name" rowspan="{count}">{era_text}</th>'
+                    body += f'<th>{period}</th><td>{span}</td><td>{clue}</td></tr>'
+                    previous = era
+                body += '</tbody></table>'
+            body += '</div>'
+        elif fig == 'flower':
+            body += f'<div class="bio-visual">{bio_figures.render(fig,mode)}</div>'
+            pairs = [row.split('|') for row in rows[1:]]
+            links = ''.join(f'<span>{src} → {fill(dst)}（{example}）</span>' for src,dst,example in pairs)
+            body += f'<div class="flower-links">{links}</div>'
+        elif fig:
             pic = bio_figures.render(fig,mode)
             body += f'<div class="bio-pair"><div class="bio-visual">{pic}</div><div>{table(rows)}</div></div>'
         else:
@@ -51,6 +74,22 @@ def style(mode):
     return """
     .bio-lesson .slide-content { justify-content: flex-start; }
     .bio-pair {display:grid;grid-template-columns: 39% minmax(0,1fr);align-items:center;gap:1.6%;}
+    .era-pair {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.4%}
+    .era-table {border-collapse:collapse;width:100%;font-size:14.2px;line-height:1.32;color:inherit}
+    .era-table td,.era-table th {text-align:center;padding:4.6px 2px;border-bottom:1px solid #acbdc2}
+    .era-table thead th {background:#e4f5eb;color:#165640;white-space:nowrap}
+    .era-table .era-name {background:#edf5f8;color:#135176;width:8%;line-height:1.5}
+    .era-table:nth-child(2) .era-name {background:#e1f4eb;color:#165640}
+    .era-table:nth-child(2) tbody tr:first-child .era-name {background:#fff1d9;color:#78470a}
+    .era-table tbody th:not(.era-name),.era-table td {white-space:nowrap}
+    .era-table td:last-child {text-align:left;padding-left:4px}
+    .a4-page .era-table {font-size:11.5px}
+    .a4-page .era-table td,.a4-page .era-table th {padding:3.9px 1px}
+    .flower-links {display:flex;justify-content:space-around;align-items:center;border-block:1px solid currentColor;font-weight:650}
+    .slide-page .bio-lesson .slide-content:has(> .flower-links) {gap:5px}
+    .slide-page .flower-links {font-size:15px;padding:3px 0}
+    .slide-page .slide-content:has(> .flower-links) .note-strip {padding-block:4px}
+    .a4-page .flower-links {font-size:12px;padding:3px 0}
     .bio-visual svg {width:100%; height:auto;display:block}
     .bio-table {table-layout:auto;width:100%;margin:0}
     .bio-table td:first-child {font-weight:700;white-space:nowrap;}
@@ -76,6 +115,7 @@ def style(mode):
     .slide-page .cap-opts {font-size:15.6px}
     .slide-page .think-body {font-size:14.4px}
     .slide-page .cap-fig {max-height:240px !important}
+    .slide-page .cap-fig.cap-fig-opts {max-height:198px !important}
     .slide-page .cap-opts.one-col {gap:4px}
     """ if teacher else """
     .bio-table td,.bio-table th{font-size:11.9px;padding:4px 5px}
