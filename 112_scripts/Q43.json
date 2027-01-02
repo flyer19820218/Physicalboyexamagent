@@ -2,8 +2,8 @@
   "year": 112,
   "batch": 5,
   "question": 43,
-  "question_image": "112/112會考自然_第43題.png",
-  "group_image": "112/112會考自然_題組_43-44題.png",
+  "question_image": "112/字卡/112-43.png",
+  "group_image": null,
   "layout_mode": "dual_column_loupe",
   "needs_true_diagram": true,
   "subject": "生物",
@@ -24,7 +24,7 @@
       "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_digest_journey.html"
     }
   ],
-  "diagram_notes": "dual_column_loupe 雙欄零捲動版面（題組本文與表(七)、圖(二十八)位於 第43題.png 上半部，左欄切出題組與表(七)並啟用放大鏡特寫表(七)蛋白質列與糖列，右欄放置 Q43 題幹與選項）。5_圖解製作雙指標對比動畫：先展示蛋白質長鏈拆解成一顆顆胺基酸珠子（連結 biology_digest_journey.html 概念），再並排顯示每 100 mL 牛奶與燕麥奶的蛋白質長條（3 g vs. 1.3 g）與糖長條（4.5 g vs. 8.1 g），讓壯壯與安安的頭像雙雙指向牛奶。",
+  "diagram_notes": "dual_column_loupe 雙欄零捲動版面（題組本文與表(七)、圖(二十八)位於原題字卡上半部，左欄切出題組與表(七)並啟用放大鏡特寫表(七)蛋白質列與糖列，右欄放置 Q43 題幹與選項）。5_圖解製作雙指標對比動畫：先展示蛋白質長鏈拆解成一顆顆胺基酸珠子（連結 biology_digest_journey.html 概念），再並排顯示每 100 mL 牛奶與燕麥奶的蛋白質長條（3 g vs. 1.3 g）與糖長條（4.5 g vs. 8.1 g），讓壯壯與安安的頭像雙雙指向牛奶。",
   "lines": [
     {
       "id": "Q43_01",

@@ -2,7 +2,7 @@
   "year": 111,
   "batch": 4,
   "question": 35,
-  "question_image": "111/111會考自然_第35題.png",
+  "question_image": "111/字卡/111-35.png",
   "group_image": null,
   "layout_mode": "single_column",
   "needs_true_diagram": true,
@@ -24,7 +24,7 @@
       "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_glucose_homeostasis.html"
     }
   ],
-  "diagram_notes": "注意 source_slices：原題後半選項與表(八)位於 第36題.png y=0..290，合成須先無縫拼接。5_圖解 採 2x 三大器官血液進出變化向量真圖（亦可搭配 biology_human_transport.html 肝／腎／肺交換概念）：並排畫出「肝臟（氨 → 尿素送入血液 → 尿素↑、O₂↓ 綠勾）」、「腎臟（把尿素濾出做成尿 → 尿素↓、O₂↓ 紅叉）」與「肺臟（肺泡換氣 → 尿素不變、O₂↑ 紅叉）」，另附「膀胱（只負責暫存尿液，非造尿素器官）」。 延伸題比較腎動脈與腎靜脈的尿素濃度，不做全身血管排名。",
+  "diagram_notes": "原題圖用完整字卡，不需拼接。5_圖解 採 2x 三大器官血液進出變化向量真圖（亦可搭配 biology_human_transport.html 肝／腎／肺交換概念）：並排畫出「肝臟（氨 → 尿素送入血液 → 尿素↑、O₂↓ 綠勾）」、「腎臟（把尿素濾出做成尿 → 尿素↓、O₂↓ 紅叉）」與「肺臟（肺泡換氣 → 尿素不變、O₂↑ 紅叉）」，另附「膀胱（只負責暫存尿液，非造尿素器官）」。 延伸題比較腎動脈與腎靜脈的尿素濃度，不做全身血管排名。",
   "lines": [
     {
       "id": "Q35_01",
@@ -215,17 +215,5 @@
     "tag": "一次分清肝臟造尿素、腎臟濾尿素、膀胱存尿液的職責分工",
     "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_excretion_water.html"
   },
-  "target_seconds": 242,
-  "source_slices": [
-    {
-      "path": "111/111會考自然_第35題.png",
-      "y_start": 0,
-      "y_end": null
-    },
-    {
-      "path": "111/111會考自然_第36題.png",
-      "y_start": 0,
-      "y_end": 290
-    }
-  ]
+  "target_seconds": 242
 }

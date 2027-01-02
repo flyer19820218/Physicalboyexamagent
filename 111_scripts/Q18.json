@@ -2,7 +2,7 @@
   "year": 111,
   "batch": 2,
   "question": 18,
-  "question_image": "111/111會考自然_第18題.png",
+  "question_image": "111/字卡/111-18.png",
   "group_image": null,
   "layout_mode": "single_column",
   "needs_true_diagram": true,
@@ -24,7 +24,7 @@
       "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_respiration.html"
     }
   ],
-  "diagram_notes": "注意殘字清理：原題 第18題.png 右上角殘留上一題「圖(六)」字樣，合成前以白底遮除（不影響 OCR 座標）。5_圖解 畫出榕樹葉肉、葉表皮與根部的細胞。標示「一般葉表皮細胞」及「保衛細胞」的差別。內圈甲可行光合作用，外圈乙可行呼吸作用，根毛細胞在乙圈內、甲圈外。",
+  "diagram_notes": "原題字卡已含完整題幹與圖，不需拼接或裁切。5_圖解 畫出榕樹葉肉、葉表皮與根部的細胞。標示「一般葉表皮細胞」及「保衛細胞」的差別。內圈甲可行光合作用，外圈乙可行呼吸作用，根毛細胞在乙圈內、甲圈外。",
   "lines": [
     {
       "id": "Q18_01",

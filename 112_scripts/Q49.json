@@ -2,8 +2,8 @@
   "year": 112,
   "batch": 5,
   "question": 49,
-  "question_image": "112/112會考自然_第49題.png",
-  "group_image": "112/112會考自然_題組_49-50題.png",
+  "question_image": "112/字卡/112-49.png",
+  "group_image": null,
   "layout_mode": "dual_column_loupe",
   "needs_true_diagram": true,
   "subject": "地球科學",
@@ -24,7 +24,7 @@
       "url": "https://physical-boys-web.flyer19820218.workers.dev/earth_plates_2.html"
     }
   ],
-  "diagram_notes": "dual_column_loupe 雙欄零捲動版面（題組本文、圖(三十一)與圖(三十二)位於 第49題.png 上半部，左欄切出題組與圖(三十一)並以放大鏡特寫『加上模擬地震參數得到當地可能的搖晃程度後』與圖(三十一)圓圈流程，右欄呈現 Q49 題幹與選項）。5_圖解製作台灣地圖地震速報對比真圖（可參考 earth_taiwan_quake_4.html 規模vs震度互動畫面）：中央顯示同一場地震僅有一個「規模 6.5（震源能量燈泡）」，向外擴散至各地呈現不同「震度 5 級、4 級、2 級（各地房屋搖晃振幅）」，直接將『當地可能的搖晃程度』箭頭連至『地震強度』。",
+  "diagram_notes": "dual_column_loupe 雙欄零捲動版面（題組本文、圖(三十一)與圖(三十二)位於原題字卡上半部，左欄切出題組與圖(三十一)並以放大鏡特寫『加上模擬地震參數得到當地可能的搖晃程度後』與圖(三十一)圓圈流程，右欄呈現 Q49 題幹與選項）。5_圖解製作台灣地圖地震速報對比真圖（可參考 earth_taiwan_quake_4.html 規模vs震度互動畫面）：中央顯示同一場地震僅有一個「規模 6.5（震源能量燈泡）」，向外擴散至各地呈現不同「震度 5 級、4 級、2 級（各地房屋搖晃振幅）」，直接將『當地可能的搖晃程度』箭頭連至『地震強度』。",
   "lines": [
     {
       "id": "Q49_01",

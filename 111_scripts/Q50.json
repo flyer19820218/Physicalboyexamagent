@@ -2,8 +2,8 @@
   "year": 111,
   "batch": 5,
   "question": 50,
-  "question_image": "111/111會考自然_第50題.png",
-  "group_image": "111/111會考自然_題組_49-50題.png",
+  "question_image": "111/字卡/111-50.png",
+  "group_image": null,
   "layout_mode": "dual_column_loupe",
   "needs_true_diagram": true,
   "subject": "生物",
@@ -24,7 +24,7 @@
       "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_nervous_signals.html"
     }
   ],
-  "diagram_notes": "dual_column_loupe 雙欄零捲動版面（左欄放 題組_49-50題.png，彈出放大鏡特寫「思考卡牌代表的月相日期…並按鈴搶答」與「阿明先按鈴，小豪聽到鈴聲數秒後才完成」；右上欄放 Q50 題幹與選項）。5_圖解 繪製 2x 意識反應神經傳遞全路徑向量真圖（亦可搭配 biology_brain_reflex.html 與 biology_nervous_signals.html 視覺接尺／按鈴路徑實機概念）：依序畫出 6 站發光路徑——① 眼睛視網膜「光受器」（紅叉劃掉 B「肌肉接收刺激」）→ ② 感覺神經元 → ③「大腦」思考排序並發出命令（紅叉劃掉 C「腦幹發出命令」）→ ④ 脊髓 → ⑤「運動神經元」→ ⑥ 手指肌肉動器按下搶答鈴（綠勾鎖定 D）；並標示兩人反應快慢不同（紅叉劃掉 A）。",
+  "diagram_notes": "dual_column_loupe 雙欄零捲動版面（左欄放 原題字卡，彈出放大鏡特寫「思考卡牌代表的月相日期…並按鈴搶答」與「阿明先按鈴，小豪聽到鈴聲數秒後才完成」；右上欄放 Q50 題幹與選項）。5_圖解 繪製 2x 意識反應神經傳遞全路徑向量真圖（亦可搭配 biology_brain_reflex.html 與 biology_nervous_signals.html 視覺接尺／按鈴路徑實機概念）：依序畫出 6 站發光路徑——① 眼睛視網膜「光受器」（紅叉劃掉 B「肌肉接收刺激」）→ ② 感覺神經元 → ③「大腦」思考排序並發出命令（紅叉劃掉 C「腦幹發出命令」）→ ④ 脊髓 → ⑤「運動神經元」→ ⑥ 手指肌肉動器按下搶答鈴（綠勾鎖定 D）；並標示兩人反應快慢不同（紅叉劃掉 A）。",
   "lines": [
     {
       "id": "Q50_01",

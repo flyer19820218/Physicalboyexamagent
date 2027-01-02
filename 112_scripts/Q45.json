@@ -2,8 +2,8 @@
   "year": 112,
   "batch": 5,
   "question": 45,
-  "question_image": "112/112會考自然_第45題.png",
-  "group_image": "112/112會考自然_題組_45-46題.png",
+  "question_image": "112/字卡/112-45.png",
+  "group_image": null,
   "layout_mode": "dual_column_loupe",
   "needs_true_diagram": true,
   "subject": "理化-物理",
@@ -24,7 +24,7 @@
       "url": "https://physical-boys-web.flyer19820218.workers.dev/work_1.html"
     }
   ],
-  "diagram_notes": "dual_column_loupe 雙欄零捲動版面（題組本文、Cp 公式、圖(二十九)與圖(三十)皆位於 第45題.png 上半部，左欄呈現題組並以放大鏡特寫第一段文字與 Cp 分數公式，右欄呈現 Q45 題幹與選項）。5_圖解製作能量流 Sankey 動畫（可參考 work_5.html 能源轉換效率面板）：進入葉片的原始風能流寬度為 100%，上方分支轉入葉片的比例拉高時（如 30% → 50%），螢幕同步顯示分子變大、Cp 數值隨之放大，並標註相同時間內「功率比＝能量比」。",
+  "diagram_notes": "dual_column_loupe 雙欄零捲動版面（題組本文、Cp 公式、圖(二十九)與圖(三十)皆位於原題字卡上半部，左欄呈現題組並以放大鏡特寫第一段文字與 Cp 分數公式，右欄呈現 Q45 題幹與選項）。5_圖解製作能量流 Sankey 動畫（可參考 work_5.html 能源轉換效率面板）：進入葉片的原始風能流寬度為 100%，上方分支轉入葉片的比例拉高時（如 30% → 50%），螢幕同步顯示分子變大、Cp 數值隨之放大，並標註相同時間內「功率比＝能量比」。",
   "lines": [
     {
       "id": "Q45_01",

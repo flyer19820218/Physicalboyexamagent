@@ -2,7 +2,7 @@
   "year": 113,
   "batch": 5,
   "question": 42,
-  "group_image": "113/113會考自然_題組_42-43題.png",
+  "group_image": null,
   "layout_mode": "dual_column_loupe",
   "needs_true_diagram": false,
   "subject": "生物",
@@ -170,7 +170,7 @@
       "planned_start_s": 153.05
     }
   ],
-  "question_image": "113/113會考自然_第42題.png",
+  "question_image": "113/字卡/113-42.png",
   "recommended_lesson": {
     "file": "biology_environmental_threats.html",
     "title": "生命的家，是怎麼被改變的？",

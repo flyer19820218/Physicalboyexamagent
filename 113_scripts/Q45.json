@@ -2,7 +2,7 @@
   "year": 113,
   "batch": 5,
   "question": 45,
-  "group_image": "113/113會考自然_題組_44-45題.png",
+  "group_image": null,
   "layout_mode": "dual_column_loupe",
   "needs_true_diagram": false,
   "subject": "理化-化學",
@@ -182,7 +182,7 @@
       "planned_start_s": 168.77
     }
   ],
-  "question_image": "113/113會考自然_第45題.png",
+  "question_image": "113/字卡/113-45.png",
   "recommended_lesson": {
     "file": "work_5.html",
     "title": "能源與發電",

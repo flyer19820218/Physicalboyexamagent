@@ -2,7 +2,7 @@
   "year": 111,
   "batch": 2,
   "question": 17,
-  "question_image": "111/111會考自然_第17題.png",
+  "question_image": "111/字卡/111-17.png",
   "group_image": null,
   "layout_mode": "single_column",
   "needs_true_diagram": true,
@@ -24,7 +24,7 @@
       "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_reproduction_flowers.html"
     }
   ],
-  "diagram_notes": "注意 source_slices：從 第17題.png y=472 起裁切（不含上方第 16 題）。5_圖解 採 2x 左右對照向量真圖（亦可搭配 biology_microscope.html 顯微鏡觀念）：左側「複式顯微鏡（阿彥）」——下方透射光穿過薄玻片、高倍率（40×~400×）、平面倒像，放大呈現萼片細胞與裡面一顆顆綠色葉綠體；右側「解剖顯微鏡（阿秀）」——上方反射光照明、低倍率（10×~40×）、立體正像，清楚呈現整朵小花立體的雄蕊群便於計數。",
+  "diagram_notes": "原題字卡已含完整題幹與圖，不需拼接或裁切。5_圖解 採 2x 左右對照向量真圖（亦可搭配 biology_microscope.html 顯微鏡觀念）：左側「複式顯微鏡（阿彥）」——下方透射光穿過薄玻片、高倍率（40×~400×）、平面倒像，放大呈現萼片細胞與裡面一顆顆綠色葉綠體；右側「解剖顯微鏡（阿秀）」——上方反射光照明、低倍率（10×~40×）、立體正像，清楚呈現整朵小花立體的雄蕊群便於計數。",
   "lines": [
     {
       "id": "Q17_01",
@@ -215,12 +215,5 @@
     "tag": "對照複式與解剖顯微鏡的倍率、光源與適用標本",
     "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_microscope.html"
   },
-  "target_seconds": 241,
-  "source_slices": [
-    {
-      "path": "111/111會考自然_第17題.png",
-      "y_start": 472,
-      "y_end": null
-    }
-  ]
+  "target_seconds": 241
 }

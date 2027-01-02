@@ -2,8 +2,8 @@
   "year": 111,
   "batch": 5,
   "question": 43,
-  "question_image": "111/111會考自然_第43題.png",
-  "group_image": "111/111會考自然_題組_42-44題.png",
+  "question_image": "111/字卡/111-43.png",
+  "group_image": null,
   "layout_mode": "dual_column_loupe",
   "needs_true_diagram": true,
   "subject": "理化-化學",
@@ -24,7 +24,7 @@
       "url": "https://physical-boys-web.flyer19820218.workers.dev/organics_1.html"
     }
   ],
-  "diagram_notes": "dual_column_loupe 雙欄零捲動版面（注意 source_slices：Q43 後半選項與圖(二十三)(二十四)位於 第44題.png y=0..524，合成須先拼接；左欄放題組首段並以放大鏡特寫「主成分為甲烷、二氧化碳和微量的硫化氫」與「厭氧(缺氧)發酵」）。5_圖解 繪製 2x 雙檢驗法對照向量真圖：左側「牧牧：圖(二十三)澄清石灰水＋CO₂」→ Ca(OH)₂ + CO₂ → CaCO₃↓ + H₂O（碳酸鈣沉澱使溶液混濁）→ 沼氣確含 CO₂（牧牧綠勾）；右側「小歡：圖(二十四)燃燒線香測助燃性」→ 列出沼氣三成分性質比較表（CH₄ 具「可燃性」≠ 助燃性、CO₂ 不可燃不助燃、厭氧環境無 O₂）→ 沒有助燃性氣體，線香不會因助燃而持續燃燒（小歡紅叉）！ Q43_09 圖表標題改為「性質比較表」，沿用已校音版本。",
+  "diagram_notes": "dual_column_loupe 雙欄零捲動版面（原題字卡已含題組引文、四選項與圖(二十三)(二十四)；左欄放題組首段並以放大鏡特寫「主成分為甲烷、二氧化碳和微量的硫化氫」與「厭氧(缺氧)發酵」）。5_圖解 繪製 2x 雙檢驗法對照向量真圖：左側「牧牧：圖(二十三)澄清石灰水＋CO₂」→ Ca(OH)₂ + CO₂ → CaCO₃↓ + H₂O（碳酸鈣沉澱使溶液混濁）→ 沼氣確含 CO₂（牧牧綠勾）；右側「小歡：圖(二十四)燃燒線香測助燃性」→ 列出沼氣三成分性質比較表（CH₄ 具「可燃性」≠ 助燃性、CO₂ 不可燃不助燃、厭氧環境無 O₂）→ 沒有助燃性氣體，線香不會因助燃而持續燃燒（小歡紅叉）！ Q43_09 圖表標題改為「性質比較表」，沿用已校音版本。",
   "lines": [
     {
       "id": "Q43_01",
@@ -215,17 +215,5 @@
     "tag": "一次分清助燃性（氧氣）、可燃性（氫氣、甲烷）與澄清石灰水驗二氧化碳",
     "url": "https://physical-boys-web.flyer19820218.workers.dev/concerntration_4.html"
   },
-  "target_seconds": 282,
-  "source_slices": [
-    {
-      "path": "111/111會考自然_第43題.png",
-      "y_start": 0,
-      "y_end": null
-    },
-    {
-      "path": "111/111會考自然_第44題.png",
-      "y_start": 0,
-      "y_end": 524
-    }
-  ]
+  "target_seconds": 282
 }

@@ -2,7 +2,7 @@
   "year": 111,
   "batch": 2,
   "question": 16,
-  "question_image": "111/111會考自然_第16題.png",
+  "question_image": "111/字卡/111-16.png",
   "group_image": null,
   "layout_mode": "single_column",
   "needs_true_diagram": true,
@@ -24,7 +24,7 @@
       "url": "https://physical-boys-web.flyer19820218.workers.dev/magnetism_1.html"
     }
   ],
-  "diagram_notes": "注意 source_slices：原題後半選項與圖(五)位於 第17題.png y=0..472，合成須先無縫拼接。5_圖解 1:1 還原圖(五)方格與向右水平導線，標亮 P 距導線垂直距離 r=2 格、Q 距導線垂直距離 r=2 格（等距→強度相同），再疊加 3D 環繞導線的同心圓磁力線箭頭：右手拇指指右、四指在導線上方 P 點垂直穿出紙面（⊙ 出桌面），在導線下方 Q 點垂直鑽入紙面（⊗ 進桌面），清楚呈現方向相反。",
+  "diagram_notes": "原題圖用完整字卡，不需拼接。5_圖解 1:1 還原圖(五)方格與向右水平導線，標亮 P 距導線垂直距離 r=2 格、Q 距導線垂直距離 r=2 格（等距→強度相同），再疊加 3D 環繞導線的同心圓磁力線箭頭：右手拇指指右、四指在導線上方 P 點垂直穿出紙面（⊙ 出桌面），在導線下方 Q 點垂直鑽入紙面（⊗ 進桌面），清楚呈現方向相反。",
   "lines": [
     {
       "id": "Q16_01",
@@ -215,17 +215,5 @@
     "tag": "動手比劃安培右手定則，看懂長直導線周圍同心圓磁場",
     "url": "https://physical-boys-web.flyer19820218.workers.dev/electromagnetism_2.html"
   },
-  "target_seconds": 246,
-  "source_slices": [
-    {
-      "path": "111/111會考自然_第16題.png",
-      "y_start": 0,
-      "y_end": null
-    },
-    {
-      "path": "111/111會考自然_第17題.png",
-      "y_start": 0,
-      "y_end": 472
-    }
-  ]
+  "target_seconds": 246
 }

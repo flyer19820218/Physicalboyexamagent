@@ -2,8 +2,8 @@
   "year": 111,
   "batch": 5,
   "question": 45,
-  "question_image": "111/111會考自然_第45題.png",
-  "group_image": "111/111會考自然_題組_45-46題.png",
+  "question_image": "111/字卡/111-45.png",
+  "group_image": null,
   "layout_mode": "dual_column_loupe",
   "needs_true_diagram": true,
   "subject": "生物",
@@ -24,7 +24,7 @@
       "url": "https://physical-boys-web.flyer19820218.workers.dev/biology_plants_diversity.html"
     }
   ],
-  "diagram_notes": "dual_column_loupe 雙欄零捲動版面（左欄放 題組_45-46題.png 含圖(二十五)與表(十一)，彈出放大鏡特寫圖(二十五)莖切面環狀維管束與白色形成層環；右上欄放 Q45 題幹與四選項）。5_圖解 繪製 2x 兩大檢核對比向量真圖（亦可搭配 biology_plant_structure.html 莖維管束切面概念）：左側列出植物演化階梯排除無維管束的「藻類（原生生物界）」與「蘚苔植物」；右側並排「單子葉植物莖切面（維管束滿天星散生、無形成層）」vs「雙子葉植物莖切面（維管束環狀整齊排列＋一圈白色形成層乙）」，與圖(二十五) 100% 吻合，鎖定 (D) 雙子葉植物！",
+  "diagram_notes": "dual_column_loupe 雙欄零捲動版面（左欄放 原題字卡 含圖(二十五)與表(十一)，彈出放大鏡特寫圖(二十五)莖切面環狀維管束與白色形成層環；右上欄放 Q45 題幹與四選項）。5_圖解 繪製 2x 兩大檢核對比向量真圖（亦可搭配 biology_plant_structure.html 莖維管束切面概念）：左側列出植物演化階梯排除無維管束的「藻類（原生生物界）」與「蘚苔植物」；右側並排「單子葉植物莖切面（維管束滿天星散生、無形成層）」vs「雙子葉植物莖切面（維管束環狀整齊排列＋一圈白色形成層乙）」，與圖(二十五) 100% 吻合，鎖定 (D) 雙子葉植物！",
   "lines": [
     {
       "id": "Q45_01",

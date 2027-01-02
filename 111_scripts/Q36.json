@@ -2,7 +2,7 @@
   "year": 111,
   "batch": 4,
   "question": 36,
-  "question_image": "111/111會考自然_第36題.png",
+  "question_image": "111/字卡/111-36.png",
   "group_image": null,
   "layout_mode": "single_column",
   "needs_true_diagram": true,
@@ -24,7 +24,7 @@
       "url": "https://physical-boys-web.flyer19820218.workers.dev/newton_2.html"
     }
   ],
-  "diagram_notes": "注意 source_slices：從 第36題.png y=290 起裁切（不含上方第 35 題）。5_圖解 採 2x 左右情境對照向量真圖（亦可呼應 mechanics_3.html 推箱子正向力與最大靜摩擦動畫）：左側畫「反駁阿忠：無摩擦光滑冰面」——裝滿書的超大質量書櫃（m 很大），輕推 F = 10 N 仍有合力 10 N → a = F/m > 0 照樣會移動（阿忠紅叉）；右側畫「驗證小志：粗糙地面」——裝滿書使垂直壓地正向力 N 大增 → 最大靜摩擦力 f_s(max) 暴增 ＞ 兩人推力 → 合力 = 0 靜止不動；拿掉書後 N 變小、f_s(max) 變小 ＜ 推力 → 輕鬆推動（小志綠勾）！ 相同接觸條件下，最大靜摩擦力為 μₛN。靜止時實際靜摩擦力大小等於水平推力，合力為零。",
+  "diagram_notes": "原題字卡已含完整題幹與圖，不需拼接或裁切。5_圖解 採 2x 左右情境對照向量真圖（亦可呼應 mechanics_3.html 推箱子正向力與最大靜摩擦動畫）：左側畫「反駁阿忠：無摩擦光滑冰面」——裝滿書的超大質量書櫃（m 很大），輕推 F = 10 N 仍有合力 10 N → a = F/m > 0 照樣會移動（阿忠紅叉）；右側畫「驗證小志：粗糙地面」——裝滿書使垂直壓地正向力 N 大增 → 最大靜摩擦力 f_s(max) 暴增 ＞ 兩人推力 → 合力 = 0 靜止不動；拿掉書後 N 變小、f_s(max) 變小 ＜ 推力 → 輕鬆推動（小志綠勾）！ 相同接觸條件下，最大靜摩擦力為 μₛN。靜止時實際靜摩擦力大小等於水平推力，合力為零。",
   "lines": [
     {
       "id": "Q36_01",
@@ -215,12 +215,5 @@
     "tag": "看懂正向力如何決定最大靜摩擦力與推不推得動的門檻",
     "url": "https://physical-boys-web.flyer19820218.workers.dev/mechanics_3.html"
   },
-  "target_seconds": 302,
-  "source_slices": [
-    {
-      "path": "111/111會考自然_第36題.png",
-      "y_start": 290,
-      "y_end": null
-    }
-  ]
+  "target_seconds": 302
 }

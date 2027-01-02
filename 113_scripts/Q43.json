@@ -2,7 +2,7 @@
   "year": 113,
   "batch": 5,
   "question": 43,
-  "group_image": "113/113會考自然_題組_42-43題.png",
+  "group_image": null,
   "layout_mode": "dual_column_loupe",
   "needs_true_diagram": true,
   "subject": "生物",
@@ -170,7 +170,7 @@
       "planned_start_s": 146.75
     }
   ],
-  "question_image": "113/113會考自然_第43題.png",
+  "question_image": "113/字卡/113-43.png",
   "recommended_lesson": {
     "file": "biology_environmental_conservation.html",
     "title": "保育與永續生活",

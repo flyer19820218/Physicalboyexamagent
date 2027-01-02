@@ -2,7 +2,7 @@
   "year": 113,
   "batch": 5,
   "question": 46,
-  "group_image": "113/113會考自然_題組_46-48題.png",
+  "group_image": null,
   "layout_mode": "dual_column_loupe",
   "needs_true_diagram": false,
   "subject": "跨科整合",
@@ -182,7 +182,7 @@
       "planned_start_s": 178.45
     }
   ],
-  "question_image": "113/113會考自然_第46題.png",
+  "question_image": "113/字卡/113-46.png",
   "recommended_lesson": {
     "file": "electric_power_transmission_2.html",
     "title": "電力輸送與電費",
