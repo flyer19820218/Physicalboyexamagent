@@ -1,6 +1,6 @@
 {
   "project": "物理男孩｜會考前60天自然科總複習講義（36課）",
-  "updated_at": "2027-01-01",
+  "updated_at": "2027-01-02",
   "formats": {
     "teacher": {
       "type": "16:9 widescreen slide deck PDF (GoodNotes)",
@@ -55,9 +55,9 @@
     {"code": "C08", "subject": "化學", "theme": "chem", "title": "電能、電功率與居家用電安全", "status": "pending"},
     {"code": "C09", "subject": "化學", "theme": "chem", "title": "化學電池與電解電鍍", "status": "pending"},
 
-    {"code": "E01", "subject": "地科", "theme": "earth", "title": "水循環、地下水與地貌海岸", "status": "pending"},
-    {"code": "E02", "subject": "地科", "theme": "earth", "title": "地球構造、板塊運動與台灣地震地史", "status": "pending"},
-    {"code": "E03", "subject": "地科", "theme": "earth", "title": "宇宙尺度、日月地運動與潮汐月相", "status": "pending"},
-    {"code": "E04", "subject": "地科", "theme": "earth", "title": "大氣層、天氣系統與全球氣候變遷", "status": "pending"}
+    {"code": "E01", "subject": "地科", "theme": "earth", "title": "水循環、地下水、地貌海岸與岩石礦物", "status": "done", "bank": "exam_bank/earth_E01.json", "teacher_pages": 21, "student_pages": 7},
+    {"code": "E02", "subject": "地科", "theme": "earth", "title": "地球構造、板塊運動與台灣地震地史", "status": "done", "bank": "exam_bank/earth_E02.json", "teacher_pages": 21, "student_pages": 7},
+    {"code": "E03", "subject": "地科", "theme": "earth", "title": "宇宙尺度、日月地運動與潮汐月相", "status": "done", "bank": "exam_bank/earth_E03.json", "teacher_pages": 24, "student_pages": 8},
+    {"code": "E04", "subject": "地科", "theme": "earth", "title": "大氣層、天氣系統與全球氣候變遷", "status": "done", "bank": "exam_bank/earth_E04.json", "teacher_pages": 21, "student_pages": 7}
   ]
 }

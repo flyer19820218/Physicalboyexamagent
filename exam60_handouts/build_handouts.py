@@ -17,7 +17,7 @@ from pathlib import Path
 from units import bio_B01, bio_B02, bio_B03, bio_B04, bio_B05, bio_B06
 
 from assets.book3_figures import lens_practice, periodic_sheet
-from units import book3, bio_lower, bio_B07, bio_B08, bio_B09, bio_B10, bio_B11, bio_B12
+from units import book3, earth, bio_lower, bio_B07, bio_B08, bio_B09, bio_B10, bio_B11, bio_B12
 
 BASE_DIR = Path(__file__).resolve().parent
 REPO_DIR = BASE_DIR.parent
@@ -877,6 +877,10 @@ def svg_concept_map(title: str, rows: list, p: dict, mode: str, theme: str) -> s
         fills = ["#F0FDF4", "#ECFDF5", "#FFFBEB", "#EFF6FF"]
         strokes = ["#15803D", "#0F766E", "#D97706", "#2563EB"]
         root_fill = "#14532D"
+    elif theme == "earth":
+        fills = ["#FFFBEB", "#EFF6FF", "#F0FDFA", "#FEF2F2"]
+        strokes = ["#B45309", "#1D4ED8", "#0F766E", "#DC2626"]
+        root_fill = "#78350F"
     else:
         fills = ["#EFF6FF", "#F0FDFA", "#FFFBEB", "#F5F3FF"]
         strokes = ["#1D4ED8", "#0F766E", "#D97706", "#7C3AED"]
@@ -1762,12 +1766,14 @@ def build_unit_slides(unit_id: str, theme: str, teach_fn, mode: str) -> list:
 def render_html(lesson_code: str, unit_name: str, theme: str, mode: str, all_slides: list) -> str:
     p = get_palette(mode, theme)
     css = build_css(p, mode)
-    lower = lesson_code in book3.UNITS or lesson_code in ("B07", "B08", "B09", "B10", "B11", "B12")
+    lower = lesson_code in book3.UNITS or lesson_code in earth.UNITS or lesson_code in ("B07", "B08", "B09", "B10", "B11", "B12")
     if lower:
         css += bio_lower.style(mode)
 
     if lesson_code in book3.UNITS:
         css += book3.style(mode, lesson_code)
+    if lesson_code in earth.UNITS:
+        css += earth.style(mode)
     if mode == "teacher":
         total = len(all_slides)
         page_blocks = []
@@ -1815,6 +1821,9 @@ def render_html(lesson_code: str, unit_name: str, theme: str, mode: str, all_sli
             student_blocks = all_slides[:7] + [lens_practice(False), lens_practice(True)] + all_slides[7:]
             footers[:2] = [f"{lesson_code} {unit_name} ／ {section}" for section in
                            ("光的直進與反射", "折射與透鏡成像", "色光與透鏡作圖")]
+        if lesson_code in earth.UNITS:
+            teach_footers = [f"{lesson_code} {unit_name} ／ {sec}" for sec in earth.STUDENT_FOOTERS[lesson_code]]
+            footers = teach_footers + footers[2:]
         pages = [(footers[i // 3], student_blocks[i : i + 3]) for i in range(0, len(student_blocks), 3)]
         total = len(pages)
         hdr_right = '<span class="hdr-student-fields">學生講義　班級<span class="u"></span>座號<span class="u"></span>姓名<span class="u u-name"></span></span>'
@@ -1882,10 +1891,11 @@ def html_to_pdf(html_path: Path, pdf_path: Path):
 def main():
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     HTML_DIR.mkdir(parents=True, exist_ok=True)
-    WORKSPACE_MIRROR_OUT.mkdir(parents=True, exist_ok=True)
+    if WORKSPACE_MIRROR_OUT.parent.exists():
+        WORKSPACE_MIRROR_OUT.mkdir(parents=True, exist_ok=True)
 
     # Remove legacy 01_/02_ filenames so output folder only contains official 36-lesson codes
-    for old_dir in (OUT_DIR, WORKSPACE_MIRROR_OUT):
+    for old_dir in ([OUT_DIR, WORKSPACE_MIRROR_OUT] if WORKSPACE_MIRROR_OUT.exists() else [OUT_DIR]):
         for old_pdf in old_dir.glob("0[12]_*.pdf"):
             old_pdf.unlink()
 
@@ -1914,6 +1924,8 @@ def main():
         ("B12", "bio_B12", "人類與環境永續", "bio", lambda m: bio_B12.build_teaching_slides(m, helpers)),
         *[(code, f"{theme}_{code}", name, theme, lambda m, c=code: book3.build(c, m, helpers))
           for code,name in book3.UNITS.items() for theme in ["phys" if code[0]=="P" else "chem"]],
+        *[(code, f"earth_{code}", name, "earth", lambda m, c=code: earth.build(c, m, helpers))
+          for code, name in earth.UNITS.items()],
         ("C07", "chem_organic", "有機化學", "chem", build_chem_teaching_slides),
         ("P07", "phys_linear_motion", "直線運動", "phys", build_phys_teaching_slides),
     ]
@@ -1936,7 +1948,8 @@ def main():
             pdf_path = OUT_DIR / f"{code}_{unit_name}_{suffix}.pdf"
             html_path.write_text(html_str, encoding="utf-8")
             html_to_pdf(html_path, pdf_path)
-            shutil.copy2(pdf_path, WORKSPACE_MIRROR_OUT / pdf_path.name)
+            if WORKSPACE_MIRROR_OUT.exists():
+                shutil.copy2(pdf_path, WORKSPACE_MIRROR_OUT / pdf_path.name)
             pg_count = len(all_slides) if mode == "teacher" else (len(all_slides) + 2) // 3
             size_kb = pdf_path.stat().st_size / 1024
             print(f"[OK] {pdf_path.name} ({pg_count} pages, {size_kb:.1f} KB)")

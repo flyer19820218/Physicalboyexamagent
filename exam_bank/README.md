@@ -21,6 +21,10 @@
 | **物質分類、空氣與水溶液濃度** | [`chem_C01.md`](./chem_C01.md) / [`chem_C01.json`](./chem_C01.json) | 104–115 年國中教育會考自然科 | 12 題 | 12 題 |
 | **原子結構與元素週期表** | [`chem_C02.md`](./chem_C02.md) / [`chem_C02.json`](./chem_C02.json) | 104–115 年國中教育會考自然科 | 12 題 | 12 題 |
 | **有機化學** | [`chem_organic.md`](./chem_organic.md) / [`chem_organic.json`](./chem_organic.json) | 104–115 年國中教育會考自然科 | 14 題 | 12 題 |
+| **水循環、地下水、地貌海岸與岩石礦物** | [`earth_E01.md`](./earth_E01.md) / [`earth_E01.json`](./earth_E01.json) | 103–115 年國中教育會考自然科 | 12 題 | 12 題 |
+| **地球構造、板塊運動與台灣地震地史** | [`earth_E02.md`](./earth_E02.md) / [`earth_E02.json`](./earth_E02.json) | 105–115 年國中教育會考自然科 | 12 題 | 12 題 |
+| **宇宙尺度、日月地運動與潮汐月相** | [`earth_E03.md`](./earth_E03.md) / [`earth_E03.json`](./earth_E03.json) | 107–115 年國中教育會考自然科 | 12 題 | 12 題 |
+| **大氣層、天氣系統與全球氣候變遷** | [`earth_E04.md`](./earth_E04.md) / [`earth_E04.json`](./earth_E04.json) | 109–115 年國中教育會考自然科 | 12 題 | 12 題 |
 | **基本測量、質量與密度** | [`phys_P01.md`](./phys_P01.md) / [`phys_P01.json`](./phys_P01.json) | 104–115 年國中教育會考自然科 | 12 題 | 12 題 |
 | **波動與聲音** | [`phys_P02.md`](./phys_P02.md) / [`phys_P02.json`](./phys_P02.json) | 104–115 年國中教育會考自然科 | 12 題 | 12 題 |
 | **光的傳播、面鏡與透鏡** | [`phys_P03.md`](./phys_P03.md) / [`phys_P03.json`](./phys_P03.json) | 104–115 年國中教育會考自然科 | 12 題 | 12 題 |
